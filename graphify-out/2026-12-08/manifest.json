@@ -1,0 +1,27 @@
+{
+  "AGENTS.md": {
+    "mtime": 1796705192.929671,
+    "ast_hash": "4a554ebd7d98ab768c06fbecdf38f23e",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796704668.9643903,
+    "ast_hash": "0a5ed6668671436f6248687f50ac0e4b",
+    "semantic_hash": ""
+  },
+  "docs/PRD.md": {
+    "mtime": 1796704668.1942286,
+    "ast_hash": "c9e0f62d34f835e725ce26549d7539c6",
+    "semantic_hash": ""
+  },
+  "docs/design-system.md": {
+    "mtime": 1796704642.2848155,
+    "ast_hash": "ae2fe63643d03dc2fb94604030ee6597",
+    "semantic_hash": ""
+  },
+  "openspec/config.yaml": {
+    "mtime": 1796705201.4357862,
+    "ast_hash": "500a0a16229f8fd0848dc7cff85d21e9",
+    "semantic_hash": ""
+  }
+}

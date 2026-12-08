@@ -1,0 +1,78 @@
+{
+    "generator":  "genova-new-project",
+    "generator_version":  "1.2.0",
+    "generated_at":  "2026-12-08",
+    "ai_model":  "gemini-4-hydrogen",
+    "backfill":  false,
+    "stack":  [
+                  "frontend"
+              ],
+    "spec_flow":  "openspec",
+    "docker":  true,
+    "hook":  true,
+    "remote_provider":  "",
+    "decisions":  {
+                      "git":  {
+                                  "status":  "ja_existia",
+                                  "branch_inicial":  "main"
+                              },
+                      "gitignore":  {
+                                        "status":  "criado",
+                                        "blocos":  [
+                                                       "frontend",
+                                                       "_common"
+                                                   ]
+                                    },
+                      "hook":  {
+                                   "status":  "criado"
+                               },
+                      "spec_flow":  {
+                                        "status":  "criado",
+                                        "valor":  "openspec"
+                                    },
+                      "stack":  {
+                                    "status":  "criado",
+                                    "valor":  [
+                                                  "frontend"
+                                              ]
+                                },
+                      "scaffold":  {
+                                       "status":  "pendente"
+                                   },
+                      "docker":  {
+                                     "status":  "criado",
+                                     "servicos":  [
+                                                      "supabase-local-db"
+                                                  ]
+                                 },
+                      "agents_md":  {
+                                        "status":  "criado"
+                                    },
+                      "readme":  {
+                                     "status":  "criado"
+                                 },
+                      "graphifyignore":  {
+                                             "status":  "criado",
+                                             "blocos":  [
+                                                            "frontend",
+                                                            "_common"
+                                                        ]
+                                         },
+                      "graphify":  {
+                                       "status":  "criado",
+                                       "grafo_gerado":  true
+                                   },
+                      "commit_inicial":  {
+                                             "status":  "pendente"
+                                         },
+                      "push":  {
+                                   "status":  "ignorado"
+                               },
+                      "remote_provider":  {
+                                              "status":  "ignorado"
+                                          },
+                      "isolamento_docker":  {
+                                                "status":  "ignorado"
+                                            }
+                  }
+}

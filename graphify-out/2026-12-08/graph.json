@@ -1,0 +1,1320 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "AGENTS.md",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agents",
+      "community": 7,
+      "norm_label": "agents.md"
+    },
+    {
+      "label": "Kit de Ensaio do Coral \u2014 IPB \u2014 Instru\u00e7\u00f5es para Agentes de IA",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "community": 3,
+      "norm_label": "kit de ensaio do coral \u2014 ipb \u2014 instrucoes para agentes de ia"
+    },
+    {
+      "label": "Prop\u00f3sito",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "agents_prop\u00f3sito",
+      "community": 3,
+      "norm_label": "proposito"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "agents_stack",
+      "community": 3,
+      "norm_label": "stack"
+    },
+    {
+      "label": "Comandos",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "agents_comandos",
+      "community": 3,
+      "norm_label": "comandos"
+    },
+    {
+      "label": "Regras de opera\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "agents_regras_de_opera\u00e7\u00e3o",
+      "community": 3,
+      "norm_label": "regras de operacao"
+    },
+    {
+      "label": "Fluxo de especifica\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "agents_fluxo_de_especifica\u00e7\u00e3o",
+      "community": 3,
+      "norm_label": "fluxo de especificacao"
+    },
+    {
+      "label": "Conven\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "agents_conven\u00e7\u00f5es",
+      "community": 3,
+      "norm_label": "convencoes"
+    },
+    {
+      "label": "Restri\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "AGENTS.md",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "agents_restri\u00e7\u00f5es",
+      "community": 3,
+      "norm_label": "restricoes"
+    },
+    {
+      "label": "README.md",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme",
+      "community": 7,
+      "norm_label": "readme.md"
+    },
+    {
+      "label": "Kit de Ensaio do Coral \u2014 IPB",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "readme_kit_de_ensaio_do_coral_ipb",
+      "community": 2,
+      "norm_label": "kit de ensaio do coral \u2014 ipb"
+    },
+    {
+      "label": "O que o app faz",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "readme_o_que_o_app_faz",
+      "community": 2,
+      "norm_label": "o que o app faz"
+    },
+    {
+      "label": "Stack",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "readme_stack",
+      "community": 2,
+      "norm_label": "stack"
+    },
+    {
+      "label": "Estrutura do reposit\u00f3rio",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "readme_estrutura_do_reposit\u00f3rio",
+      "community": 2,
+      "norm_label": "estrutura do repositorio"
+    },
+    {
+      "label": "Pr\u00e9-requisitos",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "readme_pr\u00e9_requisitos",
+      "community": 2,
+      "norm_label": "pre-requisitos"
+    },
+    {
+      "label": "Como rodar localmente",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "readme_como_rodar_localmente",
+      "community": 2,
+      "norm_label": "como rodar localmente"
+    },
+    {
+      "label": "Vari\u00e1veis de ambiente (`apps/web/.env.local`)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "id": "readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
+      "community": 2,
+      "norm_label": "variaveis de ambiente (`apps/web/.env.local`)"
+    },
+    {
+      "label": "Regras do produto que afetam o c\u00f3digo",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L84",
+      "_origin": "ast",
+      "id": "readme_regras_do_produto_que_afetam_o_c\u00f3digo",
+      "community": 2,
+      "norm_label": "regras do produto que afetam o codigo"
+    },
+    {
+      "label": "Pacote de treino (etapa 2)",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L93",
+      "_origin": "ast",
+      "id": "readme_pacote_de_treino_etapa_2",
+      "community": 2,
+      "norm_label": "pacote de treino (etapa 2)"
+    },
+    {
+      "label": "Identidade visual",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "readme_identidade_visual",
+      "community": 2,
+      "norm_label": "identidade visual"
+    },
+    {
+      "label": "Conven\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "_origin": "ast",
+      "id": "readme_conven\u00e7\u00f5es",
+      "community": 2,
+      "norm_label": "convencoes"
+    },
+    {
+      "label": "PRD.md",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_prd",
+      "community": 7,
+      "norm_label": "prd.md"
+    },
+    {
+      "label": "PRD \u2014 Kit de Ensaio do Coral",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "community": 0,
+      "norm_label": "prd \u2014 kit de ensaio do coral"
+    },
+    {
+      "label": "Vis\u00e3o geral",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "docs_prd_vis\u00e3o_geral",
+      "community": 0,
+      "norm_label": "visao geral"
+    },
+    {
+      "label": "Usu\u00e1rios e pap\u00e9is",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "community": 0,
+      "norm_label": "usuarios e papeis"
+    },
+    {
+      "label": "Escopo por etapas",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "docs_prd_escopo_por_etapas",
+      "community": 0,
+      "norm_label": "escopo por etapas"
+    },
+    {
+      "label": "Etapa 1 \u2014 Requisitos funcionais",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "docs_prd_etapa_1_requisitos_funcionais",
+      "community": 5,
+      "norm_label": "etapa 1 \u2014 requisitos funcionais"
+    },
+    {
+      "label": "Acesso",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "docs_prd_acesso",
+      "community": 5,
+      "norm_label": "acesso"
+    },
+    {
+      "label": "Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "docs_prd_repert\u00f3rio",
+      "community": 5,
+      "norm_label": "repertorio"
+    },
+    {
+      "label": "Estudo da m\u00fasica",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L59",
+      "_origin": "ast",
+      "id": "docs_prd_estudo_da_m\u00fasica",
+      "community": 5,
+      "norm_label": "estudo da musica"
+    },
+    {
+      "label": "Painel do regente",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "docs_prd_painel_do_regente",
+      "community": 5,
+      "norm_label": "painel do regente"
+    },
+    {
+      "label": "Telas",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L78",
+      "_origin": "ast",
+      "id": "docs_prd_telas",
+      "community": 4,
+      "norm_label": "telas"
+    },
+    {
+      "label": "Tela 0 \u2014 Primeiro acesso",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "docs_prd_tela_0_primeiro_acesso",
+      "community": 4,
+      "norm_label": "tela 0 \u2014 primeiro acesso"
+    },
+    {
+      "label": "Tela 1 \u2014 Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L95",
+      "_origin": "ast",
+      "id": "docs_prd_tela_1_repert\u00f3rio",
+      "community": 4,
+      "norm_label": "tela 1 \u2014 repertorio"
+    },
+    {
+      "label": "Tela 2 \u2014 Estudo da m\u00fasica",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L119",
+      "_origin": "ast",
+      "id": "docs_prd_tela_2_estudo_da_m\u00fasica",
+      "community": 4,
+      "norm_label": "tela 2 \u2014 estudo da musica"
+    },
+    {
+      "label": "Tela 3 \u2014 Painel do regente",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L152",
+      "_origin": "ast",
+      "id": "docs_prd_tela_3_painel_do_regente",
+      "community": 4,
+      "norm_label": "tela 3 \u2014 painel do regente"
+    },
+    {
+      "label": "Tela 4 \u2014 Membros do coral (etapa 3)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L186",
+      "_origin": "ast",
+      "id": "docs_prd_tela_4_membros_do_coral_etapa_3",
+      "community": 4,
+      "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
+    },
+    {
+      "label": "Tela 5 \u2014 Treino de afina\u00e7\u00e3o (etapa 2)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L204",
+      "_origin": "ast",
+      "id": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "community": 4,
+      "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
+    },
+    {
+      "label": "Tela 6 \u2014 Repert\u00f3rio em trilha (etapa 4)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L221",
+      "_origin": "ast",
+      "id": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "community": 4,
+      "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
+    },
+    {
+      "label": "Etapa 2 \u2014 Requisitos funcionais",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L234",
+      "_origin": "ast",
+      "id": "docs_prd_etapa_2_requisitos_funcionais",
+      "community": 0,
+      "norm_label": "etapa 2 \u2014 requisitos funcionais"
+    },
+    {
+      "label": "App montador de treino (desktop)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L236",
+      "_origin": "ast",
+      "id": "docs_prd_app_montador_de_treino_desktop",
+      "community": 0,
+      "norm_label": "app montador de treino (desktop)"
+    },
+    {
+      "label": "Tela Treinar (PWA)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L246",
+      "_origin": "ast",
+      "id": "docs_prd_tela_treinar_pwa",
+      "community": 0,
+      "norm_label": "tela treinar (pwa)"
+    },
+    {
+      "label": "Etapa 3 \u2014 Requisitos funcionais (login por convite)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L259",
+      "_origin": "ast",
+      "id": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "community": 0,
+      "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
+    },
+    {
+      "label": "Etapa 4 \u2014 Requisitos funcionais (Modo desafio)",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L267",
+      "_origin": "ast",
+      "id": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "community": 0,
+      "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
+    },
+    {
+      "label": "Requisitos n\u00e3o funcionais",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L279",
+      "_origin": "ast",
+      "id": "docs_prd_requisitos_n\u00e3o_funcionais",
+      "community": 0,
+      "norm_label": "requisitos nao funcionais"
+    },
+    {
+      "label": "Arquitetura e stack",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L300",
+      "_origin": "ast",
+      "id": "docs_prd_arquitetura_e_stack",
+      "community": 0,
+      "norm_label": "arquitetura e stack"
+    },
+    {
+      "label": "Modelo de dados",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L345",
+      "_origin": "ast",
+      "id": "docs_prd_modelo_de_dados",
+      "community": 0,
+      "norm_label": "modelo de dados"
+    },
+    {
+      "label": "Formato do pacote de treino",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L362",
+      "_origin": "ast",
+      "id": "docs_prd_formato_do_pacote_de_treino",
+      "community": 0,
+      "norm_label": "formato do pacote de treino"
+    },
+    {
+      "label": "M\u00e9tricas, riscos e quest\u00f5es em aberto",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L395",
+      "_origin": "ast",
+      "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "community": 6,
+      "norm_label": "metricas, riscos e questoes em aberto"
+    },
+    {
+      "label": "M\u00e9tricas de sucesso",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L397",
+      "_origin": "ast",
+      "id": "docs_prd_m\u00e9tricas_de_sucesso",
+      "community": 6,
+      "norm_label": "metricas de sucesso"
+    },
+    {
+      "label": "Riscos",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L403",
+      "_origin": "ast",
+      "id": "docs_prd_riscos",
+      "community": 6,
+      "norm_label": "riscos"
+    },
+    {
+      "label": "Quest\u00f5es em aberto",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L417",
+      "_origin": "ast",
+      "id": "docs_prd_quest\u00f5es_em_aberto",
+      "community": 6,
+      "norm_label": "questoes em aberto"
+    },
+    {
+      "label": "Fora de escopo",
+      "file_type": "document",
+      "source_file": "docs/PRD.md",
+      "source_location": "L426",
+      "_origin": "ast",
+      "id": "docs_prd_fora_de_escopo",
+      "community": 0,
+      "norm_label": "fora de escopo"
+    },
+    {
+      "label": "design-system.md",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_design_system",
+      "community": 1,
+      "norm_label": "design-system.md"
+    },
+    {
+      "label": "Overview",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "docs_design_system_overview",
+      "community": 1,
+      "norm_label": "overview"
+    },
+    {
+      "label": "Colors",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "docs_design_system_colors",
+      "community": 1,
+      "norm_label": "colors"
+    },
+    {
+      "label": "Regras de uso das cores",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "docs_design_system_regras_de_uso_das_cores",
+      "community": 1,
+      "norm_label": "regras de uso das cores"
+    },
+    {
+      "label": "Typography",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L97",
+      "_origin": "ast",
+      "id": "docs_design_system_typography",
+      "community": 1,
+      "norm_label": "typography"
+    },
+    {
+      "label": "Layout & Spacing",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L185",
+      "_origin": "ast",
+      "id": "docs_design_system_layout_spacing",
+      "community": 1,
+      "norm_label": "layout & spacing"
+    },
+    {
+      "label": "Elevation & Depth",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L200",
+      "_origin": "ast",
+      "id": "docs_design_system_elevation_depth",
+      "community": 1,
+      "norm_label": "elevation & depth"
+    },
+    {
+      "label": "Shapes",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L204",
+      "_origin": "ast",
+      "id": "docs_design_system_shapes",
+      "community": 1,
+      "norm_label": "shapes"
+    },
+    {
+      "label": "Motion & Micro-interaction",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L218",
+      "_origin": "ast",
+      "id": "docs_design_system_motion_micro_interaction",
+      "community": 1,
+      "norm_label": "motion & micro-interaction"
+    },
+    {
+      "label": "Voice & Content Strategy",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L238",
+      "_origin": "ast",
+      "id": "docs_design_system_voice_content_strategy",
+      "community": 1,
+      "norm_label": "voice & content strategy"
+    },
+    {
+      "label": "Components",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L247",
+      "_origin": "ast",
+      "id": "docs_design_system_components",
+      "community": 1,
+      "norm_label": "components"
+    },
+    {
+      "label": "Changelog",
+      "file_type": "document",
+      "source_file": "docs/design-system.md",
+      "source_location": "L257",
+      "_origin": "ast",
+      "id": "docs_design_system_changelog",
+      "community": 1,
+      "norm_label": "changelog"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "docs_prd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "readme",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_comandos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_conven\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_fluxo_de_especifica\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_prop\u00f3sito",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_regras_de_opera\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_restri\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "agents_kit_de_ensaio_do_coral_ipb_instru\u00e7\u00f5es_para_agentes_de_ia",
+      "target": "agents_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_prd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "readme_kit_de_ensaio_do_coral_ipb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_como_rodar_localmente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_conven\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_estrutura_do_reposit\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_identidade_visual",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_o_que_o_app_faz",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_pacote_de_treino_etapa_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_pr\u00e9_requisitos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_regras_do_produto_que_afetam_o_c\u00f3digo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "readme_como_rodar_localmente",
+      "target": "readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_prd",
+      "target": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L300",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_arquitetura_e_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_escopo_por_etapas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_1_requisitos_funcionais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L234",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_2_requisitos_funcionais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L259",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L267",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L426",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_fora_de_escopo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L362",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_formato_do_pacote_de_treino",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L395",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L279",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_requisitos_n\u00e3o_funcionais",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L78",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_telas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_vis\u00e3o_geral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L59",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_estudo_da_m\u00fasica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_painel_do_regente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_0_primeiro_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L95",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_1_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L119",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_2_estudo_da_m\u00fasica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L152",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_3_painel_do_regente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L186",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_4_membros_do_coral_etapa_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L204",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L221",
+      "weight": 1.0,
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L236",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_app_montador_de_treino_desktop",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L246",
+      "weight": 1.0,
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_tela_treinar_pwa",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L345",
+      "weight": 1.0,
+      "source": "docs_prd_arquitetura_e_stack",
+      "target": "docs_prd_modelo_de_dados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L397",
+      "weight": 1.0,
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_m\u00e9tricas_de_sucesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L417",
+      "weight": 1.0,
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_quest\u00f5es_em_aberto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/PRD.md",
+      "source_location": "L403",
+      "weight": 1.0,
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_riscos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L257",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_changelog",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_colors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L247",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_components",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L200",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_elevation_depth",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_layout_spacing",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L218",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_motion_micro_interaction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_overview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L204",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_shapes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L97",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_typography",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L238",
+      "weight": 1.0,
+      "source": "docs_design_system",
+      "target": "docs_design_system_voice_content_strategy",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/design-system.md",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "docs_design_system_colors",
+      "target": "docs_design_system_regras_de_uso_das_cores",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}
