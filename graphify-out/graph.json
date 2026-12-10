@@ -69,7 +69,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
+      "id": "apps_web_package",
       "community": 6,
       "norm_label": "package.json"
     },
@@ -79,7 +79,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_name",
+      "id": "apps_web_package_name",
       "community": 6,
       "norm_label": "name"
     },
@@ -89,7 +89,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_version",
+      "id": "apps_web_package_version",
       "community": 6,
       "norm_label": "version"
     },
@@ -99,7 +99,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_private",
+      "id": "apps_web_package_private",
       "community": 6,
       "norm_label": "private"
     },
@@ -109,7 +109,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
+      "id": "apps_web_package_scripts",
       "community": 6,
       "norm_label": "scripts"
     },
@@ -119,7 +119,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_dev",
+      "id": "apps_web_package_scripts_dev",
       "community": 6,
       "norm_label": "dev"
     },
@@ -129,7 +129,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_build",
+      "id": "apps_web_package_scripts_build",
       "community": 6,
       "norm_label": "build"
     },
@@ -139,7 +139,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_start",
+      "id": "apps_web_package_scripts_start",
       "community": 6,
       "norm_label": "start"
     },
@@ -149,7 +149,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_lint",
+      "id": "apps_web_package_scripts_lint",
       "community": 6,
       "norm_label": "lint"
     },
@@ -159,7 +159,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_test",
+      "id": "apps_web_package_scripts_test",
       "community": 6,
       "norm_label": "test"
     },
@@ -169,7 +169,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_test_e2e",
+      "id": "apps_web_package_scripts_test_e2e",
       "community": 6,
       "norm_label": "test:e2e"
     },
@@ -179,7 +179,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
+      "id": "apps_web_package_dependencies",
       "community": 6,
       "norm_label": "dependencies"
     },
@@ -189,7 +189,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_serwist_next",
+      "id": "apps_web_package_dependencies_serwist_next",
       "community": 6,
       "norm_label": "@serwist/next"
     },
@@ -199,7 +199,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_supabase_supabase_js",
+      "id": "apps_web_package_dependencies_supabase_supabase_js",
       "community": 6,
       "norm_label": "@supabase/supabase-js"
     },
@@ -209,7 +209,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_lucide_react",
+      "id": "apps_web_package_dependencies_lucide_react",
       "community": 6,
       "norm_label": "lucide-react"
     },
@@ -219,7 +219,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_next",
+      "id": "apps_web_package_dependencies_next",
       "community": 6,
       "norm_label": "next"
     },
@@ -229,7 +229,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_pdfjs_dist",
+      "id": "apps_web_package_dependencies_pdfjs_dist",
       "community": 6,
       "norm_label": "pdfjs-dist"
     },
@@ -239,7 +239,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L19",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_react",
+      "id": "apps_web_package_dependencies_react",
       "community": 6,
       "norm_label": "react"
     },
@@ -249,7 +249,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_react_dom",
+      "id": "apps_web_package_dependencies_react_dom",
       "community": 6,
       "norm_label": "react-dom"
     },
@@ -259,7 +259,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_serwist",
+      "id": "apps_web_package_dependencies_serwist",
       "community": 6,
       "norm_label": "serwist"
     },
@@ -269,7 +269,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L23",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
+      "id": "apps_web_package_devdependencies",
       "community": 6,
       "norm_label": "devdependencies"
     },
@@ -279,7 +279,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L24",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_playwright_test",
+      "id": "apps_web_package_devdependencies_playwright_test",
       "community": 6,
       "norm_label": "@playwright/test"
     },
@@ -289,7 +289,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L25",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_tailwindcss_postcss",
+      "id": "apps_web_package_devdependencies_tailwindcss_postcss",
       "community": 6,
       "norm_label": "@tailwindcss/postcss"
     },
@@ -299,7 +299,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L26",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_node",
+      "id": "apps_web_package_devdependencies_types_node",
       "community": 6,
       "norm_label": "@types/node"
     },
@@ -309,7 +309,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L27",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_react",
+      "id": "apps_web_package_devdependencies_types_react",
       "community": 6,
       "norm_label": "@types/react"
     },
@@ -319,7 +319,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L28",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_react_dom",
+      "id": "apps_web_package_devdependencies_types_react_dom",
       "community": 6,
       "norm_label": "@types/react-dom"
     },
@@ -329,7 +329,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L29",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_vitejs_plugin_react",
+      "id": "apps_web_package_devdependencies_vitejs_plugin_react",
       "community": 6,
       "norm_label": "@vitejs/plugin-react"
     },
@@ -339,7 +339,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_jsdom",
+      "id": "apps_web_package_devdependencies_jsdom",
       "community": 6,
       "norm_label": "jsdom"
     },
@@ -349,7 +349,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L31",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_postcss",
+      "id": "apps_web_package_devdependencies_postcss",
       "community": 6,
       "norm_label": "postcss"
     },
@@ -359,7 +359,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L32",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_tailwindcss",
+      "id": "apps_web_package_devdependencies_tailwindcss",
       "community": 6,
       "norm_label": "tailwindcss"
     },
@@ -369,7 +369,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L33",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_typescript",
+      "id": "apps_web_package_devdependencies_typescript",
       "community": 6,
       "norm_label": "typescript"
     },
@@ -379,7 +379,7 @@
       "source_file": "apps/web/package.json",
       "source_location": "L34",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_vitest",
+      "id": "apps_web_package_devdependencies_vitest",
       "community": 6,
       "norm_label": "vitest"
     },
@@ -450,7 +450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_l",
-      "community": 13,
+      "community": 39,
       "norm_label": "l()"
     },
     {
@@ -460,7 +460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_h",
-      "community": 13,
+      "community": 39,
       "norm_label": "h()"
     },
     {
@@ -470,7 +470,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_get",
-      "community": 3,
+      "community": 10,
       "norm_label": "get()"
     },
     {
@@ -480,7 +480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_b",
-      "community": 3,
+      "community": 10,
       "norm_label": "b()"
     },
     {
@@ -490,7 +490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_r",
-      "community": 3,
+      "community": 10,
       "norm_label": "r()"
     },
     {
@@ -530,7 +530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_addentry",
-      "community": 3,
+      "community": 10,
       "norm_label": "addentry()"
     },
     {
@@ -540,7 +540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getfirstentryid",
-      "community": 3,
+      "community": 10,
       "norm_label": "getfirstentryid()"
     },
     {
@@ -550,7 +550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getallentriesbyqueuename",
-      "community": 3,
+      "community": 10,
       "norm_label": "getallentriesbyqueuename()"
     },
     {
@@ -560,7 +560,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getentrycountbyqueuename",
-      "community": 3,
+      "community": 10,
       "norm_label": "getentrycountbyqueuename()"
     },
     {
@@ -570,7 +570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_deleteentry",
-      "community": 3,
+      "community": 39,
       "norm_label": "deleteentry()"
     },
     {
@@ -610,7 +610,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getdb",
-      "community": 3,
+      "community": 10,
       "norm_label": "getdb()"
     },
     {
@@ -620,7 +620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_upgradedb",
-      "community": 3,
+      "community": 10,
       "norm_label": "_upgradedb()"
     },
     {
@@ -650,7 +650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_popentry",
-      "community": 3,
+      "community": 39,
       "norm_label": "popentry()"
     },
     {
@@ -660,7 +660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_shiftentry",
-      "community": 3,
+      "community": 39,
       "norm_label": "shiftentry()"
     },
     {
@@ -690,7 +690,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_removeentry",
-      "community": 3,
+      "community": 39,
       "norm_label": "_removeentry()"
     },
     {
@@ -770,7 +770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_poprequest",
-      "community": 14,
+      "community": 3,
       "norm_label": "poprequest()"
     },
     {
@@ -780,7 +780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_shiftrequest",
-      "community": 14,
+      "community": 3,
       "norm_label": "shiftrequest()"
     },
     {
@@ -800,7 +800,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_removerequest",
-      "community": 14,
+      "community": 3,
       "norm_label": "_removerequest()"
     },
     {
@@ -820,7 +820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_registersync",
-      "community": 14,
+      "community": 13,
       "norm_label": "registersync()"
     },
     {
@@ -830,7 +830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_addsynclistener",
-      "community": 14,
+      "community": 13,
       "norm_label": "_addsynclistener()"
     },
     {
@@ -1110,7 +1110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getid",
-      "community": 3,
+      "community": 10,
       "norm_label": "_getid()"
     },
     {
@@ -1120,7 +1120,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_upgradedbanddeleteolddbs",
-      "community": 3,
+      "community": 10,
       "norm_label": "_upgradedbanddeleteolddbs()"
     },
     {
@@ -1130,7 +1130,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_settimestamp",
-      "community": 3,
+      "community": 10,
       "norm_label": "settimestamp()"
     },
     {
@@ -1140,7 +1140,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_gettimestamp",
-      "community": 3,
+      "community": 10,
       "norm_label": "gettimestamp()"
     },
     {
@@ -1180,7 +1180,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_delete",
-      "community": 13,
+      "community": 39,
       "norm_label": "delete()"
     },
     {
@@ -1240,7 +1240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_deletecacheandmetadata",
-      "community": 13,
+      "community": 39,
       "norm_label": "deletecacheandmetadata()"
     },
     {
@@ -1310,7 +1310,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_handleactivate",
-      "community": 13,
+      "community": 39,
       "norm_label": "handleactivate()"
     },
     {
@@ -1390,7 +1390,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_getprecachekeyforurl",
-      "community": 13,
+      "community": 3,
       "norm_label": "getprecachekeyforurl()"
     },
     {
@@ -1410,7 +1410,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_matchprecache",
-      "community": 13,
+      "community": 3,
       "norm_label": "matchprecache()"
     },
     {
@@ -1420,7 +1420,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_createhandlerboundtourl",
-      "community": 13,
+      "community": 3,
       "norm_label": "createhandlerboundtourl()"
     },
     {
@@ -1760,7 +1760,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvar-apresentacao.usecase.ts"
     },
     {
@@ -1770,7 +1770,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase_salvarapresentacaousecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvarapresentacaousecase"
     },
     {
@@ -1780,7 +1780,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase_salvarapresentacaousecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1790,7 +1790,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase_salvarapresentacaousecase_execute",
-      "community": 0,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -1840,7 +1840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase",
-      "community": 4,
+      "community": 0,
       "norm_label": "upload-arquivo.usecase.ts"
     },
     {
@@ -1850,7 +1850,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivoinput",
-      "community": 4,
+      "community": 0,
       "norm_label": "uploadarquivoinput"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase_execute",
-      "community": 4,
+      "community": 0,
       "norm_label": ".execute()"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_carregar_inicio_usecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "carregar-inicio.usecase.ts"
     },
     {
@@ -1900,7 +1900,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_carregar_inicio_usecase_dadosiniciodto",
-      "community": 0,
+      "community": 8,
       "norm_label": "dadosiniciodto"
     },
     {
@@ -1910,7 +1910,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_carregar_inicio_usecase_carregariniciousecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "carregariniciousecase"
     },
     {
@@ -1920,7 +1920,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_carregar_inicio_usecase_carregariniciousecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1930,7 +1930,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_carregar_inicio_usecase_carregariniciousecase_execute",
-      "community": 0,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -1940,7 +1940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "listar-repertorio.usecase.ts"
     },
     {
@@ -1950,7 +1950,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_dadosrepertoriodto",
-      "community": 0,
+      "community": 8,
       "norm_label": "dadosrepertoriodto"
     },
     {
@@ -1960,7 +1960,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "listarrepertoriousecase"
     },
     {
@@ -1970,7 +1970,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_execute",
-      "community": 0,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_filtrarportitulo",
-      "community": 0,
+      "community": 8,
       "norm_label": ".filtrarportitulo()"
     },
     {
@@ -2100,7 +2100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 0,
+      "community": 8,
       "norm_label": "container.ts"
     },
     {
@@ -2110,7 +2110,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_di_container_coralrepo",
-      "community": 0,
+      "community": 8,
       "norm_label": "coralrepo"
     },
     {
@@ -2120,7 +2120,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_di_container_apresentacaorepo",
-      "community": 0,
+      "community": 8,
       "norm_label": "apresentacaorepo"
     },
     {
@@ -2130,7 +2130,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_di_container_musicarepo",
-      "community": 0,
+      "community": 8,
       "norm_label": "musicarepo"
     },
     {
@@ -2140,7 +2140,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_arquivostorage",
-      "community": 0,
+      "community": 8,
       "norm_label": "arquivostorage"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 4,
+      "community": 0,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2170,7 +2170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
-      "community": 4,
+      "community": 0,
       "norm_label": "rotuloaudio"
     },
     {
@@ -2180,7 +2180,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_tipoarquivo",
-      "community": 4,
+      "community": 0,
       "norm_label": "tipoarquivo"
     },
     {
@@ -2230,7 +2230,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_gerenciar_dto_salvarapresentacaodto",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvarapresentacaodto"
     },
     {
@@ -2250,7 +2250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica",
-      "community": 4,
+      "community": 0,
       "norm_label": "arquivo-musica.ts"
     },
     {
@@ -2260,7 +2260,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
-      "community": 4,
+      "community": 0,
       "norm_label": "arquivomusica"
     },
     {
@@ -2270,7 +2270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_coral",
-      "community": 0,
+      "community": 8,
       "norm_label": "coral.ts"
     },
     {
@@ -2280,7 +2280,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_coral_coral",
-      "community": 0,
+      "community": 8,
       "norm_label": "coral"
     },
     {
@@ -2290,7 +2290,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_coral_apresentacao",
-      "community": 0,
+      "community": 8,
       "norm_label": "apresentacao"
     },
     {
@@ -2310,7 +2310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 4,
+      "community": 0,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2320,7 +2320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 4,
+      "community": 0,
       "norm_label": "domainerror"
     },
     {
@@ -2330,7 +2330,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 4,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror",
-      "community": 4,
+      "community": 0,
       "norm_label": "arquivolimiteerror"
     },
     {
@@ -2350,7 +2350,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror_constructor",
-      "community": 4,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2360,7 +2360,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror",
-      "community": 4,
+      "community": 0,
       "norm_label": "validacaoerror"
     },
     {
@@ -2370,7 +2370,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror_constructor",
-      "community": 4,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2380,7 +2380,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iapresentacao_repository",
-      "community": 0,
+      "community": 8,
       "norm_label": "iapresentacao-repository.ts"
     },
     {
@@ -2390,7 +2390,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository",
-      "community": 0,
+      "community": 8,
       "norm_label": "iapresentacaorepository"
     },
     {
@@ -2400,7 +2400,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository_listarporcoral",
-      "community": 0,
+      "community": 8,
       "norm_label": ".listarporcoral()"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository_salvar",
-      "community": 0,
+      "community": 8,
       "norm_label": ".salvar()"
     },
     {
@@ -2440,7 +2440,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_save",
-      "community": 4,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_icoral_repository",
-      "community": 0,
+      "community": 8,
       "norm_label": "icoral-repository.ts"
     },
     {
@@ -2480,7 +2480,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_icoral_repository_icoralrepository",
-      "community": 0,
+      "community": 8,
       "norm_label": "icoralrepository"
     },
     {
@@ -2490,7 +2490,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_icoral_repository_icoralrepository_obterporslug",
-      "community": 0,
+      "community": 8,
       "norm_label": ".obterporslug()"
     },
     {
@@ -2500,7 +2500,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_icoral_repository_icoralrepository_atualizarrecado",
-      "community": 0,
+      "community": 8,
       "norm_label": ".atualizarrecado()"
     },
     {
@@ -2530,7 +2530,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_listarporcoral",
-      "community": 0,
+      "community": 8,
       "norm_label": ".listarporcoral()"
     },
     {
@@ -2560,7 +2560,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_registrararquivo",
-      "community": 4,
+      "community": 0,
       "norm_label": ".registrararquivo()"
     },
     {
@@ -2580,7 +2580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_spec",
-      "community": 4,
+      "community": 0,
       "norm_label": "musica.service.spec.ts"
     },
     {
@@ -2590,7 +2590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service",
-      "community": 4,
+      "community": 0,
       "norm_label": "musica.service.ts"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_situacaomusica",
-      "community": 4,
+      "community": 0,
       "norm_label": "situacaomusica"
     },
     {
@@ -2620,7 +2620,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_calcularsituacaomusica",
-      "community": 4,
+      "community": 0,
       "norm_label": "calcularsituacaomusica()"
     },
     {
@@ -2630,7 +2630,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_pendenciamusica",
-      "community": 0,
+      "community": 8,
       "norm_label": "pendenciamusica"
     },
     {
@@ -2640,7 +2640,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_listarpendenciasatencao",
-      "community": 4,
+      "community": 0,
       "norm_label": "listarpendenciasatencao()"
     },
     {
@@ -2650,7 +2650,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_classificarmarcadormusica",
-      "community": 4,
+      "community": 0,
       "norm_label": "classificarmarcadormusica()"
     },
     {
@@ -2660,7 +2660,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_validararquivoupload",
-      "community": 4,
+      "community": 0,
       "norm_label": "validararquivoupload()"
     },
     {
@@ -3289,8 +3289,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_json",
-      "community": 10,
+      "id": "apps_web_tsconfig",
+      "community": 9,
       "norm_label": "tsconfig.json"
     },
     {
@@ -3299,8 +3299,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions",
+      "community": 9,
       "norm_label": "compileroptions"
     },
     {
@@ -3309,8 +3309,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_target",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_target",
+      "community": 9,
       "norm_label": "target"
     },
     {
@@ -3319,8 +3319,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_lib",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_lib",
+      "community": 9,
       "norm_label": "lib"
     },
     {
@@ -3329,8 +3329,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_allowjs",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_allowjs",
+      "community": 9,
       "norm_label": "allowjs"
     },
     {
@@ -3339,8 +3339,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_skiplibcheck",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_skiplibcheck",
+      "community": 9,
       "norm_label": "skiplibcheck"
     },
     {
@@ -3349,8 +3349,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_strict",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_strict",
+      "community": 9,
       "norm_label": "strict"
     },
     {
@@ -3359,8 +3359,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_noemit",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_noemit",
+      "community": 9,
       "norm_label": "noemit"
     },
     {
@@ -3369,8 +3369,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_esmoduleinterop",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_esmoduleinterop",
+      "community": 9,
       "norm_label": "esmoduleinterop"
     },
     {
@@ -3379,8 +3379,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_module",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_module",
+      "community": 9,
       "norm_label": "module"
     },
     {
@@ -3389,8 +3389,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_moduleresolution",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_moduleresolution",
+      "community": 9,
       "norm_label": "moduleresolution"
     },
     {
@@ -3399,8 +3399,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_resolvejsonmodule",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_resolvejsonmodule",
+      "community": 9,
       "norm_label": "resolvejsonmodule"
     },
     {
@@ -3409,8 +3409,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L13",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_isolatedmodules",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_isolatedmodules",
+      "community": 9,
       "norm_label": "isolatedmodules"
     },
     {
@@ -3419,8 +3419,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L14",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_jsx",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_jsx",
+      "community": 9,
       "norm_label": "jsx"
     },
     {
@@ -3429,8 +3429,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L15",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_incremental",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_incremental",
+      "community": 9,
       "norm_label": "incremental"
     },
     {
@@ -3439,8 +3439,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L16",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_plugins",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_plugins",
+      "community": 9,
       "norm_label": "plugins"
     },
     {
@@ -3449,8 +3449,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_paths",
-      "community": 10,
+      "id": "apps_web_tsconfig_compileroptions_paths",
+      "community": 9,
       "norm_label": "paths"
     },
     {
@@ -3459,8 +3459,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_paths",
-      "community": 10,
+      "id": "apps_web_tsconfig_paths",
+      "community": 9,
       "norm_label": "@/*"
     },
     {
@@ -3469,8 +3469,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L21",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_include",
-      "community": 10,
+      "id": "apps_web_tsconfig_include",
+      "community": 9,
       "norm_label": "include"
     },
     {
@@ -3479,8 +3479,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L22",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_exclude",
-      "community": 10,
+      "id": "apps_web_tsconfig_exclude",
+      "community": 9,
       "norm_label": "exclude"
     },
     {
@@ -3499,8 +3499,8 @@
       "source_file": "package.json",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_json",
-      "community": 33,
+      "id": "package",
+      "community": 38,
       "norm_label": "package.json"
     },
     {
@@ -3509,8 +3509,8 @@
       "source_file": "package.json",
       "source_location": "L2",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_name",
-      "community": 33,
+      "id": "package_name",
+      "community": 38,
       "norm_label": "name"
     },
     {
@@ -3519,8 +3519,8 @@
       "source_file": "package.json",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_private",
-      "community": 33,
+      "id": "package_private",
+      "community": 38,
       "norm_label": "private"
     },
     {
@@ -3529,8 +3529,8 @@
       "source_file": "package.json",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
-      "community": 33,
+      "id": "package_scripts",
+      "community": 38,
       "norm_label": "scripts"
     },
     {
@@ -3539,8 +3539,8 @@
       "source_file": "package.json",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_dev",
-      "community": 33,
+      "id": "package_scripts_dev",
+      "community": 38,
       "norm_label": "dev"
     },
     {
@@ -3549,8 +3549,8 @@
       "source_file": "package.json",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_build",
-      "community": 33,
+      "id": "package_scripts_build",
+      "community": 38,
       "norm_label": "build"
     },
     {
@@ -3559,8 +3559,8 @@
       "source_file": "package.json",
       "source_location": "L7",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_test",
-      "community": 33,
+      "id": "package_scripts_test",
+      "community": 38,
       "norm_label": "test"
     },
     {
@@ -3569,9 +3569,29 @@
       "source_file": "package.json",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_test_e2e",
-      "community": 33,
+      "id": "package_scripts_test_e2e",
+      "community": 38,
       "norm_label": "test:e2e"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "package_dependencies",
+      "community": 38,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "pnpm",
+      "file_type": "code",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "package_dependencies_pnpm",
+      "community": 38,
+      "norm_label": "pnpm"
     },
     {
       "label": "AGENTS.md",
@@ -3689,8 +3709,8 @@
       "source_file": "README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_md",
-      "community": 9,
+      "id": "readme",
+      "community": 1,
       "norm_label": "readme.md"
     },
     {
@@ -3699,8 +3719,8 @@
       "source_file": "README.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "community": 9,
+      "id": "readme_kit_de_ensaio_do_coral_ipb",
+      "community": 1,
       "norm_label": "kit de ensaio do coral \u2014 ipb"
     },
     {
@@ -3709,8 +3729,8 @@
       "source_file": "README.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_o_que_o_app_faz",
-      "community": 9,
+      "id": "readme_o_que_o_app_faz",
+      "community": 1,
       "norm_label": "o que o app faz"
     },
     {
@@ -3719,8 +3739,8 @@
       "source_file": "README.md",
       "source_location": "L18",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_stack",
-      "community": 9,
+      "id": "readme_stack",
+      "community": 1,
       "norm_label": "stack"
     },
     {
@@ -3729,8 +3749,8 @@
       "source_file": "README.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_estrutura_do_reposit\u00f3rio",
-      "community": 9,
+      "id": "readme_estrutura_do_reposit\u00f3rio",
+      "community": 1,
       "norm_label": "estrutura do repositorio"
     },
     {
@@ -3739,8 +3759,8 @@
       "source_file": "README.md",
       "source_location": "L49",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_pr\u00e9_requisitos",
-      "community": 9,
+      "id": "readme_pr\u00e9_requisitos",
+      "community": 1,
       "norm_label": "pre-requisitos"
     },
     {
@@ -3749,8 +3769,8 @@
       "source_file": "README.md",
       "source_location": "L56",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_como_rodar_localmente",
-      "community": 9,
+      "id": "readme_como_rodar_localmente",
+      "community": 1,
       "norm_label": "como rodar localmente"
     },
     {
@@ -3759,8 +3779,8 @@
       "source_file": "README.md",
       "source_location": "L74",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
-      "community": 9,
+      "id": "readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
+      "community": 1,
       "norm_label": "variaveis de ambiente (`apps/web/.env.local`)"
     },
     {
@@ -3769,8 +3789,8 @@
       "source_file": "README.md",
       "source_location": "L84",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_regras_do_produto_que_afetam_o_c\u00f3digo",
-      "community": 9,
+      "id": "readme_regras_do_produto_que_afetam_o_c\u00f3digo",
+      "community": 1,
       "norm_label": "regras do produto que afetam o codigo"
     },
     {
@@ -3779,8 +3799,8 @@
       "source_file": "README.md",
       "source_location": "L93",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_pacote_de_treino_etapa_2",
-      "community": 9,
+      "id": "readme_pacote_de_treino_etapa_2",
+      "community": 1,
       "norm_label": "pacote de treino (etapa 2)"
     },
     {
@@ -3789,8 +3809,8 @@
       "source_file": "README.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_identidade_visual",
-      "community": 9,
+      "id": "readme_identidade_visual",
+      "community": 1,
       "norm_label": "identidade visual"
     },
     {
@@ -3799,8 +3819,8 @@
       "source_file": "README.md",
       "source_location": "L101",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_conven\u00e7\u00f5es",
-      "community": 9,
+      "id": "readme_conven\u00e7\u00f5es",
+      "community": 1,
       "norm_label": "convencoes"
     },
     {
@@ -3809,8 +3829,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_md",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "community": 7,
       "norm_label": "prd.md"
     },
     {
@@ -3819,7 +3839,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
       "community": 7,
       "norm_label": "prd \u2014 kit de ensaio do coral"
     },
@@ -3829,7 +3849,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_vis\u00e3o_geral",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
       "community": 7,
       "norm_label": "visao geral"
     },
@@ -3839,7 +3859,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "community": 7,
       "norm_label": "usuarios e papeis"
     },
@@ -3849,7 +3869,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_escopo_por_etapas",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
       "community": 7,
       "norm_label": "escopo por etapas"
     },
@@ -3859,7 +3879,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 1 \u2014 requisitos funcionais"
     },
@@ -3869,7 +3889,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_acesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
       "community": 7,
       "norm_label": "acesso"
     },
@@ -3879,7 +3899,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_repert\u00f3rio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
       "community": 7,
       "norm_label": "repertorio"
     },
@@ -3889,7 +3909,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_estudo_da_m\u00fasica",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "estudo da musica"
     },
@@ -3899,7 +3919,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_painel_do_regente",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
       "community": 7,
       "norm_label": "painel do regente"
     },
@@ -3909,7 +3929,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
       "community": 7,
       "norm_label": "telas"
     },
@@ -3919,7 +3939,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_0_primeiro_acesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
       "community": 7,
       "norm_label": "tela 0 \u2014 primeiro acesso"
     },
@@ -3929,7 +3949,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_1_repert\u00f3rio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
       "community": 7,
       "norm_label": "tela 1 \u2014 repertorio"
     },
@@ -3939,7 +3959,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "tela 2 \u2014 estudo da musica"
     },
@@ -3949,7 +3969,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_3_painel_do_regente",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
       "community": 7,
       "norm_label": "tela 3 \u2014 painel do regente"
     },
@@ -3959,7 +3979,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
       "community": 7,
       "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
     },
@@ -3969,7 +3989,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "community": 7,
       "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
     },
@@ -3979,7 +3999,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "community": 7,
       "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
     },
@@ -3989,7 +4009,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_2_requisitos_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 2 \u2014 requisitos funcionais"
     },
@@ -3999,7 +4019,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_app_montador_de_treino_desktop",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
       "community": 7,
       "norm_label": "app montador de treino (desktop)"
     },
@@ -4009,7 +4029,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_treinar_pwa",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
       "community": 7,
       "norm_label": "tela treinar (pwa)"
     },
@@ -4019,7 +4039,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "community": 7,
       "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
     },
@@ -4029,7 +4049,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "community": 7,
       "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
     },
@@ -4039,7 +4059,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_requisitos_n\u00e3o_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
       "community": 7,
       "norm_label": "requisitos nao funcionais"
     },
@@ -4049,7 +4069,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_arquitetura_e_stack",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
       "community": 7,
       "norm_label": "arquitetura e stack"
     },
@@ -4059,7 +4079,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_modelo_de_dados",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
       "community": 7,
       "norm_label": "modelo de dados"
     },
@@ -4069,7 +4089,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_formato_do_pacote_de_treino",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
       "community": 7,
       "norm_label": "formato do pacote de treino"
     },
@@ -4079,7 +4099,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
@@ -4089,7 +4109,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_de_sucesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
       "community": 7,
       "norm_label": "metricas de sucesso"
     },
@@ -4099,7 +4119,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_riscos",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
       "community": 7,
       "norm_label": "riscos"
     },
@@ -4109,7 +4129,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_quest\u00f5es_em_aberto",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "questoes em aberto"
     },
@@ -4119,7 +4139,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_fora_de_escopo",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
       "community": 7,
       "norm_label": "fora de escopo"
     },
@@ -4129,8 +4149,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "community": 33,
       "norm_label": "design-system.md"
     },
     {
@@ -4139,8 +4159,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_overview",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
+      "community": 33,
       "norm_label": "overview"
     },
     {
@@ -4149,8 +4169,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_colors",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "community": 33,
       "norm_label": "colors"
     },
     {
@@ -4159,8 +4179,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_regras_de_uso_das_cores",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "community": 33,
       "norm_label": "regras de uso das cores"
     },
     {
@@ -4169,8 +4189,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_typography",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
+      "community": 33,
       "norm_label": "typography"
     },
     {
@@ -4179,8 +4199,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_layout_spacing",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
+      "community": 33,
       "norm_label": "layout & spacing"
     },
     {
@@ -4189,8 +4209,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_elevation_depth",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
+      "community": 33,
       "norm_label": "elevation & depth"
     },
     {
@@ -4199,8 +4219,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_shapes",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
+      "community": 33,
       "norm_label": "shapes"
     },
     {
@@ -4209,8 +4229,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_motion_micro_interaction",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
+      "community": 33,
       "norm_label": "motion & micro-interaction"
     },
     {
@@ -4219,8 +4239,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_voice_content_strategy",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
+      "community": 33,
       "norm_label": "voice & content strategy"
     },
     {
@@ -4229,8 +4249,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_components",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
+      "community": 33,
       "norm_label": "components"
     },
     {
@@ -4239,8 +4259,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_changelog",
-      "community": 9,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
+      "community": 33,
       "norm_label": "changelog"
     },
     {
@@ -5451,8 +5471,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
+      "source": "apps_web_package",
+      "target": "apps_web_package_dependencies",
       "confidence_score": 1.0
     },
     {
@@ -5461,8 +5481,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L23",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
+      "source": "apps_web_package",
+      "target": "apps_web_package_devdependencies",
       "confidence_score": 1.0
     },
     {
@@ -5471,8 +5491,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L2",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_name",
+      "source": "apps_web_package",
+      "target": "apps_web_package_name",
       "confidence_score": 1.0
     },
     {
@@ -5481,8 +5501,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_private",
+      "source": "apps_web_package",
+      "target": "apps_web_package_private",
       "confidence_score": 1.0
     },
     {
@@ -5491,8 +5511,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
+      "source": "apps_web_package",
+      "target": "apps_web_package_scripts",
       "confidence_score": 1.0
     },
     {
@@ -5501,8 +5521,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_version",
+      "source": "apps_web_package",
+      "target": "apps_web_package_version",
       "confidence_score": 1.0
     },
     {
@@ -5511,8 +5531,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_build",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_build",
       "confidence_score": 1.0
     },
     {
@@ -5521,8 +5541,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_dev",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_dev",
       "confidence_score": 1.0
     },
     {
@@ -5531,8 +5551,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_lint",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_lint",
       "confidence_score": 1.0
     },
     {
@@ -5541,8 +5561,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L8",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_start",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_start",
       "confidence_score": 1.0
     },
     {
@@ -5551,8 +5571,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_test",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_test",
       "confidence_score": 1.0
     },
     {
@@ -5561,8 +5581,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L11",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_scripts_test_e2e",
+      "source": "apps_web_package_scripts",
+      "target": "apps_web_package_scripts_test_e2e",
       "confidence_score": 1.0
     },
     {
@@ -5571,8 +5591,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L16",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_lucide_react",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_lucide_react",
       "confidence_score": 1.0
     },
     {
@@ -5581,8 +5601,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_next",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_next",
       "confidence_score": 1.0
     },
     {
@@ -5591,8 +5611,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L18",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_pdfjs_dist",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_pdfjs_dist",
       "confidence_score": 1.0
     },
     {
@@ -5601,8 +5621,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L19",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_react",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_react",
       "confidence_score": 1.0
     },
     {
@@ -5611,8 +5631,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_react_dom",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_react_dom",
       "confidence_score": 1.0
     },
     {
@@ -5621,8 +5641,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_serwist",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_serwist",
       "confidence_score": 1.0
     },
     {
@@ -5631,8 +5651,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L14",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_serwist_next",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_serwist_next",
       "confidence_score": 1.0
     },
     {
@@ -5641,8 +5661,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L15",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_dependencies_supabase_supabase_js",
+      "source": "apps_web_package_dependencies",
+      "target": "apps_web_package_dependencies_supabase_supabase_js",
       "confidence_score": 1.0
     },
     {
@@ -5651,8 +5671,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_jsdom",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_jsdom",
       "confidence_score": 1.0
     },
     {
@@ -5661,8 +5681,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L24",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_playwright_test",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_playwright_test",
       "confidence_score": 1.0
     },
     {
@@ -5671,8 +5691,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L31",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_postcss",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_postcss",
       "confidence_score": 1.0
     },
     {
@@ -5681,8 +5701,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L32",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_tailwindcss",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_tailwindcss",
       "confidence_score": 1.0
     },
     {
@@ -5691,8 +5711,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L25",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_tailwindcss_postcss",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_tailwindcss_postcss",
       "confidence_score": 1.0
     },
     {
@@ -5701,8 +5721,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L26",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_node",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_types_node",
       "confidence_score": 1.0
     },
     {
@@ -5711,8 +5731,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L27",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_react",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_types_react",
       "confidence_score": 1.0
     },
     {
@@ -5721,8 +5741,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L28",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_types_react_dom",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_types_react_dom",
       "confidence_score": 1.0
     },
     {
@@ -5731,8 +5751,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L33",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_typescript",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_typescript",
       "confidence_score": 1.0
     },
     {
@@ -5741,8 +5761,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L29",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_vitejs_plugin_react",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_vitejs_plugin_react",
       "confidence_score": 1.0
     },
     {
@@ -5751,8 +5771,8 @@
       "source_file": "apps/web/package.json",
       "source_location": "L34",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_package_devdependencies_vitest",
+      "source": "apps_web_package_devdependencies",
+      "target": "apps_web_package_devdependencies_vitest",
       "confidence_score": 1.0
     },
     {
@@ -13622,8 +13642,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L2",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
+      "source": "apps_web_tsconfig",
+      "target": "apps_web_tsconfig_compileroptions",
       "confidence_score": 1.0
     },
     {
@@ -13632,8 +13652,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L22",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_exclude",
+      "source": "apps_web_tsconfig",
+      "target": "apps_web_tsconfig_exclude",
       "confidence_score": 1.0
     },
     {
@@ -13642,8 +13662,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L21",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_include",
+      "source": "apps_web_tsconfig",
+      "target": "apps_web_tsconfig_include",
       "confidence_score": 1.0
     },
     {
@@ -13652,8 +13672,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_allowjs",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_allowjs",
       "confidence_score": 1.0
     },
     {
@@ -13662,8 +13682,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_esmoduleinterop",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_esmoduleinterop",
       "confidence_score": 1.0
     },
     {
@@ -13672,8 +13692,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L15",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_incremental",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_incremental",
       "confidence_score": 1.0
     },
     {
@@ -13682,8 +13702,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L13",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_isolatedmodules",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_isolatedmodules",
       "confidence_score": 1.0
     },
     {
@@ -13692,8 +13712,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L14",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_jsx",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_jsx",
       "confidence_score": 1.0
     },
     {
@@ -13702,8 +13722,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_lib",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_lib",
       "confidence_score": 1.0
     },
     {
@@ -13712,8 +13732,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_module",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_module",
       "confidence_score": 1.0
     },
     {
@@ -13722,8 +13742,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L11",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_moduleresolution",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_moduleresolution",
       "confidence_score": 1.0
     },
     {
@@ -13732,8 +13752,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L8",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_noemit",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_noemit",
       "confidence_score": 1.0
     },
     {
@@ -13742,8 +13762,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L17",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_paths",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_paths",
       "confidence_score": 1.0
     },
     {
@@ -13752,8 +13772,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L16",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_plugins",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_plugins",
       "confidence_score": 1.0
     },
     {
@@ -13762,8 +13782,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L12",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_resolvejsonmodule",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_resolvejsonmodule",
       "confidence_score": 1.0
     },
     {
@@ -13772,8 +13792,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_skiplibcheck",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_skiplibcheck",
       "confidence_score": 1.0
     },
     {
@@ -13782,8 +13802,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_strict",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_strict",
       "confidence_score": 1.0
     },
     {
@@ -13792,8 +13812,8 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_target",
+      "source": "apps_web_tsconfig_compileroptions",
+      "target": "apps_web_tsconfig_compileroptions_target",
       "confidence_score": 1.0
     },
     {
@@ -13802,8 +13822,18 @@
       "source_file": "apps/web/tsconfig.json",
       "source_location": "L18",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_compileroptions_paths",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_apps_web_tsconfig_paths",
+      "source": "apps_web_tsconfig_compileroptions_paths",
+      "target": "apps_web_tsconfig_paths",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "package",
+      "target": "package_dependencies",
       "confidence_score": 1.0
     },
     {
@@ -13812,8 +13842,8 @@
       "source_file": "package.json",
       "source_location": "L2",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_name",
+      "source": "package",
+      "target": "package_name",
       "confidence_score": 1.0
     },
     {
@@ -13822,8 +13852,8 @@
       "source_file": "package.json",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_private",
+      "source": "package",
+      "target": "package_private",
       "confidence_score": 1.0
     },
     {
@@ -13832,8 +13862,8 @@
       "source_file": "package.json",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_json",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
+      "source": "package",
+      "target": "package_scripts",
       "confidence_score": 1.0
     },
     {
@@ -13842,8 +13872,8 @@
       "source_file": "package.json",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_build",
+      "source": "package_scripts",
+      "target": "package_scripts_build",
       "confidence_score": 1.0
     },
     {
@@ -13852,8 +13882,8 @@
       "source_file": "package.json",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_dev",
+      "source": "package_scripts",
+      "target": "package_scripts_dev",
       "confidence_score": 1.0
     },
     {
@@ -13862,8 +13892,8 @@
       "source_file": "package.json",
       "source_location": "L7",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_test",
+      "source": "package_scripts",
+      "target": "package_scripts_test",
       "confidence_score": 1.0
     },
     {
@@ -13872,8 +13902,18 @@
       "source_file": "package.json",
       "source_location": "L8",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_package_scripts_test_e2e",
+      "source": "package_scripts",
+      "target": "package_scripts_test_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "package.json",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "package_dependencies",
+      "target": "package_dependencies_pnpm",
       "confidence_score": 1.0
     },
     {
@@ -13884,6 +13924,16 @@
       "weight": 1.0,
       "source": "agents",
       "target": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "readme",
       "confidence_score": 1.0
     },
     {
@@ -13977,33 +14027,13 @@
       "confidence_score": 1.0
     },
     {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_md",
-      "confidence_score": 1.0
-    },
-    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "README.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
+      "source": "readme",
+      "target": "readme_kit_de_ensaio_do_coral_ipb",
       "confidence_score": 1.0
     },
     {
@@ -14012,8 +14042,8 @@
       "source_file": "README.md",
       "source_location": "L56",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_como_rodar_localmente",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_como_rodar_localmente",
       "confidence_score": 1.0
     },
     {
@@ -14022,8 +14052,8 @@
       "source_file": "README.md",
       "source_location": "L101",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_conven\u00e7\u00f5es",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_conven\u00e7\u00f5es",
       "confidence_score": 1.0
     },
     {
@@ -14032,8 +14062,8 @@
       "source_file": "README.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_estrutura_do_reposit\u00f3rio",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_estrutura_do_reposit\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -14042,8 +14072,8 @@
       "source_file": "README.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_identidade_visual",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_identidade_visual",
       "confidence_score": 1.0
     },
     {
@@ -14052,8 +14082,8 @@
       "source_file": "README.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_o_que_o_app_faz",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_o_que_o_app_faz",
       "confidence_score": 1.0
     },
     {
@@ -14062,8 +14092,8 @@
       "source_file": "README.md",
       "source_location": "L93",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_pacote_de_treino_etapa_2",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_pacote_de_treino_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -14072,8 +14102,8 @@
       "source_file": "README.md",
       "source_location": "L49",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_pr\u00e9_requisitos",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_pr\u00e9_requisitos",
       "confidence_score": 1.0
     },
     {
@@ -14082,8 +14112,8 @@
       "source_file": "README.md",
       "source_location": "L84",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_regras_do_produto_que_afetam_o_c\u00f3digo",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_regras_do_produto_que_afetam_o_c\u00f3digo",
       "confidence_score": 1.0
     },
     {
@@ -14092,8 +14122,8 @@
       "source_file": "README.md",
       "source_location": "L18",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_kit_de_ensaio_do_coral_ipb",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_stack",
+      "source": "readme_kit_de_ensaio_do_coral_ipb",
+      "target": "readme_stack",
       "confidence_score": 1.0
     },
     {
@@ -14102,8 +14132,8 @@
       "source_file": "README.md",
       "source_location": "L74",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_como_rodar_localmente",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
+      "source": "readme_como_rodar_localmente",
+      "target": "readme_vari\u00e1veis_de_ambiente_apps_web_env_local",
       "confidence_score": 1.0
     },
     {
@@ -14112,8 +14142,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
       "confidence_score": 1.0
     },
     {
@@ -14122,8 +14152,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_arquitetura_e_stack",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
       "confidence_score": 1.0
     },
     {
@@ -14132,8 +14162,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_escopo_por_etapas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
       "confidence_score": 1.0
     },
     {
@@ -14142,8 +14172,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14152,8 +14182,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_2_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14162,8 +14192,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "confidence_score": 1.0
     },
     {
@@ -14172,8 +14202,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "confidence_score": 1.0
     },
     {
@@ -14182,8 +14212,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_fora_de_escopo",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
       "confidence_score": 1.0
     },
     {
@@ -14192,8 +14222,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_formato_do_pacote_de_treino",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
       "confidence_score": 1.0
     },
     {
@@ -14202,8 +14232,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -14212,8 +14242,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_requisitos_n\u00e3o_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14222,8 +14252,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
       "confidence_score": 1.0
     },
     {
@@ -14232,8 +14262,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "confidence_score": 1.0
     },
     {
@@ -14242,8 +14272,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_vis\u00e3o_geral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
       "confidence_score": 1.0
     },
     {
@@ -14252,8 +14282,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
       "confidence_score": 1.0
     },
     {
@@ -14262,8 +14292,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -14272,8 +14302,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -14282,8 +14312,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -14292,8 +14322,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_0_primeiro_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
       "confidence_score": 1.0
     },
     {
@@ -14302,8 +14332,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_1_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -14312,8 +14342,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -14322,8 +14352,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_3_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -14332,8 +14362,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
       "confidence_score": 1.0
     },
     {
@@ -14342,8 +14372,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -14352,8 +14382,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "confidence_score": 1.0
     },
     {
@@ -14362,8 +14392,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_app_montador_de_treino_desktop",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
       "confidence_score": 1.0
     },
     {
@@ -14372,8 +14402,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_tela_treinar_pwa",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
       "confidence_score": 1.0
     },
     {
@@ -14382,8 +14412,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_arquitetura_e_stack",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_modelo_de_dados",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
       "confidence_score": 1.0
     },
     {
@@ -14392,8 +14422,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_de_sucesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
       "confidence_score": 1.0
     },
     {
@@ -14402,8 +14432,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -14412,8 +14442,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_prd_riscos",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
       "confidence_score": 1.0
     },
     {
@@ -14422,8 +14452,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_changelog",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
       "confidence_score": 1.0
     },
     {
@@ -14432,8 +14462,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_colors",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
       "confidence_score": 1.0
     },
     {
@@ -14442,8 +14472,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_components",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
       "confidence_score": 1.0
     },
     {
@@ -14452,8 +14482,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_elevation_depth",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
       "confidence_score": 1.0
     },
     {
@@ -14462,8 +14492,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_layout_spacing",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
       "confidence_score": 1.0
     },
     {
@@ -14472,8 +14502,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_motion_micro_interaction",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
       "confidence_score": 1.0
     },
     {
@@ -14482,8 +14512,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_overview",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
       "confidence_score": 1.0
     },
     {
@@ -14492,8 +14522,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_shapes",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
       "confidence_score": 1.0
     },
     {
@@ -14502,8 +14532,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_typography",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
       "confidence_score": 1.0
     },
     {
@@ -14512,8 +14542,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_voice_content_strategy",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
       "confidence_score": 1.0
     },
     {
@@ -14522,8 +14552,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_colors",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_worktrees_feature_etapa_1_hub_repertorio_docs_design_system_regras_de_uso_das_cores",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
       "confidence_score": 1.0
     },
     {
@@ -15577,5 +15607,6 @@
       "confidence_score": 1.0
     }
   ],
-  "hyperedges": []
+  "hyperedges": [],
+  "built_at_commit": "815daf0d47fa6fd17be993cfe12b2fcd27920b68"
 }
