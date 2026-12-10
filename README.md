@@ -10,7 +10,7 @@ Feito para o coral da IPB do Jardim Alvorada, mas pensado para atender vários c
 
 | Etapa | Entrega | Situação |
 | --- | --- | --- |
-| 1 — Hub de repertório | Repertório por pastas, estudo com PDF + áudio por naipe, painel do regente. Coralista entra com link + código, sem conta | Em planejamento |
+| 1 — Hub de repertório | Repertório por pastas, estudo com PDF + áudio por naipe, painel do regente. Coralista entra com link + código, sem conta | Implementado (Etapa 1 + E2E) |
 | 2 — Treino de afinação | Tela Treinar (voz em tempo real sobre as notas do naipe) e app de desktop para montar os treinos | Depende do teste de latência |
 | 3 — Login por convite | Login Google para coralistas, convites, vários corais por pessoa | Futuro |
 | 4 — Modo desafio | Trilha de músicas, XP, ofensiva e conquistas, opcional | Futuro |
