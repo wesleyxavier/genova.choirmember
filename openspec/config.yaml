@@ -1,5 +1,17 @@
-schema: spec-driven
+schema: genova-workflow
 
+context: |
+  leia o arquivos `Agents.md`
+
+operations:
+    apply:
+      guidance:
+        - obrigatório ter testes unitários (Vitest).
+        - obrigatório ter testes E2E (Playwright) com captura de screenshots (desktop e mobile) e comparação fiel ao design de referência.
+    archive:
+      guidance:
+        - atualizar readme.md e agents.md se necessário antess de fazer pr.
+        - arquive antes de gerar a pr.
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.
 # Include constraints an agent cannot infer by reading the code.

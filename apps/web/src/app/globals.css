@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #f8f1e6;
+  --card-surface: #fcf8f2;
+  --card-border: #eaddcb;
+  --card-accent: #e5c99e;
+  --pill-inactive: #f1e6d6;
+  --forest-green: #1f5236;
+  --forest-green-dark: #173f29;
+  --warm-orange: #e07b2c;
+  --warm-amber: #e8913a;
+  --peach-note: #f8e2c2;
+  --peach-btn: #f6e0bf;
+  --ink-primary: #2b2118;
+  --ink-secondary: #6b5b4b;
+  --divider-tan: #e2c9a4;
+  --error: #b83b35;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+  font-family: var(--font-nunito), system-ui, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: var(--font-nunito), system-ui, sans-serif;
+  font-weight: 800;
+}
+
+.font-serif-hero {
+  font-family: var(--font-lora), Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: var(--font-reddit-mono), monospace;
+}
+
+.coral-card {
+  background-color: var(--card-surface);
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  box-shadow: 0 4px 14px rgba(64, 51, 26, 0.08);
+}
+
+.coral-music-card {
+  background-color: var(--card-surface);
+  border: 1px solid var(--card-border);
+  border-left: 6px solid var(--card-accent);
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(71, 42, 14, 0.07);
+}
+
+.coral-btn-primary {
+  background-color: var(--forest-green);
+  color: #ffffff;
+  border-radius: 9999px;
+  border-bottom: 3px solid var(--forest-green-dark);
+  min-height: 44px;
+  font-weight: 800;
+}
+
+.coral-btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+  border-bottom-width: 1px;
+}
+
+.coral-pill-btn {
+  background-color: var(--card-surface);
+  color: var(--ink-primary);
+  border: 1px solid var(--card-border);
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(64, 51, 26, 0.07);
+  min-height: 44px;
+}

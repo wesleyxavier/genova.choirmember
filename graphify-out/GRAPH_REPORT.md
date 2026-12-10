@@ -1,11 +1,11 @@
-# Graph Report - genova.cheapskate.app.one  (2026-12-08)
+# Graph Report - etapa-1-hub-repertorio  (2026-12-09)
 
 ## Corpus Check
-- 10 files · ~10,660 words
+- 67 files · ~47,507 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 121 nodes · 118 edges · 11 communities
+- 541 nodes · 967 edges · 38 communities (34 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
@@ -21,86 +21,193 @@
 - ADDED Requirements
 - ADDED Requirements
 - Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)
+- compilerOptions
+- getDb
+- constructor
+- clone
+- scripts
+- cachedResponseWillBeUsed
+- layout.tsx
+- _awaitComplete
+- next.config.ts
+- sw.ts
+- PdfViewer.tsx
+- next-env.d.ts
+- postcss.config.mjs
+- concept.md
+- ADDED Requirements
+- acesso-e-seguranca Specification
+- repertorio-e-estudo Specification
+- scripts
+- ADDED Requirements
+- ADDED Requirements
+- Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)
+- Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
 
 ## God Nodes (most connected - your core abstractions)
-1. `PRD — Kit de Ensaio do Coral` - 14 edges
-2. `Kit de Ensaio do Coral — IPB` - 10 edges
-3. `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` - 8 edges
-4. `Telas` - 8 edges
-5. `Etapa 1 — Requisitos funcionais` - 5 edges
-6. `Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)` - 5 edges
-7. `Métricas, riscos e questões em aberto` - 4 edges
-8. `ADDED Requirements` - 4 edges
-9. `ADDED Requirements` - 4 edges
-10. `ADDED Requirements` - 4 edges
+1. `Musica` - 26 edges
+2. `IMusicaRepository` - 20 edges
+3. `compilerOptions` - 16 edges
+4. `Apresentacao` - 15 edges
+5. `ArquivoMusica` - 14 edges
+6. `PRD — Kit de Ensaio do Coral` - 14 edges
+7. `constructor()` - 13 edges
+8. `handle()` - 13 edges
+9. `idbPut()` - 13 edges
+10. `fetch()` - 12 edges
 
 ## Surprising Connections (you probably didn't know these)
-- None detected - all connections are within the same source files.
+- `Props` --references--> `UserRole`  [EXTRACTED]
+  apps/web/src/presentation/components/shared/BottomNav.tsx → apps/web/src/domain/constants/choir.constants.ts
+- `Props` --references--> `UserRole`  [EXTRACTED]
+  apps/web/src/presentation/components/shared/TopNav.tsx → apps/web/src/domain/constants/choir.constants.ts
+- `Musica` --references--> `ArquivoMusica`  [EXTRACTED]
+  apps/web/src/domain/entities/coral.ts → apps/web/src/domain/entities/arquivo-musica.ts
+- `IndexedDbApresentacaoRepository` --implements--> `IApresentacaoRepository`  [EXTRACTED]
+  apps/web/src/infrastructure/db/indexeddb-apresentacao.repository.ts → apps/web/src/domain/interfaces/iapresentacao-repository.ts
+- `IndexedDbArquivoStorage` --implements--> `IArquivoStorage`  [EXTRACTED]
+  apps/web/src/infrastructure/storage/indexeddb-arquivo-storage.ts → apps/web/src/domain/interfaces/iarquivo-storage.ts
 
-## Communities (11 total, 0 thin omitted)
+## Import Cycles
+- None detected.
+
+## Communities (38 total, 4 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.11
-Nodes (18): App montador de treino (desktop), Arquitetura e stack, Escopo por etapas, Etapa 2 — Requisitos funcionais, Etapa 3 — Requisitos funcionais (login por convite), Etapa 4 — Requisitos funcionais (Modo desafio), Fora de escopo, Formato do pacote de treino (+10 more)
+Cohesion: 0.08
+Nodes (25): ExcluirMusicaPermanenteUseCase, InMemoryMusicaRepo, SalvarApresentacaoUseCase, SalvarMusicaUseCase, UploadArquivoUseCase, CarregarInicioUseCase, DadosInicioDto, DadosRepertorioDto (+17 more)
 
 ### Community 1 - "design-system.md"
-Cohesion: 0.12
-Nodes (14): Changelog, Colors, Components, Elevation & Depth, Layout & Spacing, Motion & Micro-interaction, Overview, Regras de uso das cores (+6 more)
+Cohesion: 0.18
+Nodes (10): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+2 more)
 
 ### Community 2 - "Kit de Ensaio do Coral — IPB"
-Cohesion: 0.18
-Nodes (11): Como rodar localmente, Convenções, Estrutura do repositório, Identidade visual, Kit de Ensaio do Coral — IPB, O que o app faz, Pacote de treino (etapa 2), Pré-requisitos (+3 more)
+Cohesion: 0.17
+Nodes (11): ArquivoMusica, Coral, LoopAB, Musica, Naipe, NAIPES, PapelMembro, Pasta (+3 more)
 
 ### Community 3 - "Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA"
-Cohesion: 0.25
-Nodes (8): Comandos, Convenções, Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, Regras de operação, Restrições, Stack
+Cohesion: 0.07
+Nodes (20): addEntry(), b(), deleteEntry(), get(), getAllEntriesByQueueName(), getDb(), getEndEntryFromIndex(), getEntryCountByQueueName() (+12 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.25
-Nodes (8): Tela 0 — Primeiro acesso, Tela 1 — Repertório, Tela 2 — Estudo da música, Tela 3 — Painel do regente, Tela 4 — Membros do coral (etapa 3), Tela 5 — Treino de afinação (etapa 2), Tela 6 — Repertório em trilha (etapa 4), Telas
+Cohesion: 0.10
+Nodes (26): useUserRole(), UploadArquivoInput, container, RotuloAudio, ROTULOS_AUDIO, TipoArquivo, UserRole, ArquivoMusica (+18 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
-Cohesion: 0.40
-Nodes (5): Acesso, Estudo da música, Etapa 1 — Requisitos funcionais, Painel do regente, Repertório
+Cohesion: 0.19
+Nodes (22): c(), cacheMatch(), cachePut(), _ensureResponseSafeToCache(), fetch(), fetchAndCachePut(), findMatchingRoute(), getCacheKey() (+14 more)
 
 ### Community 6 - "Métricas, riscos e questões em aberto"
-Cohesion: 0.14
-Nodes (13): 0. Branch, 1.1 Commit Group 1, 1. Backend Offline (Supabase + Docker), 2.1 Commit Group 2, 2. Scaffold PWA + Design System ("Alvorada Arcade"), 3.1 Commit Group 3, 3. Telas do Coralista (Tela 0, Tela 1, Tela 2), 4.1 Commit Group 4 (+5 more)
+Cohesion: 0.06
+Nodes (31): dependencies, lucide-react, next, pdfjs-dist, react, react-dom, serwist, @serwist/next (+23 more)
 
 ### Community 7 - "AGENTS.md"
-Cohesion: 0.17
-Nodes (11): ADDED Requirements, Requirement: Cache Offline e PWA (RNF02, RNF04), Requirement: Estudo Integrado com PDF e Áudio Fixo (RF08, RF09, RF10, RF11, RF12, RF13, RF14, RF15), Requirement: Organização e Busca do Repertório (RF05, RF06, RF07, RF38), Scenario: Abertura sem internet de música já baixada/aberta, Scenario: Busca sem acento entre pastas, Scenario: Fallback de naipe ausente e música sem PDF, Scenario: Loop A-B em três toques (+3 more)
+Cohesion: 0.06
+Nodes (31): Acesso, App montador de treino (desktop), Arquitetura e stack, Escopo por etapas, Estudo da música, Etapa 1 — Requisitos funcionais, Etapa 2 — Requisitos funcionais, Etapa 3 — Requisitos funcionais (login por convite) (+23 more)
 
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.20
-Nodes (9): ADDED Requirements, Requirement: Acesso do Coralista por Link e Código (RF01, RF02, RNF07), Requirement: Login do Regente com Google (RF03), Requirement: Troca de Código do Coral e Invalidação de Sessões (RF04), Scenario: Código inválido e bloqueio após 5 tentativas, Scenario: Primeiro acesso com código válido, Scenario: Regente troca o código de acesso, Scenario: Usuário sem permissão de regente tenta acessar o painel (+1 more)
+Cohesion: 0.18
+Nodes (11): IndexedDbApresentacaoRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbCoralRepository (+3 more)
 
 ### Community 9 - "ADDED Requirements"
-Cohesion: 0.20
-Nodes (9): ADDED Requirements, Requirement: Cadastro, Substituição de Arquivos e Link Permanente (RF17, RF18, RF19, RNF08, RNF13), Requirement: Gestão de Pastas (RF16), Requirement: Lixeira com Retenção de 30 Dias (RF37), Scenario: Arquivar pasta, Scenario: Bloqueio por limite de espaço do coral, Scenario: Remover e restaurar música na Lixeira, Scenario: Substituir áudio sem quebrar link (+1 more)
+Cohesion: 0.08
+Nodes (22): Changelog, Colors, Components, Elevation & Depth, Layout & Spacing, Motion & Micro-interaction, Overview, Regras de uso das cores (+14 more)
 
 ### Community 10 - "Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)"
+Cohesion: 0.10
+Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+11 more)
+
+### Community 11 - "compilerOptions"
+Cohesion: 0.12
+Nodes (16): 1. Início (`/`), 2. Repertório (`/repertorio`), 3. Gerenciar Repertório (`/gerenciar`), Arquitetura de Pastas da Apresentação e Camadas (Clean Architecture + DIP), Componentes & Ações, Componentes & Ações, Componentes & Ações, Estados da Tela (+8 more)
+
+### Community 12 - "getDb"
+Cohesion: 0.12
+Nodes (15): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+7 more)
+
+### Community 13 - "constructor"
+Cohesion: 0.15
+Nodes (15): addToPrecacheList(), constructor(), createHandlerBoundToUrl(), delete(), deleteCacheAndMetadata(), getIntegrityForPrecacheKey(), getPrecacheKeyForUrl(), getUrlsToPrecacheKeys() (+7 more)
+
+### Community 14 - "clone"
+Cohesion: 0.20
+Nodes (12): _addRequest(), _addSyncListener(), clone(), fromRequest(), popRequest(), pushRequest(), registerSync(), _removeRequest() (+4 more)
+
+### Community 15 - "scripts"
+Cohesion: 0.17
+Nodes (11): 0. Branch, 1.1 Commit Group 1, 1. Limpeza Legacy & Camada `domain/` + Interfaces DIP, 2.1 Commit Group 2, 2. Camadas `application/`, `infrastructure/` (`IndexedDB`) e `di/`, 3.1 Commit Group 3, 3. Telas `presentation/` + `app/` Fiéis aos Prints ("Alvorada Arcade"), 4.1 Commit Group 4 (+3 more)
+
+### Community 16 - "cachedResponseWillBeUsed"
+Cohesion: 0.38
+Nodes (7): cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), _isResponseDateFresh(), updateTimestamp()
+
+### Community 17 - "layout.tsx"
+Cohesion: 0.29
+Nodes (5): lora, metadata, nunito, redditMono, viewport
+
+### Community 18 - "_awaitComplete"
+Cohesion: 0.40
+Nodes (6): _awaitComplete(), destroy(), doneWaiting(), _getResponse(), handleAll(), runCallbacks()
+
+### Community 22 - "PdfViewer.tsx"
+Cohesion: 0.20
+Nodes (9): painel-do-regente Specification, Purpose, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira), Requirement: Layout Mestre-Detalhe de Gerenciar Repertório, Requirements, Scenario: Criar ou editar apresentação (`atual` / `passado` + link Drive), Scenario: Regente exclui música permanentemente (+1 more)
+
+### Community 29 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 30 - "ADDED Requirements"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira), Requirement: Layout Mestre-Detalhe de Gerenciar Repertório, Scenario: Criar ou editar apresentação (`atual` / `passado` + link Drive), Scenario: Regente exclui música permanentemente, Scenario: Regente sobe PDF e áudios no IndexedDB, Spec — Painel do Regente / Gerenciar Repertório (Etapa 1 — Fase Atual)
+
+### Community 31 - "acesso-e-seguranca Specification"
+Cohesion: 0.22
+Nodes (8): acesso-e-seguranca Specification, Purpose, Requirement: Entrada Direta no App e Alternância de Papel por Variável de Ambiente, Requirement: Menus Futuros Visíveis e Desabilitados, Requirements, Scenario: Acesso em modo coralista via variável de ambiente, Scenario: Acesso em modo regente (padrão), Scenario: Tentativa de clicar em tela futura desabilitada
+
+### Community 32 - "repertorio-e-estudo Specification"
+Cohesion: 0.22
+Nodes (8): Purpose, repertorio-e-estudo Specification, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Requirements, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente
+
+### Community 33 - "scripts"
+Cohesion: 0.25
+Nodes (7): name, private, scripts, build, dev, test, test:e2e
+
+### Community 34 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Entrada Direta no App e Alternância de Papel por Variável de Ambiente, Requirement: Menus Futuros Visíveis e Desabilitados, Scenario: Acesso em modo coralista via variável de ambiente, Scenario: Acesso em modo regente (padrão), Scenario: Tentativa de clicar em tela futura desabilitada, Spec — Acesso e Segurança (Etapa 1 — Fase Atual Sem Login)
+
+### Community 35 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente, Spec — Início e Repertório por Apresentações (Etapa 1 — Fase Atual)
+
+### Community 36 - "Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)"
 Cohesion: 0.33
-Nodes (5): Impact, Out of Scope (Etapas Futuras), Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`), What Changes, Why
+Nodes (5): Impact, Out of Scope, Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`), What Changes, Why
+
+### Community 37 - "Design — Etapa 1: Hub de Repertório (`genova.choirmember`)"
+Cohesion: 0.50
+Nodes (3): Arquitetura Geral (Clean Architecture + Inversão de Dependência), Design — Etapa 1: Hub de Repertório (`genova.choirmember`), Estratégia de Testes (Obrigatória por `openspec/config.yaml`)
 
 ## Knowledge Gaps
-- **79 isolated node(s):** `Propósito`, `Stack`, `Comandos`, `Regras de operação`, `Fluxo de especificação` (+74 more)
+- **196 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+191 more)
   These have ≤1 connection - possible missing edges or undocumented components.
+- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `PRD — Kit de Ensaio do Coral` connect `PRD — Kit de Ensaio do Coral` to `design-system.md`, `Telas`, `Etapa 1 — Requisitos funcionais`?**
-  _High betweenness centrality (0.273) - this node is a cross-community bridge._
-- **Why does `Kit de Ensaio do Coral — IPB` connect `Kit de Ensaio do Coral — IPB` to `design-system.md`?**
-  _High betweenness centrality (0.107) - this node is a cross-community bridge._
-- **Why does `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` connect `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` to `design-system.md`?**
-  _High betweenness centrality (0.076) - this node is a cross-community bridge._
-- **What connects `Propósito`, `Stack`, `Comandos` to the rest of the system?**
-  _79 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Why does `Musica` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
+  _High betweenness centrality (0.010) - this node is a cross-community bridge._
+- **Why does `PRD — Kit de Ensaio do Coral` connect `AGENTS.md` to `ADDED Requirements`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `IMusicaRepository` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
+  _197 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected._
-- **Should `design-system.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.11695906432748537 - nodes in this community are weakly interconnected._
-- **Should `Métricas, riscos e questões em aberto` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07502131287297528 - nodes in this community are weakly interconnected._
+- **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
+  _Cohesion score 0.07439024390243902 - nodes in this community are weakly interconnected._
+- **Should `Telas` be split into smaller, more focused modules?**
+  _Cohesion score 0.09954751131221719 - nodes in this community are weakly interconnected._
