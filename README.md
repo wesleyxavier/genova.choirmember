@@ -71,6 +71,13 @@ cp apps/web/.env.example apps/web/.env.local
 pnpm --filter web dev      # http://localhost:3000
 ```
 
+## Ambiente de Teste (Fly.io)
+
+- **URL:** https://web-radiant-sunbeam-7663.fly.dev/ (`/`, `/repertorio`, `/gerenciar`)
+- **Como funciona nesta fase:** roda 100% no navegador usando `IndexedDB` local para apresentações, músicas, PDFs e áudios (sem banco remoto, sem login e sem Lixeira).
+- **Alternar visão:** use o botão **Modo coralista** / **Modo regente** ao lado do avatar no cabeçalho (ou a variável `NEXT_PUBLIC_USER_ROLE=regente|coralista`).
+- **Atualizar deploy:** em `apps/web/`, execute `flyctl deploy --remote-only --ha=false`.
+
 ### Variáveis de ambiente (`apps/web/.env.local`)
 
 | Variável | Para que serve |
