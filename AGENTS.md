@@ -7,10 +7,10 @@
 
 ## Delegation Rule (For Parent Agent)
 
-Always pass the absolute path of the current repository in `workspace_path` when calling `delegate_local_executor or hydrogen-executor`.
+Always pass the absolute path of the current repository in `workspace_path` when calling `delegate_local_executor or agent-minimal-executor`.
 
 Sempre que for executar em um workspace filho, use um subagente para delegar a execução, passando o caminho absoluto do repositório atual em `workspace_path`. Isso garante que o subagente tenha contexto completo do ambiente e das dependências necessárias para a execução correta das tarefas
-usando no gemini o comando `hydrogen-executor`, já no claude use `delegate_local_executor` com sonnet 5.5 effort medium.
+usando no gemini o comando `agent-minimal-executor`, já no claude use `delegate_local_executor` com sonnet 5.5 effort medium.
 
 ## Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA
 
