@@ -398,5 +398,10 @@
     "mtime": 1796874555.6083455,
     "ast_hash": "1ef2d0cebbd2d9cce58adc773f7daedc",
     "semantic_hash": ""
+  },
+  ".agente/workflow/dev-e2e-sequencial.md": {
+    "mtime": 1797056667.354499,
+    "ast_hash": "315d7e2c11fb7ea17feffa824652b225",
+    "semantic_hash": ""
   }
 }

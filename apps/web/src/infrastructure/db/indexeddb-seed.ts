@@ -18,6 +18,7 @@ export async function ensureIndexedDbSeeded(): Promise<void> {
     nome: "Coral Jardim Alvorada",
     igreja: "IPB do Jardim Alvorada",
     recadoRegente: 'Domingo vamos cantar "Aleluia" e "Firme nas Promessas". Atenção na virada do 2º refrão!',
+    codigoAcesso: "ALVORADA",
   };
 
   const apresentacoes: Apresentacao[] = [

@@ -6,6 +6,7 @@ export interface Coral {
   nome: string;
   igreja: string;
   recadoRegente: string | null;
+  codigoAcesso?: string;
 }
 
 export interface Apresentacao {
@@ -24,6 +25,7 @@ export interface Musica {
   titulo: string;
   observacao: string | null;
   publicada: boolean;
+  possuiTreino?: boolean;
   atualizadaEm: string;
   criadoEm: string;
   arquivos: ArquivoMusica[];

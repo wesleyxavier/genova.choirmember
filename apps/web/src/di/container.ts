@@ -1,3 +1,4 @@
+import { CarregarMusicaEstudoUseCase } from "@/application/use-cases/estudo/carregar-musica-estudo.usecase";
 import { ExcluirMusicaPermanenteUseCase } from "@/application/use-cases/gerenciar/excluir-musica-permanente.usecase";
 import { SalvarApresentacaoUseCase } from "@/application/use-cases/gerenciar/salvar-apresentacao.usecase";
 import { SalvarMusicaUseCase } from "@/application/use-cases/gerenciar/salvar-musica.usecase";
@@ -15,9 +16,11 @@ const musicaRepo = new IndexedDbMusicaRepository();
 const arquivoStorage = new IndexedDbArquivoStorage();
 
 export const container = {
+  coralRepo,
   arquivoStorage,
   carregarInicio: new CarregarInicioUseCase(coralRepo, apresentacaoRepo, musicaRepo),
   listarRepertorio: new ListarRepertorioUseCase(coralRepo, apresentacaoRepo, musicaRepo),
+  carregarMusicaEstudo: new CarregarMusicaEstudoUseCase(musicaRepo, apresentacaoRepo, arquivoStorage),
   salvarApresentacao: new SalvarApresentacaoUseCase(apresentacaoRepo),
   salvarMusica: new SalvarMusicaUseCase(musicaRepo),
   uploadArquivo: new UploadArquivoUseCase(musicaRepo, arquivoStorage),

@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
 import { ChevronRight, ExternalLink, Menu, Music, Search, X } from "lucide-react";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import type { DadosRepertorioDto } from "@/application/use-cases/repertorio/listar-repertorio.usecase";
@@ -11,12 +12,12 @@ import { BottomNav } from "../shared/BottomNav";
 import { TopNav } from "../shared/TopNav";
 
 export function TelaRepertorio() {
+  const router = useRouter();
   const [role, toggleRole] = useUserRole();
   const [dados, setDados] = useState<DadosRepertorioDto | null>(null);
   const [apresentacaoSelId, setApresentacaoSelId] = useState<string>("");
   const [busca, setBusca] = useState("");
   const [buscaMobileAberta, setBuscaMobileAberta] = useState(false);
-  const [toast, setToast] = useState<string | null>(null);
   const [vistas, setVistas] = useState<Record<string, boolean>>({});
 
   useEffect(() => {
@@ -26,11 +27,6 @@ export function TelaRepertorio() {
       if (atual) setApresentacaoSelId(atual.id);
     });
   }, []);
-
-  function mostrarToast(msg: string) {
-    setToast(msg);
-    setTimeout(() => setToast(null), 2500);
-  }
 
   const apresentacaoAtiva = useMemo(
     () => dados?.apresentacoes.find((a) => a.id === apresentacaoSelId) ?? null,
@@ -169,7 +165,7 @@ export function TelaRepertorio() {
                   type="button"
                   onClick={() => {
                     setVistas((prev) => ({ ...prev, [m.id]: true }));
-                    mostrarToast("Tela de estudo em breve");
+                    router.push(`/estudo/${m.id}`);
                   }}
                   className="coral-music-card p-4 text-left flex items-center justify-between gap-3 relative hover:brightness-[0.99] transition"
                 >
@@ -198,12 +194,6 @@ export function TelaRepertorio() {
           </div>
         )}
       </main>
-
-      {toast && (
-        <div className="fixed bottom-20 md:bottom-6 right-4 z-50 bg-[#1F5236] text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg">
-          {toast}
-        </div>
-      )}
 
       <BottomNav active="repertorio" role={role} />
     </div>
