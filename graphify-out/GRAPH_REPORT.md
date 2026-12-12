@@ -1,16 +1,16 @@
-# Graph Report - genova.choirmember  (2026-12-10)
+# Graph Report - genova.choirmember  (2026-12-12)
 
 ## Corpus Check
-- 67 files · ~47,527 words
+- 68 files · ~47,958 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 543 nodes · 968 edges · 40 communities (36 shown, 4 thin omitted)
+- 547 nodes · 971 edges · 41 communities (37 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `815daf0d`
+- Built from commit: `2fafec40`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -50,6 +50,7 @@
 - Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
 - scripts
 - delete
+- Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso
 
 ## God Nodes (most connected - your core abstractions)
 1. `Musica` - 26 edges
@@ -68,21 +69,21 @@
   apps/web/src/application/use-cases/home/carregar-inicio.usecase.ts → apps/web/src/domain/entities/coral.ts
 - `DadosRepertorioDto` --references--> `Musica`  [EXTRACTED]
   apps/web/src/application/use-cases/repertorio/listar-repertorio.usecase.ts → apps/web/src/domain/entities/coral.ts
-- `SalvarApresentacaoDto` --references--> `StatusApresentacao`  [EXTRACTED]
-  apps/web/src/domain/dtos/gerenciar.dto.ts → apps/web/src/domain/constants/choir.constants.ts
 - `Props` --references--> `UserRole`  [EXTRACTED]
   apps/web/src/presentation/components/shared/BottomNav.tsx → apps/web/src/domain/constants/choir.constants.ts
 - `Props` --references--> `UserRole`  [EXTRACTED]
   apps/web/src/presentation/components/shared/TopNav.tsx → apps/web/src/domain/constants/choir.constants.ts
+- `Musica` --references--> `ArquivoMusica`  [EXTRACTED]
+  apps/web/src/domain/entities/coral.ts → apps/web/src/domain/entities/arquivo-musica.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (40 total, 4 thin omitted)
+## Communities (41 total, 4 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.08
-Nodes (21): ExcluirMusicaPermanenteUseCase, InMemoryMusicaRepo, SalvarMusicaUseCase, UploadArquivoInput, UploadArquivoUseCase, RotuloAudio, StatusApresentacao, TipoArquivo (+13 more)
+Cohesion: 0.10
+Nodes (10): ExcluirMusicaPermanenteUseCase, InMemoryMusicaRepo, SalvarMusicaUseCase, UploadArquivoUseCase, SalvarMusicaDto, Musica, IArquivoStorage, IMusicaRepository (+2 more)
 
 ### Community 1 - "design-system.md"
 Cohesion: 0.09
@@ -97,8 +98,8 @@ Cohesion: 0.08
 Nodes (9): createHandlerBoundToUrl(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popRequest(), _removeRequest() (+1 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.17
-Nodes (15): useUserRole(), container, ROTULOS_AUDIO, UserRole, formatarTamanhoArquivo(), normalizarTextoBusca(), resumirFaixasAudio(), getUserRole() (+7 more)
+Cohesion: 0.10
+Nodes (26): useUserRole(), UploadArquivoInput, container, RotuloAudio, ROTULOS_AUDIO, TipoArquivo, UserRole, ArquivoMusica (+18 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
 Cohesion: 0.19
@@ -113,7 +114,7 @@ Cohesion: 0.06
 Nodes (31): Acesso, App montador de treino (desktop), Arquitetura e stack, Escopo por etapas, Estudo da música, Etapa 1 — Requisitos funcionais, Etapa 2 — Requisitos funcionais, Etapa 3 — Requisitos funcionais (login por convite) (+23 more)
 
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.09
+Cohesion: 0.10
 Nodes (26): SalvarApresentacaoUseCase, CarregarInicioUseCase, DadosInicioDto, DadosRepertorioDto, ListarRepertorioUseCase, apresentacaoRepo, arquivoStorage, coralRepo (+18 more)
 
 ### Community 9 - "ADDED Requirements"
@@ -204,8 +205,12 @@ Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more
 Cohesion: 0.22
 Nodes (9): delete(), deleteCacheAndMetadata(), deleteEntry(), h(), handleActivate(), l(), popEntry(), _removeEntry() (+1 more)
 
+### Community 40 - "Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso"
+Cohesion: 0.50
+Nodes (3): Papéis e Delegação, Sequência Obrigatória por Tarefa / Caso de Uso, Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso
+
 ## Knowledge Gaps
-- **197 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+192 more)
+- **199 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+194 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -214,14 +219,14 @@ _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Musica` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
   _High betweenness centrality (0.010) - this node is a cross-community bridge._
-- **Why does `IMusicaRepository` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`?**
+- **Why does `IMusicaRepository` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
   _High betweenness centrality (0.006) - this node is a cross-community bridge._
-- **Why does `IArquivoStorage` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`?**
+- **Why does `IArquivoStorage` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
   _High betweenness centrality (0.004) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _198 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _200 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.08416130917592052 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09872241579558652 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
   _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**

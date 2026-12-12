@@ -1840,7 +1840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase",
-      "community": 0,
+      "community": 4,
       "norm_label": "upload-arquivo.usecase.ts"
     },
     {
@@ -1850,7 +1850,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivoinput",
-      "community": 0,
+      "community": 4,
       "norm_label": "uploadarquivoinput"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_filtrarportitulo",
-      "community": 8,
+      "community": 4,
       "norm_label": ".filtrarportitulo()"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 0,
+      "community": 4,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2170,7 +2170,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
-      "community": 0,
+      "community": 4,
       "norm_label": "rotuloaudio"
     },
     {
@@ -2180,7 +2180,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_tipoarquivo",
-      "community": 0,
+      "community": 4,
       "norm_label": "tipoarquivo"
     },
     {
@@ -2190,7 +2190,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_statusapresentacao",
-      "community": 0,
+      "community": 8,
       "norm_label": "statusapresentacao"
     },
     {
@@ -2220,7 +2220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_gerenciar_dto",
-      "community": 0,
+      "community": 8,
       "norm_label": "gerenciar.dto.ts"
     },
     {
@@ -2250,7 +2250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica",
-      "community": 0,
+      "community": 4,
       "norm_label": "arquivo-musica.ts"
     },
     {
@@ -2260,7 +2260,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
-      "community": 0,
+      "community": 4,
       "norm_label": "arquivomusica"
     },
     {
@@ -2310,7 +2310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 0,
+      "community": 4,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2320,7 +2320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 0,
+      "community": 4,
       "norm_label": "domainerror"
     },
     {
@@ -2330,7 +2330,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 0,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror",
-      "community": 0,
+      "community": 4,
       "norm_label": "arquivolimiteerror"
     },
     {
@@ -2350,7 +2350,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror_constructor",
-      "community": 0,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2360,7 +2360,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror",
-      "community": 0,
+      "community": 4,
       "norm_label": "validacaoerror"
     },
     {
@@ -2370,7 +2370,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror_constructor",
-      "community": 0,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2580,7 +2580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_spec",
-      "community": 0,
+      "community": 4,
       "norm_label": "musica.service.spec.ts"
     },
     {
@@ -2590,7 +2590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service",
-      "community": 0,
+      "community": 4,
       "norm_label": "musica.service.ts"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_situacaomusica",
-      "community": 0,
+      "community": 4,
       "norm_label": "situacaomusica"
     },
     {
@@ -2620,7 +2620,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_calcularsituacaomusica",
-      "community": 0,
+      "community": 4,
       "norm_label": "calcularsituacaomusica()"
     },
     {
@@ -2640,7 +2640,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_listarpendenciasatencao",
-      "community": 0,
+      "community": 4,
       "norm_label": "listarpendenciasatencao()"
     },
     {
@@ -2650,7 +2650,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_classificarmarcadormusica",
-      "community": 0,
+      "community": 4,
       "norm_label": "classificarmarcadormusica()"
     },
     {
@@ -2660,7 +2660,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_validararquivoupload",
-      "community": 0,
+      "community": 4,
       "norm_label": "validararquivoupload()"
     },
     {
@@ -2870,7 +2870,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddbmusicarepository"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository_listarporcoral",
-      "community": 8,
+      "community": 0,
       "norm_label": ".listarporcoral()"
     },
     {
@@ -2890,7 +2890,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository_obterporid",
-      "community": 8,
+      "community": 0,
       "norm_label": ".obterporid()"
     },
     {
@@ -2900,7 +2900,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository_salvar",
-      "community": 8,
+      "community": 0,
       "norm_label": ".salvar()"
     },
     {
@@ -2910,7 +2910,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository_registrararquivo",
-      "community": 8,
+      "community": 0,
       "norm_label": ".registrararquivo()"
     },
     {
@@ -2920,7 +2920,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository_excluirpermanentemente",
-      "community": 8,
+      "community": 0,
       "norm_label": ".excluirpermanentemente()"
     },
     {
@@ -3592,6 +3592,46 @@
       "id": "package_dependencies_pnpm",
       "community": 38,
       "norm_label": "pnpm"
+    },
+    {
+      "label": "dev-e2e-sequencial.md",
+      "file_type": "document",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agente_workflow_dev_e2e_sequencial",
+      "community": 40,
+      "norm_label": "dev-e2e-sequencial.md"
+    },
+    {
+      "label": "Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso",
+      "file_type": "document",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "agente_workflow_dev_e2e_sequencial_workflow_desenvolvimento_sequencial_tdd_e2e_por_caso_de_uso",
+      "community": 40,
+      "norm_label": "workflow: desenvolvimento sequencial tdd + e2e por caso de uso"
+    },
+    {
+      "label": "Pap\u00e9is e Delega\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "agente_workflow_dev_e2e_sequencial_pap\u00e9is_e_delega\u00e7\u00e3o",
+      "community": 40,
+      "norm_label": "papeis e delegacao"
+    },
+    {
+      "label": "Sequ\u00eancia Obrigat\u00f3ria por Tarefa / Caso de Uso",
+      "file_type": "document",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "agente_workflow_dev_e2e_sequencial_sequ\u00eancia_obrigat\u00f3ria_por_tarefa_caso_de_uso",
+      "community": 40,
+      "norm_label": "sequencia obrigatoria por tarefa / caso de uso"
     },
     {
       "label": "AGENTS.md",
@@ -13919,6 +13959,36 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "agente_workflow_dev_e2e_sequencial",
+      "target": "agente_workflow_dev_e2e_sequencial_workflow_desenvolvimento_sequencial_tdd_e2e_por_caso_de_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "agente_workflow_dev_e2e_sequencial_workflow_desenvolvimento_sequencial_tdd_e2e_por_caso_de_uso",
+      "target": "agente_workflow_dev_e2e_sequencial_pap\u00e9is_e_delega\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": ".agente/workflow/dev-e2e-sequencial.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "agente_workflow_dev_e2e_sequencial_workflow_desenvolvimento_sequencial_tdd_e2e_por_caso_de_uso",
+      "target": "agente_workflow_dev_e2e_sequencial_sequ\u00eancia_obrigat\u00f3ria_por_tarefa_caso_de_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "AGENTS.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -15608,5 +15678,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "815daf0d47fa6fd17be993cfe12b2fcd27920b68"
+  "built_at_commit": "2fafec4027818362283e918cac3b918a22138347"
 }
