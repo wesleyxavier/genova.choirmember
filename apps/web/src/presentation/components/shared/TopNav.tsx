@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { UserRole } from "@/domain/constants/choir.constants";
 
 interface Props {
-  active: "inicio" | "repertorio" | "gerenciar";
+  active: "inicio" | "repertorio" | "gerenciar" | "perfil" | "estudo";
   role: UserRole;
 }
 
@@ -36,9 +36,9 @@ export function TopNav({ active, role }: Props) {
           Gerenciar
         </Link>
       ) : (
-        <button type="button" disabled aria-disabled="true" title="Em breve" className={disabledPill}>
+        <Link href="/perfil" className={pill(active === "perfil")}>
           Perfil
-        </button>
+        </Link>
       )}
     </nav>
   );

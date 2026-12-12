@@ -4,6 +4,16 @@
   "graph": {},
   "nodes": [
     {
+      "label": "coralista-acesso-estudo-perfil.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/e2e/coralista-acesso-estudo-perfil.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_e2e_coralista_acesso_estudo_perfil_spec",
+      "community": 44,
+      "norm_label": "coralista-acesso-estudo-perfil.spec.ts"
+    },
+    {
       "label": "etapa1.spec.ts",
       "file_type": "code",
       "source_file": "apps/web/e2e/etapa1.spec.ts",
@@ -1446,6 +1456,46 @@
     {
       "label": "page.tsx",
       "file_type": "code",
+      "source_file": "apps/web/src/app/acesso/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_app_acesso_page",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "AcessoPage()",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/acesso/page.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_app_acesso_page_acessopage",
+      "community": 4,
+      "norm_label": "acessopage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/estudo/[id]/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_app_estudo_id_page",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "EstudoPage()",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/estudo/[id]/page.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_app_estudo_id_page_estudopage",
+      "community": 4,
+      "norm_label": "estudopage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
       "source_file": "apps/web/src/app/gerenciar/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
@@ -1576,6 +1626,26 @@
     {
       "label": "page.tsx",
       "file_type": "code",
+      "source_file": "apps/web/src/app/perfil/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_app_perfil_page",
+      "community": 4,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "PerfilPage()",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/perfil/page.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_app_perfil_page_perfilpage",
+      "community": 4,
+      "norm_label": "perfilpage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
       "source_file": "apps/web/src/app/repertorio/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
@@ -1624,6 +1694,46 @@
       "norm_label": "serwist"
     },
     {
+      "label": "use-coralista-prefs.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_coralista_prefs",
+      "community": 4,
+      "norm_label": "use-coralista-prefs.ts"
+    },
+    {
+      "label": "isNaipeValido()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_coralista_prefs_isnaipevalido",
+      "community": 4,
+      "norm_label": "isnaipevalido()"
+    },
+    {
+      "label": "CoralistaPrefs",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_coralista_prefs_coralistaprefs",
+      "community": 4,
+      "norm_label": "coralistaprefs"
+    },
+    {
+      "label": "useCoralistaPrefs()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "community": 4,
+      "norm_label": "usecoralistaprefs()"
+    },
+    {
       "label": "use-user-role.ts",
       "file_type": "code",
       "source_file": "apps/web/src/application/hooks/use-user-role.ts",
@@ -1644,13 +1754,183 @@
       "norm_label": "useuserrole()"
     },
     {
+      "label": "carregar-musica-estudo.usecase.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "community": 8,
+      "norm_label": "carregar-musica-estudo.usecase.spec.ts"
+    },
+    {
+      "label": "InMemoryMusicaRepo",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L10",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "community": 8,
+      "norm_label": "inmemorymusicarepo"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_constructor",
+      "community": 8,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".listarPorCoral()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_listarporcoral",
+      "community": 8,
+      "norm_label": ".listarporcoral()"
+    },
+    {
+      "label": ".obterPorId()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_obterporid",
+      "community": 8,
+      "norm_label": ".obterporid()"
+    },
+    {
+      "label": ".salvar()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_salvar",
+      "community": 8,
+      "norm_label": ".salvar()"
+    },
+    {
+      "label": ".registrarArquivo()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_registrararquivo",
+      "community": 8,
+      "norm_label": ".registrararquivo()"
+    },
+    {
+      "label": ".excluirPermanentemente()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_excluirpermanentemente",
+      "community": 8,
+      "norm_label": ".excluirpermanentemente()"
+    },
+    {
+      "label": "InMemoryApresentacaoRepo",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "community": 8,
+      "norm_label": "inmemoryapresentacaorepo"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_constructor",
+      "community": 8,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".listarPorCoral()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_listarporcoral",
+      "community": 8,
+      "norm_label": ".listarporcoral()"
+    },
+    {
+      "label": ".salvar()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_salvar",
+      "community": 8,
+      "norm_label": ".salvar()"
+    },
+    {
+      "label": "carregar-musica-estudo.usecase.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "community": 8,
+      "norm_label": "carregar-musica-estudo.usecase.ts"
+    },
+    {
+      "label": "DadosEstudoDto",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "community": 8,
+      "norm_label": "dadosestudodto"
+    },
+    {
+      "label": "CarregarMusicaEstudoUseCase",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "community": 8,
+      "norm_label": "carregarmusicaestudousecase"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_constructor",
+      "community": 8,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_execute",
+      "community": 8,
+      "norm_label": ".execute()"
+    },
+    {
       "label": "excluir-musica-permanente.usecase.ts",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/gerenciar/excluir-musica-permanente.usecase.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "excluir-musica-permanente.usecase.ts"
     },
     {
@@ -1660,7 +1940,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase_excluirmusicapermanenteusecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "excluirmusicapermanenteusecase"
     },
     {
@@ -1670,7 +1950,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase_excluirmusicapermanenteusecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1680,7 +1960,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase_excluirmusicapermanenteusecase_execute",
-      "community": 0,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -1690,7 +1970,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec",
-      "community": 0,
+      "community": 8,
       "norm_label": "gerenciar.usecase.spec.ts"
     },
     {
@@ -1700,7 +1980,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo",
-      "community": 0,
+      "community": 8,
       "norm_label": "inmemorymusicarepo"
     },
     {
@@ -1710,7 +1990,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo_listarporcoral",
-      "community": 0,
+      "community": 8,
       "norm_label": ".listarporcoral()"
     },
     {
@@ -1720,7 +2000,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo_obterporid",
-      "community": 0,
+      "community": 8,
       "norm_label": ".obterporid()"
     },
     {
@@ -1730,7 +2010,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo_salvar",
-      "community": 0,
+      "community": 8,
       "norm_label": ".salvar()"
     },
     {
@@ -1740,7 +2020,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo_registrararquivo",
-      "community": 0,
+      "community": 8,
       "norm_label": ".registrararquivo()"
     },
     {
@@ -1750,7 +2030,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_gerenciar_usecase_spec_inmemorymusicarepo_excluirpermanentemente",
-      "community": 0,
+      "community": 8,
       "norm_label": ".excluirpermanentemente()"
     },
     {
@@ -1800,7 +2080,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvar-musica.usecase.ts"
     },
     {
@@ -1810,7 +2090,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase_salvarmusicausecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvarmusicausecase"
     },
     {
@@ -1820,7 +2100,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase_salvarmusicausecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1830,7 +2110,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase_salvarmusicausecase_execute",
-      "community": 0,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -1840,7 +2120,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase",
-      "community": 4,
+      "community": 33,
       "norm_label": "upload-arquivo.usecase.ts"
     },
     {
@@ -1850,7 +2130,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivoinput",
-      "community": 4,
+      "community": 33,
       "norm_label": "uploadarquivoinput"
     },
     {
@@ -1860,7 +2140,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase",
-      "community": 0,
+      "community": 8,
       "norm_label": "uploadarquivousecase"
     },
     {
@@ -1870,7 +2150,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase_constructor",
-      "community": 0,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -1880,7 +2160,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase_execute",
-      "community": 0,
+      "community": 33,
       "norm_label": ".execute()"
     },
     {
@@ -1990,7 +2270,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_filtrarportitulo",
-      "community": 4,
+      "community": 8,
       "norm_label": ".filtrarportitulo()"
     },
     {
@@ -2107,7 +2387,7 @@
       "label": "coralRepo",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_di_container_coralrepo",
       "community": 8,
@@ -2117,7 +2397,7 @@
       "label": "apresentacaoRepo",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L13",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_di_container_apresentacaorepo",
       "community": 8,
@@ -2127,7 +2407,7 @@
       "label": "musicaRepo",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_musicarepo",
       "community": 8,
@@ -2137,7 +2417,7 @@
       "label": "arquivoStorage",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_arquivostorage",
       "community": 8,
@@ -2147,7 +2427,7 @@
       "label": "container",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_container",
       "community": 4,
@@ -2164,50 +2444,70 @@
       "norm_label": "choir.constants.ts"
     },
     {
-      "label": "RotuloAudio",
+      "label": "Naipe",
       "file_type": "code",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
+      "id": "apps_web_src_domain_constants_choir_constants_naipe",
       "community": 4,
+      "norm_label": "naipe"
+    },
+    {
+      "label": "RotuloAudio",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/constants/choir.constants.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
+      "community": 33,
       "norm_label": "rotuloaudio"
     },
     {
       "label": "TipoArquivo",
       "file_type": "code",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L9",
+      "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_tipoarquivo",
-      "community": 4,
+      "community": 33,
       "norm_label": "tipoarquivo"
     },
     {
       "label": "StatusApresentacao",
       "file_type": "code",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L11",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_statusapresentacao",
-      "community": 8,
+      "community": 4,
       "norm_label": "statusapresentacao"
     },
     {
       "label": "UserRole",
       "file_type": "code",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L13",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_userrole",
       "community": 4,
       "norm_label": "userrole"
     },
     {
+      "label": "NAIPES",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/constants/choir.constants.ts",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_constants_choir_constants_naipes",
+      "community": 4,
+      "norm_label": "naipes"
+    },
+    {
       "label": "ROTULOS_AUDIO",
       "file_type": "code",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_rotulos_audio",
       "community": 4,
@@ -2240,7 +2540,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_gerenciar_dto_salvarmusicadto",
-      "community": 0,
+      "community": 8,
       "norm_label": "salvarmusicadto"
     },
     {
@@ -2250,7 +2550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica",
-      "community": 4,
+      "community": 33,
       "norm_label": "arquivo-musica.ts"
     },
     {
@@ -2260,7 +2560,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
-      "community": 4,
+      "community": 33,
       "norm_label": "arquivomusica"
     },
     {
@@ -2287,7 +2587,7 @@
       "label": "Apresentacao",
       "file_type": "code",
       "source_file": "apps/web/src/domain/entities/coral.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_coral_apresentacao",
       "community": 8,
@@ -2297,10 +2597,10 @@
       "label": "Musica",
       "file_type": "code",
       "source_file": "apps/web/src/domain/entities/coral.ts",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_coral_musica",
-      "community": 0,
+      "community": 8,
       "norm_label": "musica"
     },
     {
@@ -2310,7 +2610,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 4,
+      "community": 33,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2320,7 +2620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 4,
+      "community": 33,
       "norm_label": "domainerror"
     },
     {
@@ -2330,7 +2630,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 4,
+      "community": 33,
       "norm_label": ".constructor()"
     },
     {
@@ -2340,7 +2640,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror",
-      "community": 4,
+      "community": 33,
       "norm_label": "arquivolimiteerror"
     },
     {
@@ -2350,7 +2650,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror_constructor",
-      "community": 4,
+      "community": 33,
       "norm_label": ".constructor()"
     },
     {
@@ -2360,7 +2660,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror",
-      "community": 4,
+      "community": 33,
       "norm_label": "validacaoerror"
     },
     {
@@ -2370,7 +2670,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror_constructor",
-      "community": 4,
+      "community": 33,
       "norm_label": ".constructor()"
     },
     {
@@ -2420,7 +2720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage",
-      "community": 0,
+      "community": 8,
       "norm_label": "iarquivo-storage.ts"
     },
     {
@@ -2430,7 +2730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage",
-      "community": 0,
+      "community": 8,
       "norm_label": "iarquivostorage"
     },
     {
@@ -2440,7 +2740,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_save",
-      "community": 0,
+      "community": 33,
       "norm_label": ".save()"
     },
     {
@@ -2450,7 +2750,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_read",
-      "community": 0,
+      "community": 8,
       "norm_label": ".read()"
     },
     {
@@ -2460,7 +2760,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_delete",
-      "community": 0,
+      "community": 8,
       "norm_label": ".delete()"
     },
     {
@@ -2510,7 +2810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository",
-      "community": 0,
+      "community": 8,
       "norm_label": "imusica-repository.ts"
     },
     {
@@ -2520,7 +2820,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository",
-      "community": 0,
+      "community": 8,
       "norm_label": "imusicarepository"
     },
     {
@@ -2540,7 +2840,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_obterporid",
-      "community": 0,
+      "community": 8,
       "norm_label": ".obterporid()"
     },
     {
@@ -2550,7 +2850,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_salvar",
-      "community": 0,
+      "community": 8,
       "norm_label": ".salvar()"
     },
     {
@@ -2560,7 +2860,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_registrararquivo",
-      "community": 0,
+      "community": 33,
       "norm_label": ".registrararquivo()"
     },
     {
@@ -2570,8 +2870,108 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_excluirpermanentemente",
-      "community": 0,
+      "community": 8,
       "norm_label": ".excluirpermanentemente()"
+    },
+    {
+      "label": "acesso.service.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_spec",
+      "community": 4,
+      "norm_label": "acesso.service.spec.ts"
+    },
+    {
+      "label": "acesso.service.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service",
+      "community": 4,
+      "norm_label": "acesso.service.ts"
+    },
+    {
+      "label": "EstadoAB",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_estadoab",
+      "community": 4,
+      "norm_label": "estadoab"
+    },
+    {
+      "label": "EstadoTentativasCodigo",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_estadotentativascodigo",
+      "community": 4,
+      "norm_label": "estadotentativascodigo"
+    },
+    {
+      "label": "normalizarCodigoCoral()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L14",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral",
+      "community": 4,
+      "norm_label": "normalizarcodigocoral()"
+    },
+    {
+      "label": "validarCodigoCoral()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_validarcodigocoral",
+      "community": 4,
+      "norm_label": "validarcodigocoral()"
+    },
+    {
+      "label": "formatarTempoMMSS()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_formatartempommss",
+      "community": 4,
+      "norm_label": "formatartempommss()"
+    },
+    {
+      "label": "calcularProximoEstadoAB()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_calcularproximoestadoab",
+      "community": 4,
+      "norm_label": "calcularproximoestadoab()"
+    },
+    {
+      "label": "registrarTentativaCodigo()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_registrartentativacodigo",
+      "community": 4,
+      "norm_label": "registrartentativacodigo()"
+    },
+    {
+      "label": "obterSegundosRestantesBloqueio()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_acesso_service_obtersegundosrestantesbloqueio",
+      "community": 4,
+      "norm_label": "obtersegundosrestantesbloqueio()"
     },
     {
       "label": "musica.service.spec.ts",
@@ -2580,7 +2980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_spec",
-      "community": 4,
+      "community": 33,
       "norm_label": "musica.service.spec.ts"
     },
     {
@@ -2590,7 +2990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service",
-      "community": 4,
+      "community": 33,
       "norm_label": "musica.service.ts"
     },
     {
@@ -2600,7 +3000,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_normalizartextobusca",
-      "community": 4,
+      "community": 33,
       "norm_label": "normalizartextobusca()"
     },
     {
@@ -2610,7 +3010,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_situacaomusica",
-      "community": 4,
+      "community": 33,
       "norm_label": "situacaomusica"
     },
     {
@@ -2620,7 +3020,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_calcularsituacaomusica",
-      "community": 4,
+      "community": 33,
       "norm_label": "calcularsituacaomusica()"
     },
     {
@@ -2640,7 +3040,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_listarpendenciasatencao",
-      "community": 4,
+      "community": 33,
       "norm_label": "listarpendenciasatencao()"
     },
     {
@@ -2650,7 +3050,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_classificarmarcadormusica",
-      "community": 4,
+      "community": 33,
       "norm_label": "classificarmarcadormusica()"
     },
     {
@@ -2660,7 +3060,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_validararquivoupload",
-      "community": 4,
+      "community": 33,
       "norm_label": "validararquivoupload()"
     },
     {
@@ -2710,7 +3110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-apresentacao.repository.ts"
     },
     {
@@ -2750,7 +3150,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-client.ts"
     },
     {
@@ -2760,7 +3160,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_stores",
-      "community": 8,
+      "community": 0,
       "norm_label": "stores"
     },
     {
@@ -2770,7 +3170,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_openchoirdb",
-      "community": 8,
+      "community": 0,
       "norm_label": "openchoirdb()"
     },
     {
@@ -2780,7 +3180,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbgetall",
-      "community": 8,
+      "community": 0,
       "norm_label": "idbgetall()"
     },
     {
@@ -2790,7 +3190,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbget",
-      "community": 8,
+      "community": 0,
       "norm_label": "idbget()"
     },
     {
@@ -2800,7 +3200,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbput",
-      "community": 8,
+      "community": 0,
       "norm_label": "idbput()"
     },
     {
@@ -2810,7 +3210,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbdelete",
-      "community": 8,
+      "community": 0,
       "norm_label": "idbdelete()"
     },
     {
@@ -2820,7 +3220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_coral_repository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-coral.repository.ts"
     },
     {
@@ -2830,7 +3230,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_coral_repository_indexeddbcoralrepository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddbcoralrepository"
     },
     {
@@ -2840,7 +3240,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_coral_repository_indexeddbcoralrepository_obterporslug",
-      "community": 8,
+      "community": 0,
       "norm_label": ".obterporslug()"
     },
     {
@@ -2850,7 +3250,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_coral_repository_indexeddbcoralrepository_atualizarrecado",
-      "community": 8,
+      "community": 0,
       "norm_label": ".atualizarrecado()"
     },
     {
@@ -2860,7 +3260,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_musica_repository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-musica.repository.ts"
     },
     {
@@ -2930,7 +3330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_seed",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-seed.ts"
     },
     {
@@ -2940,7 +3340,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_seed_ensureindexeddbseeded",
-      "community": 8,
+      "community": 0,
       "norm_label": "ensureindexeddbseeded()"
     },
     {
@@ -2950,7 +3350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddb-arquivo-storage.ts"
     },
     {
@@ -2960,7 +3360,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage_indexeddbarquivostorage",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddbarquivostorage"
     },
     {
@@ -2970,7 +3370,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage_indexeddbarquivostorage_save",
-      "community": 8,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -2980,7 +3380,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage_indexeddbarquivostorage_read",
-      "community": 8,
+      "community": 0,
       "norm_label": ".read()"
     },
     {
@@ -2990,7 +3390,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage_indexeddbarquivostorage_delete",
-      "community": 8,
+      "community": 0,
       "norm_label": ".delete()"
     },
     {
@@ -3000,7 +3400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_memory_arquivo_storage",
-      "community": 0,
+      "community": 8,
       "norm_label": "memory-arquivo-storage.ts"
     },
     {
@@ -3010,7 +3410,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_memory_arquivo_storage_memoryarquivostorage",
-      "community": 0,
+      "community": 8,
       "norm_label": "memoryarquivostorage"
     },
     {
@@ -3020,7 +3420,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_memory_arquivo_storage_memoryarquivostorage_save",
-      "community": 0,
+      "community": 8,
       "norm_label": ".save()"
     },
     {
@@ -3030,7 +3430,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_memory_arquivo_storage_memoryarquivostorage_read",
-      "community": 0,
+      "community": 8,
       "norm_label": ".read()"
     },
     {
@@ -3040,8 +3440,88 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_memory_arquivo_storage_memoryarquivostorage_delete",
-      "community": 0,
+      "community": 8,
       "norm_label": ".delete()"
+    },
+    {
+      "label": "TelaAcesso.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_acesso_telaacesso",
+      "community": 4,
+      "norm_label": "telaacesso.tsx"
+    },
+    {
+      "label": "TelaAcesso()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "community": 4,
+      "norm_label": "telaacesso()"
+    },
+    {
+      "label": "TelaEstudo.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo",
+      "community": 4,
+      "norm_label": "telaestudo.tsx"
+    },
+    {
+      "label": "Velocidade",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo_velocidade",
+      "community": 4,
+      "norm_label": "velocidade"
+    },
+    {
+      "label": "VELOCIDADES",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo_velocidades",
+      "community": 4,
+      "norm_label": "velocidades"
+    },
+    {
+      "label": "formatarVelocidade()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L36",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo_formatarvelocidade",
+      "community": 4,
+      "norm_label": "formatarvelocidade()"
+    },
+    {
+      "label": "Props",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo_props",
+      "community": 4,
+      "norm_label": "props"
+    },
+    {
+      "label": "TelaEstudo()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L46",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "community": 4,
+      "norm_label": "telaestudo()"
     },
     {
       "label": "TelaGerenciar.tsx",
@@ -3084,6 +3564,26 @@
       "norm_label": "telainicio()"
     },
     {
+      "label": "TelaPerfil.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_perfil_telaperfil",
+      "community": 4,
+      "norm_label": "telaperfil.tsx"
+    },
+    {
+      "label": "TelaPerfil()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "community": 4,
+      "norm_label": "telaperfil()"
+    },
+    {
       "label": "TelaRepertorio.tsx",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
@@ -3097,7 +3597,7 @@
       "label": "TelaRepertorio()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L13",
+      "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_repertorio_telarepertorio_telarepertorio",
       "community": 4,
@@ -3869,8 +4369,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
-      "community": 7,
+      "id": "docs_prd",
+      "community": 1,
       "norm_label": "prd.md"
     },
     {
@@ -3879,7 +4379,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "id": "docs_prd_prd_kit_de_ensaio_do_coral",
       "community": 7,
       "norm_label": "prd \u2014 kit de ensaio do coral"
     },
@@ -3889,7 +4389,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
+      "id": "docs_prd_vis\u00e3o_geral",
       "community": 7,
       "norm_label": "visao geral"
     },
@@ -3899,7 +4399,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "id": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "community": 7,
       "norm_label": "usuarios e papeis"
     },
@@ -3909,7 +4409,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
+      "id": "docs_prd_escopo_por_etapas",
       "community": 7,
       "norm_label": "escopo por etapas"
     },
@@ -3919,7 +4419,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "id": "docs_prd_etapa_1_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 1 \u2014 requisitos funcionais"
     },
@@ -3929,7 +4429,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
+      "id": "docs_prd_acesso",
       "community": 7,
       "norm_label": "acesso"
     },
@@ -3939,7 +4439,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
+      "id": "docs_prd_repert\u00f3rio",
       "community": 7,
       "norm_label": "repertorio"
     },
@@ -3949,7 +4449,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
+      "id": "docs_prd_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "estudo da musica"
     },
@@ -3959,7 +4459,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
+      "id": "docs_prd_painel_do_regente",
       "community": 7,
       "norm_label": "painel do regente"
     },
@@ -3969,7 +4469,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "id": "docs_prd_telas",
       "community": 7,
       "norm_label": "telas"
     },
@@ -3979,7 +4479,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
+      "id": "docs_prd_tela_0_primeiro_acesso",
       "community": 7,
       "norm_label": "tela 0 \u2014 primeiro acesso"
     },
@@ -3989,7 +4489,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
+      "id": "docs_prd_tela_1_repert\u00f3rio",
       "community": 7,
       "norm_label": "tela 1 \u2014 repertorio"
     },
@@ -3999,7 +4499,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "id": "docs_prd_tela_2_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "tela 2 \u2014 estudo da musica"
     },
@@ -4009,7 +4509,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
+      "id": "docs_prd_tela_3_painel_do_regente",
       "community": 7,
       "norm_label": "tela 3 \u2014 painel do regente"
     },
@@ -4019,7 +4519,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "id": "docs_prd_tela_4_membros_do_coral_etapa_3",
       "community": 7,
       "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
     },
@@ -4029,7 +4529,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "id": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "community": 7,
       "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
     },
@@ -4039,7 +4539,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "id": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "community": 7,
       "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
     },
@@ -4049,7 +4549,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "id": "docs_prd_etapa_2_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 2 \u2014 requisitos funcionais"
     },
@@ -4059,7 +4559,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
+      "id": "docs_prd_app_montador_de_treino_desktop",
       "community": 7,
       "norm_label": "app montador de treino (desktop)"
     },
@@ -4069,7 +4569,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
+      "id": "docs_prd_tela_treinar_pwa",
       "community": 7,
       "norm_label": "tela treinar (pwa)"
     },
@@ -4079,7 +4579,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "id": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "community": 7,
       "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
     },
@@ -4089,7 +4589,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "id": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "community": 7,
       "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
     },
@@ -4099,7 +4599,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
+      "id": "docs_prd_requisitos_n\u00e3o_funcionais",
       "community": 7,
       "norm_label": "requisitos nao funcionais"
     },
@@ -4109,7 +4609,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "id": "docs_prd_arquitetura_e_stack",
       "community": 7,
       "norm_label": "arquitetura e stack"
     },
@@ -4119,7 +4619,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
+      "id": "docs_prd_modelo_de_dados",
       "community": 7,
       "norm_label": "modelo de dados"
     },
@@ -4129,7 +4629,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
+      "id": "docs_prd_formato_do_pacote_de_treino",
       "community": 7,
       "norm_label": "formato do pacote de treino"
     },
@@ -4139,7 +4639,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
@@ -4149,7 +4649,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
+      "id": "docs_prd_m\u00e9tricas_de_sucesso",
       "community": 7,
       "norm_label": "metricas de sucesso"
     },
@@ -4159,7 +4659,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
+      "id": "docs_prd_riscos",
       "community": 7,
       "norm_label": "riscos"
     },
@@ -4169,7 +4669,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
+      "id": "docs_prd_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "questoes em aberto"
     },
@@ -4179,7 +4679,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
+      "id": "docs_prd_fora_de_escopo",
       "community": 7,
       "norm_label": "fora de escopo"
     },
@@ -4189,8 +4689,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "community": 33,
+      "id": "docs_design_system",
+      "community": 1,
       "norm_label": "design-system.md"
     },
     {
@@ -4199,8 +4699,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
-      "community": 33,
+      "id": "docs_design_system_overview",
+      "community": 1,
       "norm_label": "overview"
     },
     {
@@ -4209,8 +4709,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
-      "community": 33,
+      "id": "docs_design_system_colors",
+      "community": 1,
       "norm_label": "colors"
     },
     {
@@ -4219,8 +4719,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
-      "community": 33,
+      "id": "docs_design_system_regras_de_uso_das_cores",
+      "community": 1,
       "norm_label": "regras de uso das cores"
     },
     {
@@ -4229,8 +4729,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
-      "community": 33,
+      "id": "docs_design_system_typography",
+      "community": 1,
       "norm_label": "typography"
     },
     {
@@ -4239,8 +4739,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
-      "community": 33,
+      "id": "docs_design_system_layout_spacing",
+      "community": 1,
       "norm_label": "layout & spacing"
     },
     {
@@ -4249,8 +4749,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
-      "community": 33,
+      "id": "docs_design_system_elevation_depth",
+      "community": 1,
       "norm_label": "elevation & depth"
     },
     {
@@ -4259,8 +4759,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
-      "community": 33,
+      "id": "docs_design_system_shapes",
+      "community": 1,
       "norm_label": "shapes"
     },
     {
@@ -4269,8 +4769,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
-      "community": 33,
+      "id": "docs_design_system_motion_micro_interaction",
+      "community": 1,
       "norm_label": "motion & micro-interaction"
     },
     {
@@ -4279,8 +4779,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
-      "community": 33,
+      "id": "docs_design_system_voice_content_strategy",
+      "community": 1,
       "norm_label": "voice & content strategy"
     },
     {
@@ -4289,8 +4789,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
-      "community": 33,
+      "id": "docs_design_system_components",
+      "community": 1,
       "norm_label": "components"
     },
     {
@@ -4299,8 +4799,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
-      "community": 33,
+      "id": "docs_design_system_changelog",
+      "community": 1,
       "norm_label": "changelog"
     },
     {
@@ -5192,6 +5692,136 @@
       "id": "openspec_changes_archive_2026_12_09_etapa_1_hub_repertorio_ux_design_componentes_a\u00e7\u00f5es_192",
       "community": 11,
       "norm_label": "componentes & acoes"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_design",
+      "community": 43,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design: Acesso, Estudo da M\u00fasica e Perfil",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_design_design_acesso_estudo_da_m\u00fasica_e_perfil",
+      "community": 43,
+      "norm_label": "design: acesso, estudo da musica e perfil"
+    },
+    {
+      "label": "Arquitetura (Clean Architecture + DIP)",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_design_arquitetura_clean_architecture_dip",
+      "community": 43,
+      "norm_label": "arquitetura (clean architecture + dip)"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_proposal",
+      "community": 42,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal: Coralista \u2014 Acesso, Estudo da M\u00fasica e Perfil",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_proposal_proposal_coralista_acesso_estudo_da_m\u00fasica_e_perfil",
+      "community": 42,
+      "norm_label": "proposal: coralista \u2014 acesso, estudo da musica e perfil"
+    },
+    {
+      "label": "Contexto",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_proposal_contexto",
+      "community": 42,
+      "norm_label": "contexto"
+    },
+    {
+      "label": "Escopo",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_proposal_escopo",
+      "community": 42,
+      "norm_label": "escopo"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks",
+      "community": 41,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks: Coralista \u2014 Acesso, Estudo e Perfil",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "community": 41,
+      "norm_label": "tasks: coralista \u2014 acesso, estudo e perfil"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks_0_branch",
+      "community": 41,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Dom\u00ednio & TDD Unit\u00e1rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks_1_dom\u00ednio_tdd_unit\u00e1rio",
+      "community": 41,
+      "norm_label": "1. dominio & tdd unitario"
+    },
+    {
+      "label": "2. Telas & Navega\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks_2_telas_navega\u00e7\u00e3o",
+      "community": 41,
+      "norm_label": "2. telas & navegacao"
+    },
+    {
+      "label": "3. Verifica\u00e7\u00e3o Unit\u00e1ria & E2E",
+      "file_type": "document",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_coralista_acesso_estudo_perfil_tasks_3_verifica\u00e7\u00e3o_unit\u00e1ria_e2e",
+      "community": 41,
+      "norm_label": "3. verificacao unitaria & e2e"
     },
     {
       "label": "spec.md",
@@ -7000,6 +7630,28 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "target": "apps_web_public_sw_c"
+    },
+    {
+      "relation": "indirect_call",
+      "context": "argument",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "target": "apps_web_public_sw_c"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
@@ -8256,6 +8908,70 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/acesso/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_acesso_page",
+      "target": "apps_web_src_app_acesso_page_acessopage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/acesso/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_acesso_page",
+      "target": "apps_web_src_presentation_components_acesso_telaacesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/acesso/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_acesso_page",
+      "target": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/estudo/[id]/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_estudo_id_page",
+      "target": "apps_web_src_app_estudo_id_page_estudopage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/estudo/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_estudo_id_page",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/estudo/[id]/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_estudo_id_page",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/app/gerenciar/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
@@ -8390,6 +9106,38 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/perfil/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_perfil_page",
+      "target": "apps_web_src_app_perfil_page_perfilpage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/perfil/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_perfil_page",
+      "target": "apps_web_src_presentation_components_perfil_telaperfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/perfil/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_perfil_page",
+      "target": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/app/repertorio/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
@@ -8438,6 +9186,190 @@
       "source": "apps_web_src_app_sw",
       "target": "apps_web_src_app_sw_workerglobalscope",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_coralistaprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_isnaipevalido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_domain_constants_choir_constants_naipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs",
+      "target": "apps_web_src_domain_constants_choir_constants_naipes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_isnaipevalido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-coralista-prefs.ts",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_coralista_prefs_coralistaprefs",
+      "target": "apps_web_src_domain_constants_choir_constants_naipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_coralista_prefs_usecoralistaprefs"
     },
     {
       "relation": "contains",
@@ -8519,8 +9451,19 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_user_role",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_application_hooks_use_user_role",
@@ -8585,8 +9528,30 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_user_role_useuserrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole",
@@ -8598,10 +9563,732 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio_telarepertorio",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_dtos_gerenciar_dto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_dtos_gerenciar_dto_salvarapresentacaodto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_dtos_gerenciar_dto_salvarmusicadto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_entities_arquivo_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_entities_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_imusica_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_infrastructure_storage_memory_arquivo_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec",
+      "target": "apps_web_src_infrastructure_storage_memory_arquivo_storage_memoryarquivostorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_excluirpermanentemente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_listarporcoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_obterporid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_registrararquivo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_salvar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "implements",
+      "context": "type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo",
+      "target": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_constructor",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_listarporcoral",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_obterporid",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_salvar",
+      "target": "apps_web_src_domain_dtos_gerenciar_dto_salvarmusicadto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_salvar",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemorymusicarepo_registrararquivo",
+      "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_listarporcoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_salvar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "implements",
+      "context": "type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_constructor",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_listarporcoral",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_salvar",
+      "target": "apps_web_src_domain_dtos_gerenciar_dto_salvarapresentacaodto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.spec.ts",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_spec_inmemoryapresentacaorepo_salvar",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_entities_arquivo_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_entities_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_iarquivo_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_imusica_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "target": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_di_container",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "target": "apps_web_src_domain_entities_coral_apresentacao",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "target": "apps_web_src_domain_entities_coral_musica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_dadosestudodto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_execute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_di_container",
+      "target": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_constructor",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_constructor",
+      "target": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_constructor",
+      "target": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_execute",
+      "target": "apps_web_src_domain_interfaces_iapresentacao_repository_iapresentacaorepository_listarporcoral"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_execute",
+      "target": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_read"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/estudo/carregar-musica-estudo.usecase.ts",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_estudo_carregar_musica_estudo_usecase_carregarmusicaestudousecase_execute",
+      "target": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_obterporid"
     },
     {
       "relation": "contains",
@@ -8673,7 +10360,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase",
@@ -8715,7 +10402,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_excluir_musica_permanente_usecase_excluirmusicapermanenteusecase",
@@ -9159,7 +10846,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase",
@@ -9190,7 +10877,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_salvar_apresentacao_usecase_salvarapresentacaousecase",
@@ -9354,7 +11041,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase",
@@ -9385,7 +11072,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_salvar_musica_usecase_salvarmusicausecase",
@@ -9581,7 +11268,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase",
@@ -9634,7 +11321,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase",
@@ -9874,7 +11561,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_home_carregar_inicio_usecase",
@@ -9971,7 +11658,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_home_carregar_inicio_usecase_carregariniciousecase",
@@ -10211,7 +11898,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase",
@@ -10222,7 +11909,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase",
@@ -10266,7 +11953,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_dadosrepertoriodto",
@@ -10307,7 +11994,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase",
@@ -10495,7 +12182,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L13",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_apresentacaorepo",
@@ -10505,7 +12192,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_arquivostorage",
@@ -10515,7 +12202,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_container",
@@ -10525,7 +12212,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_coralrepo",
@@ -10535,7 +12222,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_musicarepo",
@@ -10546,7 +12233,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository",
@@ -10557,7 +12244,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository_indexeddbapresentacaorepository",
@@ -10568,7 +12255,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_coral_repository",
@@ -10579,7 +12266,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_coral_repository_indexeddbcoralrepository",
@@ -10590,7 +12277,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_musica_repository",
@@ -10601,7 +12288,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_musica_repository_indexeddbmusicarepository",
@@ -10612,7 +12299,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage",
@@ -10623,7 +12310,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_indexeddb_arquivo_storage_indexeddbarquivostorage",
@@ -10633,6 +12320,28 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_di_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_di_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L20",
       "weight": 1.0,
@@ -10655,8 +12364,19 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_di_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_di_container",
@@ -10666,6 +12386,28 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_di_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_di_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L20",
       "weight": 1.0,
@@ -10688,8 +12430,19 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_di_container_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_di_container_container",
@@ -10702,6 +12455,26 @@
       "source_location": "L1",
       "weight": 1.0,
       "source": "apps_web_src_domain_constants_choir_constants",
+      "target": "apps_web_src_domain_constants_choir_constants_naipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/constants/choir.constants.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_constants_choir_constants",
+      "target": "apps_web_src_domain_constants_choir_constants_naipes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/constants/choir.constants.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_constants_choir_constants",
       "target": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
       "confidence_score": 1.0
     },
@@ -10709,7 +12482,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_domain_constants_choir_constants",
       "target": "apps_web_src_domain_constants_choir_constants_rotulos_audio",
@@ -10719,7 +12492,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L11",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_domain_constants_choir_constants",
       "target": "apps_web_src_domain_constants_choir_constants_statusapresentacao",
@@ -10729,7 +12502,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L9",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_domain_constants_choir_constants",
       "target": "apps_web_src_domain_constants_choir_constants_tipoarquivo",
@@ -10739,7 +12512,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/constants/choir.constants.ts",
-      "source_location": "L13",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_domain_constants_choir_constants",
       "target": "apps_web_src_domain_constants_choir_constants_userrole",
@@ -10804,10 +12577,43 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L21",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_gerenciar_telagerenciar",
+      "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
       "target": "apps_web_src_domain_constants_choir_constants",
       "confidence_score": 1.0
     },
@@ -10831,6 +12637,28 @@
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_shared_topnav",
       "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_constants_choir_constants_naipe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_domain_constants_choir_constants_naipe",
       "confidence_score": 1.0
     },
     {
@@ -10985,6 +12813,39 @@
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_shared_topnav_props",
       "target": "apps_web_src_domain_constants_choir_constants_userrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_constants_choir_constants_naipes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_domain_constants_choir_constants_naipes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_constants_choir_constants_rotulos_audio",
       "confidence_score": 1.0
     },
     {
@@ -11205,6 +13066,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_entities_arquivo_musica",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -11220,7 +13092,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/entities/coral.ts",
-      "source_location": "L29",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "apps_web_src_domain_entities_coral_musica",
       "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
@@ -11282,10 +13154,21 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/entities/coral.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_domain_entities_coral",
       "target": "apps_web_src_domain_entities_coral_apresentacao",
@@ -11305,7 +13188,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/entities/coral.ts",
-      "source_location": "L20",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "apps_web_src_domain_entities_coral",
       "target": "apps_web_src_domain_entities_coral_musica",
@@ -11414,10 +13297,32 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_entities_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L22",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_gerenciar_telagerenciar",
+      "target": "apps_web_src_domain_entities_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
       "target": "apps_web_src_domain_entities_coral",
       "confidence_score": 1.0
     },
@@ -11480,10 +13385,32 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_entities_coral_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L22",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_gerenciar_telagerenciar",
+      "target": "apps_web_src_domain_entities_coral_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
       "target": "apps_web_src_domain_entities_coral_coral",
       "confidence_score": 1.0
     },
@@ -12184,6 +14111,317 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_calcularproximoestadoab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_formatartempommss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_obtersegundosrestantesbloqueio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_registrartentativacodigo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_spec",
+      "target": "apps_web_src_domain_services_acesso_service_validarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_calcularproximoestadoab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_estadoab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_estadotentativascodigo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_formatartempommss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_obtersegundosrestantesbloqueio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_registrartentativacodigo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service",
+      "target": "apps_web_src_domain_services_acesso_service_validarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_services_acesso_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_services_acesso_service_estadoab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_estadotentativascodigo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/acesso.service.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_acesso_service_validarcodigocoral",
+      "target": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L190",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_normalizarcodigocoral"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_validarcodigocoral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_services_acesso_service_formatartempommss",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L328",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "target": "apps_web_src_domain_services_acesso_service_formatartempommss"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_domain_services_acesso_service_calcularproximoestadoab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_registrartentativacodigo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_obtersegundosrestantesbloqueio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "target": "apps_web_src_domain_services_acesso_service_obtersegundosrestantesbloqueio"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/musica.service.spec.ts",
       "source_location": "L5",
       "weight": 1.0,
@@ -12352,7 +14590,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_domain_services_musica_service",
@@ -12363,7 +14601,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_domain_services_musica_service_normalizartextobusca",
@@ -12375,7 +14613,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L42",
+      "source_location": "L38",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio_telarepertorio",
       "target": "apps_web_src_domain_services_musica_service_normalizartextobusca"
@@ -12462,7 +14700,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_domain_services_musica_service_resumirfaixasaudio",
@@ -12474,7 +14712,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L190",
+      "source_location": "L186",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio_telarepertorio",
       "target": "apps_web_src_domain_services_musica_service_resumirfaixasaudio"
@@ -12487,6 +14725,17 @@
       "weight": 1.0,
       "source": "apps_web_src_infrastructure_config_env",
       "target": "apps_web_src_infrastructure_config_env_getuserrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_infrastructure_config_env",
       "confidence_score": 1.0
     },
     {
@@ -12515,8 +14764,19 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_infrastructure_config_env",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_infrastructure_config_env",
@@ -12981,7 +15241,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/infrastructure/db/indexeddb-seed.ts",
-      "source_location": "L190",
+      "source_location": "L191",
       "weight": 1.0,
       "source": "apps_web_src_infrastructure_db_indexeddb_seed_ensureindexeddbseeded",
       "target": "apps_web_src_infrastructure_db_indexeddb_client_idbput"
@@ -13367,6 +15627,77 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/acesso/TelaAcesso.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_acesso_telaacesso",
+      "target": "apps_web_src_presentation_components_acesso_telaacesso_telaacesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_formatarvelocidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_props",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_velocidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_velocidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/estudo/TelaEstudo.tsx",
+      "source_location": "L581",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_estudo_telaestudo_telaestudo",
+      "target": "apps_web_src_presentation_components_estudo_telaestudo_formatarvelocidade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/gerenciar/TelaGerenciar.tsx",
       "source_location": "L29",
       "weight": 1.0,
@@ -13475,8 +15806,62 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_presentation_components_perfil_telaperfil_telaperfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_presentation_components_shared_bottomnav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_presentation_components_shared_bottomnav_bottomnav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
       "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_presentation_components_shared_topnav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/perfil/TelaPerfil.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_perfil_telaperfil",
+      "target": "apps_web_src_presentation_components_shared_topnav_topnav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_presentation_components_repertorio_telarepertorio_telarepertorio",
@@ -13487,7 +15872,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_presentation_components_shared_bottomnav",
@@ -13498,7 +15883,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_presentation_components_shared_bottomnav_bottomnav",
@@ -13509,7 +15894,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_presentation_components_shared_topnav",
@@ -13520,7 +15905,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/repertorio/TelaRepertorio.tsx",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_repertorio_telarepertorio",
       "target": "apps_web_src_presentation_components_shared_topnav_topnav",
@@ -14003,6 +16388,26 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "agents",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "docs_prd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents",
       "target": "readme",
       "confidence_score": 1.0
     },
@@ -14094,6 +16499,26 @@
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_prd",
       "confidence_score": 1.0
     },
     {
@@ -14212,8 +16637,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "source": "docs_prd",
+      "target": "docs_prd_prd_kit_de_ensaio_do_coral",
       "confidence_score": 1.0
     },
     {
@@ -14222,8 +16647,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_arquitetura_e_stack",
       "confidence_score": 1.0
     },
     {
@@ -14232,8 +16657,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_escopo_por_etapas",
       "confidence_score": 1.0
     },
     {
@@ -14242,8 +16667,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_1_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14252,8 +16677,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_2_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14262,8 +16687,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "confidence_score": 1.0
     },
     {
@@ -14272,8 +16697,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "confidence_score": 1.0
     },
     {
@@ -14282,8 +16707,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_fora_de_escopo",
       "confidence_score": 1.0
     },
     {
@@ -14292,8 +16717,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_formato_do_pacote_de_treino",
       "confidence_score": 1.0
     },
     {
@@ -14302,8 +16727,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -14312,8 +16737,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_requisitos_n\u00e3o_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -14322,8 +16747,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_telas",
       "confidence_score": 1.0
     },
     {
@@ -14332,8 +16757,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "confidence_score": 1.0
     },
     {
@@ -14342,8 +16767,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_vis\u00e3o_geral",
       "confidence_score": 1.0
     },
     {
@@ -14352,8 +16777,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_acesso",
       "confidence_score": 1.0
     },
     {
@@ -14362,8 +16787,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -14372,8 +16797,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -14382,8 +16807,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -14392,8 +16817,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_0_primeiro_acesso",
       "confidence_score": 1.0
     },
     {
@@ -14402,8 +16827,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_1_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -14412,8 +16837,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_2_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -14422,8 +16847,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_3_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -14432,8 +16857,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_4_membros_do_coral_etapa_3",
       "confidence_score": 1.0
     },
     {
@@ -14442,8 +16867,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -14452,8 +16877,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "confidence_score": 1.0
     },
     {
@@ -14462,8 +16887,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_app_montador_de_treino_desktop",
       "confidence_score": 1.0
     },
     {
@@ -14472,8 +16897,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_tela_treinar_pwa",
       "confidence_score": 1.0
     },
     {
@@ -14482,8 +16907,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
+      "source": "docs_prd_arquitetura_e_stack",
+      "target": "docs_prd_modelo_de_dados",
       "confidence_score": 1.0
     },
     {
@@ -14492,8 +16917,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_m\u00e9tricas_de_sucesso",
       "confidence_score": 1.0
     },
     {
@@ -14502,8 +16927,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -14512,8 +16937,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_riscos",
       "confidence_score": 1.0
     },
     {
@@ -14522,8 +16947,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
+      "source": "docs_design_system",
+      "target": "docs_design_system_changelog",
       "confidence_score": 1.0
     },
     {
@@ -14532,8 +16957,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "source": "docs_design_system",
+      "target": "docs_design_system_colors",
       "confidence_score": 1.0
     },
     {
@@ -14542,8 +16967,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
+      "source": "docs_design_system",
+      "target": "docs_design_system_components",
       "confidence_score": 1.0
     },
     {
@@ -14552,8 +16977,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
+      "source": "docs_design_system",
+      "target": "docs_design_system_elevation_depth",
       "confidence_score": 1.0
     },
     {
@@ -14562,8 +16987,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
+      "source": "docs_design_system",
+      "target": "docs_design_system_layout_spacing",
       "confidence_score": 1.0
     },
     {
@@ -14572,8 +16997,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
+      "source": "docs_design_system",
+      "target": "docs_design_system_motion_micro_interaction",
       "confidence_score": 1.0
     },
     {
@@ -14582,8 +17007,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
+      "source": "docs_design_system",
+      "target": "docs_design_system_overview",
       "confidence_score": 1.0
     },
     {
@@ -14592,8 +17017,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
+      "source": "docs_design_system",
+      "target": "docs_design_system_shapes",
       "confidence_score": 1.0
     },
     {
@@ -14602,8 +17027,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
+      "source": "docs_design_system",
+      "target": "docs_design_system_typography",
       "confidence_score": 1.0
     },
     {
@@ -14612,8 +17037,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
+      "source": "docs_design_system",
+      "target": "docs_design_system_voice_content_strategy",
       "confidence_score": 1.0
     },
     {
@@ -14622,8 +17047,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "source": "docs_design_system_colors",
+      "target": "docs_design_system_regras_de_uso_das_cores",
       "confidence_score": 1.0
     },
     {
@@ -15429,6 +17854,106 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_design",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_design_design_acesso_estudo_da_m\u00fasica_e_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_design_design_acesso_estudo_da_m\u00fasica_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_design_arquitetura_clean_architecture_dip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_proposal",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_proposal_proposal_coralista_acesso_estudo_da_m\u00fasica_e_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_proposal_proposal_coralista_acesso_estudo_da_m\u00fasica_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_proposal_contexto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/proposal.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_proposal_proposal_coralista_acesso_estudo_da_m\u00fasica_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_proposal_escopo",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_tasks",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_tasks_1_dom\u00ednio_tdd_unit\u00e1rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_tasks_2_telas_navega\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/coralista-acesso-estudo-perfil/tasks.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_coralista_acesso_estudo_perfil_tasks_tasks_coralista_acesso_estudo_e_perfil",
+      "target": "openspec_changes_coralista_acesso_estudo_perfil_tasks_3_verifica\u00e7\u00e3o_unit\u00e1ria_e2e",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/acesso-e-seguranca/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -15678,5 +18203,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "2fafec4027818362283e918cac3b918a22138347"
+  "built_at_commit": "5dcba54ca8ff22f3ef173d7de131df347fe3952d"
 }

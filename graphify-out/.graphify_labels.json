@@ -39,5 +39,9 @@
   "37": "Design — Etapa 1: Hub de Repertório (`genova.choirmember`)",
   "38": "scripts",
   "39": "delete",
-  "40": "Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso"
+  "40": "Workflow: Desenvolvimento Sequencial TDD + E2E por Caso de Uso",
+  "41": "Tasks: Coralista — Acesso, Estudo e Perfil",
+  "42": "Proposal: Coralista — Acesso, Estudo da Música e Perfil",
+  "43": "Design: Acesso, Estudo da Música e Perfil",
+  "44": "coralista-acesso-estudo-perfil.spec.ts"
 }

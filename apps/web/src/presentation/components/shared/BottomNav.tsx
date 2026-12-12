@@ -5,7 +5,7 @@ import { BarChart2, BookOpen, Home, Settings, Trophy, User } from "lucide-react"
 import type { UserRole } from "@/domain/constants/choir.constants";
 
 interface Props {
-  active: "inicio" | "repertorio" | "gerenciar";
+  active: "inicio" | "repertorio" | "gerenciar" | "perfil" | "estudo";
   role: UserRole;
 }
 
@@ -65,16 +65,13 @@ export function BottomNav({ active, role }: Props) {
           <span>Gerenciar</span>
         </Link>
       ) : (
-        <button
-          type="button"
-          disabled
-          aria-disabled="true"
-          title="Em breve"
-          className={`${itemBase} text-[#6B5B4B]/45 cursor-not-allowed`}
+        <Link
+          href="/perfil"
+          className={`${itemBase} ${active === "perfil" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
         >
           <User className="w-5 h-5" />
           <span>Perfil</span>
-        </button>
+        </Link>
       )}
     </nav>
   );
