@@ -40,6 +40,7 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
           titulo: dto.titulo,
           observacao: dto.observacao ?? null,
           publicada: dto.publicada ?? existing.publicada,
+          possuiTreino: dto.possuiTreino ?? existing.possuiTreino,
           atualizadaEm: agora,
         }
       : {
@@ -49,6 +50,7 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
           titulo: dto.titulo,
           observacao: dto.observacao ?? null,
           publicada: dto.publicada ?? true,
+          possuiTreino: dto.possuiTreino ?? false,
           excluidaEm: null,
           atualizadaEm: agora,
           criadoEm: agora,
@@ -86,6 +88,16 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
       atualizadaEm: new Date().toISOString(),
     });
     return novo;
+  }
+
+  async atualizarPossuiTreino(musicaId: string, possuiTreino: boolean): Promise<void> {
+    const musica = await this.obterPorId(musicaId);
+    if (!musica) return;
+    await idbPut(STORES.MUSICAS, {
+      ...musica,
+      possuiTreino,
+      atualizadaEm: new Date().toISOString(),
+    });
   }
 
   async moverParaLixeira(musicaId: string): Promise<void> {

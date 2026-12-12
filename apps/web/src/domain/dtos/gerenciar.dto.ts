@@ -16,4 +16,5 @@ export interface SalvarMusicaDto {
   titulo: string;
   observacao?: string | null;
   publicada?: boolean;
+  possuiTreino?: boolean;
 }

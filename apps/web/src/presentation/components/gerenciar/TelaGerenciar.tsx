@@ -19,6 +19,7 @@ import {
   Trash2,
   User,
   Users,
+  Wand2,
   X,
 } from "lucide-react";
 import { useUserRole } from "@/application/hooks/use-user-role";
@@ -387,6 +388,13 @@ export function TelaGerenciar() {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <Link
+              href={musicaSel ? `/montador?musica=${musicaSel.id}` : "/montador"}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E07B2C] text-white text-xs font-bold hover:brightness-95"
+            >
+              <Wand2 className="w-4 h-4" />
+              Montar treino
+            </Link>
             <button
               type="button"
               onClick={() => setModalLixeira(true)}
