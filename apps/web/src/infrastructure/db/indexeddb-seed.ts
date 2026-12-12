@@ -1,17 +1,62 @@
 import type { Apresentacao, Coral, Musica } from "@/domain/entities/coral";
+import type { MembroCoral } from "@/domain/entities/membro";
 import { idbGetAll, idbPut, STORES } from "./indexeddb-client";
 
+const CORAL_PADRAO_ID = "coral-ipb-jardim-alvorada";
+
 let seeded = false;
+
+async function ensureMembrosSeeded(): Promise<void> {
+  const existentes = await idbGetAll<MembroCoral>(STORES.MEMBROS);
+  if (existentes.length > 0) return;
+
+  const agora = new Date().toISOString();
+  const membrosIniciais: MembroCoral[] = [
+    {
+      id: "mem-regente-1",
+      coralId: CORAL_PADRAO_ID,
+      nome: "Maestro",
+      email: "regente@ipbalvorada.org",
+      papel: "regente",
+      naipe: null,
+      status: "ativo",
+      convidadoEm: agora,
+    },
+    {
+      id: "mem-coralista-1",
+      coralId: CORAL_PADRAO_ID,
+      nome: "Ana Clara",
+      email: "ana.soprano@ipbalvorada.org",
+      papel: "coralista",
+      naipe: "Soprano",
+      status: "ativo",
+      convidadoEm: agora,
+    },
+    {
+      id: "mem-coralista-2",
+      coralId: CORAL_PADRAO_ID,
+      nome: "João Pedro",
+      email: "joao.tenor@ipbalvorada.org",
+      papel: "coralista",
+      naipe: "Tenor",
+      status: "convidado",
+      convidadoEm: agora,
+    },
+  ];
+
+  await Promise.all(membrosIniciais.map((m) => idbPut(STORES.MEMBROS, m)));
+}
 
 export async function ensureIndexedDbSeeded(): Promise<void> {
   if (seeded || typeof window === "undefined") return;
   const corais = await idbGetAll<Coral>(STORES.CORAIS);
   if (corais.length > 0) {
+    await ensureMembrosSeeded();
     seeded = true;
     return;
   }
 
-  const coralId = "coral-ipb-jardim-alvorada";
+  const coralId = CORAL_PADRAO_ID;
   const coral: Coral = {
     id: coralId,
     slug: "ipb-jardim-alvorada",
@@ -191,5 +236,6 @@ export async function ensureIndexedDbSeeded(): Promise<void> {
   await idbPut(STORES.CORAIS, coral);
   await Promise.all(apresentacoes.map((a) => idbPut(STORES.APRESENTACOES, a)));
   await Promise.all(musicas.map((m) => idbPut(STORES.MUSICAS, m)));
+  await ensureMembrosSeeded();
   seeded = true;
 }

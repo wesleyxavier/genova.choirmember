@@ -41,7 +41,7 @@ test.describe("Etapa 1 — Início, Repertório e Gerenciar (Desktop + Mobile)",
     await page.screenshot({ path: "test-results/screenshots/repertorio-mobile.png", fullPage: true });
   });
 
-  test("UC-03: Gerenciar Repertório CRUD no IndexedDB e exclusão permanente sem Lixeira", async ({
+  test("UC-03: Gerenciar Repertório CRUD no IndexedDB e envio para Lixeira", async ({
     page,
   }) => {
     await page.setViewportSize({ width: 1280, height: 800 });
@@ -57,7 +57,7 @@ test.describe("Etapa 1 — Início, Repertório e Gerenciar (Desktop + Mobile)",
 
     await page.getByRole("button", { name: "Excluir" }).click();
     await page.getByRole("button", { name: "Confirmar exclusão" }).click();
-    await expect(page.getByText("Música excluída permanentemente")).toBeVisible();
+    await expect(page.getByText("Música movida para a Lixeira (30 dias)")).toBeVisible();
 
     await page.setViewportSize({ width: 390, height: 844 });
     await page.screenshot({ path: "test-results/screenshots/gerenciar-mobile.png", fullPage: true });

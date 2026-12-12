@@ -24,7 +24,7 @@ export class CarregarMusicaEstudoUseCase {
 
   async execute(musicaId: string): Promise<DadosEstudoDto | null> {
     const musica = await this.musicaRepo.obterPorId(musicaId);
-    if (!musica || !musica.publicada) {
+    if (!musica || !musica.publicada || musica.excluidaEm) {
       return null;
     }
 

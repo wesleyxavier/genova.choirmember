@@ -12,7 +12,13 @@ class InMemoryMusicaRepo implements IMusicaRepository {
   items: Musica[] = [];
 
   async listarPorCoral(coralId: string, apenasPublicadas = false): Promise<Musica[]> {
-    return this.items.filter((m) => m.coralId === coralId && (!apenasPublicadas || m.publicada));
+    return this.items.filter(
+      (m) => m.coralId === coralId && !m.excluidaEm && (!apenasPublicadas || m.publicada)
+    );
+  }
+
+  async listarLixeira(coralId: string): Promise<Musica[]> {
+    return this.items.filter((m) => m.coralId === coralId && Boolean(m.excluidaEm));
   }
 
   async obterPorId(musicaId: string): Promise<Musica | null> {
@@ -45,6 +51,16 @@ class InMemoryMusicaRepo implements IMusicaRepository {
     const novo: ArquivoMusica = { ...arquivo, id: `a-${m.arquivos.length + 1}`, enviadoEm: new Date().toISOString() };
     m.arquivos.push(novo);
     return novo;
+  }
+
+  async moverParaLixeira(musicaId: string): Promise<void> {
+    const m = this.items.find((x) => x.id === musicaId);
+    if (m) m.excluidaEm = new Date().toISOString();
+  }
+
+  async restaurarDaLixeira(musicaId: string): Promise<void> {
+    const m = this.items.find((x) => x.id === musicaId);
+    if (m) m.excluidaEm = null;
   }
 
   async excluirPermanentemente(musicaId: string): Promise<string[]> {
@@ -82,5 +98,31 @@ describe("gerenciar use-cases (DIP)", () => {
 
     expect(await repo.obterPorId(musica.id)).toBeNull();
     expect(await storage.read(arq.storageKey)).toBeNull();
+  });
+
+  it("move música para lixeira, oculta do repertório, restaura e exclui definitivamente", async () => {
+    const repo = new InMemoryMusicaRepo();
+    const storage = new MemoryArquivoStorage();
+    const salvar = new SalvarMusicaUseCase(repo);
+    const excluir = new ExcluirMusicaPermanenteUseCase(repo, storage);
+
+    const musica = await salvar.execute({
+      coralId: "c1",
+      apresentacaoId: "a1",
+      titulo: "Castelo Forte",
+    });
+
+    await repo.moverParaLixeira(musica.id);
+    expect(await repo.listarPorCoral("c1")).toHaveLength(0);
+    expect(await repo.listarLixeira("c1")).toHaveLength(1);
+
+    await repo.restaurarDaLixeira(musica.id);
+    expect(await repo.listarPorCoral("c1")).toHaveLength(1);
+    expect(await repo.listarLixeira("c1")).toHaveLength(0);
+
+    await repo.moverParaLixeira(musica.id);
+    await excluir.execute(musica.id);
+    expect(await repo.listarLixeira("c1")).toHaveLength(0);
+    expect(await repo.obterPorId(musica.id)).toBeNull();
   });
 });

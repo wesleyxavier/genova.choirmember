@@ -205,18 +205,13 @@ export function TelaInicio() {
                   <Music className="w-5 h-5 text-[#1F5236]" />
                   <span className="text-xs font-bold text-[#2B2118]">Repertório</span>
                 </Link>
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="relative rounded-2xl bg-[#F6E0BF]/60 p-3 flex flex-col items-center justify-center gap-1.5 text-center opacity-60 cursor-not-allowed"
+                <Link
+                  href="/membros"
+                  className="rounded-2xl bg-[#F6E0BF] p-3 flex flex-col items-center justify-center gap-1.5 text-center hover:brightness-95"
                 >
-                  <span className="absolute -top-2 right-2 bg-[#2B2118] text-white text-[10px] font-bold px-2 py-0.5 rounded-full">
-                    etapa 3
-                  </span>
                   <Users className="w-5 h-5 text-[#1F5236]" />
                   <span className="text-xs font-bold text-[#2B2118]">Convidar membros</span>
-                </button>
+                </Link>
                 <button
                   type="button"
                   disabled
