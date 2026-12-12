@@ -1,11 +1,12 @@
 const DB_NAME = "choirmember_db_v1";
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
 export const STORES = {
   CORAIS: "corais",
   APRESENTACOES: "apresentacoes",
   MUSICAS: "musicas",
   ARQUIVOS_BLOBS: "arquivos_blobs",
+  MEMBROS: "membros",
 } as const;
 
 let dbPromise: Promise<IDBDatabase> | null = null;
@@ -31,6 +32,9 @@ export function openChoirDb(): Promise<IDBDatabase> {
       }
       if (!db.objectStoreNames.contains(STORES.ARQUIVOS_BLOBS)) {
         db.createObjectStore(STORES.ARQUIVOS_BLOBS);
+      }
+      if (!db.objectStoreNames.contains(STORES.MEMBROS)) {
+        db.createObjectStore(STORES.MEMBROS, { keyPath: "id" });
       }
     };
     req.onsuccess = () => resolve(req.result);

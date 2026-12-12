@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import Link from "next/link";
 import {
   Check,
   ChevronDown,
@@ -9,19 +10,30 @@ import {
   Eye,
   FileText,
   Folder,
+  KeyRound,
   Music,
   Pause,
   Play,
   Plus,
+  RotateCcw,
   Trash2,
   User,
+  Users,
+  X,
 } from "lucide-react";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import { container } from "@/di/container";
 import { ROTULOS_AUDIO, type RotuloAudio, type StatusApresentacao } from "@/domain/constants/choir.constants";
 import type { Apresentacao, Coral, Musica } from "@/domain/entities/coral";
 import { DomainError } from "@/domain/errors/domain.error";
+import { normalizarCodigoCoral } from "@/domain/services/acesso.service";
 import { calcularSituacaoMusica, formatarTamanhoArquivo } from "@/domain/services/musica.service";
+import {
+  LIMITE_ESPACO_CORAL_BYTES,
+  calcularDiasRestantesLixeira,
+  calcularUsoEspacoBytes,
+  verificarCotaDisponivel,
+} from "@/domain/services/regente.service";
 import { DEFAULT_CORAL_SLUG } from "@/infrastructure/config/env";
 import { BottomNav } from "../shared/BottomNav";
 import { TopNav } from "../shared/TopNav";
@@ -31,6 +43,7 @@ export function TelaGerenciar() {
   const [coral, setCoral] = useState<Coral | null>(null);
   const [apresentacoes, setApresentacoes] = useState<Apresentacao[]>([]);
   const [musicas, setMusicas] = useState<Musica[]>([]);
+  const [lixeira, setLixeira] = useState<Musica[]>([]);
   const [musicaSel, setMusicaSel] = useState<Musica | null>(null);
   const [modoNovaMusica, setModoNovaMusica] = useState(false);
 
@@ -42,6 +55,10 @@ export function TelaGerenciar() {
   const [novaApNome, setNovaApNome] = useState("");
   const [novaApStatus, setNovaApStatus] = useState<StatusApresentacao>("atual");
   const [novaApDrive, setNovaApDrive] = useState("");
+
+  const [modalLixeira, setModalLixeira] = useState(false);
+  const [modalCodigo, setModalCodigo] = useState(false);
+  const [novoCodigo, setNovoCodigo] = useState("");
 
   const [confirmarExclusao, setConfirmarExclusao] = useState(false);
   const [tocandoKey, setTocandoKey] = useState<string | null>(null);
@@ -56,9 +73,11 @@ export function TelaGerenciar() {
 
   const carregar = useCallback(async (selecionarId?: string) => {
     const res = await container.listarRepertorio.execute(DEFAULT_CORAL_SLUG, false);
+    const itensLixeira = await container.musicaRepo.listarLixeira(res.coral.id);
     setCoral(res.coral);
     setApresentacoes(res.apresentacoes);
     setMusicas(res.musicas);
+    setLixeira(itensLixeira);
 
     const alvo =
       (selecionarId ? res.musicas.find((m) => m.id === selecionarId) : null) ??
@@ -70,8 +89,13 @@ export function TelaGerenciar() {
       setApresentacaoId(alvo.apresentacaoId);
       setObservacao(alvo.observacao ?? "");
       setModoNovaMusica(false);
-    } else if (res.apresentacoes[0]) {
-      setApresentacaoId(res.apresentacoes[0].id);
+    } else {
+      setMusicaSel(null);
+      setTitulo("");
+      setObservacao("");
+      if (res.apresentacoes[0]) {
+        setApresentacaoId(res.apresentacoes[0].id);
+      }
     }
   }, []);
 
@@ -140,6 +164,15 @@ export function TelaGerenciar() {
   ) {
     if (!file || !musicaSel) return;
     setErro(null);
+
+    const usoAtual = calcularUsoEspacoBytes([...musicas, ...lixeira]);
+    if (!verificarCotaDisponivel(usoAtual, file.size, LIMITE_ESPACO_CORAL_BYTES)) {
+      setErro(
+        "Limite de espaço de 300 MB do coral atingido. Exclua músicas na Lixeira para liberar espaço."
+      );
+      return;
+    }
+
     try {
       await container.uploadArquivo.execute({
         musicaId: musicaSel.id,
@@ -192,12 +225,39 @@ export function TelaGerenciar() {
     setTocandoKey(storageKey);
   }
 
-  async function handleExcluirPermanente() {
+  async function handleMoverParaLixeira() {
     if (!musicaSel) return;
-    await container.excluirMusicaPermanente.execute(musicaSel.id);
+    await container.musicaRepo.moverParaLixeira(musicaSel.id);
     setConfirmarExclusao(false);
     await carregar();
-    mostrarToast("Música excluída permanentemente");
+    mostrarToast("Música movida para a Lixeira (30 dias)");
+  }
+
+  async function handleRestaurarDaLixeira(musicaId: string) {
+    await container.musicaRepo.restaurarDaLixeira(musicaId);
+    await carregar(musicaId);
+    mostrarToast("Música restaurada");
+  }
+
+  async function handleExcluirDefinitivamente(musicaId: string) {
+    await container.excluirMusicaPermanente.execute(musicaId);
+    await carregar(musicaSel?.id);
+    mostrarToast("Música excluída definitivamente");
+  }
+
+  async function handleTrocarCodigo(e: React.FormEvent) {
+    e.preventDefault();
+    if (!coral) return;
+    setErro(null);
+    try {
+      const atualizado = await container.coralRepo.atualizarCodigoAcesso(coral.id, novoCodigo);
+      setCoral(atualizado);
+      setModalCodigo(false);
+      setNovoCodigo("");
+      mostrarToast("Código do coral atualizado");
+    } catch (err) {
+      setErro(err instanceof DomainError ? err.message : "Erro ao atualizar código.");
+    }
   }
 
   async function handleCriarApresentacao(e: React.FormEvent) {
@@ -236,6 +296,10 @@ export function TelaGerenciar() {
   }
 
   const pdfAtivo = musicaSel?.arquivos.find((a) => a.tipo === "pdf" && a.ativo) ?? null;
+  const usoBytes = calcularUsoEspacoBytes([...musicas, ...lixeira]);
+  const usoMbTexto = (usoBytes / (1024 * 1024)).toFixed(1).replace(".", ",");
+  const percentualUso = Math.min(100, Math.round((usoBytes / LIMITE_ESPACO_CORAL_BYTES) * 100));
+  const codigoCoralAtual = coral?.codigoAcesso ?? "ALVORADA";
 
   return (
     <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
@@ -269,7 +333,79 @@ export function TelaGerenciar() {
         </div>
       </header>
 
-      <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 space-y-6">
+        {/* Barra superior de gestão do coral: Código, Espaço, Lixeira e Membros */}
+        <section className="coral-card p-4 flex flex-wrap items-center justify-between gap-4">
+          <div className="flex flex-wrap items-center gap-3">
+            <div className="flex items-center gap-2 rounded-2xl bg-[#F8F1E6] border border-[#EADDCB] px-3.5 py-2">
+              <KeyRound className="w-4 h-4 text-[#E07B2C] shrink-0" />
+              <div>
+                <p className="text-[10px] font-bold uppercase tracking-wider text-[#6B5B4B]">
+                  Código do coral
+                </p>
+                <p className="font-mono-code text-sm font-extrabold text-[#2B2118]">
+                  {codigoCoralAtual}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => {
+                  setNovoCodigo(codigoCoralAtual);
+                  setModalCodigo(true);
+                }}
+                className="ml-2 px-3 py-1 rounded-full border border-[#EADDCB] bg-white text-xs font-bold text-[#2B2118] hover:bg-[#F1E6D6]"
+              >
+                Trocar código
+              </button>
+            </div>
+
+            <div className="min-w-[200px] space-y-1">
+              <div className="flex items-center justify-between text-xs font-bold text-[#2B2118] gap-3">
+                <span>Espaço do coral</span>
+                <span>{usoMbTexto} MB / 300 MB</span>
+              </div>
+              <div
+                role="progressbar"
+                aria-label="Uso de espaço do coral"
+                aria-valuenow={percentualUso}
+                aria-valuemin={0}
+                aria-valuemax={100}
+                className="h-2.5 w-full rounded-full bg-[#EADDCB] overflow-hidden"
+              >
+                <div
+                  style={{ width: `${percentualUso}%` }}
+                  className={`h-full rounded-full transition-all ${
+                    percentualUso >= 95
+                      ? "bg-[#B83B35]"
+                      : percentualUso >= 80
+                        ? "bg-[#E07B2C]"
+                        : "bg-[#1F5236]"
+                  }`}
+                />
+              </div>
+            </div>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={() => setModalLixeira(true)}
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full border border-[#EADDCB] bg-[#FCF8F2] text-xs font-bold text-[#2B2118] hover:bg-[#F1E6D6]"
+            >
+              <Trash2 className="w-4 h-4 text-[#B83B35]" />
+              Lixeira ({lixeira.length})
+            </button>
+            <Link
+              href="/membros"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:bg-[#173F29]"
+            >
+              <Users className="w-4 h-4" />
+              Membros
+            </Link>
+          </div>
+        </section>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
         {/* Coluna Esquerda: Acordeão de Apresentações */}
         <section className="lg:col-span-5 coral-card p-4 space-y-3">
           <div className="flex items-center justify-between gap-2">
@@ -544,10 +680,10 @@ export function TelaGerenciar() {
               {musicaSel ? (
                 confirmarExclusao ? (
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold text-[#B83B35]">Excluir definitivamente?</span>
+                    <span className="text-xs font-bold text-[#B83B35]">Mover para a Lixeira?</span>
                     <button
                       type="button"
-                      onClick={handleExcluirPermanente}
+                      onClick={handleMoverParaLixeira}
                       className="px-3 py-1.5 rounded-full bg-[#B83B35] text-white text-xs font-bold"
                     >
                       Confirmar exclusão
@@ -593,7 +729,148 @@ export function TelaGerenciar() {
             </div>
           </form>
         </section>
+        </div>
       </main>
+
+      {modalCodigo && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Trocar código do coral"
+          className="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4"
+        >
+          <form onSubmit={handleTrocarCodigo} className="coral-card p-5 w-full max-w-md space-y-3">
+            <div className="flex items-center justify-between">
+              <h3 className="font-serif-hero text-lg font-bold text-[#2B2118]">
+                Trocar código do coral
+              </h3>
+              <button
+                type="button"
+                aria-label="Fechar modal de código"
+                onClick={() => setModalCodigo(false)}
+                className="p-1.5 rounded-full hover:bg-[#F1E6D6]"
+              >
+                <X className="w-4 h-4 text-[#2B2118]" />
+              </button>
+            </div>
+            <p className="text-xs text-[#6B5B4B]">
+              Ao confirmar, o novo código passa a valer imediatamente e acessos anteriores serão encerrados.
+            </p>
+            <div>
+              <label htmlFor="novo-codigo-coral" className="block text-xs font-bold mb-1">
+                Novo código *
+              </label>
+              <input
+                id="novo-codigo-coral"
+                type="text"
+                required
+                value={novoCodigo}
+                onChange={(e) => setNovoCodigo(normalizarCodigoCoral(e.target.value))}
+                placeholder="Ex.: ALVORADA2026"
+                className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 font-mono-code text-sm font-bold text-[#2B2118]"
+              />
+            </div>
+            <div className="flex justify-end gap-2 pt-2">
+              <button
+                type="button"
+                onClick={() => setModalCodigo(false)}
+                className="px-4 py-2 rounded-full border border-[#EADDCB] text-xs font-bold"
+              >
+                Cancelar
+              </button>
+              <button
+                type="submit"
+                className="px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold"
+              >
+                Confirmar novo código
+              </button>
+            </div>
+          </form>
+        </div>
+      )}
+
+      {modalLixeira && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Lixeira de músicas"
+          className="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4"
+        >
+          <div className="coral-card p-5 w-full max-w-xl space-y-4 max-h-[85vh] flex flex-col">
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <h3 className="font-serif-hero text-lg font-bold text-[#2B2118]">Lixeira</h3>
+                <p className="text-xs text-[#6B5B4B]">
+                  Músicas excluídas permanecem disponíveis por 30 dias antes da remoção definitiva.
+                </p>
+              </div>
+              <button
+                type="button"
+                aria-label="Fechar Lixeira"
+                onClick={() => setModalLixeira(false)}
+                className="p-1.5 rounded-full hover:bg-[#F1E6D6]"
+              >
+                <X className="w-4 h-4 text-[#2B2118]" />
+              </button>
+            </div>
+
+            <div className="overflow-y-auto space-y-2 pr-1">
+              {lixeira.length === 0 ? (
+                <div className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-5 text-center text-xs text-[#6B5B4B]">
+                  A Lixeira está vazia.
+                </div>
+              ) : (
+                lixeira.map((item) => {
+                  const dias = item.excluidaEm
+                    ? calcularDiasRestantesLixeira(item.excluidaEm)
+                    : 0;
+                  return (
+                    <div
+                      key={item.id}
+                      className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-3 flex flex-wrap items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0">
+                        <p className="font-bold text-sm text-[#2B2118] truncate">{item.titulo}</p>
+                        <p className="text-[11px] text-[#6B5B4B]">
+                          {dias} {dias === 1 ? "dia restante" : "dias restantes"}
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-2 shrink-0">
+                        <button
+                          type="button"
+                          onClick={() => handleRestaurarDaLixeira(item.id)}
+                          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:bg-[#173F29]"
+                        >
+                          <RotateCcw className="w-3.5 h-3.5" />
+                          Restaurar
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => handleExcluirDefinitivamente(item.id)}
+                          className="inline-flex items-center gap-1 px-3 py-1.5 rounded-full border border-[#B83B35]/40 text-xs font-bold text-[#B83B35] hover:bg-[#B83B35]/10"
+                        >
+                          <Trash2 className="w-3.5 h-3.5" />
+                          Excluir definitivamente
+                        </button>
+                      </div>
+                    </div>
+                  );
+                })
+              )}
+            </div>
+
+            <div className="flex justify-end pt-1">
+              <button
+                type="button"
+                onClick={() => setModalLixeira(false)}
+                className="px-4 py-2 rounded-full border border-[#EADDCB] text-xs font-bold text-[#2B2118]"
+              >
+                Fechar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
 
       {modalApresentacao && (
         <div className="fixed inset-0 z-50 bg-black/40 flex items-center justify-center p-4">

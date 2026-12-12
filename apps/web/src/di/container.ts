@@ -7,16 +7,20 @@ import { CarregarInicioUseCase } from "@/application/use-cases/home/carregar-ini
 import { ListarRepertorioUseCase } from "@/application/use-cases/repertorio/listar-repertorio.usecase";
 import { IndexedDbApresentacaoRepository } from "@/infrastructure/db/indexeddb-apresentacao.repository";
 import { IndexedDbCoralRepository } from "@/infrastructure/db/indexeddb-coral.repository";
+import { IndexedDbMembroRepository } from "@/infrastructure/db/indexeddb-membro.repository";
 import { IndexedDbMusicaRepository } from "@/infrastructure/db/indexeddb-musica.repository";
 import { IndexedDbArquivoStorage } from "@/infrastructure/storage/indexeddb-arquivo-storage";
 
 const coralRepo = new IndexedDbCoralRepository();
 const apresentacaoRepo = new IndexedDbApresentacaoRepository();
 const musicaRepo = new IndexedDbMusicaRepository();
+const membroRepo = new IndexedDbMembroRepository();
 const arquivoStorage = new IndexedDbArquivoStorage();
 
 export const container = {
   coralRepo,
+  musicaRepo,
+  membroRepo,
   arquivoStorage,
   carregarInicio: new CarregarInicioUseCase(coralRepo, apresentacaoRepo, musicaRepo),
   listarRepertorio: new ListarRepertorioUseCase(coralRepo, apresentacaoRepo, musicaRepo),

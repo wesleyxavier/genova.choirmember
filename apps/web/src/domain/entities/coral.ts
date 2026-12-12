@@ -26,6 +26,7 @@ export interface Musica {
   observacao: string | null;
   publicada: boolean;
   possuiTreino?: boolean;
+  excluidaEm?: string | null;
   atualizadaEm: string;
   criadoEm: string;
   arquivos: ArquivoMusica[];

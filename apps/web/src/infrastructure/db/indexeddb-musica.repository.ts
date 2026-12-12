@@ -10,8 +10,16 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
     await ensureIndexedDbSeeded();
     const all = await idbGetAll<Musica>(STORES.MUSICAS);
     return all
-      .filter((m) => m.coralId === coralId && (!apenasPublicadas || m.publicada))
+      .filter((m) => m.coralId === coralId && !m.excluidaEm && (!apenasPublicadas || m.publicada))
       .sort((a, b) => a.titulo.localeCompare(b.titulo, "pt-BR"));
+  }
+
+  async listarLixeira(coralId: string): Promise<Musica[]> {
+    await ensureIndexedDbSeeded();
+    const all = await idbGetAll<Musica>(STORES.MUSICAS);
+    return all
+      .filter((m) => m.coralId === coralId && Boolean(m.excluidaEm))
+      .sort((a, b) => (b.excluidaEm ?? "").localeCompare(a.excluidaEm ?? ""));
   }
 
   async obterPorId(musicaId: string): Promise<Musica | null> {
@@ -41,6 +49,7 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
           titulo: dto.titulo,
           observacao: dto.observacao ?? null,
           publicada: dto.publicada ?? true,
+          excluidaEm: null,
           atualizadaEm: agora,
           criadoEm: agora,
           arquivos: [],
@@ -77,6 +86,27 @@ export class IndexedDbMusicaRepository implements IMusicaRepository {
       atualizadaEm: new Date().toISOString(),
     });
     return novo;
+  }
+
+  async moverParaLixeira(musicaId: string): Promise<void> {
+    const musica = await this.obterPorId(musicaId);
+    if (!musica) return;
+    const agora = new Date().toISOString();
+    await idbPut(STORES.MUSICAS, {
+      ...musica,
+      excluidaEm: agora,
+      atualizadaEm: agora,
+    });
+  }
+
+  async restaurarDaLixeira(musicaId: string): Promise<void> {
+    const musica = await this.obterPorId(musicaId);
+    if (!musica) return;
+    await idbPut(STORES.MUSICAS, {
+      ...musica,
+      excluidaEm: null,
+      atualizadaEm: new Date().toISOString(),
+    });
   }
 
   async excluirPermanentemente(musicaId: string): Promise<string[]> {

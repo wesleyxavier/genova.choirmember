@@ -10,7 +10,12 @@ import { CarregarMusicaEstudoUseCase } from "./carregar-musica-estudo.usecase";
 class InMemoryMusicaRepo implements IMusicaRepository {
   constructor(public items: Musica[] = []) {}
   async listarPorCoral(coralId: string, apenasPublicadas = false): Promise<Musica[]> {
-    return this.items.filter((m) => m.coralId === coralId && (!apenasPublicadas || m.publicada));
+    return this.items.filter(
+      (m) => m.coralId === coralId && !m.excluidaEm && (!apenasPublicadas || m.publicada)
+    );
+  }
+  async listarLixeira(coralId: string): Promise<Musica[]> {
+    return this.items.filter((m) => m.coralId === coralId && Boolean(m.excluidaEm));
   }
   async obterPorId(musicaId: string): Promise<Musica | null> {
     return this.items.find((m) => m.id === musicaId) ?? null;
@@ -21,6 +26,8 @@ class InMemoryMusicaRepo implements IMusicaRepository {
   async registrarArquivo(): Promise<ArquivoMusica> {
     throw new Error("Not implemented");
   }
+  async moverParaLixeira(): Promise<void> {}
+  async restaurarDaLixeira(): Promise<void> {}
   async excluirPermanentemente(): Promise<string[]> {
     return [];
   }
@@ -133,13 +140,20 @@ describe("CarregarMusicaEstudoUseCase", () => {
       criadoEm: "2026-12-10T00:00:00.000Z",
       arquivos: [],
     };
+    const naLixeira: Musica = {
+      ...rascunho,
+      id: "m-trash",
+      publicada: true,
+      excluidaEm: "2026-12-11T00:00:00.000Z",
+    };
     const useCase = new CarregarMusicaEstudoUseCase(
-      new InMemoryMusicaRepo([rascunho]),
+      new InMemoryMusicaRepo([rascunho, naLixeira]),
       new InMemoryApresentacaoRepo([]),
       storage
     );
 
     expect(await useCase.execute("inexistente")).toBeNull();
     expect(await useCase.execute("m-draft")).toBeNull();
+    expect(await useCase.execute("m-trash")).toBeNull();
   });
 });
