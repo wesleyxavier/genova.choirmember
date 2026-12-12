@@ -253,28 +253,28 @@ export function TelaInicio() {
                     <Play className="w-4 h-4" />
                     Estudar
                   </button>
-                  <button
-                    type="button"
-                    disabled
-                    aria-disabled="true"
-                    title="Em breve"
-                    className="rounded-full border border-white/30 text-white/60 font-bold py-2.5 px-4 text-sm flex items-center justify-center gap-2 cursor-not-allowed"
+                  <Link
+                    href={destaque ? `/treinar/${destaque.id}` : "/treinar"}
+                    className="rounded-full border border-white/40 text-white hover:bg-white/10 font-bold py-2.5 px-4 text-sm flex items-center justify-center gap-2 transition-colors"
                   >
                     <Mic className="w-4 h-4" />
                     Treinar
-                  </button>
+                  </Link>
                 </div>
               </div>
 
-              <div className="coral-card p-4 flex items-center gap-3 opacity-60">
+              <Link
+                href="/treinar"
+                className="coral-card p-4 flex items-center gap-3 hover:bg-[#F1E6D6] transition-colors"
+              >
                 <div className="w-10 h-10 rounded-full bg-[#F8E2C2] flex items-center justify-center shrink-0">
                   <Star className="w-5 h-5 text-[#E07B2C]" />
                 </div>
                 <div className="flex-1">
                   <p className="text-sm font-bold text-[#2B2118]">Seu treino de afinação</p>
-                  <p className="text-xs text-[#6B5B4B]">Disponível em breve (Etapa 2)</p>
+                  <p className="text-xs text-[#6B5B4B]">Pratique afinação em tempo real</p>
                 </div>
-              </div>
+              </Link>
 
               <div className="grid grid-cols-3 gap-3">
                 <Link
@@ -284,24 +284,20 @@ export function TelaInicio() {
                   <BookOpen className="w-5 h-5 text-[#1F5236]" />
                   <span className="text-xs font-bold text-[#2B2118]">Estudar repertório</span>
                 </Link>
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="coral-card p-3 flex flex-col items-center justify-center gap-1.5 text-center opacity-55 cursor-not-allowed"
+                <Link
+                  href="/treinar"
+                  className="coral-card p-3 flex flex-col items-center justify-center gap-1.5 text-center hover:bg-[#F1E6D6]"
                 >
                   <Mic className="w-5 h-5 text-[#E07B2C]" />
                   <span className="text-xs font-bold text-[#2B2118]">Treinar afinação</span>
-                </button>
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="coral-card p-3 flex flex-col items-center justify-center gap-1.5 text-center opacity-55 cursor-not-allowed"
+                </Link>
+                <Link
+                  href="/desafios"
+                  className="coral-card p-3 flex flex-col items-center justify-center gap-1.5 text-center hover:bg-[#F1E6D6]"
                 >
                   <Trophy className="w-5 h-5 text-[#E8913A]" />
                   <span className="text-xs font-bold text-[#2B2118]">Desafios</span>
-                </button>
+                </Link>
               </div>
             </section>
           </div>
@@ -392,26 +388,16 @@ export function TelaInicio() {
                   <p className="text-sm font-bold text-[#2B2118]">Repertório</p>
                   <p className="text-xs text-[#6B5B4B]">Todas as apresentações</p>
                 </Link>
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="coral-card p-4 text-left opacity-55 cursor-not-allowed"
-                >
+                <Link href="/treinar" className="coral-card p-4 hover:bg-[#F1E6D6]">
                   <Mic className="w-5 h-5 text-[#E07B2C] mb-2" />
                   <p className="text-sm font-bold text-[#2B2118]">Treinar</p>
-                  <p className="text-xs text-[#6B5B4B]">Em breve</p>
-                </button>
-                <button
-                  type="button"
-                  disabled
-                  aria-disabled="true"
-                  className="coral-card p-4 text-left opacity-55 cursor-not-allowed"
-                >
+                  <p className="text-xs text-[#6B5B4B]">Afinação em tempo real</p>
+                </Link>
+                <Link href="/desafios" className="coral-card p-4 hover:bg-[#F1E6D6]">
                   <Trophy className="w-5 h-5 text-[#E8913A] mb-2" />
                   <p className="text-sm font-bold text-[#2B2118]">Desafios</p>
-                  <p className="text-xs text-[#6B5B4B]">Em breve</p>
-                </button>
+                  <p className="text-xs text-[#6B5B4B]">Trilha, XP e conquistas</p>
+                </Link>
               </div>
             </section>
           </div>

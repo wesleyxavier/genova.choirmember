@@ -5,7 +5,14 @@ import { BarChart2, BookOpen, Home, Settings, Trophy, User } from "lucide-react"
 import type { UserRole } from "@/domain/constants/choir.constants";
 
 interface Props {
-  active: "inicio" | "repertorio" | "gerenciar" | "perfil" | "estudo";
+  active:
+    | "inicio"
+    | "repertorio"
+    | "treinar"
+    | "desafios"
+    | "gerenciar"
+    | "perfil"
+    | "estudo";
   role: UserRole;
 }
 
@@ -34,27 +41,21 @@ export function BottomNav({ active, role }: Props) {
         <span>Repertório</span>
       </Link>
 
-      <button
-        type="button"
-        disabled
-        aria-disabled="true"
-        title="Em breve"
-        className={`${itemBase} text-[#6B5B4B]/45 cursor-not-allowed`}
+      <Link
+        href="/treinar"
+        className={`${itemBase} ${active === "treinar" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
       >
         <BarChart2 className="w-5 h-5" />
         <span>Treinar</span>
-      </button>
+      </Link>
 
-      <button
-        type="button"
-        disabled
-        aria-disabled="true"
-        title="Em breve"
-        className={`${itemBase} text-[#6B5B4B]/45 cursor-not-allowed`}
+      <Link
+        href="/desafios"
+        className={`${itemBase} ${active === "desafios" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
       >
         <Trophy className="w-5 h-5" />
         <span>Desafios</span>
-      </button>
+      </Link>
 
       {role === "regente" ? (
         <Link

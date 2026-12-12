@@ -1,6 +1,6 @@
 import type { Apresentacao, Coral, Musica } from "@/domain/entities/coral";
 import type { MembroCoral } from "@/domain/entities/membro";
-import { idbGetAll, idbPut, STORES } from "./indexeddb-client";
+import { idbGet, idbGetAll, idbPut, STORES } from "./indexeddb-client";
 
 const CORAL_PADRAO_ID = "coral-ipb-jardim-alvorada";
 
@@ -52,6 +52,10 @@ export async function ensureIndexedDbSeeded(): Promise<void> {
   const corais = await idbGetAll<Coral>(STORES.CORAIS);
   if (corais.length > 0) {
     await ensureMembrosSeeded();
+    const aleluia = await idbGet<Musica>(STORES.MUSICAS, "mus-aleluia");
+    if (aleluia && aleluia.possuiTreino === undefined) {
+      await idbPut(STORES.MUSICAS, { ...aleluia, possuiTreino: true });
+    }
     seeded = true;
     return;
   }
@@ -94,6 +98,7 @@ export async function ensureIndexedDbSeeded(): Promise<void> {
       titulo: "Aleluia, Louvemos ao Senhor",
       observacao: "Com alegria e leveza.",
       publicada: true,
+      possuiTreino: true,
       atualizadaEm: agora,
       criadoEm: agora,
       arquivos: [

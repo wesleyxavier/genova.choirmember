@@ -47,5 +47,12 @@
   "45": "Tasks: Regente — Completar Gerenciar e Membros",
   "46": "Proposal: Regente — Completar Gerenciar e Tela de Membros",
   "47": "Design: Regente — Gerenciar Completo e Membros",
-  "48": "regente-gerenciar-e-membros.spec.ts"
+  "48": "regente-gerenciar-e-membros.spec.ts",
+  "49": "TelaTreinar.tsx",
+  "50": "Naipe",
+  "51": "cachedResponseWillBeUsed",
+  "52": "Tasks: Montador de Treino, Treino de Afinação e Desafios",
+  "53": "Proposal: Montador de Treino, Tela de Treino de Afinação e Modo Desafio",
+  "54": "Design: Montador de Treino, Treino de Afinação e Desafios",
+  "55": "treino-montador-desafios.spec.ts"
 }

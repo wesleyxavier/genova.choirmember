@@ -8,8 +8,8 @@ test.describe("Etapa 1 — Início, Repertório e Gerenciar (Desktop + Mobile)",
     await expect(page.getByRole("heading", { name: "Bem-vindo, Maestro!" })).toBeVisible();
     await expect(page.getByText("Seu coral")).toBeVisible();
     await expect(page.getByText("Precisa de atenção")).toBeVisible();
-    await expect(page.getByRole("button", { name: "Treinar", exact: true }).first()).toBeDisabled();
-    await expect(page.getByRole("button", { name: "Desafios", exact: true }).first()).toBeDisabled();
+    await expect(page.getByRole("link", { name: "Treinar", exact: true }).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: "Desafios", exact: true }).first()).toBeVisible();
     await page.screenshot({ path: "test-results/screenshots/inicio-regente-desktop.png", fullPage: true });
 
     await page.setViewportSize({ width: 390, height: 844 });
