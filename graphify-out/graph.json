@@ -450,7 +450,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_c",
-      "community": 5,
+      "community": 4,
       "norm_label": "c()"
     },
     {
@@ -460,7 +460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_l",
-      "community": 39,
+      "community": 16,
       "norm_label": "l()"
     },
     {
@@ -470,7 +470,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_h",
-      "community": 39,
+      "community": 16,
       "norm_label": "h()"
     },
     {
@@ -580,7 +580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_deleteentry",
-      "community": 39,
+      "community": 3,
       "norm_label": "deleteentry()"
     },
     {
@@ -660,7 +660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_popentry",
-      "community": 39,
+      "community": 3,
       "norm_label": "popentry()"
     },
     {
@@ -670,7 +670,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_shiftentry",
-      "community": 39,
+      "community": 3,
       "norm_label": "shiftentry()"
     },
     {
@@ -700,7 +700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_removeentry",
-      "community": 39,
+      "community": 3,
       "norm_label": "_removeentry()"
     },
     {
@@ -830,7 +830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_registersync",
-      "community": 13,
+      "community": 14,
       "norm_label": "registersync()"
     },
     {
@@ -840,7 +840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_addsynclistener",
-      "community": 13,
+      "community": 14,
       "norm_label": "_addsynclistener()"
     },
     {
@@ -1190,7 +1190,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_delete",
-      "community": 39,
+      "community": 16,
       "norm_label": "delete()"
     },
     {
@@ -1220,7 +1220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_isresponsedatefresh",
-      "community": 16,
+      "community": 10,
       "norm_label": "_isresponsedatefresh()"
     },
     {
@@ -1230,7 +1230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_getdateheadertimestamp",
-      "community": 16,
+      "community": 10,
       "norm_label": "_getdateheadertimestamp()"
     },
     {
@@ -1250,7 +1250,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_public_sw_deletecacheandmetadata",
-      "community": 39,
+      "community": 16,
       "norm_label": "deletecacheandmetadata()"
     },
     {
@@ -1320,7 +1320,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_handleactivate",
-      "community": 39,
+      "community": 16,
       "norm_label": "handleactivate()"
     },
     {
@@ -1400,7 +1400,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_getprecachekeyforurl",
-      "community": 3,
+      "community": 13,
       "norm_label": "getprecachekeyforurl()"
     },
     {
@@ -1420,7 +1420,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_matchprecache",
-      "community": 3,
+      "community": 13,
       "norm_label": "matchprecache()"
     },
     {
@@ -1430,7 +1430,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_public_sw_createhandlerboundtourl",
-      "community": 3,
+      "community": 13,
       "norm_label": "createhandlerboundtourl()"
     },
     {
@@ -2120,7 +2120,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase",
-      "community": 33,
+      "community": 4,
       "norm_label": "upload-arquivo.usecase.ts"
     },
     {
@@ -2130,7 +2130,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivoinput",
-      "community": 33,
+      "community": 4,
       "norm_label": "uploadarquivoinput"
     },
     {
@@ -2160,7 +2160,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_gerenciar_upload_arquivo_usecase_uploadarquivousecase_execute",
-      "community": 33,
+      "community": 4,
       "norm_label": ".execute()"
     },
     {
@@ -2270,7 +2270,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertorio_listar_repertorio_usecase_listarrepertoriousecase_filtrarportitulo",
-      "community": 8,
+      "community": 4,
       "norm_label": ".filtrarportitulo()"
     },
     {
@@ -2380,7 +2380,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 8,
+      "community": 0,
       "norm_label": "container.ts"
     },
     {
@@ -2390,7 +2390,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_di_container_coralrepo",
-      "community": 8,
+      "community": 0,
       "norm_label": "coralrepo"
     },
     {
@@ -2400,7 +2400,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_di_container_apresentacaorepo",
-      "community": 8,
+      "community": 0,
       "norm_label": "apresentacaorepo"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_musicarepo",
-      "community": 8,
+      "community": 0,
       "norm_label": "musicarepo"
     },
     {
@@ -2420,7 +2420,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_arquivostorage",
-      "community": 8,
+      "community": 0,
       "norm_label": "arquivostorage"
     },
     {
@@ -2460,7 +2460,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_rotuloaudio",
-      "community": 33,
+      "community": 4,
       "norm_label": "rotuloaudio"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_tipoarquivo",
-      "community": 33,
+      "community": 4,
       "norm_label": "tipoarquivo"
     },
     {
@@ -2550,7 +2550,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica",
-      "community": 33,
+      "community": 4,
       "norm_label": "arquivo-musica.ts"
     },
     {
@@ -2560,7 +2560,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_arquivo_musica_arquivomusica",
-      "community": 33,
+      "community": 4,
       "norm_label": "arquivomusica"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 33,
+      "community": 4,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2620,7 +2620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 33,
+      "community": 4,
       "norm_label": "domainerror"
     },
     {
@@ -2630,7 +2630,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 33,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2640,7 +2640,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror",
-      "community": 33,
+      "community": 4,
       "norm_label": "arquivolimiteerror"
     },
     {
@@ -2650,7 +2650,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_arquivolimiteerror_constructor",
-      "community": 33,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2660,7 +2660,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror",
-      "community": 33,
+      "community": 4,
       "norm_label": "validacaoerror"
     },
     {
@@ -2670,7 +2670,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validacaoerror_constructor",
-      "community": 33,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2740,7 +2740,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_iarquivo_storage_iarquivostorage_save",
-      "community": 33,
+      "community": 4,
       "norm_label": ".save()"
     },
     {
@@ -2860,7 +2860,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_imusica_repository_imusicarepository_registrararquivo",
-      "community": 33,
+      "community": 4,
       "norm_label": ".registrararquivo()"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_spec",
-      "community": 33,
+      "community": 4,
       "norm_label": "musica.service.spec.ts"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service",
-      "community": 33,
+      "community": 4,
       "norm_label": "musica.service.ts"
     },
     {
@@ -3000,7 +3000,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_normalizartextobusca",
-      "community": 33,
+      "community": 4,
       "norm_label": "normalizartextobusca()"
     },
     {
@@ -3010,7 +3010,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_situacaomusica",
-      "community": 33,
+      "community": 4,
       "norm_label": "situacaomusica"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_calcularsituacaomusica",
-      "community": 33,
+      "community": 4,
       "norm_label": "calcularsituacaomusica()"
     },
     {
@@ -3040,7 +3040,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_listarpendenciasatencao",
-      "community": 33,
+      "community": 4,
       "norm_label": "listarpendenciasatencao()"
     },
     {
@@ -3050,7 +3050,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_classificarmarcadormusica",
-      "community": 33,
+      "community": 4,
       "norm_label": "classificarmarcadormusica()"
     },
     {
@@ -3060,7 +3060,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_musica_service_validararquivoupload",
-      "community": 33,
+      "community": 4,
       "norm_label": "validararquivoupload()"
     },
     {
@@ -3120,7 +3120,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository_indexeddbapresentacaorepository",
-      "community": 8,
+      "community": 0,
       "norm_label": "indexeddbapresentacaorepository"
     },
     {
@@ -3130,7 +3130,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository_indexeddbapresentacaorepository_listarporcoral",
-      "community": 8,
+      "community": 0,
       "norm_label": ".listarporcoral()"
     },
     {
@@ -3140,7 +3140,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_apresentacao_repository_indexeddbapresentacaorepository_salvar",
-      "community": 8,
+      "community": 0,
       "norm_label": ".salvar()"
     },
     {
@@ -4369,8 +4369,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_prd",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "community": 7,
       "norm_label": "prd.md"
     },
     {
@@ -4379,7 +4379,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
       "community": 7,
       "norm_label": "prd \u2014 kit de ensaio do coral"
     },
@@ -4389,7 +4389,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_prd_vis\u00e3o_geral",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
       "community": 7,
       "norm_label": "visao geral"
     },
@@ -4399,7 +4399,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "community": 7,
       "norm_label": "usuarios e papeis"
     },
@@ -4409,7 +4409,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "docs_prd_escopo_por_etapas",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
       "community": 7,
       "norm_label": "escopo por etapas"
     },
@@ -4419,7 +4419,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "docs_prd_etapa_1_requisitos_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 1 \u2014 requisitos funcionais"
     },
@@ -4429,7 +4429,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "docs_prd_acesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
       "community": 7,
       "norm_label": "acesso"
     },
@@ -4439,7 +4439,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "_origin": "ast",
-      "id": "docs_prd_repert\u00f3rio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
       "community": 7,
       "norm_label": "repertorio"
     },
@@ -4449,7 +4449,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "_origin": "ast",
-      "id": "docs_prd_estudo_da_m\u00fasica",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "estudo da musica"
     },
@@ -4459,7 +4459,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "_origin": "ast",
-      "id": "docs_prd_painel_do_regente",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
       "community": 7,
       "norm_label": "painel do regente"
     },
@@ -4469,7 +4469,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "_origin": "ast",
-      "id": "docs_prd_telas",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
       "community": 7,
       "norm_label": "telas"
     },
@@ -4479,7 +4479,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "_origin": "ast",
-      "id": "docs_prd_tela_0_primeiro_acesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
       "community": 7,
       "norm_label": "tela 0 \u2014 primeiro acesso"
     },
@@ -4489,7 +4489,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "_origin": "ast",
-      "id": "docs_prd_tela_1_repert\u00f3rio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
       "community": 7,
       "norm_label": "tela 1 \u2014 repertorio"
     },
@@ -4499,7 +4499,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "_origin": "ast",
-      "id": "docs_prd_tela_2_estudo_da_m\u00fasica",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
       "community": 7,
       "norm_label": "tela 2 \u2014 estudo da musica"
     },
@@ -4509,7 +4509,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "_origin": "ast",
-      "id": "docs_prd_tela_3_painel_do_regente",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
       "community": 7,
       "norm_label": "tela 3 \u2014 painel do regente"
     },
@@ -4519,7 +4519,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "_origin": "ast",
-      "id": "docs_prd_tela_4_membros_do_coral_etapa_3",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
       "community": 7,
       "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
     },
@@ -4529,7 +4529,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "community": 7,
       "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
     },
@@ -4539,7 +4539,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "_origin": "ast",
-      "id": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "community": 7,
       "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
     },
@@ -4549,7 +4549,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "_origin": "ast",
-      "id": "docs_prd_etapa_2_requisitos_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
       "community": 7,
       "norm_label": "etapa 2 \u2014 requisitos funcionais"
     },
@@ -4559,7 +4559,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "_origin": "ast",
-      "id": "docs_prd_app_montador_de_treino_desktop",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
       "community": 7,
       "norm_label": "app montador de treino (desktop)"
     },
@@ -4569,7 +4569,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "_origin": "ast",
-      "id": "docs_prd_tela_treinar_pwa",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
       "community": 7,
       "norm_label": "tela treinar (pwa)"
     },
@@ -4579,7 +4579,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "_origin": "ast",
-      "id": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "community": 7,
       "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
     },
@@ -4589,7 +4589,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "_origin": "ast",
-      "id": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "community": 7,
       "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
     },
@@ -4599,7 +4599,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "_origin": "ast",
-      "id": "docs_prd_requisitos_n\u00e3o_funcionais",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
       "community": 7,
       "norm_label": "requisitos nao funcionais"
     },
@@ -4609,7 +4609,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "_origin": "ast",
-      "id": "docs_prd_arquitetura_e_stack",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
       "community": 7,
       "norm_label": "arquitetura e stack"
     },
@@ -4619,7 +4619,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "_origin": "ast",
-      "id": "docs_prd_modelo_de_dados",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
       "community": 7,
       "norm_label": "modelo de dados"
     },
@@ -4629,7 +4629,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "_origin": "ast",
-      "id": "docs_prd_formato_do_pacote_de_treino",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
       "community": 7,
       "norm_label": "formato do pacote de treino"
     },
@@ -4639,7 +4639,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "_origin": "ast",
-      "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
@@ -4649,7 +4649,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "_origin": "ast",
-      "id": "docs_prd_m\u00e9tricas_de_sucesso",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
       "community": 7,
       "norm_label": "metricas de sucesso"
     },
@@ -4659,7 +4659,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "_origin": "ast",
-      "id": "docs_prd_riscos",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
       "community": 7,
       "norm_label": "riscos"
     },
@@ -4669,7 +4669,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "_origin": "ast",
-      "id": "docs_prd_quest\u00f5es_em_aberto",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
       "community": 7,
       "norm_label": "questoes em aberto"
     },
@@ -4679,7 +4679,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "_origin": "ast",
-      "id": "docs_prd_fora_de_escopo",
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
       "community": 7,
       "norm_label": "fora de escopo"
     },
@@ -4689,8 +4689,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_design_system",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "community": 39,
       "norm_label": "design-system.md"
     },
     {
@@ -4699,8 +4699,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "docs_design_system_overview",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
+      "community": 39,
       "norm_label": "overview"
     },
     {
@@ -4709,8 +4709,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "docs_design_system_colors",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "community": 39,
       "norm_label": "colors"
     },
     {
@@ -4719,8 +4719,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "_origin": "ast",
-      "id": "docs_design_system_regras_de_uso_das_cores",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "community": 39,
       "norm_label": "regras de uso das cores"
     },
     {
@@ -4729,8 +4729,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "docs_design_system_typography",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
+      "community": 39,
       "norm_label": "typography"
     },
     {
@@ -4739,8 +4739,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "_origin": "ast",
-      "id": "docs_design_system_layout_spacing",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
+      "community": 39,
       "norm_label": "layout & spacing"
     },
     {
@@ -4749,8 +4749,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "docs_design_system_elevation_depth",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
+      "community": 39,
       "norm_label": "elevation & depth"
     },
     {
@@ -4759,8 +4759,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "docs_design_system_shapes",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
+      "community": 39,
       "norm_label": "shapes"
     },
     {
@@ -4769,8 +4769,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "_origin": "ast",
-      "id": "docs_design_system_motion_micro_interaction",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
+      "community": 39,
       "norm_label": "motion & micro-interaction"
     },
     {
@@ -4779,8 +4779,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "_origin": "ast",
-      "id": "docs_design_system_voice_content_strategy",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
+      "community": 39,
       "norm_label": "voice & content strategy"
     },
     {
@@ -4789,8 +4789,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "_origin": "ast",
-      "id": "docs_design_system_components",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
+      "community": 39,
       "norm_label": "components"
     },
     {
@@ -4799,9 +4799,139 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "_origin": "ast",
-      "id": "docs_design_system_changelog",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
+      "community": 39,
       "norm_label": "changelog"
+    },
+    {
+      "label": "use-cases-roadmap.md",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap",
+      "community": 33,
+      "norm_label": "use-cases-roadmap.md"
+    },
+    {
+      "label": "Cat\u00e1logo de Casos de Uso \u2014 Novas Telas e Funcionalidades",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_cat\u00e1logo_de_casos_de_uso_novas_telas_e_funcionalidades",
+      "community": 33,
+      "norm_label": "catalogo de casos de uso \u2014 novas telas e funcionalidades"
+    },
+    {
+      "label": "Agrupamento A \u2014 Vis\u00e3o Coralista & Acesso (Etapas 1 e 3)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_agrupamento_a_vis\u00e3o_coralista_acesso_etapas_1_e_3",
+      "community": 33,
+      "norm_label": "agrupamento a \u2014 visao coralista & acesso (etapas 1 e 3)"
+    },
+    {
+      "label": "UC-04: Tela 0 \u2014 Primeiro Acesso (`/acesso`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_04_tela_0_primeiro_acesso_acesso",
+      "community": 33,
+      "norm_label": "uc-04: tela 0 \u2014 primeiro acesso (`/acesso`)"
+    },
+    {
+      "label": "UC-05: Tela 2 \u2014 Estudo da M\u00fasica (`/estudo/[id]`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_05_tela_2_estudo_da_m\u00fasica_estudo_id",
+      "community": 33,
+      "norm_label": "uc-05: tela 2 \u2014 estudo da musica (`/estudo/[id]`)"
+    },
+    {
+      "label": "UC-06: Perfil / Meu Naipe (`/perfil`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_06_perfil_meu_naipe_perfil",
+      "community": 33,
+      "norm_label": "uc-06: perfil / meu naipe (`/perfil`)"
+    },
+    {
+      "label": "Agrupamento B \u2014 Vis\u00e3o Regente (Etapas 1 e 3)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_agrupamento_b_vis\u00e3o_regente_etapas_1_e_3",
+      "community": 33,
+      "norm_label": "agrupamento b \u2014 visao regente (etapas 1 e 3)"
+    },
+    {
+      "label": "UC-07: Completar `/gerenciar` \u2014 Lixeira (30 dias), C\u00f3digo do Coral e Cota de Espa\u00e7o",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L47",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_07_completar_gerenciar_lixeira_30_dias_c\u00f3digo_do_coral_e_cota_de_espa\u00e7o",
+      "community": 33,
+      "norm_label": "uc-07: completar `/gerenciar` \u2014 lixeira (30 dias), codigo do coral e cota de espaco"
+    },
+    {
+      "label": "UC-08: Tela 4 \u2014 Membros do Coral (`/membros`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L57",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_08_tela_4_membros_do_coral_membros",
+      "community": 33,
+      "norm_label": "uc-08: tela 4 \u2014 membros do coral (`/membros`)"
+    },
+    {
+      "label": "Agrupamento C \u2014 Vis\u00e3o Preparador & Treino / Desafios (Etapas 2 e 4)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L70",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_agrupamento_c_vis\u00e3o_preparador_treino_desafios_etapas_2_e_4",
+      "community": 33,
+      "norm_label": "agrupamento c \u2014 visao preparador & treino / desafios (etapas 2 e 4)"
+    },
+    {
+      "label": "UC-09: App Montador de Treino (`/montador`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L72",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_09_app_montador_de_treino_montador",
+      "community": 33,
+      "norm_label": "uc-09: app montador de treino (`/montador`)"
+    },
+    {
+      "label": "UC-10: Tela 5 \u2014 Treino de Afina\u00e7\u00e3o (`/treinar/[id]`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L82",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_10_tela_5_treino_de_afina\u00e7\u00e3o_treinar_id",
+      "community": 33,
+      "norm_label": "uc-10: tela 5 \u2014 treino de afinacao (`/treinar/[id]`)"
+    },
+    {
+      "label": "UC-11: Tela 6 \u2014 Repert\u00f3rio em Trilha e Conquistas (`/desafios`)",
+      "file_type": "document",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L92",
+      "_origin": "ast",
+      "id": "docs_use_cases_roadmap_uc_11_tela_6_repert\u00f3rio_em_trilha_e_conquistas_desafios",
+      "community": 33,
+      "norm_label": "uc-11: tela 6 \u2014 repertorio em trilha e conquistas (`/desafios`)"
     },
     {
       "label": "concept.md",
@@ -16388,26 +16518,6 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "agents",
-      "target": "docs_design_system",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "agents",
-      "target": "docs_prd",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "agents",
       "target": "readme",
       "confidence_score": 1.0
     },
@@ -16499,26 +16609,6 @@
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_stack",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "readme",
-      "target": "docs_design_system",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "readme",
-      "target": "docs_prd",
       "confidence_score": 1.0
     },
     {
@@ -16637,8 +16727,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "docs_prd",
-      "target": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
       "confidence_score": 1.0
     },
     {
@@ -16647,8 +16737,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_arquitetura_e_stack",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
       "confidence_score": 1.0
     },
     {
@@ -16657,8 +16747,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_escopo_por_etapas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
       "confidence_score": 1.0
     },
     {
@@ -16667,8 +16757,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_1_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -16677,8 +16767,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_2_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -16687,8 +16777,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "confidence_score": 1.0
     },
     {
@@ -16697,8 +16787,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "confidence_score": 1.0
     },
     {
@@ -16707,8 +16797,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_fora_de_escopo",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
       "confidence_score": 1.0
     },
     {
@@ -16717,8 +16807,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_formato_do_pacote_de_treino",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
       "confidence_score": 1.0
     },
     {
@@ -16727,8 +16817,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -16737,8 +16827,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_requisitos_n\u00e3o_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -16747,8 +16837,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_telas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
       "confidence_score": 1.0
     },
     {
@@ -16757,8 +16847,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "confidence_score": 1.0
     },
     {
@@ -16767,8 +16857,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_vis\u00e3o_geral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
       "confidence_score": 1.0
     },
     {
@@ -16777,8 +16867,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
       "confidence_score": 1.0
     },
     {
@@ -16787,8 +16877,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -16797,8 +16887,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -16807,8 +16897,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -16817,8 +16907,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_0_primeiro_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
       "confidence_score": 1.0
     },
     {
@@ -16827,8 +16917,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_1_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -16837,8 +16927,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_2_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -16847,8 +16937,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_3_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -16857,8 +16947,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_4_membros_do_coral_etapa_3",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
       "confidence_score": 1.0
     },
     {
@@ -16867,8 +16957,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -16877,8 +16967,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "confidence_score": 1.0
     },
     {
@@ -16887,8 +16977,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "weight": 1.0,
-      "source": "docs_prd_etapa_2_requisitos_funcionais",
-      "target": "docs_prd_app_montador_de_treino_desktop",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
       "confidence_score": 1.0
     },
     {
@@ -16897,8 +16987,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "weight": 1.0,
-      "source": "docs_prd_etapa_2_requisitos_funcionais",
-      "target": "docs_prd_tela_treinar_pwa",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
       "confidence_score": 1.0
     },
     {
@@ -16907,8 +16997,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "weight": 1.0,
-      "source": "docs_prd_arquitetura_e_stack",
-      "target": "docs_prd_modelo_de_dados",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
       "confidence_score": 1.0
     },
     {
@@ -16917,8 +17007,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_m\u00e9tricas_de_sucesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
       "confidence_score": 1.0
     },
     {
@@ -16927,8 +17017,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -16937,8 +17027,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_riscos",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
       "confidence_score": 1.0
     },
     {
@@ -16947,8 +17037,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_changelog",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
       "confidence_score": 1.0
     },
     {
@@ -16957,8 +17047,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_colors",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
       "confidence_score": 1.0
     },
     {
@@ -16967,8 +17057,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_components",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
       "confidence_score": 1.0
     },
     {
@@ -16977,8 +17067,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_elevation_depth",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
       "confidence_score": 1.0
     },
     {
@@ -16987,8 +17077,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_layout_spacing",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
       "confidence_score": 1.0
     },
     {
@@ -16997,8 +17087,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_motion_micro_interaction",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
       "confidence_score": 1.0
     },
     {
@@ -17007,8 +17097,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_overview",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
       "confidence_score": 1.0
     },
     {
@@ -17017,8 +17107,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_shapes",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
       "confidence_score": 1.0
     },
     {
@@ -17027,8 +17117,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_typography",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
       "confidence_score": 1.0
     },
     {
@@ -17037,8 +17127,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_voice_content_strategy",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
       "confidence_score": 1.0
     },
     {
@@ -17047,8 +17137,128 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "weight": 1.0,
-      "source": "docs_design_system_colors",
-      "target": "docs_design_system_regras_de_uso_das_cores",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap",
+      "target": "docs_use_cases_roadmap_cat\u00e1logo_de_casos_de_uso_novas_telas_e_funcionalidades",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_cat\u00e1logo_de_casos_de_uso_novas_telas_e_funcionalidades",
+      "target": "docs_use_cases_roadmap_agrupamento_a_vis\u00e3o_coralista_acesso_etapas_1_e_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_cat\u00e1logo_de_casos_de_uso_novas_telas_e_funcionalidades",
+      "target": "docs_use_cases_roadmap_agrupamento_b_vis\u00e3o_regente_etapas_1_e_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_cat\u00e1logo_de_casos_de_uso_novas_telas_e_funcionalidades",
+      "target": "docs_use_cases_roadmap_agrupamento_c_vis\u00e3o_preparador_treino_desafios_etapas_2_e_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_a_vis\u00e3o_coralista_acesso_etapas_1_e_3",
+      "target": "docs_use_cases_roadmap_uc_04_tela_0_primeiro_acesso_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_a_vis\u00e3o_coralista_acesso_etapas_1_e_3",
+      "target": "docs_use_cases_roadmap_uc_05_tela_2_estudo_da_m\u00fasica_estudo_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_a_vis\u00e3o_coralista_acesso_etapas_1_e_3",
+      "target": "docs_use_cases_roadmap_uc_06_perfil_meu_naipe_perfil",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_b_vis\u00e3o_regente_etapas_1_e_3",
+      "target": "docs_use_cases_roadmap_uc_07_completar_gerenciar_lixeira_30_dias_c\u00f3digo_do_coral_e_cota_de_espa\u00e7o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_b_vis\u00e3o_regente_etapas_1_e_3",
+      "target": "docs_use_cases_roadmap_uc_08_tela_4_membros_do_coral_membros",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_c_vis\u00e3o_preparador_treino_desafios_etapas_2_e_4",
+      "target": "docs_use_cases_roadmap_uc_09_app_montador_de_treino_montador",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_c_vis\u00e3o_preparador_treino_desafios_etapas_2_e_4",
+      "target": "docs_use_cases_roadmap_uc_10_tela_5_treino_de_afina\u00e7\u00e3o_treinar_id",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "docs/use-cases-roadmap.md",
+      "source_location": "L92",
+      "weight": 1.0,
+      "source": "docs_use_cases_roadmap_agrupamento_c_vis\u00e3o_preparador_treino_desafios_etapas_2_e_4",
+      "target": "docs_use_cases_roadmap_uc_11_tela_6_repert\u00f3rio_em_trilha_e_conquistas_desafios",
       "confidence_score": 1.0
     },
     {
@@ -18203,5 +18413,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "5dcba54ca8ff22f3ef173d7de131df347fe3952d"
+  "built_at_commit": "9a388a299d4310c690bf7b526ebec96ad8a92623"
 }
