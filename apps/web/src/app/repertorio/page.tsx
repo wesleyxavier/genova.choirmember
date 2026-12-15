@@ -1,5 +1,5 @@
-import { TelaRepertorio } from "@/presentation/components/repertorio/TelaRepertorio";
+import { RepertoireScreen } from "@/presentation/components/organisms/RepertoireScreen";
 
-export default function RepertorioPage() {
-  return <TelaRepertorio />;
+export default function RepertoirePage() {
+  return <RepertoireScreen />;
 }

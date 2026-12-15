@@ -1,25 +1,25 @@
-export type RotuloAudio =
-  | "Completa"
-  | "Sem vocais"
+export type AudioLabel =
+  | "Full"
+  | "Instrumental"
   | "Soprano"
-  | "Contralto"
+  | "Alto"
   | "Tenor"
-  | "Baixo";
+  | "Bass";
 
-export type TipoArquivo = "pdf" | "audio";
+export type FileType = "pdf" | "audio";
 
-export type StatusApresentacao = "atual" | "passado";
+export type PresentationStatus = "current" | "past";
 
-export type UserRole = "regente" | "coralista";
+export type UserRole = "conductor" | "chorister";
 
-export const ROTULOS_AUDIO: RotuloAudio[] = [
-  "Completa",
-  "Sem vocais",
+export const AUDIO_LABELS: AudioLabel[] = [
+  "Full",
+  "Instrumental",
   "Soprano",
-  "Contralto",
+  "Alto",
   "Tenor",
-  "Baixo",
+  "Bass",
 ];
 
 export const MAX_PDF_BYTES = 10 * 1024 * 1024;
-export const MAX_OBSERVACAO_LENGTH = 200;
+export const MAX_NOTE_LENGTH = 200;

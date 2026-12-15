@@ -57,7 +57,10 @@ OpenSpec (`openspec/`):
 ## Convenções
 
 - Commits no formato Conventional Commits (`feat:`, `fix:`, `docs:`, `test:`, `chore:`).
-- Textos da interface em português do Brasil, seguindo o design system "Alvorada Arcade (tons suaves)" ([docs/design-system.md](docs/design-system.md)). Usar sempre "Treinar", nunca "Jogar".
+- **Código 100% em inglês:** nomes de arquivos, classes, interfaces, métodos, DTOs, serviços, hooks e variáveis devem ser escritos em inglês (Clean Architecture + DIP em `domain/`, `application/`, `infrastructure/`, `di/`).
+- **Internacionalização (i18n) obrigatória:** toda interface deve suportar 3 idiomas (`pt-BR`, `en-US`, `es-ES`) via `apps/web/src/i18n/` (`useI18n`), com seletor compacto (`PT | EN | ES`) no cabeçalho e zero strings hardcoded na UI.
+- **Componentização Atômica React:** componentes de apresentação devem seguir Atomic Design (`atoms/`, `molecules/`, `organisms/`) em `apps/web/src/presentation/components/`, evitando telas monolíticas.
+- Textos padrão da interface em português do Brasil seguem o design system "Alvorada Arcade (tons suaves)" ([docs/design-system.md](docs/design-system.md)). Usar sempre "Treinar", nunca "Jogar".
 - Toda tabela nova no Supabase nasce com RLS ligado e políticas na mesma migration.
 
 ## Restrições

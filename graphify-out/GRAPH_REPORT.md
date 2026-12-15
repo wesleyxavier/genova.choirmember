@@ -1,16 +1,16 @@
-# Graph Report - genova.choirmember  (2026-12-10)
+# Graph Report - padronizacao-ingles-i18n-e-atomicos  (2026-12-15)
 
 ## Corpus Check
-- 67 files · ~47,527 words
+- 83 files · ~46,554 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 543 nodes · 968 edges · 40 communities (36 shown, 4 thin omitted)
+- 599 nodes · 1073 edges · 40 communities (36 shown, 4 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `815daf0d`
+- Built from commit: `2fafec40`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -52,28 +52,28 @@
 - delete
 
 ## God Nodes (most connected - your core abstractions)
-1. `Musica` - 26 edges
-2. `IMusicaRepository` - 20 edges
-3. `compilerOptions` - 16 edges
-4. `Apresentacao` - 15 edges
-5. `ArquivoMusica` - 14 edges
-6. `PRD — Kit de Ensaio do Coral` - 14 edges
-7. `constructor()` - 13 edges
-8. `handle()` - 13 edges
-9. `idbPut()` - 13 edges
-10. `fetch()` - 12 edges
+1. `Song` - 24 edges
+2. `Presentation` - 19 edges
+3. `ISongRepository` - 19 edges
+4. `useI18n()` - 17 edges
+5. `ensureIndexedDbSeed()` - 17 edges
+6. `compilerOptions` - 16 edges
+7. `PRD — Kit de Ensaio do Coral` - 14 edges
+8. `constructor()` - 13 edges
+9. `handle()` - 13 edges
+10. `IPresentationRepository` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `DadosInicioDto` --references--> `Musica`  [EXTRACTED]
-  apps/web/src/application/use-cases/home/carregar-inicio.usecase.ts → apps/web/src/domain/entities/coral.ts
-- `DadosRepertorioDto` --references--> `Musica`  [EXTRACTED]
-  apps/web/src/application/use-cases/repertorio/listar-repertorio.usecase.ts → apps/web/src/domain/entities/coral.ts
-- `SalvarApresentacaoDto` --references--> `StatusApresentacao`  [EXTRACTED]
-  apps/web/src/domain/dtos/gerenciar.dto.ts → apps/web/src/domain/constants/choir.constants.ts
-- `Props` --references--> `UserRole`  [EXTRACTED]
-  apps/web/src/presentation/components/shared/BottomNav.tsx → apps/web/src/domain/constants/choir.constants.ts
-- `Props` --references--> `UserRole`  [EXTRACTED]
-  apps/web/src/presentation/components/shared/TopNav.tsx → apps/web/src/domain/constants/choir.constants.ts
+- `PresentationCardProps` --references--> `Presentation`  [EXTRACTED]
+  apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/domain/entities/choir.ts
+- `useUserRole()` --calls--> `getUserRole()`  [EXTRACTED]
+  apps/web/src/application/hooks/use-user-role.ts → apps/web/src/infrastructure/config/env.ts
+- `Song` --references--> `SongFile`  [EXTRACTED]
+  apps/web/src/domain/entities/choir.ts → apps/web/src/domain/entities/song-file.ts
+- `SongCardProps` --references--> `Song`  [EXTRACTED]
+  apps/web/src/presentation/components/molecules/SongCard.tsx → apps/web/src/domain/entities/choir.ts
+- `IndexedDbChoirRepository` --implements--> `IChoirRepository`  [EXTRACTED]
+  apps/web/src/infrastructure/db/indexeddb-choir.repository.ts → apps/web/src/domain/interfaces/ichoir.repository.ts
 
 ## Import Cycles
 - None detected.
@@ -82,11 +82,11 @@
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
 Cohesion: 0.08
-Nodes (21): ExcluirMusicaPermanenteUseCase, InMemoryMusicaRepo, SalvarMusicaUseCase, UploadArquivoInput, UploadArquivoUseCase, RotuloAudio, StatusApresentacao, TipoArquivo (+13 more)
+Nodes (24): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, RepertoireDataDto, PresentationStatus, SavePresentationDto (+16 more)
 
 ### Community 1 - "design-system.md"
-Cohesion: 0.09
-Nodes (21): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+13 more)
+Cohesion: 0.06
+Nodes (32): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+24 more)
 
 ### Community 2 - "Kit de Ensaio do Coral — IPB"
 Cohesion: 0.17
@@ -97,8 +97,8 @@ Cohesion: 0.08
 Nodes (9): createHandlerBoundToUrl(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popRequest(), _removeRequest() (+1 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.17
-Nodes (15): useUserRole(), container, ROTULOS_AUDIO, UserRole, formatarTamanhoArquivo(), normalizarTextoBusca(), resumirFaixasAudio(), getUserRole() (+7 more)
+Cohesion: 0.11
+Nodes (12): DeleteSongPermanentlyUseCase, UploadFileInput, UploadFileUseCase, AUDIO_LABELS, AudioLabel, FileType, UserRole, SongFile (+4 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
 Cohesion: 0.19
@@ -113,8 +113,8 @@ Cohesion: 0.06
 Nodes (31): Acesso, App montador de treino (desktop), Arquitetura e stack, Escopo por etapas, Estudo da música, Etapa 1 — Requisitos funcionais, Etapa 2 — Requisitos funcionais, Etapa 3 — Requisitos funcionais (login por convite) (+23 more)
 
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.09
-Nodes (26): SalvarApresentacaoUseCase, CarregarInicioUseCase, DadosInicioDto, DadosRepertorioDto, ListarRepertorioUseCase, apresentacaoRepo, arquivoStorage, coralRepo (+18 more)
+Cohesion: 0.16
+Nodes (14): IndexedDbChoirRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbPresentationRepository (+6 more)
 
 ### Community 9 - "ADDED Requirements"
 Cohesion: 0.10
@@ -149,8 +149,8 @@ Cohesion: 0.38
 Nodes (7): cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), _isResponseDateFresh(), updateTimestamp()
 
 ### Community 17 - "layout.tsx"
-Cohesion: 0.29
-Nodes (5): lora, metadata, nunito, redditMono, viewport
+Cohesion: 0.06
+Nodes (46): lora, metadata, nunito, redditMono, viewport, useUserRole(), choirRepository, deleteSongPermanentlyUseCase (+38 more)
 
 ### Community 18 - "_awaitComplete"
 Cohesion: 0.40
@@ -177,8 +177,8 @@ Cohesion: 0.22
 Nodes (8): Purpose, repertorio-e-estudo Specification, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Requirements, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente
 
 ### Community 33 - "scripts"
-Cohesion: 0.17
-Nodes (11): Changelog, Colors, Components, Elevation & Depth, Layout & Spacing, Motion & Micro-interaction, Overview, Regras de uso das cores (+3 more)
+Cohesion: 0.34
+Nodes (7): DICTIONARIES, I18nContextValue, enUS, esES, ptBR, Locale, Translations
 
 ### Community 34 - "ADDED Requirements"
 Cohesion: 0.25
@@ -205,24 +205,24 @@ Cohesion: 0.22
 Nodes (9): delete(), deleteCacheAndMetadata(), deleteEntry(), h(), handleActivate(), l(), popEntry(), _removeEntry() (+1 more)
 
 ## Knowledge Gaps
-- **197 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+192 more)
+- **213 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+208 more)
   These have ≤1 connection - possible missing edges or undocumented components.
 - **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Musica` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `Telas`?**
-  _High betweenness centrality (0.010) - this node is a cross-community bridge._
-- **Why does `IMusicaRepository` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`?**
-  _High betweenness centrality (0.006) - this node is a cross-community bridge._
-- **Why does `IArquivoStorage` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`?**
-  _High betweenness centrality (0.004) - this node is a cross-community bridge._
+- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `layout.tsx`, `Telas`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `IFileStorage` connect `Telas` to `ADDED Requirements`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `PRD — Kit de Ensaio do Coral` connect `AGENTS.md` to `design-system.md`?**
+  _High betweenness centrality (0.008) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _198 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _214 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.08416130917592052 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07645687645687646 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05873015873015873 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
   _Cohesion score 0.08045977011494253 - nodes in this community are weakly interconnected._

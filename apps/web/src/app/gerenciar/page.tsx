@@ -1,5 +1,5 @@
-import { TelaGerenciar } from "@/presentation/components/gerenciar/TelaGerenciar";
+import { ManageScreen } from "@/presentation/components/organisms/ManageScreen";
 
-export default function GerenciarPage() {
-  return <TelaGerenciar />;
+export default function ManagePage() {
+  return <ManageScreen />;
 }

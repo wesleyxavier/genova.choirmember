@@ -101,5 +101,8 @@ Design system "Alvorada Arcade (tons suaves)": fundo terracota fosco, cartões c
 ## Convenções
 
 - Commits no formato [Conventional Commits](https://www.conventionalcommits.org/pt-br/) (`feat:`, `fix:`, `docs:`…).
-- Textos da interface em português do Brasil, com o tom definido no design system.
+- **Código 100% em inglês:** nomes de arquivos, classes, interfaces, métodos, DTOs, serviços, hooks e variáveis devem ser escritos em inglês (Clean Architecture + DIP em `domain/`, `application/`, `infrastructure/`, `di/`).
+- **Internacionalização (i18n) obrigatória:** suporte a 3 idiomas (`pt-BR`, `en-US`, `es-ES`) em `apps/web/src/i18n/` (`useI18n`), com seletor compacto (`PT | EN | ES`) no cabeçalho.
+- **Componentização Atômica React:** componentes de UI organizados em `atoms/`, `molecules/` e `organisms/` em `apps/web/src/presentation/components/`.
+- Textos padrão da interface em português do Brasil, com o tom definido no design system.
 - Toda tabela nova no Supabase nasce com RLS ligado e políticas na mesma migration.

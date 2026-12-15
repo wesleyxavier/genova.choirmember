@@ -12,13 +12,13 @@ export function useUserRole(): [UserRole, () => void] {
 
   useEffect(() => {
     const saved = window.localStorage.getItem(STORAGE_KEY);
-    if (saved === "regente" || saved === "coralista") {
+    if (saved === "conductor" || saved === "chorister") {
       setRole(saved);
     }
 
     const onChange = () => {
       const next = window.localStorage.getItem(STORAGE_KEY);
-      if (next === "regente" || next === "coralista") {
+      if (next === "conductor" || next === "chorister") {
         setRole(next);
       }
     };
@@ -27,7 +27,7 @@ export function useUserRole(): [UserRole, () => void] {
   }, []);
 
   function toggleRole() {
-    const next: UserRole = role === "regente" ? "coralista" : "regente";
+    const next: UserRole = role === "conductor" ? "chorister" : "conductor";
     window.localStorage.setItem(STORAGE_KEY, next);
     setRole(next);
     window.dispatchEvent(new Event(EVENT_NAME));
