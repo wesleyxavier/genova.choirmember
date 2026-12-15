@@ -1,16 +1,16 @@
-# Graph Report - e2e-criacao-dados-teste  (2026-12-15)
+# Graph Report - genova.choirmember  (2026-12-15)
 
 ## Corpus Check
-- 108 files · ~48,954 words
+- 136 files · ~52,773 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 695 nodes · 1245 edges · 41 communities (36 shown, 5 thin omitted)
+- 815 nodes · 1333 edges · 78 communities (64 shown, 14 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6385f687`
+- Built from commit: `e2c35ac5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -25,6 +25,7 @@
 - AGENTS.md
 - ADDED Requirements
 - ADDED Requirements
+- idbPut
 - compilerOptions
 - getDb
 - constructor
@@ -48,7 +49,41 @@
 - Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)
 - Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
 - scripts
+- container.ts
+- useI18n
+- getDb
+- design-system.md
+- StorageProviderSelector.tsx
 - presentation-sync.client.ts
+- delete
+- concept.md
+- concept.md
+- concept.md
+- layout.tsx
+- RepertoireScreen.tsx
+- ADDED Requirements
+- ADDED Requirements
+- tasks.md
+- tasks.md
+- Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade"
+- Proposal — Suite E2E para Criação de Dados de Teste
+- ADDED Requirements
+- Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos
+- Proposal — Remover Mocks Estáticos e Integrar Dropbox API
+- tasks.md
+- UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)
+- use-cases.md
+- Proposal — Restaurar Design Completo "Alvorada Arcade"
+- tasks.md
+- design.md
+- use-cases.md
+- design.md
+- ux-design.md
+- design.md
+- ux-design.md
+- concept.md
+- design.md
+- use-cases.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `Song` - 23 edges
@@ -65,39 +100,39 @@
 ## Surprising Connections (you probably didn't know these)
 - `PresentationCardProps` --references--> `Presentation`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/domain/entities/choir.ts
-- `Song` --references--> `SongFile`  [EXTRACTED]
-  apps/web/src/domain/entities/choir.ts → apps/web/src/domain/entities/song-file.ts
 - `SongCardProps` --references--> `Song`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/SongCard.tsx → apps/web/src/domain/entities/choir.ts
-- `IndexedDbFileStorage` --implements--> `IFileStorage`  [EXTRACTED]
-  apps/web/src/infrastructure/storage/indexeddb-file.storage.ts → apps/web/src/domain/interfaces/ifile.storage.ts
-- `useStorageProviders()` --calls--> `resolveStorageSelection()`  [EXTRACTED]
-  apps/web/src/application/hooks/use-storage-providers.ts → apps/web/src/domain/services/storage-configurator.service.ts
+- `ManageScreen()` --calls--> `useStorageProviders()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/ManageScreen.tsx → apps/web/src/application/hooks/use-storage-providers.ts
+- `HomeScreen()` --calls--> `useUserRole()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/HomeScreen.tsx → apps/web/src/application/hooks/use-user-role.ts
+- `IndexedDbChoirRepository` --implements--> `IChoirRepository`  [EXTRACTED]
+  apps/web/src/infrastructure/db/indexeddb-choir.repository.ts → apps/web/src/domain/interfaces/ichoir.repository.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (41 total, 5 thin omitted)
+## Communities (78 total, 14 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.06
-Nodes (34): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, RepertoireDataDto, choirRepository, fileStorage (+26 more)
+Cohesion: 0.08
+Nodes (29): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, UploadFileInput, UploadFileUseCase, ListRepertoireUseCase, RepertoireDataDto (+21 more)
 
 ### Community 1 - "design-system.md"
-Cohesion: 0.06
-Nodes (32): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+24 more)
+Cohesion: 0.09
+Nodes (21): Comandos, Convenções, Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO, Regras de operação (+13 more)
 
 ### Community 2 - "Kit de Ensaio do Coral — IPB"
 Cohesion: 0.17
 Nodes (11): ArquivoMusica, Coral, LoopAB, Musica, Naipe, NAIPES, PapelMembro, Pasta (+3 more)
 
 ### Community 3 - "Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA"
-Cohesion: 0.07
-Nodes (20): addEntry(), b(), deleteEntry(), get(), getAllEntriesByQueueName(), getDb(), getEndEntryFromIndex(), getEntryCountByQueueName() (+12 more)
+Cohesion: 0.08
+Nodes (9): createHandlerBoundToUrl(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popRequest(), _removeRequest() (+1 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.08
-Nodes (14): DeleteSongPermanentlyUseCase, UploadFileInput, UploadFileUseCase, AudioLabel, FileType, SongFile, DomainError, FileLimitError (+6 more)
+Cohesion: 0.13
+Nodes (4): DeleteSongPermanentlyUseCase, IFileStorage, DropboxFileStorage, MemoryFileStorage
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
 Cohesion: 0.19
@@ -119,6 +154,10 @@ Nodes (25): DownloadStorageFileUseCase, ListStorageFilesUseCase, ListStorageProv
 Cohesion: 0.10
 Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+11 more)
 
+### Community 10 - "idbPut"
+Cohesion: 0.14
+Nodes (10): IndexedDbChoirRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbPresentationRepository (+2 more)
+
 ### Community 11 - "compilerOptions"
 Cohesion: 0.12
 Nodes (16): 1. Início (`/`), 2. Repertório (`/repertorio`), 3. Gerenciar Repertório (`/gerenciar`), Arquitetura de Pastas da Apresentação e Camadas (Clean Architecture + DIP), Componentes & Ações, Componentes & Ações, Componentes & Ações, Estados da Tela (+8 more)
@@ -128,12 +167,12 @@ Cohesion: 0.12
 Nodes (15): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+7 more)
 
 ### Community 13 - "constructor"
-Cohesion: 0.15
-Nodes (15): addToPrecacheList(), constructor(), createHandlerBoundToUrl(), delete(), deleteCacheAndMetadata(), getIntegrityForPrecacheKey(), getPrecacheKeyForUrl(), getUrlsToPrecacheKeys() (+7 more)
+Cohesion: 0.25
+Nodes (9): _addSyncListener(), addToPrecacheList(), constructor(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), _match(), registerCapture(), registerRoute() (+1 more)
 
 ### Community 14 - "clone"
-Cohesion: 0.20
-Nodes (12): _addRequest(), _addSyncListener(), clone(), fromRequest(), popRequest(), pushRequest(), registerSync(), _removeRequest() (+4 more)
+Cohesion: 0.38
+Nodes (7): _addRequest(), clone(), fromRequest(), pushRequest(), replayRequests(), toObject(), unshiftRequest()
 
 ### Community 15 - "scripts"
 Cohesion: 0.17
@@ -144,8 +183,8 @@ Cohesion: 0.38
 Nodes (7): cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), _isResponseDateFresh(), updateTimestamp()
 
 ### Community 17 - "layout.tsx"
-Cohesion: 0.06
-Nodes (43): useStorageProviders(), useUserRole(), deleteSongPermanentlyUseCase, listRepertoireUseCase, savePresentationUseCase, saveSongUseCase, AUDIO_LABELS, UserRole (+35 more)
+Cohesion: 0.13
+Nodes (18): SongStatus, Badge(), BadgeProps, VARIANT_CLASSES, Button(), ButtonProps, SIZE_CLASSES, VARIANT_CLASSES (+10 more)
 
 ### Community 18 - "_awaitComplete"
 Cohesion: 0.40
@@ -172,8 +211,8 @@ Cohesion: 0.22
 Nodes (8): Purpose, repertorio-e-estudo Specification, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Requirements, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente
 
 ### Community 33 - "scripts"
-Cohesion: 0.16
-Nodes (14): lora, metadata, nunito, redditMono, viewport, DICTIONARIES, I18nContext, I18nContextValue (+6 more)
+Cohesion: 0.30
+Nodes (8): DICTIONARIES, I18nContext, I18nContextValue, enUS, esES, ptBR, Locale, Translations
 
 ### Community 34 - "ADDED Requirements"
 Cohesion: 0.25
@@ -195,25 +234,125 @@ Nodes (3): Arquitetura Geral (Clean Architecture + Inversão de Dependência), D
 Cohesion: 0.20
 Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more)
 
+### Community 39 - "container.ts"
+Cohesion: 0.17
+Nodes (11): choirRepository, deleteSongPermanentlyUseCase, fileStorage, loadHomeUseCase, presentationRepository, savePresentationUseCase, saveSongUseCase, songRepository (+3 more)
+
+### Community 40 - "useI18n"
+Cohesion: 0.30
+Nodes (9): useUserRole(), UserRole, useI18n(), getUserRole(), LanguageSelector(), OPTIONS, BottomNav(), ManageScreen() (+1 more)
+
+### Community 41 - "getDb"
+Cohesion: 0.18
+Nodes (13): addEntry(), b(), get(), getAllEntriesByQueueName(), getDb(), getEntryCountByQueueName(), getFirstEntryId(), _getId() (+5 more)
+
+### Community 42 - "design-system.md"
+Cohesion: 0.17
+Nodes (11): Changelog, Colors, Components, Elevation & Depth, Layout & Spacing, Motion & Micro-interaction, Overview, Regras de uso das cores (+3 more)
+
+### Community 43 - "StorageProviderSelector.tsx"
+Cohesion: 0.33
+Nodes (6): useStorageProviders(), ClientStorageProvider, resolveStorageSelection(), StorageSelectionState, StorageProviderSelector(), StorageProviderSelectorProps
+
+### Community 47 - "delete"
+Cohesion: 0.22
+Nodes (9): delete(), deleteCacheAndMetadata(), deleteEntry(), h(), handleActivate(), l(), popEntry(), _removeEntry() (+1 more)
+
+### Community 48 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 49 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 50 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 51 - "layout.tsx"
+Cohesion: 0.25
+Nodes (6): lora, metadata, nunito, redditMono, viewport, I18nProvider()
+
+### Community 52 - "RepertoireScreen.tsx"
+Cohesion: 0.32
+Nodes (4): listRepertoireUseCase, Input(), InputProps, RepertoireScreen()
+
+### Community 53 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Configurador de Provedores de Storage, Requirement: Integração Dropbox API v2 e Sync via Web Worker + Rust WASM (`worker/`), Requirement: Remoção de Mocks Estáticos, Scenario: Nenhum provedor configurado, Scenario: Primeira abertura com banco vazio, Spec — Storage Dropbox, Configurador e Sync em Background
+
+### Community 54 - "ADDED Requirements"
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, Requirement: Componentização Atômica React, Requirement: Nomenclatura 100% em Inglês, Requirement: Suporte i18n em 3 Idiomas (`pt-BR`, `en-US`, `es-ES`), Scenario: Troca de idioma para inglês ou espanhol, Spec — Padrões de Código (Inglês), i18n e Componentes Atômicos
+
+### Community 55 - "tasks.md"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Documentação Obrigatória (`README.md` e `AGENTS.md`), 2. Refatoração 100% Inglês (`domain/`, `application/`, `infrastructure/`, `di/`), 3. Sistema i18n (`pt-BR`, `en-US`, `es-ES`) + Componentes Atômicos, 4. Testes & Archive
+
+### Community 56 - "tasks.md"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Remoção de Mocks & Configurador de Storage, 2. BFF Clean Architecture + Dropbox API (`src/server/`), 3. Web Worker + Rust WASM (`worker/`), 4. Testes & Archive
+
+### Community 57 - "Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade""
+Cohesion: 0.33
+Nodes (5): ADDED Requirements, Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade", Scenario: Início Regente e Coralista com layout Alvorada Arcade, Scenario: Repertório e Gerenciar com layout Alvorada Arcade, Spec — Restauração Fiel do Design "Alvorada Arcade"
+
+### Community 58 - "Proposal — Suite E2E para Criação de Dados de Teste"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Suite E2E para Criação de Dados de Teste, What Changes, Why
+
+### Community 59 - "ADDED Requirements"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: População de Dados via Fluxo Real E2E, Scenario: E2E cria apresentação e música e valida no Repertório, Spec — E2E Criação de Dados de Teste
+
+### Community 60 - "Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos, What Changes, Why
+
+### Community 61 - "Proposal — Remover Mocks Estáticos e Integrar Dropbox API"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Remover Mocks Estáticos e Integrar Dropbox API, What Changes, Why
+
+### Community 62 - "tasks.md"
+Cohesion: 0.50
+Nodes (3): 0. Branch, 1. Suite E2E Playwright (`apps/web/e2e/etapa1.spec.ts`), 2. Archive & PR
+
+### Community 63 - "UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)"
+Cohesion: 0.50
+Nodes (3): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)
+
+### Community 64 - "use-cases.md"
+Cohesion: 0.50
+Nodes (3): UC-01: Configurador de Storage e Criação de Apresentação, UC-02: Upload e Leitura de Músicas no Dropbox, UC-03: Download em Background (Web Worker + Rust WASM `worker/`)
+
+### Community 65 - "Proposal — Restaurar Design Completo "Alvorada Arcade""
+Cohesion: 0.50
+Nodes (3): Proposal — Restaurar Design Completo "Alvorada Arcade", What Changes, Why
+
+### Community 66 - "tasks.md"
+Cohesion: 0.50
+Nodes (3): 0. Branch, 1. Restaurar Design "Alvorada Arcade" em Componentes Atômicos (Inglês + i18n), 2. Testes & Verificação Visual
+
 ## Knowledge Gaps
-- **218 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+213 more)
+- **292 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+287 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **5 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`?**
-  _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `layout.tsx`, `Telas`?**
+- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`, `idbPut`?**
   _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `layout.tsx`, `idbPut`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
+- **Why does `useI18n()` connect `useI18n` to `layout.tsx`, `StorageProviderSelector.tsx`, `RepertoireScreen.tsx`, `container.ts`?**
+  _High betweenness centrality (0.005) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _219 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _293 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.0642570281124498 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0782472613458529 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
-  _Cohesion score 0.05873015873015873 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08695652173913043 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
-  _Cohesion score 0.07439024390243902 - nodes in this community are weakly interconnected._
-- **Should `Telas` be split into smaller, more focused modules?**
-  _Cohesion score 0.07505285412262157 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.08045977011494253 - nodes in this community are weakly interconnected._
