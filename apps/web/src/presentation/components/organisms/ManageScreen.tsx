@@ -36,6 +36,7 @@ export function ManageScreen() {
   } | null>(null);
 
   const [presName, setPresName] = useState("");
+  const [presentationFolder, setPresentationFolder] = useState("");
   const [selectedSongId, setSelectedSongId] = useState<string | null>(null);
   const [isNewSong, setIsNewSong] = useState(true);
   const [songTitle, setSongTitle] = useState("");
@@ -55,6 +56,10 @@ export function ManageScreen() {
   useEffect(() => {
     reload().finally(() => setLoading(false));
   }, [reload]);
+
+  useEffect(() => {
+    fileStorage.setProvider(storage.selectedProviderId);
+  }, [storage.selectedProviderId]);
 
   useEffect(() => {
     return () => {
@@ -151,6 +156,7 @@ export function ManageScreen() {
         label,
         file,
         fileName: file.name,
+        presentationFolder: presentationFolder.trim() || undefined,
       });
       setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
       await reload();
@@ -266,6 +272,8 @@ export function ManageScreen() {
                 presentationFormProps={{
                   name: presName,
                   onNameChange: setPresName,
+                  presentationFolder,
+                  onPresentationFolderChange: setPresentationFolder,
                   onSubmit: handleCreatePresentation,
                   canCreatePresentation: storage.canCreatePresentation,
                   providers: storage.providers,

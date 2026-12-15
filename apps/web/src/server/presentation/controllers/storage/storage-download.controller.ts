@@ -1,9 +1,12 @@
 import type { DownloadStorageFileUseCase } from "../../../application/use-cases/storage/download-storage-file.usecase";
+import type { StorageProviderId } from "../../../domain/entities/storage-provider.entity";
 
 export class StorageDownloadController {
-  constructor(private readonly downloadFile: DownloadStorageFileUseCase) {}
+  constructor(
+    private readonly downloadFileByProvider: Record<StorageProviderId, DownloadStorageFileUseCase>
+  ) {}
 
-  async handle(path?: string | null) {
+  async handle(path?: string | null, providerId: StorageProviderId = "dropbox") {
     if (!path) {
       return {
         status: 400,
@@ -11,8 +14,16 @@ export class StorageDownloadController {
       };
     }
 
+    const downloadFile = this.downloadFileByProvider[providerId];
+    if (!downloadFile) {
+      return {
+        status: 400,
+        body: { error: `Unsupported storage provider: ${providerId}` },
+      };
+    }
+
     try {
-      const data = await this.downloadFile.execute(path);
+      const data = await downloadFile.execute(path);
       return { status: 200, data };
     } catch (error) {
       return {

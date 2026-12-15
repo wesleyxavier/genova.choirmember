@@ -7,12 +7,22 @@ import { ListRepertoireUseCase } from "@/application/use-cases/repertoire/list-r
 import { IndexedDbChoirRepository } from "@/infrastructure/db/indexeddb-choir.repository";
 import { IndexedDbPresentationRepository } from "@/infrastructure/db/indexeddb-presentation.repository";
 import { IndexedDbSongRepository } from "@/infrastructure/db/indexeddb-song.repository";
-import { IndexedDbFileStorage } from "@/infrastructure/storage/indexeddb-file.storage";
+import { CompositeFileStorage } from "@/infrastructure/storage/composite-file.storage";
+import { DropboxFileStorage } from "@/infrastructure/storage/dropbox-file.storage";
+import { GoogleDriveFileStorage } from "@/infrastructure/storage/google-drive-file.storage";
 
 export const choirRepository = new IndexedDbChoirRepository();
 export const presentationRepository = new IndexedDbPresentationRepository();
 export const songRepository = new IndexedDbSongRepository();
-export const fileStorage = new IndexedDbFileStorage();
+export const dropboxFileStorage = new DropboxFileStorage();
+export const googleDriveFileStorage = new GoogleDriveFileStorage();
+export const fileStorage = new CompositeFileStorage(
+  {
+    dropbox: dropboxFileStorage,
+    "google-drive": googleDriveFileStorage,
+  },
+  "dropbox"
+);
 
 export const loadHomeUseCase = new LoadHomeUseCase(
   choirRepository,

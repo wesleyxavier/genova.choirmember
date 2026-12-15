@@ -1,31 +1,44 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useCallback, useEffect, useState } from "react";
+import { fileStorage } from "@/di/container";
 import {
   resolveStorageSelection,
   type ClientStorageProvider,
 } from "@/domain/services/storage-configurator.service";
+import { STORAGE_PROVIDER_STORAGE_KEY } from "@/infrastructure/storage/composite-file.storage";
 
 export function useStorageProviders() {
   const [providers, setProviders] = useState<ClientStorageProvider[]>([]);
-  const [selectedProviderId, setSelectedProviderId] = useState<string | null>(null);
+  const [selectedProviderId, setSelectedProviderState] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
+
+  const selectProvider = useCallback((providerId: string) => {
+    setSelectedProviderState(providerId);
+    fileStorage.setProvider(providerId);
+  }, []);
 
   useEffect(() => {
     let active = true;
+    const savedProvider =
+      typeof window !== "undefined"
+        ? window.localStorage.getItem(STORAGE_PROVIDER_STORAGE_KEY)
+        : null;
+
     fetch("/api/storage/providers")
       .then((res) => (res.ok ? res.json() : { providers: [] }))
       .then((data: { providers?: ClientStorageProvider[] }) => {
         if (!active) return;
-        const list = data.providers ?? [];
+        const list = (data.providers ?? []).filter((provider) => provider.configured !== false);
         setProviders(list);
-        const resolved = resolveStorageSelection(list, null);
-        setSelectedProviderId(resolved.selectedProviderId);
+        const resolved = resolveStorageSelection(list, savedProvider);
+        setSelectedProviderState(resolved.selectedProviderId);
+        fileStorage.setProvider(resolved.selectedProviderId);
       })
       .catch(() => {
         if (!active) return;
         setProviders([]);
-        setSelectedProviderId(null);
+        setSelectedProviderState(null);
       })
       .finally(() => {
         if (active) setLoading(false);
@@ -44,6 +57,6 @@ export function useStorageProviders() {
     canCreatePresentation: selection.canCreatePresentation,
     selectedProviderId: selection.selectedProviderId,
     showSelector: selection.showSelector,
-    setSelectedProviderId,
+    setSelectedProviderId: selectProvider,
   };
 }
