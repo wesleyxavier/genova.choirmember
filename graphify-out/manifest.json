@@ -604,126 +604,6 @@
     "ast_hash": "f6f46d8a2f18d86e83f8965ea018e55b",
     "semantic_hash": ""
   },
-  "openspec/changes/e2e-criacao-dados-teste/.openspec.yaml": {
-    "mtime": 1797362373.9494445,
-    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/concept.md": {
-    "mtime": 1797368358.257662,
-    "ast_hash": "a9b4da1c1db08ddb7967657c6d32f081",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/design.md": {
-    "mtime": 1797368358.5151064,
-    "ast_hash": "9f9f5375e48f83b3865907506352d3f5",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/proposal.md": {
-    "mtime": 1797368358.3060086,
-    "ast_hash": "2dbd6c0568c5b04eaa57718445b202b4",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/specs/e2e-test-data/spec.md": {
-    "mtime": 1797368358.3571904,
-    "ast_hash": "b8cdc4f328eed9239d4e2c6c8e78f0f1",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/tasks.md": {
-    "mtime": 1797368358.5643833,
-    "ast_hash": "183be1020b0603b54c4768519a6e15e0",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/use-cases.md": {
-    "mtime": 1797368358.4114966,
-    "ast_hash": "0f087ed02a6db3d06bb823f49ba540a0",
-    "semantic_hash": ""
-  },
-  "openspec/changes/e2e-criacao-dados-teste/ux-design.md": {
-    "mtime": 1797368358.4670086,
-    "ast_hash": "437fab169912c8117e4c3dfaff095230",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/.openspec.yaml": {
-    "mtime": 1797364153.3665874,
-    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/concept.md": {
-    "mtime": 1797364171.8115346,
-    "ast_hash": "9125781750a230c23da020c470c4d481",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/design.md": {
-    "mtime": 1797364171.9095435,
-    "ast_hash": "5c98972a4b995c87455c809548a75402",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/proposal.md": {
-    "mtime": 1797364171.8278375,
-    "ast_hash": "0ff2bad6c5c2dd0364077ea6805dec3a",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/specs/code-standards-and-i18n/spec.md": {
-    "mtime": 1797364171.8535187,
-    "ast_hash": "9199947b51b82f5d0f51ac2460535c75",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/tasks.md": {
-    "mtime": 1797364171.9284465,
-    "ast_hash": "859c69b93dba568761baf82cc19d6549",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/use-cases.md": {
-    "mtime": 1797364171.873295,
-    "ast_hash": "d08554f54213490ea993b2b477854d6d",
-    "semantic_hash": ""
-  },
-  "openspec/changes/padronizacao-ingles-i18n-e-atomicos/ux-design.md": {
-    "mtime": 1797364171.8907404,
-    "ast_hash": "e8879e7b90fd118375fa6afb4c017663",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/.openspec.yaml": {
-    "mtime": 1797362373.3119524,
-    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/concept.md": {
-    "mtime": 1797363815.0377753,
-    "ast_hash": "8b7eb8470812e7615c8e2a084aa10c6b",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/design.md": {
-    "mtime": 1797363977.8367507,
-    "ast_hash": "7c5dbef80382d0aa4376dc1e94f32a20",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/proposal.md": {
-    "mtime": 1797363815.0560043,
-    "ast_hash": "205f29842fda7b2076fb8ef83af936e5",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/specs/storage-dropbox/spec.md": {
-    "mtime": 1797363815.0816505,
-    "ast_hash": "32fc71c37a7c5c609de8d531937a2898",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/tasks.md": {
-    "mtime": 1797364116.047714,
-    "ast_hash": "53a14000a3bbf496eb0134c19d92b1ad",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/use-cases.md": {
-    "mtime": 1797363815.0997925,
-    "ast_hash": "78c06f428d95e7b1ed49288032b1179c",
-    "semantic_hash": ""
-  },
-  "openspec/changes/remover-mocks-e-integrar-dropbox/ux-design.md": {
-    "mtime": 1797363815.1193502,
-    "ast_hash": "9628a1788afd3fef7a26c823c7e04fc8",
-    "semantic_hash": ""
-  },
   "openspec/changes/restaurar-design-alvorada-arcade/.openspec.yaml": {
     "mtime": 1797371141.7963247,
     "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
@@ -762,6 +642,141 @@
   "openspec/changes/restaurar-design-alvorada-arcade/ux-design.md": {
     "mtime": 1797371158.5225573,
     "ast_hash": "0b54a3be5829926c1b43770c2033cee5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/.openspec.yaml": {
+    "mtime": 1797362373.9494445,
+    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/concept.md": {
+    "mtime": 1797368358.257662,
+    "ast_hash": "a9b4da1c1db08ddb7967657c6d32f081",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/design.md": {
+    "mtime": 1797368358.5151064,
+    "ast_hash": "9f9f5375e48f83b3865907506352d3f5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/proposal.md": {
+    "mtime": 1797368358.3060086,
+    "ast_hash": "2dbd6c0568c5b04eaa57718445b202b4",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/specs/e2e-test-data/spec.md": {
+    "mtime": 1797368358.3571904,
+    "ast_hash": "b8cdc4f328eed9239d4e2c6c8e78f0f1",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/tasks.md": {
+    "mtime": 1797368358.5643833,
+    "ast_hash": "183be1020b0603b54c4768519a6e15e0",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/use-cases.md": {
+    "mtime": 1797368358.4114966,
+    "ast_hash": "0f087ed02a6db3d06bb823f49ba540a0",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-e2e-criacao-dados-teste/ux-design.md": {
+    "mtime": 1797368358.4670086,
+    "ast_hash": "437fab169912c8117e4c3dfaff095230",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/.openspec.yaml": {
+    "mtime": 1797364153.3665874,
+    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/concept.md": {
+    "mtime": 1797364171.8115346,
+    "ast_hash": "9125781750a230c23da020c470c4d481",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/design.md": {
+    "mtime": 1797364171.9095435,
+    "ast_hash": "5c98972a4b995c87455c809548a75402",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/proposal.md": {
+    "mtime": 1797364171.8278375,
+    "ast_hash": "0ff2bad6c5c2dd0364077ea6805dec3a",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/specs/code-standards-and-i18n/spec.md": {
+    "mtime": 1797364171.8535187,
+    "ast_hash": "9199947b51b82f5d0f51ac2460535c75",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/tasks.md": {
+    "mtime": 1797364171.9284465,
+    "ast_hash": "859c69b93dba568761baf82cc19d6549",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/use-cases.md": {
+    "mtime": 1797364171.873295,
+    "ast_hash": "d08554f54213490ea993b2b477854d6d",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/ux-design.md": {
+    "mtime": 1797364171.8907404,
+    "ast_hash": "e8879e7b90fd118375fa6afb4c017663",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/.openspec.yaml": {
+    "mtime": 1797362373.3119524,
+    "ast_hash": "4b0421bdf9e13849f5f406f28da76ee6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/concept.md": {
+    "mtime": 1797363815.0377753,
+    "ast_hash": "8b7eb8470812e7615c8e2a084aa10c6b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/design.md": {
+    "mtime": 1797363977.8367507,
+    "ast_hash": "7c5dbef80382d0aa4376dc1e94f32a20",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/proposal.md": {
+    "mtime": 1797363815.0560043,
+    "ast_hash": "205f29842fda7b2076fb8ef83af936e5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/specs/storage-dropbox/spec.md": {
+    "mtime": 1797363815.0816505,
+    "ast_hash": "32fc71c37a7c5c609de8d531937a2898",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/tasks.md": {
+    "mtime": 1797364116.047714,
+    "ast_hash": "53a14000a3bbf496eb0134c19d92b1ad",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/use-cases.md": {
+    "mtime": 1797363815.0997925,
+    "ast_hash": "78c06f428d95e7b1ed49288032b1179c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/archive/2026-12-15-remover-mocks-e-integrar-dropbox/ux-design.md": {
+    "mtime": 1797363815.1193502,
+    "ast_hash": "9628a1788afd3fef7a26c823c7e04fc8",
+    "semantic_hash": ""
+  },
+  "openspec/specs/code-standards-and-i18n/spec.md": {
+    "mtime": 1797371796.4699948,
+    "ast_hash": "e9159cdf13e8e92222c0f395cecab26b",
+    "semantic_hash": ""
+  },
+  "openspec/specs/e2e-test-data/spec.md": {
+    "mtime": 1797371814.9977856,
+    "ast_hash": "c34978b5168245143bba3616a625d3f9",
+    "semantic_hash": ""
+  },
+  "openspec/specs/storage-dropbox/spec.md": {
+    "mtime": 1797371766.5399692,
+    "ast_hash": "7b2b668d022f4ee2770a0d914f2bdcd5",
     "semantic_hash": ""
   }
 }
