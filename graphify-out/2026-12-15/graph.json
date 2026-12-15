@@ -1700,7 +1700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 40,
+      "community": 0,
       "norm_label": "page.tsx"
     },
     {
@@ -1710,7 +1710,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 40,
+      "community": 0,
       "norm_label": "homepage()"
     },
     {
@@ -1860,7 +1860,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 0,
+      "community": 4,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -1870,7 +1870,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase",
-      "community": 0,
+      "community": 4,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_constructor",
-      "community": 0,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 7,
+      "community": 0,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2000,7 +2000,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 7,
+      "community": 0,
       "norm_label": "uploadfileinput"
     },
     {
@@ -2020,7 +2020,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
-      "community": 4,
+      "community": 7,
       "norm_label": ".constructor()"
     },
     {
@@ -2030,7 +2030,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 7,
+      "community": 0,
       "norm_label": ".execute()"
     },
     {
@@ -2200,7 +2200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 0,
+      "community": 7,
       "norm_label": "container.ts"
     },
     {
@@ -2210,7 +2210,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_di_container_choirrepository",
-      "community": 0,
+      "community": 7,
       "norm_label": "choirrepository"
     },
     {
@@ -2220,7 +2220,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_presentationrepository",
-      "community": 0,
+      "community": 7,
       "norm_label": "presentationrepository"
     },
     {
@@ -2230,7 +2230,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_songrepository",
-      "community": 0,
+      "community": 7,
       "norm_label": "songrepository"
     },
     {
@@ -2240,7 +2240,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_di_container_dropboxfilestorage",
-      "community": 0,
+      "community": 7,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -2250,7 +2250,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_googledrivefilestorage",
-      "community": 0,
+      "community": 7,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -2270,7 +2270,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_web_src_di_container_loadhomeusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "loadhomeusecase"
     },
     {
@@ -2280,7 +2280,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_di_container_listrepertoireusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "listrepertoireusecase"
     },
     {
@@ -2290,7 +2290,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savepresentationusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "savepresentationusecase"
     },
     {
@@ -2300,7 +2300,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savesongusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "savesongusecase"
     },
     {
@@ -2310,7 +2310,7 @@
       "source_location": "L41",
       "_origin": "ast",
       "id": "apps_web_src_di_container_uploadfileusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2320,7 +2320,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "apps_web_src_di_container_deletesongpermanentlyusecase",
-      "community": 40,
+      "community": 7,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -2330,7 +2330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 7,
+      "community": 0,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 7,
+      "community": 0,
       "norm_label": "audiolabel"
     },
     {
@@ -2350,7 +2350,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 7,
+      "community": 0,
       "norm_label": "filetype"
     },
     {
@@ -2380,7 +2380,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audio_labels",
-      "community": 7,
+      "community": 0,
       "norm_label": "audio_labels"
     },
     {
@@ -2440,7 +2440,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_presentation",
-      "community": 0,
+      "community": 40,
       "norm_label": "presentation"
     },
     {
@@ -2460,7 +2460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 7,
+      "community": 0,
       "norm_label": "song-file.ts"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 7,
+      "community": 0,
       "norm_label": "songfile"
     },
     {
@@ -2490,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 7,
+      "community": 0,
       "norm_label": "domainerror"
     },
     {
@@ -2500,7 +2500,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 7,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror",
-      "community": 7,
+      "community": 0,
       "norm_label": "filelimiterror"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror_constructor",
-      "community": 7,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2620,7 +2620,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_put",
-      "community": 4,
+      "community": 0,
       "norm_label": ".put()"
     },
     {
@@ -2680,7 +2680,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_findbyid",
-      "community": 0,
+      "community": 40,
       "norm_label": ".findbyid()"
     },
     {
@@ -2780,7 +2780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_spec",
-      "community": 7,
+      "community": 0,
       "norm_label": "song.service.spec.ts"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service",
-      "community": 7,
+      "community": 0,
       "norm_label": "song.service.ts"
     },
     {
@@ -2800,7 +2800,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_normalizesearchtext",
-      "community": 7,
+      "community": 0,
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 40,
+      "community": 0,
       "norm_label": "songstatus"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 40,
+      "community": 0,
       "norm_label": "computesongstatus()"
     },
     {
@@ -2840,7 +2840,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_listpendingattention",
-      "community": 7,
+      "community": 0,
       "norm_label": "listpendingattention()"
     },
     {
@@ -2860,7 +2860,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 7,
+      "community": 0,
       "norm_label": "validatefileupload()"
     },
     {
@@ -2870,7 +2870,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_formatfilesize",
-      "community": 7,
+      "community": 0,
       "norm_label": "formatfilesize()"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 40,
+      "community": 0,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -2940,7 +2940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_spec",
-      "community": 7,
+      "community": 0,
       "norm_label": "storage-path.service.spec.ts"
     },
     {
@@ -2950,7 +2950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 7,
+      "community": 0,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -2960,7 +2960,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 7,
+      "community": 0,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 7,
+      "community": 0,
       "norm_label": "detectedvoicelabelresult"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
-      "community": 7,
+      "community": 0,
       "norm_label": "sanitizefoldername()"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
-      "community": 7,
+      "community": 0,
       "norm_label": "buildhumanstoragekey()"
     },
     {
@@ -3000,7 +3000,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 7,
+      "community": 0,
       "norm_label": "normalizeformatch()"
     },
     {
@@ -3010,7 +3010,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 7,
+      "community": 0,
       "norm_label": "hastoken()"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 7,
+      "community": 0,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddb-choir.repository.ts"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddbchoirrepository"
     },
     {
@@ -3250,7 +3250,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_findbyslug",
-      "community": 0,
+      "community": 17,
       "norm_label": ".findbyslug()"
     },
     {
@@ -3260,7 +3260,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_save",
-      "community": 0,
+      "community": 17,
       "norm_label": ".save()"
     },
     {
@@ -3270,7 +3270,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_updateconductornote",
-      "community": 0,
+      "community": 17,
       "norm_label": ".updateconductornote()"
     },
     {
@@ -3280,7 +3280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddb-client.ts"
     },
     {
@@ -3290,7 +3290,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_stores",
-      "community": 0,
+      "community": 17,
       "norm_label": "stores"
     },
     {
@@ -3300,7 +3300,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_openchoirdb",
-      "community": 0,
+      "community": 17,
       "norm_label": "openchoirdb()"
     },
     {
@@ -3310,7 +3310,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbgetall",
-      "community": 0,
+      "community": 17,
       "norm_label": "idbgetall()"
     },
     {
@@ -3320,7 +3320,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbget",
-      "community": 0,
+      "community": 17,
       "norm_label": "idbget()"
     },
     {
@@ -3330,7 +3330,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbput",
-      "community": 0,
+      "community": 17,
       "norm_label": "idbput()"
     },
     {
@@ -3340,7 +3340,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbdelete",
-      "community": 0,
+      "community": 17,
       "norm_label": "idbdelete()"
     },
     {
@@ -3350,7 +3350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddb-presentation.repository.ts"
     },
     {
@@ -3360,7 +3360,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository",
-      "community": 0,
+      "community": 101,
       "norm_label": "indexeddbpresentationrepository"
     },
     {
@@ -3370,7 +3370,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_listbychoir",
-      "community": 0,
+      "community": 101,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3380,7 +3380,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_findbyid",
-      "community": 0,
+      "community": 101,
       "norm_label": ".findbyid()"
     },
     {
@@ -3390,7 +3390,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_save",
-      "community": 0,
+      "community": 101,
       "norm_label": ".save()"
     },
     {
@@ -3400,7 +3400,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_delete",
-      "community": 0,
+      "community": 101,
       "norm_label": ".delete()"
     },
     {
@@ -3410,7 +3410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddb-song.repository.ts"
     },
     {
@@ -3420,7 +3420,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository",
-      "community": 0,
+      "community": 43,
       "norm_label": "indexeddbsongrepository"
     },
     {
@@ -3430,7 +3430,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbychoir",
-      "community": 0,
+      "community": 43,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3440,7 +3440,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbypresentation",
-      "community": 0,
+      "community": 43,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -3450,7 +3450,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_findbyid",
-      "community": 0,
+      "community": 43,
       "norm_label": ".findbyid()"
     },
     {
@@ -3460,7 +3460,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_save",
-      "community": 0,
+      "community": 43,
       "norm_label": ".save()"
     },
     {
@@ -3470,7 +3470,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_deletepermanently",
-      "community": 0,
+      "community": 43,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -3510,7 +3510,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage",
-      "community": 4,
+      "community": 42,
       "norm_label": "compositefilestorage"
     },
     {
@@ -3530,7 +3530,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_setprovider",
-      "community": 4,
+      "community": 42,
       "norm_label": ".setprovider()"
     },
     {
@@ -3540,7 +3540,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_getproviderid",
-      "community": 4,
+      "community": 42,
       "norm_label": ".getproviderid()"
     },
     {
@@ -3550,7 +3550,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_resolvestorage",
-      "community": 4,
+      "community": 42,
       "norm_label": ".resolvestorage()"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_put",
-      "community": 4,
+      "community": 42,
       "norm_label": ".put()"
     },
     {
@@ -3570,7 +3570,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_get",
-      "community": 4,
+      "community": 42,
       "norm_label": ".get()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_delete",
-      "community": 4,
+      "community": 42,
       "norm_label": ".delete()"
     },
     {
@@ -3590,7 +3590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_spec",
-      "community": 4,
+      "community": 51,
       "norm_label": "dropbox-file.storage.spec.ts"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage",
-      "community": 4,
+      "community": 51,
       "norm_label": "dropbox-file.storage.ts"
     },
     {
@@ -3610,7 +3610,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage",
-      "community": 4,
+      "community": 51,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -3620,7 +3620,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_put",
-      "community": 4,
+      "community": 51,
       "norm_label": ".put()"
     },
     {
@@ -3630,7 +3630,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_get",
-      "community": 4,
+      "community": 51,
       "norm_label": ".get()"
     },
     {
@@ -3640,7 +3640,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_delete",
-      "community": 4,
+      "community": 51,
       "norm_label": ".delete()"
     },
     {
@@ -3650,7 +3650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_spec",
-      "community": 4,
+      "community": 73,
       "norm_label": "google-drive-file.storage.spec.ts"
     },
     {
@@ -3660,7 +3660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage",
-      "community": 4,
+      "community": 73,
       "norm_label": "google-drive-file.storage.ts"
     },
     {
@@ -3670,7 +3670,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage",
-      "community": 4,
+      "community": 73,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -3680,7 +3680,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_put",
-      "community": 4,
+      "community": 73,
       "norm_label": ".put()"
     },
     {
@@ -3690,7 +3690,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_get",
-      "community": 4,
+      "community": 73,
       "norm_label": ".get()"
     },
     {
@@ -3700,7 +3700,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_delete",
-      "community": 4,
+      "community": 73,
       "norm_label": ".delete()"
     },
     {
@@ -3710,7 +3710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage",
-      "community": 0,
+      "community": 17,
       "norm_label": "indexeddb-file.storage.ts"
     },
     {
@@ -3720,7 +3720,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage",
-      "community": 0,
+      "community": 102,
       "norm_label": "indexeddbfilestorage"
     },
     {
@@ -3730,7 +3730,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_put",
-      "community": 0,
+      "community": 102,
       "norm_label": ".put()"
     },
     {
@@ -3740,7 +3740,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_get",
-      "community": 0,
+      "community": 102,
       "norm_label": ".get()"
     },
     {
@@ -3750,7 +3750,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_delete",
-      "community": 0,
+      "community": 102,
       "norm_label": ".delete()"
     },
     {
@@ -3840,7 +3840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge",
-      "community": 17,
+      "community": 40,
       "norm_label": "badge.tsx"
     },
     {
@@ -3850,7 +3850,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badgeprops",
-      "community": 17,
+      "community": 40,
       "norm_label": "badgeprops"
     },
     {
@@ -3860,7 +3860,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_variant_classes",
-      "community": 17,
+      "community": 40,
       "norm_label": "variant_classes"
     },
     {
@@ -3870,7 +3870,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badge",
-      "community": 17,
+      "community": 40,
       "norm_label": "badge()"
     },
     {
@@ -3930,7 +3930,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card",
-      "community": 17,
+      "community": 40,
       "norm_label": "card.tsx"
     },
     {
@@ -3940,7 +3940,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card_cardprops",
-      "community": 17,
+      "community": 40,
       "norm_label": "cardprops"
     },
     {
@@ -3950,7 +3950,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card_card",
-      "community": 17,
+      "community": 40,
       "norm_label": "card()"
     },
     {
@@ -3990,7 +3990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate",
-      "community": 17,
+      "community": 40,
       "norm_label": "emptystate.tsx"
     },
     {
@@ -4000,7 +4000,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystateprops",
-      "community": 17,
+      "community": 40,
       "norm_label": "emptystateprops"
     },
     {
@@ -4010,7 +4010,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystate",
-      "community": 17,
+      "community": 40,
       "norm_label": "emptystate()"
     },
     {
@@ -4080,7 +4080,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard",
-      "community": 17,
+      "community": 40,
       "norm_label": "presentationcard.tsx"
     },
     {
@@ -4090,7 +4090,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcardprops",
-      "community": 17,
+      "community": 40,
       "norm_label": "presentationcardprops"
     },
     {
@@ -4100,7 +4100,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcard",
-      "community": 17,
+      "community": 40,
       "norm_label": "presentationcard()"
     },
     {
@@ -4150,7 +4150,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcardprops",
-      "community": 0,
+      "community": 40,
       "norm_label": "songcardprops"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homechoristersection()"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -4290,7 +4290,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -4300,7 +4300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 40,
+      "community": 0,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -4310,7 +4310,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 40,
+      "community": 0,
       "norm_label": "homescreen()"
     },
     {
@@ -4410,7 +4410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform",
-      "community": 7,
+      "community": 0,
       "norm_label": "managesongform.tsx"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 7,
+      "community": 0,
       "norm_label": "managesongformprops"
     },
     {
@@ -4430,7 +4430,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
-      "community": 7,
+      "community": 0,
       "norm_label": "managesongform()"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
-      "community": 43,
+      "community": 8,
       "norm_label": "download-storage-file.usecase.ts"
     },
     {
@@ -4550,7 +4550,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
-      "community": 43,
+      "community": 8,
       "norm_label": "downloadstoragefileusecase"
     },
     {
@@ -4560,7 +4560,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_constructor",
-      "community": 43,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_execute",
-      "community": 43,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase",
-      "community": 42,
+      "community": 8,
       "norm_label": "list-storage-files.usecase.ts"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase",
-      "community": 43,
+      "community": 8,
       "norm_label": "liststoragefilesusecase"
     },
     {
@@ -4600,7 +4600,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_constructor",
-      "community": 43,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -4610,7 +4610,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_execute",
-      "community": 43,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -4620,7 +4620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase",
-      "community": 42,
+      "community": 8,
       "norm_label": "list-storage-providers.usecase.ts"
     },
     {
@@ -4630,7 +4630,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase",
-      "community": 73,
+      "community": 8,
       "norm_label": "liststorageprovidersusecase"
     },
     {
@@ -4640,7 +4640,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_constructor",
-      "community": 73,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -4650,7 +4650,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_execute",
-      "community": 73,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -4660,7 +4660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
-      "community": 42,
+      "community": 8,
       "norm_label": "storage-usecases.spec.ts"
     },
     {
@@ -4670,7 +4670,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec_createmockgateway",
-      "community": 42,
+      "community": 8,
       "norm_label": "createmockgateway()"
     },
     {
@@ -4680,7 +4680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
-      "community": 42,
+      "community": 8,
       "norm_label": "upload-storage-file.usecase.ts"
     },
     {
@@ -4710,7 +4710,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_execute",
-      "community": 42,
+      "community": 8,
       "norm_label": ".execute()"
     },
     {
@@ -4840,7 +4840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity",
-      "community": 42,
+      "community": 8,
       "norm_label": "storage-provider.entity.ts"
     },
     {
@@ -4850,7 +4850,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
-      "community": 43,
+      "community": 8,
       "norm_label": "storageproviderid"
     },
     {
@@ -4860,7 +4860,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageprovider",
-      "community": 42,
+      "community": 8,
       "norm_label": "storageprovider"
     },
     {
@@ -4870,7 +4870,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
-      "community": 42,
+      "community": 8,
       "norm_label": "storagefileentry"
     },
     {
@@ -4880,7 +4880,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileinput",
-      "community": 42,
+      "community": 8,
       "norm_label": "uploadstoragefileinput"
     },
     {
@@ -4890,7 +4890,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileresult",
-      "community": 42,
+      "community": 8,
       "norm_label": "uploadstoragefileresult"
     },
     {
@@ -4900,7 +4900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
-      "community": 42,
+      "community": 8,
       "norm_label": "storage-gateway.interface.ts"
     },
     {
@@ -4910,7 +4910,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
-      "community": 42,
+      "community": 8,
       "norm_label": "istoragegateway"
     },
     {
@@ -4920,7 +4920,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_isconfigured",
-      "community": 43,
+      "community": 8,
       "norm_label": ".isconfigured()"
     },
     {
@@ -4930,7 +4930,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_upload",
-      "community": 42,
+      "community": 8,
       "norm_label": ".upload()"
     },
     {
@@ -4940,7 +4940,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_list",
-      "community": 42,
+      "community": 8,
       "norm_label": ".list()"
     },
     {
@@ -4950,7 +4950,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_download",
-      "community": 43,
+      "community": 8,
       "norm_label": ".download()"
     },
     {
@@ -4960,7 +4960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway",
-      "community": 42,
+      "community": 8,
       "norm_label": "dropbox-api.gateway.ts"
     },
     {
@@ -4970,7 +4970,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxlistfolderresponse",
-      "community": 42,
+      "community": 8,
       "norm_label": "dropboxlistfolderresponse"
     },
     {
@@ -4980,7 +4980,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
-      "community": 51,
+      "community": 8,
       "norm_label": "dropboxapigateway"
     },
     {
@@ -4990,7 +4990,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_accesstoken",
-      "community": 51,
+      "community": 8,
       "norm_label": ".accesstoken()"
     },
     {
@@ -5000,7 +5000,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_refreshtoken",
-      "community": 51,
+      "community": 8,
       "norm_label": ".refreshtoken()"
     },
     {
@@ -5010,7 +5010,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appkey",
-      "community": 51,
+      "community": 8,
       "norm_label": ".appkey()"
     },
     {
@@ -5020,7 +5020,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appsecret",
-      "community": 51,
+      "community": 8,
       "norm_label": ".appsecret()"
     },
     {
@@ -5030,7 +5030,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_rootpath",
-      "community": 51,
+      "community": 8,
       "norm_label": ".rootpath()"
     },
     {
@@ -5040,7 +5040,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_isconfigured",
-      "community": 51,
+      "community": 8,
       "norm_label": ".isconfigured()"
     },
     {
@@ -5050,7 +5050,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
-      "community": 51,
+      "community": 8,
       "norm_label": ".resolvepath()"
     },
     {
@@ -5060,7 +5060,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
-      "community": 51,
+      "community": 8,
       "norm_label": ".getvalidtoken()"
     },
     {
@@ -5070,7 +5070,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
-      "community": 51,
+      "community": 8,
       "norm_label": ".upload()"
     },
     {
@@ -5080,7 +5080,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
-      "community": 51,
+      "community": 8,
       "norm_label": ".list()"
     },
     {
@@ -5090,7 +5090,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
-      "community": 51,
+      "community": 8,
       "norm_label": ".download()"
     },
     {
@@ -5100,7 +5100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_spec",
-      "community": 42,
+      "community": 39,
       "norm_label": "google-drive-api.gateway.spec.ts"
     },
     {
@@ -5110,7 +5110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
-      "community": 42,
+      "community": 8,
       "norm_label": "google-drive-api.gateway.ts"
     },
     {
@@ -5120,7 +5120,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivefileitem",
-      "community": 42,
+      "community": 8,
       "norm_label": "googledrivefileitem"
     },
     {
@@ -5130,7 +5130,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivelistresponse",
-      "community": 42,
+      "community": 8,
       "norm_label": "googledrivelistresponse"
     },
     {
@@ -5340,7 +5340,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_handle",
-      "community": 42,
+      "community": 8,
       "norm_label": ".handle()"
     },
     {
@@ -5350,7 +5350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller",
-      "community": 43,
+      "community": 8,
       "norm_label": "storage-download.controller.ts"
     },
     {
@@ -5360,7 +5360,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller",
-      "community": 43,
+      "community": 8,
       "norm_label": "storagedownloadcontroller"
     },
     {
@@ -5370,7 +5370,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_constructor",
-      "community": 43,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -5380,7 +5380,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_handle",
-      "community": 43,
+      "community": 8,
       "norm_label": ".handle()"
     },
     {
@@ -5390,7 +5390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller",
-      "community": 43,
+      "community": 8,
       "norm_label": "storage-list.controller.ts"
     },
     {
@@ -5400,7 +5400,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller",
-      "community": 43,
+      "community": 8,
       "norm_label": "storagelistcontroller"
     },
     {
@@ -5410,7 +5410,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_constructor",
-      "community": 43,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -5420,7 +5420,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_handle",
-      "community": 43,
+      "community": 8,
       "norm_label": ".handle()"
     },
     {
@@ -5430,7 +5430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller",
-      "community": 73,
+      "community": 8,
       "norm_label": "storage-providers.controller.ts"
     },
     {
@@ -5440,7 +5440,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller",
-      "community": 73,
+      "community": 8,
       "norm_label": "storageproviderscontroller"
     },
     {
@@ -5450,7 +5450,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_constructor",
-      "community": 73,
+      "community": 8,
       "norm_label": ".constructor()"
     },
     {
@@ -5460,7 +5460,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_handle",
-      "community": 73,
+      "community": 8,
       "norm_label": ".handle()"
     },
     {
@@ -9104,6 +9104,26 @@
       "norm_label": "scenario: sincronizar musicas da nuvem"
     },
     {
+      "label": "Requirement: Docker Compose com `.env` e Script de Deploy Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "community": 74,
+      "norm_label": "requirement: docker compose com `.env` e script de deploy fly.io"
+    },
+    {
+      "label": "Scenario: Subir container local e publicar no Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
+      "community": 74,
+      "norm_label": "scenario: subir container local e publicar no fly.io"
+    },
+    {
       "label": "tasks.md",
       "file_type": "document",
       "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
@@ -9144,14 +9164,24 @@
       "norm_label": "2. ui alvorada arcade (`/repertorio`) + i18n"
     },
     {
-      "label": "3. Testes, Arquivamento & PR",
+      "label": "3. Infraestrutura Docker Compose & Fly.io",
       "file_type": "document",
       "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
       "source_location": "L11",
       "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_3_testes_arquivamento_pr",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
       "community": 83,
-      "norm_label": "3. testes, arquivamento & pr"
+      "norm_label": "3. infraestrutura docker compose & fly.io"
+    },
+    {
+      "label": "4. Testes, Arquivamento & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
+      "community": 83,
+      "norm_label": "4. testes, arquivamento & pr"
     },
     {
       "label": "use-cases.md",
@@ -26522,6 +26552,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
       "source_location": "L12",
       "weight": 1.0,
       "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
@@ -26546,6 +26586,16 @@
       "weight": 1.0,
       "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
       "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
       "confidence_score": 1.0
     },
     {
@@ -26585,7 +26635,17 @@
       "source_location": "L11",
       "weight": 1.0,
       "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_3_testes_arquivamento_pr",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
       "confidence_score": 1.0
     },
     {
@@ -27220,5 +27280,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "3e41d5b194c4917b5eb5c3c2a391d6cc4ecc1db4"
+  "built_at_commit": "d2a6bb3953e974719c21f15cd85441c818a6be9e"
 }

@@ -44,6 +44,16 @@
       "norm_label": "google-drive.spec.ts"
     },
     {
+      "label": "repertoire-actions.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/e2e/repertoire-actions.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_e2e_repertoire_actions_spec",
+      "community": 109,
+      "norm_label": "repertoire-actions.spec.ts"
+    },
+    {
       "label": "next-env.d.ts",
       "file_type": "code",
       "source_file": "apps/web/next-env.d.ts",
@@ -1700,7 +1710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 0,
+      "community": 42,
       "norm_label": "page.tsx"
     },
     {
@@ -1710,7 +1720,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 0,
+      "community": 42,
       "norm_label": "homepage()"
     },
     {
@@ -1770,7 +1780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers",
-      "community": 40,
+      "community": 83,
       "norm_label": "use-storage-providers.ts"
     },
     {
@@ -1780,7 +1790,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
-      "community": 40,
+      "community": 83,
       "norm_label": "usestorageproviders()"
     },
     {
@@ -1810,7 +1820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase",
-      "community": 0,
+      "community": 42,
       "norm_label": "load-home.usecase.ts"
     },
     {
@@ -1820,7 +1830,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase_homedatadto",
-      "community": 0,
+      "community": 42,
       "norm_label": "homedatadto"
     },
     {
@@ -1860,7 +1870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 4,
+      "community": 73,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -1870,7 +1880,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase",
-      "community": 4,
+      "community": 88,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -1880,7 +1890,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_constructor",
-      "community": 4,
+      "community": 88,
       "norm_label": ".constructor()"
     },
     {
@@ -1890,7 +1900,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_execute",
-      "community": 0,
+      "community": 88,
       "norm_label": ".execute()"
     },
     {
@@ -1900,7 +1910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_manage_usecase_spec",
-      "community": 0,
+      "community": 73,
       "norm_label": "manage.usecase.spec.ts"
     },
     {
@@ -1950,7 +1960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase",
-      "community": 0,
+      "community": 73,
       "norm_label": "save-song.usecase.ts"
     },
     {
@@ -1960,7 +1970,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase",
-      "community": 0,
+      "community": 73,
       "norm_label": "savesongusecase"
     },
     {
@@ -1970,7 +1980,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_constructor",
-      "community": 0,
+      "community": 73,
       "norm_label": ".constructor()"
     },
     {
@@ -1980,7 +1990,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_execute",
-      "community": 0,
+      "community": 73,
       "norm_label": ".execute()"
     },
     {
@@ -1990,7 +2000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 0,
+      "community": 74,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2000,7 +2010,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 0,
+      "community": 74,
       "norm_label": "uploadfileinput"
     },
     {
@@ -2010,7 +2020,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
-      "community": 7,
+      "community": 88,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2020,7 +2030,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
-      "community": 7,
+      "community": 88,
       "norm_label": ".constructor()"
     },
     {
@@ -2030,7 +2040,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 0,
+      "community": 88,
       "norm_label": ".execute()"
     },
     {
@@ -2090,8 +2100,148 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_list_repertoire_usecase_listrepertoireusecase_filterbytitle",
-      "community": 0,
+      "community": 42,
       "norm_label": ".filterbytitle()"
+    },
+    {
+      "label": "sync-repertoire-from-storage.usecase.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "community": 0,
+      "norm_label": "sync-repertoire-from-storage.usecase.spec.ts"
+    },
+    {
+      "label": "createInMemoryRepos()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec_createinmemoryrepos",
+      "community": 0,
+      "norm_label": "createinmemoryrepos()"
+    },
+    {
+      "label": "sync-repertoire-from-storage.usecase.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "community": 0,
+      "norm_label": "sync-repertoire-from-storage.usecase.ts"
+    },
+    {
+      "label": "StorageProviderDto",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageproviderdto",
+      "community": 0,
+      "norm_label": "storageproviderdto"
+    },
+    {
+      "label": "StorageEntryDto",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageentrydto",
+      "community": 0,
+      "norm_label": "storageentrydto"
+    },
+    {
+      "label": "GroupedSongEntries",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_groupedsongentries",
+      "community": 0,
+      "norm_label": "groupedsongentries"
+    },
+    {
+      "label": "SyncRepertoireResult",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoireresult",
+      "community": 0,
+      "norm_label": "syncrepertoireresult"
+    },
+    {
+      "label": "parseEntryPath()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
+      "community": 0,
+      "norm_label": "parseentrypath()"
+    },
+    {
+      "label": "inferMimeType()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L68",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
+      "community": 0,
+      "norm_label": "infermimetype()"
+    },
+    {
+      "label": "SyncRepertoireFromStorageUseCase",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L80",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "community": 0,
+      "norm_label": "syncrepertoirefromstorageusecase"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L81",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L88",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "community": 0,
+      "norm_label": ".execute()"
+    },
+    {
+      "label": ".ensureChoir()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L219",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "community": 0,
+      "norm_label": ".ensurechoir()"
+    },
+    {
+      "label": ".ensurePresentation()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L235",
+      "_origin": "ast",
+      "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "community": 0,
+      "norm_label": ".ensurepresentation()"
     },
     {
       "label": "IconsSvg.tsx",
@@ -2207,7 +2357,7 @@
       "label": "choirRepository",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_choirrepository",
       "community": 7,
@@ -2217,7 +2367,7 @@
       "label": "presentationRepository",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_presentationrepository",
       "community": 7,
@@ -2227,7 +2377,7 @@
       "label": "songRepository",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_di_container_songrepository",
       "community": 7,
@@ -2237,7 +2387,7 @@
       "label": "dropboxFileStorage",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_dropboxfilestorage",
       "community": 7,
@@ -2247,7 +2397,7 @@
       "label": "googleDriveFileStorage",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L18",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_di_container_googledrivefilestorage",
       "community": 7,
@@ -2257,37 +2407,47 @@
       "label": "fileStorage",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L19",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_di_container_filestorage",
-      "community": 40,
+      "community": 83,
       "norm_label": "filestorage"
     },
     {
       "label": "loadHomeUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_di_container_loadhomeusecase",
-      "community": 7,
+      "community": 42,
       "norm_label": "loadhomeusecase"
     },
     {
       "label": "listRepertoireUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L33",
+      "source_location": "L34",
       "_origin": "ast",
       "id": "apps_web_src_di_container_listrepertoireusecase",
       "community": 7,
       "norm_label": "listrepertoireusecase"
     },
     {
+      "label": "syncRepertoireFromStorageUseCase",
+      "file_type": "code",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "apps_web_src_di_container_syncrepertoirefromstorageusecase",
+      "community": 7,
+      "norm_label": "syncrepertoirefromstorageusecase"
+    },
+    {
       "label": "savePresentationUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L39",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savepresentationusecase",
       "community": 7,
@@ -2297,7 +2457,7 @@
       "label": "saveSongUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L40",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savesongusecase",
       "community": 7,
@@ -2307,7 +2467,7 @@
       "label": "uploadFileUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L41",
+      "source_location": "L48",
       "_origin": "ast",
       "id": "apps_web_src_di_container_uploadfileusecase",
       "community": 7,
@@ -2317,7 +2477,7 @@
       "label": "deleteSongPermanentlyUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L42",
+      "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_di_container_deletesongpermanentlyusecase",
       "community": 7,
@@ -2330,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 0,
+      "community": 40,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2340,7 +2500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 0,
+      "community": 74,
       "norm_label": "audiolabel"
     },
     {
@@ -2350,7 +2510,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 0,
+      "community": 74,
       "norm_label": "filetype"
     },
     {
@@ -2380,7 +2540,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audio_labels",
-      "community": 0,
+      "community": 74,
       "norm_label": "audio_labels"
     },
     {
@@ -2410,7 +2570,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto_savesongdto",
-      "community": 0,
+      "community": 73,
       "norm_label": "savesongdto"
     },
     {
@@ -2440,7 +2600,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_presentation",
-      "community": 40,
+      "community": 0,
       "norm_label": "presentation"
     },
     {
@@ -2450,7 +2610,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_song",
-      "community": 0,
+      "community": 42,
       "norm_label": "song"
     },
     {
@@ -2460,7 +2620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 0,
+      "community": 74,
       "norm_label": "song-file.ts"
     },
     {
@@ -2470,7 +2630,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 0,
+      "community": 74,
       "norm_label": "songfile"
     },
     {
@@ -2480,7 +2640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 0,
+      "community": 42,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2490,7 +2650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 0,
+      "community": 42,
       "norm_label": "domainerror"
     },
     {
@@ -2500,7 +2660,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 0,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -2510,7 +2670,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror",
-      "community": 0,
+      "community": 42,
       "norm_label": "filelimiterror"
     },
     {
@@ -2520,7 +2680,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror_constructor",
-      "community": 0,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -2530,7 +2690,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror",
-      "community": 0,
+      "community": 73,
       "norm_label": "validationerror"
     },
     {
@@ -2540,7 +2700,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror_constructor",
-      "community": 0,
+      "community": 73,
       "norm_label": ".constructor()"
     },
     {
@@ -2620,7 +2780,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_put",
-      "community": 0,
+      "community": 88,
       "norm_label": ".put()"
     },
     {
@@ -2640,7 +2800,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_delete",
-      "community": 0,
+      "community": 88,
       "norm_label": ".delete()"
     },
     {
@@ -2680,7 +2840,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_findbyid",
-      "community": 40,
+      "community": 0,
       "norm_label": ".findbyid()"
     },
     {
@@ -2710,7 +2870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository",
-      "community": 0,
+      "community": 73,
       "norm_label": "isong.repository.ts"
     },
     {
@@ -2720,7 +2880,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
-      "community": 0,
+      "community": 73,
       "norm_label": "isongrepository"
     },
     {
@@ -2740,7 +2900,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_listbypresentation",
-      "community": 0,
+      "community": 73,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -2750,7 +2910,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_findbyid",
-      "community": 0,
+      "community": 88,
       "norm_label": ".findbyid()"
     },
     {
@@ -2760,7 +2920,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save",
-      "community": 0,
+      "community": 73,
       "norm_label": ".save()"
     },
     {
@@ -2770,7 +2930,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_deletepermanently",
-      "community": 0,
+      "community": 88,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -2780,7 +2940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_spec",
-      "community": 0,
+      "community": 42,
       "norm_label": "song.service.spec.ts"
     },
     {
@@ -2790,7 +2950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service",
-      "community": 0,
+      "community": 42,
       "norm_label": "song.service.ts"
     },
     {
@@ -2800,7 +2960,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_normalizesearchtext",
-      "community": 0,
+      "community": 42,
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -2810,7 +2970,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 0,
+      "community": 57,
       "norm_label": "songstatus"
     },
     {
@@ -2820,7 +2980,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 0,
+      "community": 42,
       "norm_label": "computesongstatus()"
     },
     {
@@ -2830,7 +2990,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_pendingsong",
-      "community": 0,
+      "community": 42,
       "norm_label": "pendingsong"
     },
     {
@@ -2840,7 +3000,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_listpendingattention",
-      "community": 0,
+      "community": 42,
       "norm_label": "listpendingattention()"
     },
     {
@@ -2860,7 +3020,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 0,
+      "community": 42,
       "norm_label": "validatefileupload()"
     },
     {
@@ -2870,7 +3030,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_formatfilesize",
-      "community": 0,
+      "community": 74,
       "norm_label": "formatfilesize()"
     },
     {
@@ -2880,7 +3040,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 0,
+      "community": 42,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -2890,7 +3050,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_spec",
-      "community": 40,
+      "community": 83,
       "norm_label": "storage-configurator.service.spec.ts"
     },
     {
@@ -2900,7 +3060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service",
-      "community": 40,
+      "community": 83,
       "norm_label": "storage-configurator.service.ts"
     },
     {
@@ -2910,7 +3070,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
-      "community": 40,
+      "community": 83,
       "norm_label": "clientstorageprovider"
     },
     {
@@ -2920,7 +3080,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_storageselectionstate",
-      "community": 40,
+      "community": 83,
       "norm_label": "storageselectionstate"
     },
     {
@@ -2930,7 +3090,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_resolvestorageselection",
-      "community": 40,
+      "community": 83,
       "norm_label": "resolvestorageselection()"
     },
     {
@@ -2940,7 +3100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_spec",
-      "community": 0,
+      "community": 98,
       "norm_label": "storage-path.service.spec.ts"
     },
     {
@@ -2950,7 +3110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 0,
+      "community": 98,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -2960,7 +3120,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 0,
+      "community": 98,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
@@ -2970,7 +3130,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 0,
+      "community": 74,
       "norm_label": "detectedvoicelabelresult"
     },
     {
@@ -2980,7 +3140,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
-      "community": 0,
+      "community": 98,
       "norm_label": "sanitizefoldername()"
     },
     {
@@ -2990,7 +3150,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
-      "community": 0,
+      "community": 98,
       "norm_label": "buildhumanstoragekey()"
     },
     {
@@ -3000,7 +3160,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 0,
+      "community": 98,
       "norm_label": "normalizeformatch()"
     },
     {
@@ -3010,7 +3170,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 0,
+      "community": 98,
       "norm_label": "hastoken()"
     },
     {
@@ -3020,7 +3180,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 0,
+      "community": 98,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -3200,7 +3360,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_i18n_use_i18n_usei18n",
-      "community": 40,
+      "community": 57,
       "norm_label": "usei18n()"
     },
     {
@@ -3510,7 +3670,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage",
-      "community": 42,
+      "community": 4,
       "norm_label": "compositefilestorage"
     },
     {
@@ -3530,7 +3690,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_setprovider",
-      "community": 42,
+      "community": 4,
       "norm_label": ".setprovider()"
     },
     {
@@ -3540,7 +3700,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_getproviderid",
-      "community": 42,
+      "community": 4,
       "norm_label": ".getproviderid()"
     },
     {
@@ -3550,7 +3710,7 @@
       "source_location": "L37",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_resolvestorage",
-      "community": 42,
+      "community": 4,
       "norm_label": ".resolvestorage()"
     },
     {
@@ -3560,7 +3720,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_put",
-      "community": 42,
+      "community": 4,
       "norm_label": ".put()"
     },
     {
@@ -3570,7 +3730,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_get",
-      "community": 42,
+      "community": 4,
       "norm_label": ".get()"
     },
     {
@@ -3580,7 +3740,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage_delete",
-      "community": 42,
+      "community": 4,
       "norm_label": ".delete()"
     },
     {
@@ -3650,7 +3810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_spec",
-      "community": 73,
+      "community": 7,
       "norm_label": "google-drive-file.storage.spec.ts"
     },
     {
@@ -3660,7 +3820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage",
-      "community": 73,
+      "community": 7,
       "norm_label": "google-drive-file.storage.ts"
     },
     {
@@ -3670,7 +3830,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage",
-      "community": 73,
+      "community": 7,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -3680,7 +3840,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_put",
-      "community": 73,
+      "community": 7,
       "norm_label": ".put()"
     },
     {
@@ -3690,7 +3850,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_get",
-      "community": 73,
+      "community": 7,
       "norm_label": ".get()"
     },
     {
@@ -3700,7 +3860,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_delete",
-      "community": 73,
+      "community": 7,
       "norm_label": ".delete()"
     },
     {
@@ -3720,7 +3880,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage",
-      "community": 102,
+      "community": 17,
       "norm_label": "indexeddbfilestorage"
     },
     {
@@ -3730,7 +3890,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_put",
-      "community": 102,
+      "community": 17,
       "norm_label": ".put()"
     },
     {
@@ -3740,7 +3900,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_get",
-      "community": 102,
+      "community": 17,
       "norm_label": ".get()"
     },
     {
@@ -3750,7 +3910,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_delete",
-      "community": 102,
+      "community": 17,
       "norm_label": ".delete()"
     },
     {
@@ -3840,7 +4000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge",
-      "community": 40,
+      "community": 103,
       "norm_label": "badge.tsx"
     },
     {
@@ -3850,7 +4010,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badgeprops",
-      "community": 40,
+      "community": 103,
       "norm_label": "badgeprops"
     },
     {
@@ -3860,7 +4020,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_variant_classes",
-      "community": 40,
+      "community": 103,
       "norm_label": "variant_classes"
     },
     {
@@ -3870,7 +4030,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badge",
-      "community": 40,
+      "community": 103,
       "norm_label": "badge()"
     },
     {
@@ -3930,7 +4090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card",
-      "community": 40,
+      "community": 99,
       "norm_label": "card.tsx"
     },
     {
@@ -3940,7 +4100,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card_cardprops",
-      "community": 40,
+      "community": 99,
       "norm_label": "cardprops"
     },
     {
@@ -3950,7 +4110,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_card_card",
-      "community": 40,
+      "community": 99,
       "norm_label": "card()"
     },
     {
@@ -3990,7 +4150,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate",
-      "community": 40,
+      "community": 99,
       "norm_label": "emptystate.tsx"
     },
     {
@@ -4000,7 +4160,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystateprops",
-      "community": 40,
+      "community": 99,
       "norm_label": "emptystateprops"
     },
     {
@@ -4010,7 +4170,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystate",
-      "community": 40,
+      "community": 99,
       "norm_label": "emptystate()"
     },
     {
@@ -4050,7 +4210,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector",
-      "community": 40,
+      "community": 57,
       "norm_label": "languageselector.tsx"
     },
     {
@@ -4060,7 +4220,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector_options",
-      "community": 40,
+      "community": 57,
       "norm_label": "options"
     },
     {
@@ -4070,7 +4230,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector_languageselector",
-      "community": 40,
+      "community": 57,
       "norm_label": "languageselector()"
     },
     {
@@ -4080,7 +4240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard",
-      "community": 40,
+      "community": 57,
       "norm_label": "presentationcard.tsx"
     },
     {
@@ -4090,7 +4250,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcardprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "presentationcardprops"
     },
     {
@@ -4100,7 +4260,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcard",
-      "community": 40,
+      "community": 57,
       "norm_label": "presentationcard()"
     },
     {
@@ -4110,7 +4270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters",
-      "community": 40,
+      "community": 57,
       "norm_label": "repertoirefilters.tsx"
     },
     {
@@ -4120,7 +4280,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefiltersprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "repertoirefiltersprops"
     },
     {
@@ -4130,7 +4290,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefilters",
-      "community": 40,
+      "community": 57,
       "norm_label": "repertoirefilters()"
     },
     {
@@ -4140,7 +4300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard",
-      "community": 40,
+      "community": 57,
       "norm_label": "songcard.tsx"
     },
     {
@@ -4150,7 +4310,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcardprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "songcardprops"
     },
     {
@@ -4160,7 +4320,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcard",
-      "community": 40,
+      "community": 57,
       "norm_label": "songcard()"
     },
     {
@@ -4170,7 +4330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector",
-      "community": 40,
+      "community": 83,
       "norm_label": "storageproviderselector.tsx"
     },
     {
@@ -4180,7 +4340,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselectorprops",
-      "community": 40,
+      "community": 83,
       "norm_label": "storageproviderselectorprops"
     },
     {
@@ -4190,7 +4350,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselector",
-      "community": 40,
+      "community": 57,
       "norm_label": "storageproviderselector()"
     },
     {
@@ -4240,7 +4400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 0,
+      "community": 42,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -4250,7 +4410,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersectionprops",
-      "community": 0,
+      "community": 42,
       "norm_label": "homechoristersectionprops"
     },
     {
@@ -4260,7 +4420,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 0,
+      "community": 42,
       "norm_label": "homechoristersection()"
     },
     {
@@ -4270,7 +4430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 0,
+      "community": 42,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -4280,7 +4440,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsectionprops",
-      "community": 0,
+      "community": 42,
       "norm_label": "homeconductorsectionprops"
     },
     {
@@ -4290,7 +4450,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 0,
+      "community": 42,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -4300,7 +4460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 0,
+      "community": 42,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -4310,7 +4470,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 0,
+      "community": 42,
       "norm_label": "homescreen()"
     },
     {
@@ -4320,7 +4480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion",
-      "community": 40,
+      "community": 57,
       "norm_label": "manageaccordion.tsx"
     },
     {
@@ -4330,7 +4490,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordionprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "manageaccordionprops"
     },
     {
@@ -4340,7 +4500,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordion",
-      "community": 40,
+      "community": 57,
       "norm_label": "manageaccordion()"
     },
     {
@@ -4350,7 +4510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform",
-      "community": 40,
+      "community": 57,
       "norm_label": "managepresentationform.tsx"
     },
     {
@@ -4360,7 +4520,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "storageselectorprops"
     },
     {
@@ -4370,7 +4530,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
-      "community": 40,
+      "community": 57,
       "norm_label": "managepresentationformprops"
     },
     {
@@ -4380,7 +4540,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
-      "community": 40,
+      "community": 57,
       "norm_label": "managepresentationform()"
     },
     {
@@ -4410,7 +4570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform",
-      "community": 0,
+      "community": 74,
       "norm_label": "managesongform.tsx"
     },
     {
@@ -4420,7 +4580,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 0,
+      "community": 74,
       "norm_label": "managesongformprops"
     },
     {
@@ -4430,7 +4590,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
-      "community": 0,
+      "community": 74,
       "norm_label": "managesongform()"
     },
     {
@@ -4447,7 +4607,7 @@
       "label": "RepertoireScreen()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L15",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "community": 40,
@@ -5894,6 +6054,16 @@
       "norm_label": "pnpm"
     },
     {
+      "label": "deploy-fly.ps1",
+      "file_type": "code",
+      "source_file": "scripts/deploy-fly.ps1",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "scripts_deploy_fly",
+      "community": 110,
+      "norm_label": "deploy-fly.ps1"
+    },
+    {
       "label": "lib.rs",
       "file_type": "code",
       "source_file": "worker/src/lib.rs",
@@ -6149,8 +6319,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
-      "community": 10,
+      "id": "docs_prd",
+      "community": 1,
       "norm_label": "prd.md"
     },
     {
@@ -6159,7 +6329,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "id": "docs_prd_prd_kit_de_ensaio_do_coral",
       "community": 10,
       "norm_label": "prd \u2014 kit de ensaio do coral"
     },
@@ -6169,7 +6339,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
+      "id": "docs_prd_vis\u00e3o_geral",
       "community": 10,
       "norm_label": "visao geral"
     },
@@ -6179,7 +6349,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "id": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "community": 10,
       "norm_label": "usuarios e papeis"
     },
@@ -6189,7 +6359,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
+      "id": "docs_prd_escopo_por_etapas",
       "community": 10,
       "norm_label": "escopo por etapas"
     },
@@ -6199,7 +6369,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "id": "docs_prd_etapa_1_requisitos_funcionais",
       "community": 10,
       "norm_label": "etapa 1 \u2014 requisitos funcionais"
     },
@@ -6209,7 +6379,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
+      "id": "docs_prd_acesso",
       "community": 10,
       "norm_label": "acesso"
     },
@@ -6219,7 +6389,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
+      "id": "docs_prd_repert\u00f3rio",
       "community": 10,
       "norm_label": "repertorio"
     },
@@ -6229,7 +6399,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
+      "id": "docs_prd_estudo_da_m\u00fasica",
       "community": 10,
       "norm_label": "estudo da musica"
     },
@@ -6239,7 +6409,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
+      "id": "docs_prd_painel_do_regente",
       "community": 10,
       "norm_label": "painel do regente"
     },
@@ -6249,7 +6419,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "id": "docs_prd_telas",
       "community": 10,
       "norm_label": "telas"
     },
@@ -6259,7 +6429,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
+      "id": "docs_prd_tela_0_primeiro_acesso",
       "community": 10,
       "norm_label": "tela 0 \u2014 primeiro acesso"
     },
@@ -6269,7 +6439,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
+      "id": "docs_prd_tela_1_repert\u00f3rio",
       "community": 10,
       "norm_label": "tela 1 \u2014 repertorio"
     },
@@ -6279,7 +6449,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "id": "docs_prd_tela_2_estudo_da_m\u00fasica",
       "community": 10,
       "norm_label": "tela 2 \u2014 estudo da musica"
     },
@@ -6289,7 +6459,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
+      "id": "docs_prd_tela_3_painel_do_regente",
       "community": 10,
       "norm_label": "tela 3 \u2014 painel do regente"
     },
@@ -6299,7 +6469,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "id": "docs_prd_tela_4_membros_do_coral_etapa_3",
       "community": 10,
       "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
     },
@@ -6309,7 +6479,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "id": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "community": 10,
       "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
     },
@@ -6319,7 +6489,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "id": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "community": 10,
       "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
     },
@@ -6329,7 +6499,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "id": "docs_prd_etapa_2_requisitos_funcionais",
       "community": 10,
       "norm_label": "etapa 2 \u2014 requisitos funcionais"
     },
@@ -6339,7 +6509,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
+      "id": "docs_prd_app_montador_de_treino_desktop",
       "community": 10,
       "norm_label": "app montador de treino (desktop)"
     },
@@ -6349,7 +6519,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
+      "id": "docs_prd_tela_treinar_pwa",
       "community": 10,
       "norm_label": "tela treinar (pwa)"
     },
@@ -6359,7 +6529,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "id": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "community": 10,
       "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
     },
@@ -6369,7 +6539,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "id": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "community": 10,
       "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
     },
@@ -6379,7 +6549,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
+      "id": "docs_prd_requisitos_n\u00e3o_funcionais",
       "community": 10,
       "norm_label": "requisitos nao funcionais"
     },
@@ -6389,7 +6559,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "id": "docs_prd_arquitetura_e_stack",
       "community": 10,
       "norm_label": "arquitetura e stack"
     },
@@ -6399,7 +6569,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
+      "id": "docs_prd_modelo_de_dados",
       "community": 10,
       "norm_label": "modelo de dados"
     },
@@ -6409,7 +6579,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
+      "id": "docs_prd_formato_do_pacote_de_treino",
       "community": 10,
       "norm_label": "formato do pacote de treino"
     },
@@ -6419,7 +6589,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "community": 10,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
@@ -6429,7 +6599,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
+      "id": "docs_prd_m\u00e9tricas_de_sucesso",
       "community": 10,
       "norm_label": "metricas de sucesso"
     },
@@ -6439,7 +6609,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
+      "id": "docs_prd_riscos",
       "community": 10,
       "norm_label": "riscos"
     },
@@ -6449,7 +6619,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
+      "id": "docs_prd_quest\u00f5es_em_aberto",
       "community": 10,
       "norm_label": "questoes em aberto"
     },
@@ -6459,7 +6629,7 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
+      "id": "docs_prd_fora_de_escopo",
       "community": 10,
       "norm_label": "fora de escopo"
     },
@@ -6469,8 +6639,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "community": 57,
+      "id": "docs_design_system",
+      "community": 1,
       "norm_label": "design-system.md"
     },
     {
@@ -6479,8 +6649,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
-      "community": 57,
+      "id": "docs_design_system_overview",
+      "community": 1,
       "norm_label": "overview"
     },
     {
@@ -6489,8 +6659,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
-      "community": 57,
+      "id": "docs_design_system_colors",
+      "community": 1,
       "norm_label": "colors"
     },
     {
@@ -6499,8 +6669,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
-      "community": 57,
+      "id": "docs_design_system_regras_de_uso_das_cores",
+      "community": 1,
       "norm_label": "regras de uso das cores"
     },
     {
@@ -6509,8 +6679,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
-      "community": 57,
+      "id": "docs_design_system_typography",
+      "community": 1,
       "norm_label": "typography"
     },
     {
@@ -6519,8 +6689,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
-      "community": 57,
+      "id": "docs_design_system_layout_spacing",
+      "community": 1,
       "norm_label": "layout & spacing"
     },
     {
@@ -6529,8 +6699,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
-      "community": 57,
+      "id": "docs_design_system_elevation_depth",
+      "community": 1,
       "norm_label": "elevation & depth"
     },
     {
@@ -6539,8 +6709,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
-      "community": 57,
+      "id": "docs_design_system_shapes",
+      "community": 1,
       "norm_label": "shapes"
     },
     {
@@ -6549,8 +6719,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
-      "community": 57,
+      "id": "docs_design_system_motion_micro_interaction",
+      "community": 1,
       "norm_label": "motion & micro-interaction"
     },
     {
@@ -6559,8 +6729,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
-      "community": 57,
+      "id": "docs_design_system_voice_content_strategy",
+      "community": 1,
       "norm_label": "voice & content strategy"
     },
     {
@@ -6569,8 +6739,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
-      "community": 57,
+      "id": "docs_design_system_components",
+      "community": 1,
       "norm_label": "components"
     },
     {
@@ -6579,8 +6749,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "_origin": "ast",
-      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
-      "community": 57,
+      "id": "docs_design_system_changelog",
+      "community": 1,
       "norm_label": "changelog"
     },
     {
@@ -8746,6 +8916,276 @@
     {
       "label": "concept.md",
       "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_concept",
+      "community": 105,
+      "norm_label": "concept.md"
+    },
+    {
+      "label": "Vis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_concept_vis\u00e3o",
+      "community": 105,
+      "norm_label": "visao"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_design",
+      "community": 106,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 A\u00e7\u00f5es e Sync no Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
+      "community": 106,
+      "norm_label": "design \u2014 acoes e sync no repertorio"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal",
+      "community": 104,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela de Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "community": 104,
+      "norm_label": "proposal \u2014 acoes e sincronizacao na tela de repertorio"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_why",
+      "community": 104,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_what_changes",
+      "community": 104,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
+      "community": 97,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "community": 97,
+      "norm_label": "spec \u2014 acoes e sincronizacao na tela `/repertorio`"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "community": 97,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Bot\u00e3o `+ Mais m\u00fasicas` Fiel ao Design Alvorada Arcade",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "community": 97,
+      "norm_label": "requirement: botao `+ mais musicas` fiel ao design alvorada arcade"
+    },
+    {
+      "label": "Scenario: Repert\u00f3rio vazio em modo regente",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "community": 97,
+      "norm_label": "scenario: repertorio vazio em modo regente"
+    },
+    {
+      "label": "Requirement: Sincroniza\u00e7\u00e3o com Provedores de Storage no `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "community": 97,
+      "norm_label": "requirement: sincronizacao com provedores de storage no `/repertorio`"
+    },
+    {
+      "label": "Scenario: Sincronizar m\u00fasicas da nuvem",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "community": 97,
+      "norm_label": "scenario: sincronizar musicas da nuvem"
+    },
+    {
+      "label": "Requirement: Docker Compose com `.env` e Script de Deploy Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "community": 97,
+      "norm_label": "requirement: docker compose com `.env` e script de deploy fly.io"
+    },
+    {
+      "label": "Scenario: Subir container local e publicar no Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
+      "community": 97,
+      "norm_label": "scenario: subir container local e publicar no fly.io"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "community": 102,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_0_branch",
+      "community": 102,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Sync & Use Case",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_1_sync_use_case",
+      "community": 102,
+      "norm_label": "1. sync & use case"
+    },
+    {
+      "label": "2. UI Alvorada Arcade (`/repertorio`) + i18n",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
+      "community": 102,
+      "norm_label": "2. ui alvorada arcade (`/repertorio`) + i18n"
+    },
+    {
+      "label": "3. Infraestrutura Docker Compose & Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
+      "community": 102,
+      "norm_label": "3. infraestrutura docker compose & fly.io"
+    },
+    {
+      "label": "4. Testes, Arquivamento & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
+      "community": 102,
+      "norm_label": "4. testes, arquivamento & pr"
+    },
+    {
+      "label": "use-cases.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_use_cases",
+      "community": 107,
+      "norm_label": "use-cases.md"
+    },
+    {
+      "label": "UC-01: Incluir ou sincronizar m\u00fasicas a partir de `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
+      "community": 107,
+      "norm_label": "uc-01: incluir ou sincronizar musicas a partir de `/repertorio`"
+    },
+    {
+      "label": "ux-design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_ux_design",
+      "community": 108,
+      "norm_label": "ux-design.md"
+    },
+    {
+      "label": "UX Design \u2014 Tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
+      "community": 108,
+      "norm_label": "ux design \u2014 tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)"
+    },
+    {
+      "label": "concept.md",
+      "file_type": "document",
       "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/concept.md",
       "source_location": "L1",
       "_origin": "ast",
@@ -8952,276 +9392,6 @@
       "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_ux_design",
       "community": 100,
       "norm_label": "ux-design.md"
-    },
-    {
-      "label": "concept.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_concept",
-      "community": 96,
-      "norm_label": "concept.md"
-    },
-    {
-      "label": "Vis\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_concept_vis\u00e3o",
-      "community": 96,
-      "norm_label": "visao"
-    },
-    {
-      "label": "design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_design",
-      "community": 97,
-      "norm_label": "design.md"
-    },
-    {
-      "label": "Design \u2014 A\u00e7\u00f5es e Sync no Repert\u00f3rio",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
-      "community": 97,
-      "norm_label": "design \u2014 acoes e sync no repertorio"
-    },
-    {
-      "label": "proposal.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_proposal",
-      "community": 88,
-      "norm_label": "proposal.md"
-    },
-    {
-      "label": "Proposal \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela de Repert\u00f3rio",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
-      "community": 88,
-      "norm_label": "proposal \u2014 acoes e sincronizacao na tela de repertorio"
-    },
-    {
-      "label": "Why",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_why",
-      "community": 88,
-      "norm_label": "why"
-    },
-    {
-      "label": "What Changes",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_what_changes",
-      "community": 88,
-      "norm_label": "what changes"
-    },
-    {
-      "label": "spec.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
-      "community": 74,
-      "norm_label": "spec.md"
-    },
-    {
-      "label": "Spec \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela `/repertorio`",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
-      "community": 74,
-      "norm_label": "spec \u2014 acoes e sincronizacao na tela `/repertorio`"
-    },
-    {
-      "label": "ADDED Requirements",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
-      "community": 74,
-      "norm_label": "added requirements"
-    },
-    {
-      "label": "Requirement: Bot\u00e3o `+ Mais m\u00fasicas` Fiel ao Design Alvorada Arcade",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
-      "community": 74,
-      "norm_label": "requirement: botao `+ mais musicas` fiel ao design alvorada arcade"
-    },
-    {
-      "label": "Scenario: Repert\u00f3rio vazio em modo regente",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
-      "community": 74,
-      "norm_label": "scenario: repertorio vazio em modo regente"
-    },
-    {
-      "label": "Requirement: Sincroniza\u00e7\u00e3o com Provedores de Storage no `/repertorio`",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
-      "community": 74,
-      "norm_label": "requirement: sincronizacao com provedores de storage no `/repertorio`"
-    },
-    {
-      "label": "Scenario: Sincronizar m\u00fasicas da nuvem",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
-      "community": 74,
-      "norm_label": "scenario: sincronizar musicas da nuvem"
-    },
-    {
-      "label": "Requirement: Docker Compose com `.env` e Script de Deploy Fly.io",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
-      "community": 74,
-      "norm_label": "requirement: docker compose com `.env` e script de deploy fly.io"
-    },
-    {
-      "label": "Scenario: Subir container local e publicar no Fly.io",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L22",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
-      "community": 74,
-      "norm_label": "scenario: subir container local e publicar no fly.io"
-    },
-    {
-      "label": "tasks.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "community": 83,
-      "norm_label": "tasks.md"
-    },
-    {
-      "label": "0. Branch",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_0_branch",
-      "community": 83,
-      "norm_label": "0. branch"
-    },
-    {
-      "label": "1. Sync & Use Case",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_1_sync_use_case",
-      "community": 83,
-      "norm_label": "1. sync & use case"
-    },
-    {
-      "label": "2. UI Alvorada Arcade (`/repertorio`) + i18n",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
-      "community": 83,
-      "norm_label": "2. ui alvorada arcade (`/repertorio`) + i18n"
-    },
-    {
-      "label": "3. Infraestrutura Docker Compose & Fly.io",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
-      "community": 83,
-      "norm_label": "3. infraestrutura docker compose & fly.io"
-    },
-    {
-      "label": "4. Testes, Arquivamento & PR",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
-      "community": 83,
-      "norm_label": "4. testes, arquivamento & pr"
-    },
-    {
-      "label": "use-cases.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_use_cases",
-      "community": 98,
-      "norm_label": "use-cases.md"
-    },
-    {
-      "label": "UC-01: Incluir ou sincronizar m\u00fasicas a partir de `/repertorio`",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
-      "community": 98,
-      "norm_label": "uc-01: incluir ou sincronizar musicas a partir de `/repertorio`"
-    },
-    {
-      "label": "ux-design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_ux_design",
-      "community": 99,
-      "norm_label": "ux-design.md"
-    },
-    {
-      "label": "UX Design \u2014 Tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
-      "community": 99,
-      "norm_label": "ux design \u2014 tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)"
     },
     {
       "label": "spec.md",
@@ -9622,6 +9792,106 @@
       "id": "openspec_specs_painel_do_regente_spec_scenario_regente_exclui_m\u00fasica_permanentemente",
       "community": 22,
       "norm_label": "scenario: regente exclui musica permanentemente"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec",
+      "community": 96,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "repertoire-actions Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_repertoire_actions_specification",
+      "community": 96,
+      "norm_label": "repertoire-actions specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_purpose",
+      "community": 96,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_requirements",
+      "community": 96,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Bot\u00e3o `+ Mais m\u00fasicas` Fiel ao Design Alvorada Arcade",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "community": 96,
+      "norm_label": "requirement: botao `+ mais musicas` fiel ao design alvorada arcade"
+    },
+    {
+      "label": "Scenario: Repert\u00f3rio vazio em modo regente",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "community": 96,
+      "norm_label": "scenario: repertorio vazio em modo regente"
+    },
+    {
+      "label": "Requirement: Sincroniza\u00e7\u00e3o com Provedores de Storage no `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "community": 96,
+      "norm_label": "requirement: sincronizacao com provedores de storage no `/repertorio`"
+    },
+    {
+      "label": "Scenario: Sincronizar m\u00fasicas da nuvem",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "community": 96,
+      "norm_label": "scenario: sincronizar musicas da nuvem"
+    },
+    {
+      "label": "Requirement: Docker Compose com `.env` e Script de Deploy Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "community": 96,
+      "norm_label": "requirement: docker compose com `.env` e script de deploy fly.io"
+    },
+    {
+      "label": "Scenario: Subir container local e publicar no Fly.io",
+      "file_type": "document",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
+      "community": 96,
+      "norm_label": "scenario: subir container local e publicar no fly.io"
     },
     {
       "label": "spec.md",
@@ -13337,7 +13607,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L4",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_application_hooks_use_user_role",
@@ -13447,7 +13717,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L4",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole",
@@ -13459,7 +13729,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L17",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
@@ -15034,7 +15304,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L5",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_application_use_cases_repertoire_list_repertoire_usecase",
@@ -15078,7 +15348,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L5",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_application_use_cases_repertoire_list_repertoire_usecase_repertoiredatadto",
@@ -15214,6 +15484,654 @@
       "target": "apps_web_src_domain_services_song_service_normalizesearchtext"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec_createinmemoryrepos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_entities_choir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_entities_choir_choir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_entities_choir_presentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_entities_choir_song",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_isong_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
+      "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_groupedsongentries",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L68",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageentrydto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageproviderdto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoireresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_choir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_choir_choir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_choir_presentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_choir_song",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_song_file",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_entities_song_file_songfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_isong_repository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_services_song_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_services_song_service_normalizesearchtext",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_services_storage_path_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "target": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_di_container",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L185",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L88",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_di_container",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L81",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
+      "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L142",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L148",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_listbychoir"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L144",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_listbychoir"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L206",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L124",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_domain_services_song_service_normalizesearchtext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L177",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
+      "target": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath"
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L219",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "target": "apps_web_src_domain_entities_choir_choir",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L220",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository_findbyslug"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L231",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
+      "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository_save"
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L235",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "target": "apps_web_src_domain_entities_choir_presentation",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L256",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_save"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
+      "source_location": "L241",
+      "weight": 1.0,
+      "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
+      "target": "apps_web_src_domain_services_song_service_normalizesearchtext"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/components/IconsSvg.tsx",
@@ -15307,7 +16225,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_choirrepository",
@@ -15317,7 +16235,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L42",
+      "source_location": "L49",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_deletesongpermanentlyusecase",
@@ -15327,7 +16245,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_dropboxfilestorage",
@@ -15337,7 +16255,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L19",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_filestorage",
@@ -15347,7 +16265,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_googledrivefilestorage",
@@ -15357,7 +16275,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L33",
+      "source_location": "L34",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_listrepertoireusecase",
@@ -15367,7 +16285,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_loadhomeusecase",
@@ -15377,7 +16295,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_presentationrepository",
@@ -15387,7 +16305,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L39",
+      "source_location": "L46",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_savepresentationusecase",
@@ -15397,7 +16315,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L40",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_savesongusecase",
@@ -15407,7 +16325,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_songrepository",
@@ -15417,7 +16335,17 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L41",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "apps_web_src_di_container",
+      "target": "apps_web_src_di_container_syncrepertoirefromstorageusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/di/container.ts",
+      "source_location": "L48",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_di_container_uploadfileusecase",
@@ -15428,7 +16356,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_choir_repository",
@@ -15439,7 +16367,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository",
@@ -15450,7 +16378,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_presentation_repository",
@@ -15461,7 +16389,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository",
@@ -15472,7 +16400,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_song_repository",
@@ -15483,7 +16411,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L9",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository",
@@ -15494,7 +16422,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_composite_file_storage",
@@ -15505,7 +16433,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_composite_file_storage_compositefilestorage",
@@ -15516,7 +16444,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_dropbox_file_storage",
@@ -15527,7 +16455,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L11",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage",
@@ -15538,7 +16466,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_google_drive_file_storage",
@@ -15549,7 +16477,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/di/container.ts",
-      "source_location": "L12",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_di_container",
       "target": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage",
@@ -15582,7 +16510,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_di_container",
@@ -15626,10 +16554,21 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_di_container_listrepertoireusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
+      "target": "apps_web_src_di_container_syncrepertoirefromstorageusecase",
       "confidence_score": 1.0
     },
     {
@@ -17803,7 +18742,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L7",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_domain_services_song_service",
@@ -17913,7 +18852,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L7",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_domain_services_song_service_classifysongbadge",
@@ -17925,7 +18864,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L108",
+      "source_location": "L174",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "target": "apps_web_src_domain_services_song_service_classifysongbadge"
@@ -18783,7 +19722,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L8",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_i18n_use_i18n",
@@ -19102,7 +20041,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L8",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_i18n_use_i18n_usei18n",
@@ -19114,7 +20053,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -19200,7 +20139,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L9",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_infrastructure_config_env",
@@ -20517,7 +21456,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_molecules_repertoirefilters",
@@ -20528,7 +21467,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefilters",
@@ -20559,7 +21498,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_molecules_songcard",
@@ -20570,7 +21509,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_molecules_songcard_songcard",
@@ -20697,7 +21636,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_organisms_bottomnav",
@@ -20752,7 +21691,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
@@ -21068,7 +22007,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L15",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
@@ -21079,7 +22018,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader",
@@ -21090,7 +22029,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader_screenheader",
@@ -23915,6 +24854,26 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "agents",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents",
+      "target": "docs_prd",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "AGENTS.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "agents",
       "target": "readme",
       "confidence_score": 1.0
     },
@@ -24006,6 +24965,26 @@
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_stack",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "README.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "readme",
+      "target": "docs_prd",
       "confidence_score": 1.0
     },
     {
@@ -24124,8 +25103,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "source": "docs_prd",
+      "target": "docs_prd_prd_kit_de_ensaio_do_coral",
       "confidence_score": 1.0
     },
     {
@@ -24134,8 +25113,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_arquitetura_e_stack",
       "confidence_score": 1.0
     },
     {
@@ -24144,8 +25123,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_escopo_por_etapas",
       "confidence_score": 1.0
     },
     {
@@ -24154,8 +25133,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_1_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -24164,8 +25143,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_2_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -24174,8 +25153,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "confidence_score": 1.0
     },
     {
@@ -24184,8 +25163,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "confidence_score": 1.0
     },
     {
@@ -24194,8 +25173,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_fora_de_escopo",
       "confidence_score": 1.0
     },
     {
@@ -24204,8 +25183,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_formato_do_pacote_de_treino",
       "confidence_score": 1.0
     },
     {
@@ -24214,8 +25193,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -24224,8 +25203,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_requisitos_n\u00e3o_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -24234,8 +25213,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_telas",
       "confidence_score": 1.0
     },
     {
@@ -24244,8 +25223,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "confidence_score": 1.0
     },
     {
@@ -24254,8 +25233,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
+      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "docs_prd_vis\u00e3o_geral",
       "confidence_score": 1.0
     },
     {
@@ -24264,8 +25243,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_acesso",
       "confidence_score": 1.0
     },
     {
@@ -24274,8 +25253,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -24284,8 +25263,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -24294,8 +25273,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
+      "source": "docs_prd_etapa_1_requisitos_funcionais",
+      "target": "docs_prd_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -24304,8 +25283,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_0_primeiro_acesso",
       "confidence_score": 1.0
     },
     {
@@ -24314,8 +25293,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_1_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -24324,8 +25303,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_2_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -24334,8 +25313,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_3_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -24344,8 +25323,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_4_membros_do_coral_etapa_3",
       "confidence_score": 1.0
     },
     {
@@ -24354,8 +25333,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -24364,8 +25343,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "source": "docs_prd_telas",
+      "target": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "confidence_score": 1.0
     },
     {
@@ -24374,8 +25353,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_app_montador_de_treino_desktop",
       "confidence_score": 1.0
     },
     {
@@ -24384,8 +25363,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
+      "source": "docs_prd_etapa_2_requisitos_funcionais",
+      "target": "docs_prd_tela_treinar_pwa",
       "confidence_score": 1.0
     },
     {
@@ -24394,8 +25373,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
+      "source": "docs_prd_arquitetura_e_stack",
+      "target": "docs_prd_modelo_de_dados",
       "confidence_score": 1.0
     },
     {
@@ -24404,8 +25383,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_m\u00e9tricas_de_sucesso",
       "confidence_score": 1.0
     },
     {
@@ -24414,8 +25393,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -24424,8 +25403,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
+      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "docs_prd_riscos",
       "confidence_score": 1.0
     },
     {
@@ -24434,8 +25413,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
+      "source": "docs_design_system",
+      "target": "docs_design_system_changelog",
       "confidence_score": 1.0
     },
     {
@@ -24444,8 +25423,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "source": "docs_design_system",
+      "target": "docs_design_system_colors",
       "confidence_score": 1.0
     },
     {
@@ -24454,8 +25433,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
+      "source": "docs_design_system",
+      "target": "docs_design_system_components",
       "confidence_score": 1.0
     },
     {
@@ -24464,8 +25443,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
+      "source": "docs_design_system",
+      "target": "docs_design_system_elevation_depth",
       "confidence_score": 1.0
     },
     {
@@ -24474,8 +25453,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
+      "source": "docs_design_system",
+      "target": "docs_design_system_layout_spacing",
       "confidence_score": 1.0
     },
     {
@@ -24484,8 +25463,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
+      "source": "docs_design_system",
+      "target": "docs_design_system_motion_micro_interaction",
       "confidence_score": 1.0
     },
     {
@@ -24494,8 +25473,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
+      "source": "docs_design_system",
+      "target": "docs_design_system_overview",
       "confidence_score": 1.0
     },
     {
@@ -24504,8 +25483,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
+      "source": "docs_design_system",
+      "target": "docs_design_system_shapes",
       "confidence_score": 1.0
     },
     {
@@ -24514,8 +25493,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
+      "source": "docs_design_system",
+      "target": "docs_design_system_typography",
       "confidence_score": 1.0
     },
     {
@@ -24524,8 +25503,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
+      "source": "docs_design_system",
+      "target": "docs_design_system_voice_content_strategy",
       "confidence_score": 1.0
     },
     {
@@ -24534,8 +25513,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "weight": 1.0,
-      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
-      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "source": "docs_design_system_colors",
+      "target": "docs_design_system_regras_de_uso_das_cores",
       "confidence_score": 1.0
     },
     {
@@ -26331,6 +27310,206 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_concept",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_concept_vis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_design",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_1_sync_use_case",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_use_cases",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_ux_design",
+      "target": "openspec_changes_archive_2026_12_15_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/concept.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -26466,206 +27645,6 @@
       "weight": 1.0,
       "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases",
       "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases_uc_01_valida\u00e7\u00e3o_visual_alvorada_arcade_em_repertorio_e_gerenciar",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_concept",
-      "target": "openspec_changes_repertorio_acoes_e_sync_concept_vis\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_design",
-      "target": "openspec_changes_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_proposal",
-      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L6",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
-      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_what_changes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
-      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_why",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
-      "source_location": "L22",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
-      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_0_branch",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_1_sync_use_case",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_3_infraestrutura_docker_compose_fly_io",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
-      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_4_testes_arquivamento_pr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_use_cases",
-      "target": "openspec_changes_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_repertorio_acoes_e_sync_ux_design",
-      "target": "openspec_changes_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
       "confidence_score": 1.0
     },
     {
@@ -27021,6 +28000,96 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec",
+      "target": "openspec_specs_repertoire_actions_spec_repertoire_actions_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_repertoire_actions_specification",
+      "target": "openspec_specs_repertoire_actions_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_repertoire_actions_specification",
+      "target": "openspec_specs_repertoire_actions_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirements",
+      "target": "openspec_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirements",
+      "target": "openspec_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirements",
+      "target": "openspec_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "target": "openspec_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "target": "openspec_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/repertoire-actions/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_specs_repertoire_actions_spec_requirement_docker_compose_com_env_e_script_de_deploy_fly_io",
+      "target": "openspec_specs_repertoire_actions_spec_scenario_subir_container_local_e_publicar_no_fly_io",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/repertorio-e-estudo/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -27280,5 +28349,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d2a6bb3953e974719c21f15cd85441c818a6be9e"
+  "built_at_commit": "ae7172b64d57bec60b05c471194ef45b842148c1"
 }

@@ -915,23 +915,23 @@
     "semantic_hash": ""
   },
   "openspec/changes/repertorio-acoes-e-sync/design.md": {
-    "mtime": 1797377267.4435225,
-    "ast_hash": "2cc2c9d4b33a0f955d6aa37242490d41",
+    "mtime": 1797377598.5424192,
+    "ast_hash": "d3e4abb193c708f5c40961bec3ef97e8",
     "semantic_hash": ""
   },
   "openspec/changes/repertorio-acoes-e-sync/proposal.md": {
-    "mtime": 1797377267.2127974,
-    "ast_hash": "1b0e3468ea1d9cf5cba0b6c3f2c524d7",
+    "mtime": 1797377598.4166088,
+    "ast_hash": "4dd14810eaa5ec7e2c1d8fda23f61609",
     "semantic_hash": ""
   },
   "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md": {
-    "mtime": 1797377267.2700768,
-    "ast_hash": "11d8d7929c3c7710eecb3f3191bc9a89",
+    "mtime": 1797377598.481004,
+    "ast_hash": "f2279e0075841c3b05139dcc5b0021fa",
     "semantic_hash": ""
   },
   "openspec/changes/repertorio-acoes-e-sync/tasks.md": {
-    "mtime": 1797377267.5015478,
-    "ast_hash": "28d8837b2af1ed91f5110089f867dc49",
+    "mtime": 1797377598.599976,
+    "ast_hash": "deb229eb91217d29a5135a774e26ed0d",
     "semantic_hash": ""
   },
   "openspec/changes/repertorio-acoes-e-sync/use-cases.md": {

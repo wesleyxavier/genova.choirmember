@@ -1,9 +1,11 @@
 "use client";
 
+import { RefreshCw } from "lucide-react";
+import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import type { RepertoireDataDto } from "@/application/use-cases/repertoire/list-repertoire.usecase";
-import { listRepertoireUseCase } from "@/di/container";
+import { listRepertoireUseCase, syncRepertoireFromStorageUseCase } from "@/di/container";
 import { classifySongBadge } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
 import { DEFAULT_CHOIR_SLUG } from "@/infrastructure/config/env";
@@ -21,6 +23,8 @@ export function RepertoireScreen() {
   const [selectedPresentationId, setSelectedPresentationId] = useState<string>("all");
   const [seenSongs, setSeenSongs] = useState<Record<string, boolean>>({});
   const [toast, setToast] = useState<string | null>(null);
+  const [hasConfiguredProvider, setHasConfiguredProvider] = useState(false);
+  const [syncing, setSyncing] = useState(false);
 
   useEffect(() => {
     let active = true;
@@ -32,10 +36,36 @@ export function RepertoireScreen() {
       .finally(() => {
         if (active) setLoading(false);
       });
+
+    fetch("/api/storage/providers")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((payload: { providers?: { configured?: boolean }[] } | null) => {
+        if (!active || !payload?.providers) return;
+        setHasConfiguredProvider(payload.providers.some((p) => p.configured === true));
+      })
+      .catch(() => {
+        // Ignore offline/network errors when checking optional cloud providers
+      });
+
     return () => {
       active = false;
     };
   }, []);
+
+  async function handleSync() {
+    if (syncing) return;
+    setSyncing(true);
+    try {
+      const result = await syncRepertoireFromStorageUseCase.execute(DEFAULT_CHOIR_SLUG);
+      const refreshed = await listRepertoireUseCase.execute(DEFAULT_CHOIR_SLUG, true);
+      setData(refreshed);
+      showToast(t.repertoire.syncSuccess.replace("{count}", String(result.importedCount)));
+    } catch {
+      showToast(t.manage.feedbackError);
+    } finally {
+      setSyncing(false);
+    }
+  }
 
   function showToast(msg: string) {
     setToast(msg);
@@ -56,6 +86,24 @@ export function RepertoireScreen() {
     [data]
   );
 
+  const moreSongsClassName =
+    "bg-[#F6E0BF] text-[#2B2118] hover:bg-[#F8E2C2] rounded-full px-6 py-2.5 text-sm font-bold inline-flex items-center gap-2 transition-colors";
+
+  const moreSongsButton =
+    role === "conductor" ? (
+      <Link href="/gerenciar" className={moreSongsClassName}>
+        {t.repertoire.moreSongs}
+      </Link>
+    ) : (
+      <button
+        type="button"
+        onClick={() => (hasConfiguredProvider ? void handleSync() : showToast(t.nav.soon))}
+        className={moreSongsClassName}
+      >
+        {t.repertoire.moreSongs}
+      </button>
+    );
+
   return (
     <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
       <ScreenHeader
@@ -74,6 +122,20 @@ export function RepertoireScreen() {
           onSelectPresentation={setSelectedPresentationId}
         />
 
+        {hasConfiguredProvider && (
+          <div className="flex justify-end">
+            <button
+              type="button"
+              onClick={() => void handleSync()}
+              disabled={syncing}
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F1E6D6] text-[#2B2118] hover:bg-[#EADDCB] text-xs font-bold transition-colors disabled:opacity-50"
+            >
+              <RefreshCw className={`w-3.5 h-3.5 ${syncing ? "animate-spin" : ""}`} />
+              {t.repertoire.syncStorage}
+            </button>
+          </div>
+        )}
+
         {loading ? (
           <div
             aria-label={t.common.loading}
@@ -90,41 +152,47 @@ export function RepertoireScreen() {
             <p className="text-xs text-[#6B5B4B]">
               {t.repertoire.emptyDescription}
             </p>
-            {search && (
-              <button
-                type="button"
-                onClick={() => setSearch("")}
-                className="px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold"
-              >
-                {t.common.cancel}
-              </button>
-            )}
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+              {search && (
+                <button
+                  type="button"
+                  onClick={() => setSearch("")}
+                  className="px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold"
+                >
+                  {t.common.cancel}
+                </button>
+              )}
+              {moreSongsButton}
+            </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {filteredSongs.map((song, idx) => {
-              const badge =
-                idx === 0 && !seenSongs[song.id]
-                  ? classifySongBadge(
-                      song.createdAt,
-                      song.updatedAt,
-                      null,
-                      Boolean(seenSongs[song.id])
-                    )
-                  : null;
-              return (
-                <SongCard
-                  key={song.id}
-                  song={song}
-                  presentationName={presentationMap.get(song.presentationId)}
-                  badge={badge}
-                  onClick={() => {
-                    setSeenSongs((prev) => ({ ...prev, [song.id]: true }));
-                    showToast(t.nav.soon);
-                  }}
-                />
-              );
-            })}
+          <div className="space-y-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+              {filteredSongs.map((song, idx) => {
+                const badge =
+                  idx === 0 && !seenSongs[song.id]
+                    ? classifySongBadge(
+                        song.createdAt,
+                        song.updatedAt,
+                        null,
+                        Boolean(seenSongs[song.id])
+                      )
+                    : null;
+                return (
+                  <SongCard
+                    key={song.id}
+                    song={song}
+                    presentationName={presentationMap.get(song.presentationId)}
+                    badge={badge}
+                    onClick={() => {
+                      setSeenSongs((prev) => ({ ...prev, [song.id]: true }));
+                      showToast(t.nav.soon);
+                    }}
+                  />
+                );
+              })}
+            </div>
+            <div className="flex justify-center pt-1">{moreSongsButton}</div>
           </div>
         )}
       </main>

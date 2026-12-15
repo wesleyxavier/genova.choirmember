@@ -1,0 +1,12 @@
+services:
+  web:
+    build:
+      context: ./apps/web
+      dockerfile: Dockerfile
+    env_file:
+      - ./apps/web/.env
+    environment:
+      - PORT=3000
+    ports:
+      - "${PORT:-3001}:3000"
+    restart: unless-stopped

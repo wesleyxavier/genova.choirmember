@@ -86,6 +86,9 @@ export const ptBR: Translations = {
     statusNoPdf: "Sem PDF",
     statusNoAudio: "Sem áudio",
     statusDraft: "Em edição",
+    moreSongs: "+ Mais músicas",
+    syncStorage: "Sincronizar nuvem",
+    syncSuccess: "Sincronização concluída ({count} arquivo(s))",
   },
   manage: {
     title: "Gerenciar Coral",

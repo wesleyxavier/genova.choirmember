@@ -4,6 +4,7 @@ import { SavePresentationUseCase } from "@/application/use-cases/manage/save-pre
 import { SaveSongUseCase } from "@/application/use-cases/manage/save-song.usecase";
 import { UploadFileUseCase } from "@/application/use-cases/manage/upload-file.usecase";
 import { ListRepertoireUseCase } from "@/application/use-cases/repertoire/list-repertoire.usecase";
+import { SyncRepertoireFromStorageUseCase } from "@/application/use-cases/repertoire/sync-repertoire-from-storage.usecase";
 import { IndexedDbChoirRepository } from "@/infrastructure/db/indexeddb-choir.repository";
 import { IndexedDbPresentationRepository } from "@/infrastructure/db/indexeddb-presentation.repository";
 import { IndexedDbSongRepository } from "@/infrastructure/db/indexeddb-song.repository";
@@ -31,6 +32,12 @@ export const loadHomeUseCase = new LoadHomeUseCase(
 );
 
 export const listRepertoireUseCase = new ListRepertoireUseCase(
+  choirRepository,
+  presentationRepository,
+  songRepository
+);
+
+export const syncRepertoireFromStorageUseCase = new SyncRepertoireFromStorageUseCase(
   choirRepository,
   presentationRepository,
   songRepository
