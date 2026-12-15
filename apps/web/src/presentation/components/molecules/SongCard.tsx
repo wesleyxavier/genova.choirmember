@@ -1,54 +1,79 @@
 "use client";
 
+import { ChevronRight, Music } from "lucide-react";
 import type { Song } from "@/domain/entities/choir";
-import { computeSongStatus, type SongStatus } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
-import { Badge } from "../atoms/Badge";
-import { Card } from "../atoms/Card";
 
-interface SongCardProps {
+export interface SongCardProps {
   song: Song;
   presentationName?: string;
+  badge?: "new" | "updated" | null;
+  onClick?: () => void;
 }
 
-function statusVariant(status: SongStatus): "success" | "warning" | "neutral" {
-  if (status === "ready") return "success";
-  if (status === "draft") return "neutral";
-  return "warning";
-}
-
-export function SongCard({ song, presentationName }: SongCardProps) {
+export function SongCard({
+  song,
+  presentationName,
+  badge,
+  onClick,
+}: SongCardProps) {
   const { t } = useI18n();
-  const status = computeSongStatus(song);
-
-  const statusText: Record<SongStatus, string> = {
-    ready: t.repertoire.statusReady,
-    no_pdf: t.repertoire.statusNoPdf,
-    no_audio: t.repertoire.statusNoAudio,
-    draft: t.repertoire.statusDraft,
-  };
 
   const activeAudios = song.files.filter((f) => f.type === "audio" && f.active);
   const audioSummary =
     activeAudios.length > 0
-      ? activeAudios.map((a) => t.audioLabels[a.label as keyof typeof t.audioLabels] ?? a.label).join(" • ")
+      ? activeAudios
+          .map(
+            (a) =>
+              t.audioLabels[a.label as keyof typeof t.audioLabels] ?? a.label
+          )
+          .join(" • ")
       : t.common.noAudio;
 
-  return (
-    <Card className="flex flex-col gap-2">
-      <div className="flex items-start justify-between gap-2">
-        <div>
-          <h3 className="text-base font-bold text-slate-900">{song.title}</h3>
+  const badgeText =
+    badge === "new"
+      ? t.repertoire.badgeNew
+      : badge === "updated"
+        ? t.repertoire.badgeUpdated
+        : null;
+
+  const content = (
+    <>
+      {badgeText && (
+        <span className="absolute -top-2 right-3 bg-[#E07B2C] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">
+          {badgeText}
+        </span>
+      )}
+      <div className="flex items-center gap-3 min-w-0">
+        <div className="w-9 h-9 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
+          <Music className="w-4 h-4 text-[#1F5236]" />
+        </div>
+        <div className="min-w-0">
+          <h3 className="font-bold text-sm md:text-base text-[#2B2118] truncate">
+            {song.title}
+          </h3>
+          <p className="text-xs text-[#6B5B4B] truncate">{audioSummary}</p>
           {presentationName && (
-            <p className="text-xs font-medium text-slate-500">{presentationName}</p>
+            <p className="text-[11px] text-[#6B5B4B]/80 truncate mt-0.5">
+              {presentationName}
+            </p>
           )}
         </div>
-        <Badge variant={statusVariant(status)}>{statusText[status]}</Badge>
       </div>
-      {song.note && <p className="text-sm text-slate-600">{song.note}</p>}
-      <div className="flex flex-wrap items-center gap-2 pt-1 text-xs text-slate-500">
-        <span>{audioSummary}</span>
-      </div>
-    </Card>
+      <ChevronRight className="w-4 h-4 text-[#6B5B4B] shrink-0" />
+    </>
   );
+
+  const cardClasses =
+    "coral-music-card p-4 text-left flex items-center justify-between gap-3 relative hover:brightness-[0.99] transition w-full";
+
+  if (onClick) {
+    return (
+      <button type="button" onClick={onClick} className={cardClasses}>
+        {content}
+      </button>
+    );
+  }
+
+  return <div className={cardClasses}>{content}</div>;
 }

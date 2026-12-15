@@ -6,100 +6,209 @@ import { useUserRole } from "@/application/hooks/use-user-role";
 import type { HomeDataDto } from "@/application/use-cases/home/load-home.usecase";
 import {
   deleteSongPermanentlyUseCase,
+  fileStorage,
   loadHomeUseCase,
   savePresentationUseCase,
   saveSongUseCase,
+  uploadFileUseCase,
 } from "@/di/container";
+import type { AudioLabel, FileType } from "@/domain/constants/choir.constants";
+import type { Song } from "@/domain/entities/choir";
+import { DomainError } from "@/domain/errors/domain.error";
 import { useI18n } from "@/i18n/use-i18n";
 import { DEFAULT_CHOIR_SLUG } from "@/infrastructure/config/env";
-import { Button } from "../atoms/Button";
-import { Card } from "../atoms/Card";
-import { Input } from "../atoms/Input";
 import { EmptyState } from "../molecules/EmptyState";
 import { FeedbackBanner } from "../molecules/FeedbackBanner";
-import { StorageProviderSelector } from "../molecules/StorageProviderSelector";
+import { BottomNav } from "./BottomNav";
+import { ManageAccordion } from "./ManageAccordion";
+import { ManageSongForm } from "./ManageSongForm";
+import { ScreenHeader } from "./ScreenHeader";
 
 export function ManageScreen() {
   const { t } = useI18n();
-  const [role] = useUserRole();
+  const [role, toggleRole] = useUserRole();
   const storage = useStorageProviders();
   const [data, setData] = useState<HomeDataDto | null>(null);
   const [loading, setLoading] = useState(true);
-  const [feedback, setFeedback] = useState<{ type: "success" | "error"; message: string } | null>(
-    null
-  );
+  const [feedback, setFeedback] = useState<{
+    type: "success" | "error";
+    message: string;
+  } | null>(null);
 
   const [presName, setPresName] = useState("");
+  const [selectedSongId, setSelectedSongId] = useState<string | null>(null);
+  const [isNewSong, setIsNewSong] = useState(true);
   const [songTitle, setSongTitle] = useState("");
   const [songNote, setSongNote] = useState("");
   const [songPresId, setSongPresId] = useState("");
 
+  const [playingKey, setPlayingKey] = useState<string | null>(null);
+  const [audioEl, setAudioEl] = useState<HTMLAudioElement | null>(null);
+
   const reload = useCallback(async () => {
     const res = await loadHomeUseCase.execute(DEFAULT_CHOIR_SLUG);
     setData(res);
-    if (!songPresId && res.presentations[0]) {
-      setSongPresId(res.presentations[0].id);
-    }
-  }, [songPresId]);
+    setSongPresId((prev) => prev || res.presentations[0]?.id || "");
+    return res;
+  }, []);
 
   useEffect(() => {
     reload().finally(() => setLoading(false));
   }, [reload]);
 
-  if (loading) {
-    return <p className="py-10 text-center text-sm text-slate-500">{t.common.loading}</p>;
+  useEffect(() => {
+    return () => {
+      audioEl?.pause();
+    };
+  }, [audioEl]);
+
+  const selectedSong =
+    !isNewSong && selectedSongId
+      ? data?.allSongs.find((s) => s.id === selectedSongId) ?? null
+      : null;
+
+  function handleSelectSong(song: Song) {
+    setSelectedSongId(song.id);
+    setIsNewSong(false);
+    setSongTitle(song.title);
+    setSongNote(song.note ?? "");
+    setSongPresId(song.presentationId);
+    setFeedback(null);
   }
 
-  if (role !== "conductor") {
-    return (
-      <EmptyState
-        title={t.manage.conductorOnly}
-        description={t.manage.conductorOnlyDescription}
-      />
-    );
+  function handleNewSong() {
+    setSelectedSongId(null);
+    setIsNewSong(true);
+    setSongTitle("");
+    setSongNote("");
+    setSongPresId(data?.presentations[0]?.id ?? "");
+    setFeedback(null);
   }
 
   async function handleCreatePresentation(e: React.FormEvent) {
     e.preventDefault();
     if (!data || !storage.canCreatePresentation) return;
     try {
-      await savePresentationUseCase.execute({
+      const created = await savePresentationUseCase.execute({
         choirId: data.choir.id,
         name: presName,
         status: "current",
         order: data.presentations.length + 1,
       });
       setPresName("");
+      setSongPresId((prev) => prev || created.id);
       setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved });
       await reload();
-    } catch {
-      setFeedback({ type: "error", message: t.manage.feedbackError });
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+      });
     }
   }
 
-  async function handleCreateSong(e: React.FormEvent) {
+  async function handleSaveSong(e: React.FormEvent) {
     e.preventDefault();
     if (!data) return;
     try {
-      await saveSongUseCase.execute({
+      const saved = await saveSongUseCase.execute({
+        id: selectedSong?.id,
         choirId: data.choir.id,
         presentationId: songPresId || data.presentations[0]?.id || "",
         title: songTitle,
         note: songNote || null,
         published: true,
       });
-      setSongTitle("");
-      setSongNote("");
+      if (selectedSong) {
+        setSelectedSongId(saved.id);
+        setIsNewSong(false);
+      } else {
+        setSongTitle("");
+        setSongNote("");
+        setSelectedSongId(null);
+        setIsNewSong(true);
+      }
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
       await reload();
-    } catch {
-      setFeedback({ type: "error", message: t.manage.feedbackError });
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+      });
     }
+  }
+
+  async function handleUploadFile(
+    type: FileType,
+    label: "PDF" | AudioLabel,
+    file: File | undefined
+  ) {
+    if (!file || !selectedSong) return;
+    try {
+      await uploadFileUseCase.execute({
+        songId: selectedSong.id,
+        type,
+        label,
+        file,
+        fileName: file.name,
+      });
+      setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
+      await reload();
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+      });
+    }
+  }
+
+  async function handleViewOrDownload(
+    storageKey: string,
+    fileName: string,
+    download: boolean
+  ) {
+    const blob = await fileStorage.get(storageKey);
+    if (!blob) {
+      setFeedback({ type: "error", message: t.manage.noLocalBlob });
+      return;
+    }
+    const url = URL.createObjectURL(blob);
+    if (download) {
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = fileName;
+      a.click();
+    } else {
+      window.open(url, "_blank", "noopener");
+    }
+  }
+
+  async function handlePlayAudio(storageKey: string) {
+    if (playingKey === storageKey && audioEl) {
+      audioEl.pause();
+      setPlayingKey(null);
+      return;
+    }
+    audioEl?.pause();
+    const blob = await fileStorage.get(storageKey);
+    if (!blob) {
+      setFeedback({ type: "error", message: t.manage.uploadAudioToPlay });
+      return;
+    }
+    const url = URL.createObjectURL(blob);
+    const audio = new Audio(url);
+    audio.onended = () => setPlayingKey(null);
+    await audio.play();
+    setAudioEl(audio);
+    setPlayingKey(storageKey);
   }
 
   async function handleDeleteSong(songId: string) {
     try {
       await deleteSongPermanentlyUseCase.execute(songId);
+      if (selectedSongId === songId) {
+        handleNewSong();
+      }
       setFeedback({ type: "success", message: t.manage.feedbackSongDeleted });
       await reload();
     } catch {
@@ -107,92 +216,92 @@ export function ManageScreen() {
     }
   }
 
+  async function handleCopyLink(songId: string) {
+    if (typeof window === "undefined") return;
+    await navigator.clipboard?.writeText(
+      `${window.location.origin}/repertorio?musica=${songId}`
+    );
+    setFeedback({ type: "success", message: t.manage.songLinkCopied });
+  }
+
   return (
-    <div className="flex flex-col gap-6 pb-20 md:pb-8">
-      <h1 className="text-2xl font-extrabold text-slate-900">{t.manage.title}</h1>
+    <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
+      <ScreenHeader
+        active="manage"
+        title={t.manage.title}
+        role={role}
+        onToggleRole={toggleRole}
+      />
 
-      {feedback && (
-        <FeedbackBanner
-          type={feedback.type}
-          message={feedback.message}
-          onDismiss={() => setFeedback(null)}
-        />
-      )}
+      <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 space-y-5">
+        {loading ? (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
+            <div className="lg:col-span-5 coral-card h-72 animate-pulse" />
+            <div className="lg:col-span-7 coral-card h-72 animate-pulse" />
+          </div>
+        ) : role !== "conductor" ? (
+          <EmptyState
+            title={t.manage.conductorOnly}
+            description={t.manage.conductorOnlyDescription}
+          />
+        ) : (
+          <>
+            {feedback && (
+              <FeedbackBanner
+                type={feedback.type}
+                message={feedback.message}
+                onDismiss={() => setFeedback(null)}
+              />
+            )}
 
-      <div className="grid gap-4 md:grid-cols-2">
-        <Card>
-          <h2 className="mb-3 text-base font-bold text-slate-900">{t.manage.newPresentation}</h2>
-          <form onSubmit={handleCreatePresentation} className="flex flex-col gap-3">
-            <Input
-              label={t.manage.presentationName}
-              value={presName}
-              onChange={(e) => setPresName(e.target.value)}
-              required
-            />
-            <StorageProviderSelector
-              providers={storage.providers}
-              selectedProviderId={storage.selectedProviderId}
-              showSelector={storage.showSelector}
-              onSelect={storage.setSelectedProviderId}
-            />
-            <Button type="submit" disabled={!storage.canCreatePresentation}>
-              {t.common.save}
-            </Button>
-          </form>
-        </Card>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <ManageAccordion
+                presentations={data?.presentations ?? []}
+                songs={data?.allSongs ?? []}
+                selectedSongId={selectedSongId}
+                isNewSong={isNewSong}
+                onSelectSong={handleSelectSong}
+                onNewSong={handleNewSong}
+                onDeleteSong={handleDeleteSong}
+                presentationFormProps={{
+                  name: presName,
+                  onNameChange: setPresName,
+                  onSubmit: handleCreatePresentation,
+                  canCreatePresentation: storage.canCreatePresentation,
+                  providers: storage.providers,
+                  selectedProviderId: storage.selectedProviderId,
+                  showSelector: storage.showSelector,
+                  onSelectProvider: storage.setSelectedProviderId,
+                }}
+              />
 
-        <Card>
-          <h2 className="mb-3 text-base font-bold text-slate-900">{t.manage.newSong}</h2>
-          <form onSubmit={handleCreateSong} className="flex flex-col gap-3">
-            <Input
-              label={t.manage.songTitle}
-              value={songTitle}
-              onChange={(e) => setSongTitle(e.target.value)}
-              required
-            />
-            <Input
-              label={t.manage.songNote}
-              value={songNote}
-              onChange={(e) => setSongNote(e.target.value)}
-            />
-            <select
-              value={songPresId}
-              onChange={(e) => setSongPresId(e.target.value)}
-              className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900"
-              aria-label={t.manage.songPresentation}
-            >
-              {(data?.presentations ?? []).map((p) => (
-                <option key={p.id} value={p.id}>
-                  {p.name}
-                </option>
-              ))}
-            </select>
-            <Button type="submit">{t.common.save}</Button>
-          </form>
-        </Card>
-      </div>
+              <ManageSongForm
+                selectedSong={selectedSong}
+                isNewSong={isNewSong}
+                presentations={data?.presentations ?? []}
+                title={songTitle}
+                presentationId={songPresId}
+                note={songNote}
+                playingStorageKey={playingKey}
+                onTitleChange={setSongTitle}
+                onPresentationChange={setSongPresId}
+                onNoteChange={setSongNote}
+                onSubmit={handleSaveSong}
+                onCancel={() =>
+                  selectedSong ? handleSelectSong(selectedSong) : handleNewSong()
+                }
+                onCopyLink={handleCopyLink}
+                onUploadFile={handleUploadFile}
+                onViewOrDownload={handleViewOrDownload}
+                onPlayAudio={handlePlayAudio}
+                onDeleteSong={handleDeleteSong}
+              />
+            </div>
+          </>
+        )}
+      </main>
 
-      <section className="flex flex-col gap-3">
-        <h2 className="text-base font-bold text-slate-900">{t.repertoire.title}</h2>
-        <div className="flex flex-col gap-2">
-          {(data?.allSongs ?? []).map((song) => (
-            <Card key={song.id} className="flex items-center justify-between gap-3">
-              <div>
-                <p className="font-bold text-slate-900">{song.title}</p>
-                {song.note && <p className="text-xs text-slate-500">{song.note}</p>}
-              </div>
-              <Button
-                type="button"
-                variant="danger"
-                size="sm"
-                onClick={() => handleDeleteSong(song.id)}
-              >
-                {t.common.delete}
-              </Button>
-            </Card>
-          ))}
-        </div>
-      </section>
+      <BottomNav active="manage" role={role} />
     </div>
   );
 }

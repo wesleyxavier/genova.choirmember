@@ -14,7 +14,7 @@ export function LanguageSelector() {
 
   return (
     <div
-      className="inline-flex items-center rounded-lg border border-slate-200 bg-slate-100 p-0.5"
+      className="inline-flex items-center rounded-full bg-white/15 p-0.5"
       role="group"
       aria-label="Language selector"
     >
@@ -27,10 +27,10 @@ export function LanguageSelector() {
             onClick={() => setLocale(opt.locale)}
             data-testid={`lang-${opt.label.toLowerCase()}`}
             aria-pressed={active}
-            className={`rounded-md px-2 py-1 text-xs font-semibold transition-colors ${
+            className={`rounded-full px-2.5 py-1 text-xs font-bold transition-colors ${
               active
-                ? "bg-white text-indigo-700 shadow-sm"
-                : "text-slate-600 hover:text-slate-900"
+                ? "bg-[#173F29] text-white"
+                : "text-white/80 hover:text-white"
             }`}
           >
             {opt.label}
