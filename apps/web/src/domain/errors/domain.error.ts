@@ -5,16 +5,16 @@ export class DomainError extends Error {
   }
 }
 
-export class ArquivoLimiteError extends DomainError {
-  constructor(message = "PDF deve ter no máximo 10 MB.") {
+export class FileLimitError extends DomainError {
+  constructor(message = "PDF must be at most 10 MB.") {
     super(message);
-    this.name = "ArquivoLimiteError";
+    this.name = "FileLimitError";
   }
 }
 
-export class ValidacaoError extends DomainError {
+export class ValidationError extends DomainError {
   constructor(message: string) {
     super(message);
-    this.name = "ValidacaoError";
+    this.name = "ValidationError";
   }
 }

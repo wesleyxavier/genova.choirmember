@@ -1,5 +1,5 @@
-import { TelaInicio } from "@/presentation/components/inicio/TelaInicio";
+import { HomeScreen } from "@/presentation/components/organisms/HomeScreen";
 
 export default function HomePage() {
-  return <TelaInicio />;
+  return <HomeScreen />;
 }
