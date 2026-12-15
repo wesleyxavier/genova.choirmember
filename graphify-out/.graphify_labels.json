@@ -99,5 +99,7 @@
   "97": "design.md",
   "98": "use-cases.md",
   "99": "ux-design.md",
-  "100": "ux-design.md"
+  "100": "ux-design.md",
+  "101": "IndexedDbPresentationRepository",
+  "102": "IndexedDbFileStorage"
 }
