@@ -5,7 +5,22 @@ import { idbGetAll, idbPut, STORES } from "./indexeddb-client";
 export class IndexedDbChoirRepository implements IChoirRepository {
   async findBySlug(slug: string): Promise<Choir | null> {
     const choirs = await idbGetAll<Choir>(STORES.CORAIS);
-    return choirs.find((c) => c.slug === slug) ?? null;
+    const existing = choirs.find((c) => c.slug === slug);
+    if (existing) return existing;
+
+    if (choirs.length === 0) {
+      const defaultChoir: Choir = {
+        id: "coral-ipb-jardim-alvorada",
+        slug,
+        name: "Coral Jardim Alvorada",
+        church: "IPB do Jardim Alvorada",
+        conductorNote: null,
+      };
+      await idbPut(STORES.CORAIS, defaultChoir);
+      return defaultChoir;
+    }
+
+    return null;
   }
 
   async save(choir: Choir): Promise<void> {
