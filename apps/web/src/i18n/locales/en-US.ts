@@ -83,4 +83,9 @@ export const enUS: Translations = {
     Tenor: "Tenor",
     Bass: "Bass",
   },
+  storage: {
+    noProviderWarning: "No storage provider configured. Configure a provider to create presentations.",
+    autoSelectedLabel: "Storage automatically selected:",
+    selectorLabel: "Storage provider",
+  },
 };

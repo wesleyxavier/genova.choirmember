@@ -83,4 +83,9 @@ export const ptBR: Translations = {
     Tenor: "Tenor",
     Bass: "Baixo",
   },
+  storage: {
+    noProviderWarning: "Nenhum provedor de armazenamento configurado. Configure um provedor para criar apresentações.",
+    autoSelectedLabel: "Armazenamento selecionado automaticamente:",
+    selectorLabel: "Provedor de armazenamento",
+  },
 };

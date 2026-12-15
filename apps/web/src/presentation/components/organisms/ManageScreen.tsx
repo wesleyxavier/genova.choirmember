@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useState } from "react";
+import { useStorageProviders } from "@/application/hooks/use-storage-providers";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import type { HomeDataDto } from "@/application/use-cases/home/load-home.usecase";
 import {
@@ -16,10 +17,12 @@ import { Card } from "../atoms/Card";
 import { Input } from "../atoms/Input";
 import { EmptyState } from "../molecules/EmptyState";
 import { FeedbackBanner } from "../molecules/FeedbackBanner";
+import { StorageProviderSelector } from "../molecules/StorageProviderSelector";
 
 export function ManageScreen() {
   const { t } = useI18n();
   const [role] = useUserRole();
+  const storage = useStorageProviders();
   const [data, setData] = useState<HomeDataDto | null>(null);
   const [loading, setLoading] = useState(true);
   const [feedback, setFeedback] = useState<{ type: "success" | "error"; message: string } | null>(
@@ -58,7 +61,7 @@ export function ManageScreen() {
 
   async function handleCreatePresentation(e: React.FormEvent) {
     e.preventDefault();
-    if (!data) return;
+    if (!data || !storage.canCreatePresentation) return;
     try {
       await savePresentationUseCase.execute({
         choirId: data.choir.id,
@@ -126,7 +129,15 @@ export function ManageScreen() {
               onChange={(e) => setPresName(e.target.value)}
               required
             />
-            <Button type="submit">{t.common.save}</Button>
+            <StorageProviderSelector
+              providers={storage.providers}
+              selectedProviderId={storage.selectedProviderId}
+              showSelector={storage.showSelector}
+              onSelect={storage.setSelectedProviderId}
+            />
+            <Button type="submit" disabled={!storage.canCreatePresentation}>
+              {t.common.save}
+            </Button>
           </form>
         </Card>
 

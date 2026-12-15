@@ -83,4 +83,9 @@ export interface Translations {
     Tenor: string;
     Bass: string;
   };
+  storage: {
+    noProviderWarning: string;
+    autoSelectedLabel: string;
+    selectorLabel: string;
+  };
 }

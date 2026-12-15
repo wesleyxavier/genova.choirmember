@@ -1,16 +1,16 @@
-# Graph Report - padronizacao-ingles-i18n-e-atomicos  (2026-12-15)
+# Graph Report - remover-mocks-e-integrar-dropbox  (2026-12-15)
 
 ## Corpus Check
-- 83 files · ~46,554 words
+- 108 files · ~48,747 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 599 nodes · 1073 edges · 40 communities (36 shown, 4 thin omitted)
+- 693 nodes · 1242 edges · 47 communities (41 shown, 6 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2fafec40`
+- Built from commit: `3501a935`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -50,39 +50,44 @@
 - Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
 - scripts
 - delete
+- ManageScreen.tsx
+- StorageProviderSelector.tsx
+- RepertoireScreen.tsx
+- use-user-role.ts
+- presentation-sync.client.ts
 
 ## God Nodes (most connected - your core abstractions)
-1. `Song` - 24 edges
-2. `Presentation` - 19 edges
-3. `ISongRepository` - 19 edges
-4. `useI18n()` - 17 edges
-5. `ensureIndexedDbSeed()` - 17 edges
+1. `Song` - 23 edges
+2. `ISongRepository` - 19 edges
+3. `useI18n()` - 19 edges
+4. `Presentation` - 18 edges
+5. `IStorageGateway` - 17 edges
 6. `compilerOptions` - 16 edges
-7. `PRD — Kit de Ensaio do Coral` - 14 edges
-8. `constructor()` - 13 edges
-9. `handle()` - 13 edges
-10. `IPresentationRepository` - 13 edges
+7. `IFileStorage` - 14 edges
+8. `DropboxApiGateway` - 14 edges
+9. `PRD — Kit de Ensaio do Coral` - 14 edges
+10. `constructor()` - 13 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `PresentationCardProps` --references--> `Presentation`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/domain/entities/choir.ts
-- `useUserRole()` --calls--> `getUserRole()`  [EXTRACTED]
-  apps/web/src/application/hooks/use-user-role.ts → apps/web/src/infrastructure/config/env.ts
-- `Song` --references--> `SongFile`  [EXTRACTED]
-  apps/web/src/domain/entities/choir.ts → apps/web/src/domain/entities/song-file.ts
 - `SongCardProps` --references--> `Song`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/SongCard.tsx → apps/web/src/domain/entities/choir.ts
-- `IndexedDbChoirRepository` --implements--> `IChoirRepository`  [EXTRACTED]
-  apps/web/src/infrastructure/db/indexeddb-choir.repository.ts → apps/web/src/domain/interfaces/ichoir.repository.ts
+- `ManageScreen()` --calls--> `useStorageProviders()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/ManageScreen.tsx → apps/web/src/application/hooks/use-storage-providers.ts
+- `useUserRole()` --calls--> `getUserRole()`  [EXTRACTED]
+  apps/web/src/application/hooks/use-user-role.ts → apps/web/src/infrastructure/config/env.ts
+- `HomeScreen()` --calls--> `useUserRole()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/HomeScreen.tsx → apps/web/src/application/hooks/use-user-role.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (40 total, 4 thin omitted)
+## Communities (47 total, 6 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.08
-Nodes (24): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, RepertoireDataDto, PresentationStatus, SavePresentationDto (+16 more)
+Cohesion: 0.06
+Nodes (35): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, RepertoireDataDto, choirRepository, fileStorage (+27 more)
 
 ### Community 1 - "design-system.md"
 Cohesion: 0.06
@@ -93,12 +98,12 @@ Cohesion: 0.17
 Nodes (11): ArquivoMusica, Coral, LoopAB, Musica, Naipe, NAIPES, PapelMembro, Pasta (+3 more)
 
 ### Community 3 - "Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA"
-Cohesion: 0.08
-Nodes (9): createHandlerBoundToUrl(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popRequest(), _removeRequest() (+1 more)
+Cohesion: 0.07
+Nodes (13): createHandlerBoundToUrl(), deleteEntry(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popEntry() (+5 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.11
-Nodes (12): DeleteSongPermanentlyUseCase, UploadFileInput, UploadFileUseCase, AUDIO_LABELS, AudioLabel, FileType, UserRole, SongFile (+4 more)
+Cohesion: 0.09
+Nodes (14): DeleteSongPermanentlyUseCase, UploadFileInput, UploadFileUseCase, AUDIO_LABELS, AudioLabel, FileType, SongFile, IFileStorage (+6 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
 Cohesion: 0.19
@@ -113,8 +118,8 @@ Cohesion: 0.06
 Nodes (31): Acesso, App montador de treino (desktop), Arquitetura e stack, Escopo por etapas, Estudo da música, Etapa 1 — Requisitos funcionais, Etapa 2 — Requisitos funcionais, Etapa 3 — Requisitos funcionais (login por convite) (+23 more)
 
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.16
-Nodes (14): IndexedDbChoirRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbPresentationRepository (+6 more)
+Cohesion: 0.06
+Nodes (25): DownloadStorageFileUseCase, ListStorageFilesUseCase, ListStorageProvidersUseCase, UploadStorageFileUseCase, downloadFileUseCase, dropboxGateway, dropboxUploadController, listFilesUseCase (+17 more)
 
 ### Community 9 - "ADDED Requirements"
 Cohesion: 0.10
@@ -133,12 +138,12 @@ Cohesion: 0.12
 Nodes (15): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+7 more)
 
 ### Community 13 - "constructor"
-Cohesion: 0.25
-Nodes (9): _addSyncListener(), addToPrecacheList(), constructor(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), _match(), registerCapture(), registerRoute() (+1 more)
+Cohesion: 0.20
+Nodes (12): addToPrecacheList(), constructor(), delete(), deleteCacheAndMetadata(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), h(), handleActivate() (+4 more)
 
 ### Community 14 - "clone"
-Cohesion: 0.38
-Nodes (7): _addRequest(), clone(), fromRequest(), pushRequest(), replayRequests(), toObject(), unshiftRequest()
+Cohesion: 0.28
+Nodes (9): _addRequest(), _addSyncListener(), clone(), fromRequest(), pushRequest(), registerSync(), replayRequests(), toObject() (+1 more)
 
 ### Community 15 - "scripts"
 Cohesion: 0.17
@@ -149,8 +154,8 @@ Cohesion: 0.38
 Nodes (7): cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), _isResponseDateFresh(), updateTimestamp()
 
 ### Community 17 - "layout.tsx"
-Cohesion: 0.06
-Nodes (46): lora, metadata, nunito, redditMono, viewport, useUserRole(), choirRepository, deleteSongPermanentlyUseCase (+38 more)
+Cohesion: 0.17
+Nodes (13): SongStatus, Badge(), BadgeProps, VARIANT_CLASSES, Card(), CardProps, EmptyStateProps, PresentationCard() (+5 more)
 
 ### Community 18 - "_awaitComplete"
 Cohesion: 0.40
@@ -201,28 +206,40 @@ Cohesion: 0.20
 Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more)
 
 ### Community 39 - "delete"
-Cohesion: 0.22
-Nodes (9): delete(), deleteCacheAndMetadata(), deleteEntry(), h(), handleActivate(), l(), popEntry(), _removeEntry() (+1 more)
+Cohesion: 0.19
+Nodes (13): lora, metadata, nunito, redditMono, viewport, useUserRole(), I18nContext, I18nProvider() (+5 more)
+
+### Community 40 - "ManageScreen.tsx"
+Cohesion: 0.16
+Nodes (10): deleteSongPermanentlyUseCase, loadHomeUseCase, savePresentationUseCase, Button(), ButtonProps, SIZE_CLASSES, VARIANT_CLASSES, FeedbackBanner() (+2 more)
+
+### Community 41 - "StorageProviderSelector.tsx"
+Cohesion: 0.33
+Nodes (6): useStorageProviders(), ClientStorageProvider, resolveStorageSelection(), StorageSelectionState, StorageProviderSelector(), StorageProviderSelectorProps
+
+### Community 42 - "RepertoireScreen.tsx"
+Cohesion: 0.28
+Nodes (5): listRepertoireUseCase, Input(), InputProps, EmptyState(), RepertoireScreen()
 
 ## Knowledge Gaps
-- **213 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+208 more)
+- **218 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+213 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **4 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **6 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `ADDED Requirements`, `layout.tsx`, `Telas`?**
+- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`?**
   _High betweenness centrality (0.011) - this node is a cross-community bridge._
-- **Why does `IFileStorage` connect `Telas` to `ADDED Requirements`?**
+- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `layout.tsx`, `Telas`?**
   _High betweenness centrality (0.008) - this node is a cross-community bridge._
-- **Why does `PRD — Kit de Ensaio do Coral` connect `AGENTS.md` to `design-system.md`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `useI18n()` connect `delete` to `ManageScreen.tsx`, `layout.tsx`, `RepertoireScreen.tsx`, `StorageProviderSelector.tsx`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _214 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _219 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.07645687645687646 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.05975485188968335 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05873015873015873 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
-  _Cohesion score 0.08045977011494253 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.0748663101604278 - nodes in this community are weakly interconnected._
