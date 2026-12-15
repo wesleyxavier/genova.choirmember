@@ -94,6 +94,7 @@ export interface Translations {
     newPresentation: string;
     newSong: string;
     presentationName: string;
+    presentationFolder: string;
     presentationStatus: string;
     statusCurrent: string;
     statusPast: string;

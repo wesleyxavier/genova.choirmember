@@ -10,6 +10,8 @@ type StorageSelectorProps = Parameters<typeof StorageProviderSelector>[0];
 export interface ManagePresentationFormProps {
   name: string;
   onNameChange: (value: string) => void;
+  presentationFolder?: string;
+  onPresentationFolderChange?: (value: string) => void;
   onSubmit: (e: React.FormEvent) => void;
   canCreatePresentation: boolean;
   providers: StorageSelectorProps["providers"];
@@ -21,6 +23,8 @@ export interface ManagePresentationFormProps {
 export function ManagePresentationForm({
   name,
   onNameChange,
+  presentationFolder = "",
+  onPresentationFolderChange,
   onSubmit,
   canCreatePresentation,
   providers,
@@ -50,6 +54,22 @@ export function ManagePresentationForm({
             value={name}
             onChange={(e) => onNameChange(e.target.value)}
             placeholder={t.manage.presentationPlaceholder}
+            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+          />
+        </div>
+
+        <div>
+          <label
+            htmlFor="presentation-folder-input"
+            className="block text-xs font-bold text-[#2B2118] mb-1"
+          >
+            {t.manage.presentationFolder}
+          </label>
+          <input
+            id="presentation-folder-input"
+            type="text"
+            value={presentationFolder}
+            onChange={(e) => onPresentationFolderChange?.(e.target.value)}
             className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
           />
         </div>

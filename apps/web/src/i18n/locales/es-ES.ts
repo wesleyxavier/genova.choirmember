@@ -94,6 +94,7 @@ export const esES: Translations = {
     newPresentation: "Nueva Presentación",
     newSong: "Nueva Canción",
     presentationName: "Nombre de la presentación",
+    presentationFolder: "Carpeta de almacenamiento (opcional)",
     presentationStatus: "Estado",
     statusCurrent: "Actual",
     statusPast: "Pasada",

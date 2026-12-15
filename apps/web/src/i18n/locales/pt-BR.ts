@@ -94,6 +94,7 @@ export const ptBR: Translations = {
     newPresentation: "Nova Apresentação",
     newSong: "Nova Música",
     presentationName: "Nome da apresentação",
+    presentationFolder: "Pasta de armazenamento (opcional)",
     presentationStatus: "Status",
     statusCurrent: "Atual",
     statusPast: "Passada",

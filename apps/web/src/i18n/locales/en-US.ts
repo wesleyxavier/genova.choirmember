@@ -94,6 +94,7 @@ export const enUS: Translations = {
     newPresentation: "New Presentation",
     newSong: "New Song",
     presentationName: "Presentation name",
+    presentationFolder: "Storage folder (optional)",
     presentationStatus: "Status",
     statusCurrent: "Current",
     statusPast: "Past",

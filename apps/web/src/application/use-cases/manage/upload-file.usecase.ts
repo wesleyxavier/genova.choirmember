@@ -3,6 +3,7 @@ import type { SongFile } from "@/domain/entities/song-file";
 import type { IFileStorage } from "@/domain/interfaces/ifile.storage";
 import type { ISongRepository } from "@/domain/interfaces/isong.repository";
 import { validateFileUpload } from "@/domain/services/song.service";
+import { buildHumanStorageKey } from "@/domain/services/storage-path.service";
 
 export interface UploadFileInput {
   songId: string;
@@ -10,6 +11,7 @@ export interface UploadFileInput {
   label: "PDF" | AudioLabel;
   file: File | Blob;
   fileName: string;
+  presentationFolder?: string;
 }
 
 export class UploadFileUseCase {
@@ -26,7 +28,12 @@ export class UploadFileUseCase {
       throw new Error(`Song not found: ${input.songId}`);
     }
 
-    const storageKey = `${input.songId}/${input.label}-${Date.now()}-${input.fileName}`;
+    const storageKey = buildHumanStorageKey({
+      presentationFolder: input.presentationFolder,
+      songTitle: song.title,
+      label: input.label,
+      fileName: input.fileName,
+    });
     await this.storage.put(storageKey, input.file);
 
     const newFile: SongFile = {

@@ -1,4 +1,4 @@
-export type StorageProviderId = "dropbox";
+export type StorageProviderId = "dropbox" | "google-drive";
 
 export interface StorageProvider {
   id: StorageProviderId;
