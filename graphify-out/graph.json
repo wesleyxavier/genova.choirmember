@@ -1700,7 +1700,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 0,
+      "community": 40,
       "norm_label": "page.tsx"
     },
     {
@@ -1710,7 +1710,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 0,
+      "community": 40,
       "norm_label": "homepage()"
     },
     {
@@ -1860,7 +1860,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 4,
+      "community": 0,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 4,
+      "community": 7,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2000,7 +2000,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 4,
+      "community": 7,
       "norm_label": "uploadfileinput"
     },
     {
@@ -2010,7 +2010,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
-      "community": 4,
+      "community": 7,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2030,7 +2030,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 4,
+      "community": 7,
       "norm_label": ".execute()"
     },
     {
@@ -2200,7 +2200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 40,
+      "community": 0,
       "norm_label": "container.ts"
     },
     {
@@ -2210,7 +2210,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_di_container_choirrepository",
-      "community": 40,
+      "community": 0,
       "norm_label": "choirrepository"
     },
     {
@@ -2220,7 +2220,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_presentationrepository",
-      "community": 40,
+      "community": 0,
       "norm_label": "presentationrepository"
     },
     {
@@ -2230,7 +2230,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_songrepository",
-      "community": 40,
+      "community": 0,
       "norm_label": "songrepository"
     },
     {
@@ -2240,7 +2240,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_di_container_dropboxfilestorage",
-      "community": 40,
+      "community": 0,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -2250,7 +2250,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_googledrivefilestorage",
-      "community": 40,
+      "community": 0,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -2330,7 +2330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 40,
+      "community": 7,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2340,7 +2340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 4,
+      "community": 7,
       "norm_label": "audiolabel"
     },
     {
@@ -2350,7 +2350,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 4,
+      "community": 7,
       "norm_label": "filetype"
     },
     {
@@ -2380,7 +2380,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audio_labels",
-      "community": 40,
+      "community": 7,
       "norm_label": "audio_labels"
     },
     {
@@ -2460,7 +2460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 4,
+      "community": 7,
       "norm_label": "song-file.ts"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 4,
+      "community": 7,
       "norm_label": "songfile"
     },
     {
@@ -2490,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 0,
+      "community": 7,
       "norm_label": "domainerror"
     },
     {
@@ -2500,7 +2500,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 0,
+      "community": 7,
       "norm_label": ".constructor()"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror",
-      "community": 0,
+      "community": 7,
       "norm_label": "filelimiterror"
     },
     {
@@ -2520,7 +2520,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror_constructor",
-      "community": 0,
+      "community": 7,
       "norm_label": ".constructor()"
     },
     {
@@ -2780,7 +2780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_spec",
-      "community": 0,
+      "community": 7,
       "norm_label": "song.service.spec.ts"
     },
     {
@@ -2790,7 +2790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service",
-      "community": 0,
+      "community": 7,
       "norm_label": "song.service.ts"
     },
     {
@@ -2800,7 +2800,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_normalizesearchtext",
-      "community": 0,
+      "community": 7,
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -2810,7 +2810,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 0,
+      "community": 40,
       "norm_label": "songstatus"
     },
     {
@@ -2820,7 +2820,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 0,
+      "community": 40,
       "norm_label": "computesongstatus()"
     },
     {
@@ -2840,7 +2840,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_listpendingattention",
-      "community": 0,
+      "community": 7,
       "norm_label": "listpendingattention()"
     },
     {
@@ -2860,7 +2860,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 0,
+      "community": 7,
       "norm_label": "validatefileupload()"
     },
     {
@@ -2870,7 +2870,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_formatfilesize",
-      "community": 40,
+      "community": 7,
       "norm_label": "formatfilesize()"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 0,
+      "community": 40,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -2940,7 +2940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_spec",
-      "community": 4,
+      "community": 7,
       "norm_label": "storage-path.service.spec.ts"
     },
     {
@@ -2950,7 +2950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 4,
+      "community": 7,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -2960,7 +2960,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 4,
+      "community": 7,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 4,
+      "community": 7,
       "norm_label": "detectedvoicelabelresult"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
-      "community": 4,
+      "community": 7,
       "norm_label": "sanitizefoldername()"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
-      "community": 4,
+      "community": 7,
       "norm_label": "buildhumanstoragekey()"
     },
     {
@@ -3000,7 +3000,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 4,
+      "community": 7,
       "norm_label": "normalizeformatch()"
     },
     {
@@ -3010,7 +3010,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 4,
+      "community": 7,
       "norm_label": "hastoken()"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 4,
+      "community": 7,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -3230,7 +3230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddb-choir.repository.ts"
     },
     {
@@ -3240,7 +3240,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddbchoirrepository"
     },
     {
@@ -3250,7 +3250,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_findbyslug",
-      "community": 10,
+      "community": 0,
       "norm_label": ".findbyslug()"
     },
     {
@@ -3260,7 +3260,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_save",
-      "community": 10,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -3270,7 +3270,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_choir_repository_indexeddbchoirrepository_updateconductornote",
-      "community": 10,
+      "community": 0,
       "norm_label": ".updateconductornote()"
     },
     {
@@ -3280,7 +3280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddb-client.ts"
     },
     {
@@ -3290,7 +3290,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_stores",
-      "community": 10,
+      "community": 0,
       "norm_label": "stores"
     },
     {
@@ -3300,7 +3300,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_openchoirdb",
-      "community": 10,
+      "community": 0,
       "norm_label": "openchoirdb()"
     },
     {
@@ -3310,7 +3310,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbgetall",
-      "community": 10,
+      "community": 0,
       "norm_label": "idbgetall()"
     },
     {
@@ -3320,7 +3320,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbget",
-      "community": 10,
+      "community": 0,
       "norm_label": "idbget()"
     },
     {
@@ -3330,7 +3330,7 @@
       "source_location": "L63",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbput",
-      "community": 10,
+      "community": 0,
       "norm_label": "idbput()"
     },
     {
@@ -3340,7 +3340,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_client_idbdelete",
-      "community": 10,
+      "community": 0,
       "norm_label": "idbdelete()"
     },
     {
@@ -3350,7 +3350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddb-presentation.repository.ts"
     },
     {
@@ -3360,7 +3360,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddbpresentationrepository"
     },
     {
@@ -3370,7 +3370,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_listbychoir",
-      "community": 10,
+      "community": 0,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3380,7 +3380,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_findbyid",
-      "community": 10,
+      "community": 0,
       "norm_label": ".findbyid()"
     },
     {
@@ -3390,7 +3390,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_save",
-      "community": 10,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -3400,7 +3400,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_delete",
-      "community": 10,
+      "community": 0,
       "norm_label": ".delete()"
     },
     {
@@ -3410,7 +3410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddb-song.repository.ts"
     },
     {
@@ -3420,7 +3420,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddbsongrepository"
     },
     {
@@ -3430,7 +3430,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbychoir",
-      "community": 10,
+      "community": 0,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3440,7 +3440,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbypresentation",
-      "community": 10,
+      "community": 0,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -3450,7 +3450,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_findbyid",
-      "community": 10,
+      "community": 0,
       "norm_label": ".findbyid()"
     },
     {
@@ -3460,7 +3460,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_save",
-      "community": 10,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -3470,7 +3470,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_deletepermanently",
-      "community": 10,
+      "community": 0,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -3710,7 +3710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddb-file.storage.ts"
     },
     {
@@ -3720,7 +3720,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage",
-      "community": 10,
+      "community": 0,
       "norm_label": "indexeddbfilestorage"
     },
     {
@@ -3730,7 +3730,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_put",
-      "community": 10,
+      "community": 0,
       "norm_label": ".put()"
     },
     {
@@ -3740,7 +3740,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_get",
-      "community": 10,
+      "community": 0,
       "norm_label": ".get()"
     },
     {
@@ -3750,7 +3750,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_indexeddb_file_storage_indexeddbfilestorage_delete",
-      "community": 10,
+      "community": 0,
       "norm_label": ".delete()"
     },
     {
@@ -4150,7 +4150,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcardprops",
-      "community": 40,
+      "community": 0,
       "norm_label": "songcardprops"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 0,
+      "community": 40,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 0,
+      "community": 40,
       "norm_label": "homechoristersection()"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 0,
+      "community": 40,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -4290,7 +4290,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 0,
+      "community": 40,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -4300,7 +4300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 0,
+      "community": 40,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -4310,7 +4310,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 0,
+      "community": 40,
       "norm_label": "homescreen()"
     },
     {
@@ -4320,7 +4320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion",
-      "community": 0,
+      "community": 40,
       "norm_label": "manageaccordion.tsx"
     },
     {
@@ -4330,7 +4330,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordionprops",
-      "community": 0,
+      "community": 40,
       "norm_label": "manageaccordionprops"
     },
     {
@@ -4340,7 +4340,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordion",
-      "community": 0,
+      "community": 40,
       "norm_label": "manageaccordion()"
     },
     {
@@ -4370,7 +4370,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
-      "community": 0,
+      "community": 40,
       "norm_label": "managepresentationformprops"
     },
     {
@@ -4410,7 +4410,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform",
-      "community": 40,
+      "community": 7,
       "norm_label": "managesongform.tsx"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 4,
+      "community": 7,
       "norm_label": "managesongformprops"
     },
     {
@@ -4430,7 +4430,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
-      "community": 40,
+      "community": 7,
       "norm_label": "managesongform()"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
-      "community": 8,
+      "community": 43,
       "norm_label": "download-storage-file.usecase.ts"
     },
     {
@@ -4550,7 +4550,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
-      "community": 8,
+      "community": 43,
       "norm_label": "downloadstoragefileusecase"
     },
     {
@@ -4560,7 +4560,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_execute",
-      "community": 8,
+      "community": 43,
       "norm_label": ".execute()"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "list-storage-files.usecase.ts"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase",
-      "community": 8,
+      "community": 43,
       "norm_label": "liststoragefilesusecase"
     },
     {
@@ -4600,7 +4600,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -4610,7 +4610,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_execute",
-      "community": 8,
+      "community": 43,
       "norm_label": ".execute()"
     },
     {
@@ -4620,7 +4620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "list-storage-providers.usecase.ts"
     },
     {
@@ -4630,7 +4630,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase",
-      "community": 8,
+      "community": 73,
       "norm_label": "liststorageprovidersusecase"
     },
     {
@@ -4640,7 +4640,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_constructor",
-      "community": 8,
+      "community": 73,
       "norm_label": ".constructor()"
     },
     {
@@ -4650,7 +4650,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_execute",
-      "community": 8,
+      "community": 73,
       "norm_label": ".execute()"
     },
     {
@@ -4660,7 +4660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
-      "community": 8,
+      "community": 42,
       "norm_label": "storage-usecases.spec.ts"
     },
     {
@@ -4670,7 +4670,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec_createmockgateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "createmockgateway()"
     },
     {
@@ -4680,7 +4680,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "upload-storage-file.usecase.ts"
     },
     {
@@ -4710,7 +4710,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_execute",
-      "community": 8,
+      "community": 42,
       "norm_label": ".execute()"
     },
     {
@@ -4840,7 +4840,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity",
-      "community": 8,
+      "community": 42,
       "norm_label": "storage-provider.entity.ts"
     },
     {
@@ -4850,7 +4850,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
-      "community": 8,
+      "community": 43,
       "norm_label": "storageproviderid"
     },
     {
@@ -4860,7 +4860,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageprovider",
-      "community": 8,
+      "community": 42,
       "norm_label": "storageprovider"
     },
     {
@@ -4870,7 +4870,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
-      "community": 8,
+      "community": 42,
       "norm_label": "storagefileentry"
     },
     {
@@ -4880,7 +4880,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileinput",
-      "community": 8,
+      "community": 42,
       "norm_label": "uploadstoragefileinput"
     },
     {
@@ -4890,7 +4890,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileresult",
-      "community": 8,
+      "community": 42,
       "norm_label": "uploadstoragefileresult"
     },
     {
@@ -4900,7 +4900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
-      "community": 8,
+      "community": 42,
       "norm_label": "storage-gateway.interface.ts"
     },
     {
@@ -4910,7 +4910,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "istoragegateway"
     },
     {
@@ -4920,7 +4920,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_isconfigured",
-      "community": 8,
+      "community": 43,
       "norm_label": ".isconfigured()"
     },
     {
@@ -4930,7 +4930,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_upload",
-      "community": 8,
+      "community": 42,
       "norm_label": ".upload()"
     },
     {
@@ -4940,7 +4940,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_list",
-      "community": 8,
+      "community": 42,
       "norm_label": ".list()"
     },
     {
@@ -4950,7 +4950,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_download",
-      "community": 8,
+      "community": 43,
       "norm_label": ".download()"
     },
     {
@@ -4960,7 +4960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "dropbox-api.gateway.ts"
     },
     {
@@ -4970,7 +4970,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxlistfolderresponse",
-      "community": 8,
+      "community": 42,
       "norm_label": "dropboxlistfolderresponse"
     },
     {
@@ -4980,7 +4980,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
-      "community": 8,
+      "community": 51,
       "norm_label": "dropboxapigateway"
     },
     {
@@ -4990,7 +4990,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_accesstoken",
-      "community": 8,
+      "community": 51,
       "norm_label": ".accesstoken()"
     },
     {
@@ -5000,7 +5000,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_refreshtoken",
-      "community": 8,
+      "community": 51,
       "norm_label": ".refreshtoken()"
     },
     {
@@ -5010,7 +5010,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appkey",
-      "community": 8,
+      "community": 51,
       "norm_label": ".appkey()"
     },
     {
@@ -5020,7 +5020,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appsecret",
-      "community": 8,
+      "community": 51,
       "norm_label": ".appsecret()"
     },
     {
@@ -5030,7 +5030,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_rootpath",
-      "community": 8,
+      "community": 51,
       "norm_label": ".rootpath()"
     },
     {
@@ -5040,7 +5040,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_isconfigured",
-      "community": 8,
+      "community": 51,
       "norm_label": ".isconfigured()"
     },
     {
@@ -5050,7 +5050,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
-      "community": 8,
+      "community": 51,
       "norm_label": ".resolvepath()"
     },
     {
@@ -5060,7 +5060,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
-      "community": 8,
+      "community": 51,
       "norm_label": ".getvalidtoken()"
     },
     {
@@ -5070,7 +5070,7 @@
       "source_location": "L84",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
-      "community": 8,
+      "community": 51,
       "norm_label": ".upload()"
     },
     {
@@ -5080,7 +5080,7 @@
       "source_location": "L114",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
-      "community": 8,
+      "community": 51,
       "norm_label": ".list()"
     },
     {
@@ -5090,7 +5090,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
-      "community": 8,
+      "community": 51,
       "norm_label": ".download()"
     },
     {
@@ -5100,7 +5100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_spec",
-      "community": 39,
+      "community": 42,
       "norm_label": "google-drive-api.gateway.spec.ts"
     },
     {
@@ -5110,7 +5110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "google-drive-api.gateway.ts"
     },
     {
@@ -5120,7 +5120,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivefileitem",
-      "community": 8,
+      "community": 42,
       "norm_label": "googledrivefileitem"
     },
     {
@@ -5130,7 +5130,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivelistresponse",
-      "community": 8,
+      "community": 42,
       "norm_label": "googledrivelistresponse"
     },
     {
@@ -5340,7 +5340,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_handle",
-      "community": 8,
+      "community": 42,
       "norm_label": ".handle()"
     },
     {
@@ -5350,7 +5350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller",
-      "community": 8,
+      "community": 43,
       "norm_label": "storage-download.controller.ts"
     },
     {
@@ -5360,7 +5360,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller",
-      "community": 8,
+      "community": 43,
       "norm_label": "storagedownloadcontroller"
     },
     {
@@ -5370,7 +5370,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -5380,7 +5380,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_handle",
-      "community": 8,
+      "community": 43,
       "norm_label": ".handle()"
     },
     {
@@ -5390,7 +5390,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller",
-      "community": 8,
+      "community": 43,
       "norm_label": "storage-list.controller.ts"
     },
     {
@@ -5400,7 +5400,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller",
-      "community": 8,
+      "community": 43,
       "norm_label": "storagelistcontroller"
     },
     {
@@ -5410,7 +5410,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -5420,7 +5420,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_handle",
-      "community": 8,
+      "community": 43,
       "norm_label": ".handle()"
     },
     {
@@ -5430,7 +5430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller",
-      "community": 8,
+      "community": 73,
       "norm_label": "storage-providers.controller.ts"
     },
     {
@@ -5440,7 +5440,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller",
-      "community": 8,
+      "community": 73,
       "norm_label": "storageproviderscontroller"
     },
     {
@@ -5450,7 +5450,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_constructor",
-      "community": 8,
+      "community": 73,
       "norm_label": ".constructor()"
     },
     {
@@ -5460,7 +5460,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_handle",
-      "community": 8,
+      "community": 73,
       "norm_label": ".handle()"
     },
     {
@@ -6149,8 +6149,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_prd",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "community": 10,
       "norm_label": "prd.md"
     },
     {
@@ -6159,8 +6159,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "community": 10,
       "norm_label": "prd \u2014 kit de ensaio do coral"
     },
     {
@@ -6169,8 +6169,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "docs_prd_vis\u00e3o_geral",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
+      "community": 10,
       "norm_label": "visao geral"
     },
     {
@@ -6179,8 +6179,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "_origin": "ast",
-      "id": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "community": 10,
       "norm_label": "usuarios e papeis"
     },
     {
@@ -6189,8 +6189,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "_origin": "ast",
-      "id": "docs_prd_escopo_por_etapas",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
+      "community": 10,
       "norm_label": "escopo por etapas"
     },
     {
@@ -6199,8 +6199,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "_origin": "ast",
-      "id": "docs_prd_etapa_1_requisitos_funcionais",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "community": 10,
       "norm_label": "etapa 1 \u2014 requisitos funcionais"
     },
     {
@@ -6209,8 +6209,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "_origin": "ast",
-      "id": "docs_prd_acesso",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
+      "community": 10,
       "norm_label": "acesso"
     },
     {
@@ -6219,8 +6219,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "_origin": "ast",
-      "id": "docs_prd_repert\u00f3rio",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
+      "community": 10,
       "norm_label": "repertorio"
     },
     {
@@ -6229,8 +6229,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "_origin": "ast",
-      "id": "docs_prd_estudo_da_m\u00fasica",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
+      "community": 10,
       "norm_label": "estudo da musica"
     },
     {
@@ -6239,8 +6239,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "_origin": "ast",
-      "id": "docs_prd_painel_do_regente",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
+      "community": 10,
       "norm_label": "painel do regente"
     },
     {
@@ -6249,8 +6249,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "_origin": "ast",
-      "id": "docs_prd_telas",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "community": 10,
       "norm_label": "telas"
     },
     {
@@ -6259,8 +6259,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "_origin": "ast",
-      "id": "docs_prd_tela_0_primeiro_acesso",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
+      "community": 10,
       "norm_label": "tela 0 \u2014 primeiro acesso"
     },
     {
@@ -6269,8 +6269,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "_origin": "ast",
-      "id": "docs_prd_tela_1_repert\u00f3rio",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
+      "community": 10,
       "norm_label": "tela 1 \u2014 repertorio"
     },
     {
@@ -6279,8 +6279,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "_origin": "ast",
-      "id": "docs_prd_tela_2_estudo_da_m\u00fasica",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
+      "community": 10,
       "norm_label": "tela 2 \u2014 estudo da musica"
     },
     {
@@ -6289,8 +6289,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "_origin": "ast",
-      "id": "docs_prd_tela_3_painel_do_regente",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
+      "community": 10,
       "norm_label": "tela 3 \u2014 painel do regente"
     },
     {
@@ -6299,8 +6299,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "_origin": "ast",
-      "id": "docs_prd_tela_4_membros_do_coral_etapa_3",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
+      "community": 10,
       "norm_label": "tela 4 \u2014 membros do coral (etapa 3)"
     },
     {
@@ -6309,8 +6309,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "community": 10,
       "norm_label": "tela 5 \u2014 treino de afinacao (etapa 2)"
     },
     {
@@ -6319,8 +6319,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "_origin": "ast",
-      "id": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "community": 10,
       "norm_label": "tela 6 \u2014 repertorio em trilha (etapa 4)"
     },
     {
@@ -6329,8 +6329,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "_origin": "ast",
-      "id": "docs_prd_etapa_2_requisitos_funcionais",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "community": 10,
       "norm_label": "etapa 2 \u2014 requisitos funcionais"
     },
     {
@@ -6339,8 +6339,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "_origin": "ast",
-      "id": "docs_prd_app_montador_de_treino_desktop",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
+      "community": 10,
       "norm_label": "app montador de treino (desktop)"
     },
     {
@@ -6349,8 +6349,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "_origin": "ast",
-      "id": "docs_prd_tela_treinar_pwa",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
+      "community": 10,
       "norm_label": "tela treinar (pwa)"
     },
     {
@@ -6359,8 +6359,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "_origin": "ast",
-      "id": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "community": 10,
       "norm_label": "etapa 3 \u2014 requisitos funcionais (login por convite)"
     },
     {
@@ -6369,8 +6369,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "_origin": "ast",
-      "id": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "community": 10,
       "norm_label": "etapa 4 \u2014 requisitos funcionais (modo desafio)"
     },
     {
@@ -6379,8 +6379,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "_origin": "ast",
-      "id": "docs_prd_requisitos_n\u00e3o_funcionais",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
+      "community": 10,
       "norm_label": "requisitos nao funcionais"
     },
     {
@@ -6389,8 +6389,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "_origin": "ast",
-      "id": "docs_prd_arquitetura_e_stack",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "community": 10,
       "norm_label": "arquitetura e stack"
     },
     {
@@ -6399,8 +6399,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "_origin": "ast",
-      "id": "docs_prd_modelo_de_dados",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
+      "community": 10,
       "norm_label": "modelo de dados"
     },
     {
@@ -6409,8 +6409,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "_origin": "ast",
-      "id": "docs_prd_formato_do_pacote_de_treino",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
+      "community": 10,
       "norm_label": "formato do pacote de treino"
     },
     {
@@ -6419,8 +6419,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "_origin": "ast",
-      "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "community": 10,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
     {
@@ -6429,8 +6429,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "_origin": "ast",
-      "id": "docs_prd_m\u00e9tricas_de_sucesso",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
+      "community": 10,
       "norm_label": "metricas de sucesso"
     },
     {
@@ -6439,8 +6439,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "_origin": "ast",
-      "id": "docs_prd_riscos",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
+      "community": 10,
       "norm_label": "riscos"
     },
     {
@@ -6449,8 +6449,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "_origin": "ast",
-      "id": "docs_prd_quest\u00f5es_em_aberto",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
+      "community": 10,
       "norm_label": "questoes em aberto"
     },
     {
@@ -6459,8 +6459,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "_origin": "ast",
-      "id": "docs_prd_fora_de_escopo",
-      "community": 7,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
+      "community": 10,
       "norm_label": "fora de escopo"
     },
     {
@@ -6469,8 +6469,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "docs_design_system",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "community": 57,
       "norm_label": "design-system.md"
     },
     {
@@ -6479,8 +6479,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "docs_design_system_overview",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
+      "community": 57,
       "norm_label": "overview"
     },
     {
@@ -6489,8 +6489,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "_origin": "ast",
-      "id": "docs_design_system_colors",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "community": 57,
       "norm_label": "colors"
     },
     {
@@ -6499,8 +6499,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "_origin": "ast",
-      "id": "docs_design_system_regras_de_uso_das_cores",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
+      "community": 57,
       "norm_label": "regras de uso das cores"
     },
     {
@@ -6509,8 +6509,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "_origin": "ast",
-      "id": "docs_design_system_typography",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
+      "community": 57,
       "norm_label": "typography"
     },
     {
@@ -6519,8 +6519,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "_origin": "ast",
-      "id": "docs_design_system_layout_spacing",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
+      "community": 57,
       "norm_label": "layout & spacing"
     },
     {
@@ -6529,8 +6529,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "_origin": "ast",
-      "id": "docs_design_system_elevation_depth",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
+      "community": 57,
       "norm_label": "elevation & depth"
     },
     {
@@ -6539,8 +6539,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "_origin": "ast",
-      "id": "docs_design_system_shapes",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
+      "community": 57,
       "norm_label": "shapes"
     },
     {
@@ -6549,8 +6549,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "_origin": "ast",
-      "id": "docs_design_system_motion_micro_interaction",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
+      "community": 57,
       "norm_label": "motion & micro-interaction"
     },
     {
@@ -6559,8 +6559,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "_origin": "ast",
-      "id": "docs_design_system_voice_content_strategy",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
+      "community": 57,
       "norm_label": "voice & content strategy"
     },
     {
@@ -6569,8 +6569,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "_origin": "ast",
-      "id": "docs_design_system_components",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
+      "community": 57,
       "norm_label": "components"
     },
     {
@@ -6579,8 +6579,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "_origin": "ast",
-      "id": "docs_design_system_changelog",
-      "community": 1,
+      "id": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
+      "community": 57,
       "norm_label": "changelog"
     },
     {
@@ -7756,6 +7756,286 @@
     {
       "label": "concept.md",
       "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_concept",
+      "community": 90,
+      "norm_label": "concept.md"
+    },
+    {
+      "label": "Vis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_concept_vis\u00e3o",
+      "community": 90,
+      "norm_label": "visao"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_design",
+      "community": 91,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 Google Drive Storage Gateway (Clean Architecture + DIP)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_design_design_google_drive_storage_gateway_clean_architecture_dip",
+      "community": 91,
+      "norm_label": "design \u2014 google drive storage gateway (clean architecture + dip)"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal",
+      "community": 84,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 Integrar Google Drive como Provedor de Storage",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
+      "community": 84,
+      "norm_label": "proposal \u2014 integrar google drive como provedor de storage"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_why",
+      "community": 84,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_what_changes",
+      "community": 84,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec",
+      "community": 66,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 Integra\u00e7\u00e3o Google Drive e Pastas Humanas (Dropbox + Drive)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
+      "community": 66,
+      "norm_label": "spec \u2014 integracao google drive e pastas humanas (dropbox + drive)"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "community": 66,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Provedor Google Drive via Service Account",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "community": 66,
+      "norm_label": "requirement: provedor google drive via service account"
+    },
+    {
+      "label": "Scenario: Dropbox e Google Drive ativos simultaneamente",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
+      "community": 66,
+      "norm_label": "scenario: dropbox e google drive ativos simultaneamente"
+    },
+    {
+      "label": "Requirement: Pastas Humanas por M\u00fasica (Padr\u00e3o) ou Apresenta\u00e7\u00e3o (Opcional)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "community": 66,
+      "norm_label": "requirement: pastas humanas por musica (padrao) ou apresentacao (opcional)"
+    },
+    {
+      "label": "Scenario: M\u00fasica cadastrada diretamente sem pasta de apresenta\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
+      "community": 66,
+      "norm_label": "scenario: musica cadastrada diretamente sem pasta de apresentacao"
+    },
+    {
+      "label": "Scenario: Apresenta\u00e7\u00e3o especial com pasta pr\u00f3pria",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
+      "community": 66,
+      "norm_label": "scenario: apresentacao especial com pasta propria"
+    },
+    {
+      "label": "Requirement: Reconhecimento Autom\u00e1tico de Naipe e Tipo pelo Nome",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "community": 66,
+      "norm_label": "requirement: reconhecimento automatico de naipe e tipo pelo nome"
+    },
+    {
+      "label": "Scenario: Detec\u00e7\u00e3o autom\u00e1tica pelo nome do arquivo/pasta",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
+      "community": 66,
+      "norm_label": "scenario: deteccao automatica pelo nome do arquivo/pasta"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks",
+      "community": 81,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_0_branch",
+      "community": 81,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Backend BFF Google Drive (Service Account + Clean Architecture)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_1_backend_bff_google_drive_service_account_clean_architecture",
+      "community": 81,
+      "norm_label": "1. backend bff google drive (service account + clean architecture)"
+    },
+    {
+      "label": "2. Frontend & i18n",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_2_frontend_i18n",
+      "community": 81,
+      "norm_label": "2. frontend & i18n"
+    },
+    {
+      "label": "3. Testes, Documenta\u00e7\u00e3o & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_3_testes_documenta\u00e7\u00e3o_pr",
+      "community": 81,
+      "norm_label": "3. testes, documentacao & pr"
+    },
+    {
+      "label": "use-cases.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases",
+      "community": 89,
+      "norm_label": "use-cases.md"
+    },
+    {
+      "label": "UC-01: Selecionar Google Drive ou Dropbox no Gerenciar",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases_uc_01_selecionar_google_drive_ou_dropbox_no_gerenciar",
+      "community": 89,
+      "norm_label": "uc-01: selecionar google drive ou dropbox no gerenciar"
+    },
+    {
+      "label": "UC-02: Uso autom\u00e1tico com apenas Google Drive configurado",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/use-cases.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases_uc_02_uso_autom\u00e1tico_com_apenas_google_drive_configurado",
+      "community": 89,
+      "norm_label": "uc-02: uso automatico com apenas google drive configurado"
+    },
+    {
+      "label": "ux-design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_ux_design",
+      "community": 92,
+      "norm_label": "ux-design.md"
+    },
+    {
+      "label": "UX Design \u2014 Seletor Dropbox e Google Drive",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_15_integrar_google_drive_ux_design_ux_design_seletor_dropbox_e_google_drive",
+      "community": 92,
+      "norm_label": "ux design \u2014 seletor dropbox e google drive"
+    },
+    {
+      "label": "concept.md",
+      "file_type": "document",
       "source_file": "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/concept.md",
       "source_location": "L1",
       "_origin": "ast",
@@ -8466,492 +8746,452 @@
     {
       "label": "concept.md",
       "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/concept.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/concept.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_concept",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_concept",
+      "community": 93,
       "norm_label": "concept.md"
     },
     {
       "label": "Vis\u00e3o",
       "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/concept.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/concept.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_concept_vis\u00e3o",
-      "community": 83,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_concept_vis\u00e3o",
+      "community": 93,
       "norm_label": "visao"
     },
     {
       "label": "design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/design.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_design",
-      "community": 84,
-      "norm_label": "design.md"
-    },
-    {
-      "label": "Design \u2014 Google Drive Storage Gateway (Clean Architecture + DIP)",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_design_design_google_drive_storage_gateway_clean_architecture_dip",
-      "community": 84,
-      "norm_label": "design \u2014 google drive storage gateway (clean architecture + dip)"
-    },
-    {
-      "label": "proposal.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_proposal",
-      "community": 51,
-      "norm_label": "proposal.md"
-    },
-    {
-      "label": "Proposal \u2014 Integrar Google Drive como Provedor de Storage",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
-      "community": 51,
-      "norm_label": "proposal \u2014 integrar google drive como provedor de storage"
-    },
-    {
-      "label": "Why",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_proposal_why",
-      "community": 51,
-      "norm_label": "why"
-    },
-    {
-      "label": "What Changes",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
-      "source_location": "L6",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_proposal_what_changes",
-      "community": 51,
-      "norm_label": "what changes"
-    },
-    {
-      "label": "spec.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec",
-      "community": 42,
-      "norm_label": "spec.md"
-    },
-    {
-      "label": "Spec \u2014 Integra\u00e7\u00e3o Google Drive e Pastas Humanas (Dropbox + Drive)",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
-      "community": 42,
-      "norm_label": "spec \u2014 integracao google drive e pastas humanas (dropbox + drive)"
-    },
-    {
-      "label": "ADDED Requirements",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
-      "community": 42,
-      "norm_label": "added requirements"
-    },
-    {
-      "label": "Requirement: Provedor Google Drive via Service Account",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
-      "community": 42,
-      "norm_label": "requirement: provedor google drive via service account"
-    },
-    {
-      "label": "Scenario: Dropbox e Google Drive ativos simultaneamente",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L8",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
-      "community": 42,
-      "norm_label": "scenario: dropbox e google drive ativos simultaneamente"
-    },
-    {
-      "label": "Requirement: Pastas Humanas por M\u00fasica (Padr\u00e3o) ou Apresenta\u00e7\u00e3o (Opcional)",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
-      "community": 42,
-      "norm_label": "requirement: pastas humanas por musica (padrao) ou apresentacao (opcional)"
-    },
-    {
-      "label": "Scenario: M\u00fasica cadastrada diretamente sem pasta de apresenta\u00e7\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L18",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
-      "community": 42,
-      "norm_label": "scenario: musica cadastrada diretamente sem pasta de apresentacao"
-    },
-    {
-      "label": "Scenario: Apresenta\u00e7\u00e3o especial com pasta pr\u00f3pria",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L22",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
-      "community": 42,
-      "norm_label": "scenario: apresentacao especial com pasta propria"
-    },
-    {
-      "label": "Requirement: Reconhecimento Autom\u00e1tico de Naipe e Tipo pelo Nome",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L26",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
-      "community": 42,
-      "norm_label": "requirement: reconhecimento automatico de naipe e tipo pelo nome"
-    },
-    {
-      "label": "Scenario: Detec\u00e7\u00e3o autom\u00e1tica pelo nome do arquivo/pasta",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L29",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
-      "community": 42,
-      "norm_label": "scenario: deteccao automatica pelo nome do arquivo/pasta"
-    },
-    {
-      "label": "tasks.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_tasks",
-      "community": 43,
-      "norm_label": "tasks.md"
-    },
-    {
-      "label": "0. Branch",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_tasks_0_branch",
-      "community": 43,
-      "norm_label": "0. branch"
-    },
-    {
-      "label": "1. Backend BFF Google Drive (Service Account + Clean Architecture)",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L4",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_tasks_1_backend_bff_google_drive_service_account_clean_architecture",
-      "community": 43,
-      "norm_label": "1. backend bff google drive (service account + clean architecture)"
-    },
-    {
-      "label": "2. Frontend & i18n",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_tasks_2_frontend_i18n",
-      "community": 43,
-      "norm_label": "2. frontend & i18n"
-    },
-    {
-      "label": "3. Testes, Documenta\u00e7\u00e3o & PR",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L15",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_tasks_3_testes_documenta\u00e7\u00e3o_pr",
-      "community": 43,
-      "norm_label": "3. testes, documentacao & pr"
-    },
-    {
-      "label": "use-cases.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_use_cases",
-      "community": 81,
-      "norm_label": "use-cases.md"
-    },
-    {
-      "label": "UC-01: Selecionar Google Drive ou Dropbox no Gerenciar",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/use-cases.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_use_cases_uc_01_selecionar_google_drive_ou_dropbox_no_gerenciar",
-      "community": 81,
-      "norm_label": "uc-01: selecionar google drive ou dropbox no gerenciar"
-    },
-    {
-      "label": "UC-02: Uso autom\u00e1tico com apenas Google Drive configurado",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/use-cases.md",
-      "source_location": "L5",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_use_cases_uc_02_uso_autom\u00e1tico_com_apenas_google_drive_configurado",
-      "community": 81,
-      "norm_label": "uc-02: uso automatico com apenas google drive configurado"
-    },
-    {
-      "label": "ux-design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/ux-design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_ux_design",
-      "community": 85,
-      "norm_label": "ux-design.md"
-    },
-    {
-      "label": "UX Design \u2014 Seletor Dropbox e Google Drive",
-      "file_type": "document",
-      "source_file": "openspec/changes/integrar-google-drive/ux-design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_integrar_google_drive_ux_design_ux_design_seletor_dropbox_e_google_drive",
-      "community": 85,
-      "norm_label": "ux design \u2014 seletor dropbox e google drive"
-    },
-    {
-      "label": "concept.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_concept",
-      "community": 73,
-      "norm_label": "concept.md"
-    },
-    {
-      "label": "Vis\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/concept.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_concept_vis\u00e3o",
-      "community": 73,
-      "norm_label": "visao"
-    },
-    {
-      "label": "design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_design",
-      "community": 74,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_design",
+      "community": 94,
       "norm_label": "design.md"
     },
     {
       "label": "Design \u2014 Restaura\u00e7\u00e3o Fiel \"Alvorada Arcade\" (At\u00f4mico + i18n + Ingl\u00eas)",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/design.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_design_design_restaura\u00e7\u00e3o_fiel_alvorada_arcade_at\u00f4mico_i18n_ingl\u00eas",
-      "community": 74,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_design_design_restaura\u00e7\u00e3o_fiel_alvorada_arcade_at\u00f4mico_i18n_ingl\u00eas",
+      "community": 94,
       "norm_label": "design \u2014 restauracao fiel \"alvorada arcade\" (atomico + i18n + ingles)"
     },
     {
       "label": "proposal.md",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_proposal",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal",
+      "community": 85,
       "norm_label": "proposal.md"
     },
     {
       "label": "Proposal \u2014 Restaurar Design Completo \"Alvorada Arcade\"",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
+      "community": 85,
       "norm_label": "proposal \u2014 restaurar design completo \"alvorada arcade\""
     },
     {
       "label": "Why",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_proposal_why",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_why",
+      "community": 85,
       "norm_label": "why"
     },
     {
       "label": "What Changes",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L6",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_proposal_what_changes",
-      "community": 65,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_what_changes",
+      "community": 85,
       "norm_label": "what changes"
     },
     {
       "label": "spec.md",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec",
+      "community": 77,
       "norm_label": "spec.md"
     },
     {
       "label": "Spec \u2014 Restaura\u00e7\u00e3o Fiel do Design \"Alvorada Arcade\"",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
+      "community": 77,
       "norm_label": "spec \u2014 restauracao fiel do design \"alvorada arcade\""
     },
     {
       "label": "ADDED Requirements",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
+      "community": 77,
       "norm_label": "added requirements"
     },
     {
       "label": "Requirement: Fidelidade Visual Completa ao Design \"Alvorada Arcade\"",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L5",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "community": 77,
       "norm_label": "requirement: fidelidade visual completa ao design \"alvorada arcade\""
     },
     {
       "label": "Scenario: In\u00edcio Regente e Coralista com layout Alvorada Arcade",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L8",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
+      "community": 77,
       "norm_label": "scenario: inicio regente e coralista com layout alvorada arcade"
     },
     {
       "label": "Scenario: Repert\u00f3rio e Gerenciar com layout Alvorada Arcade",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L12",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
-      "community": 57,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
+      "community": 77,
       "norm_label": "scenario: repertorio e gerenciar com layout alvorada arcade"
     },
     {
       "label": "tasks.md",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_tasks",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks",
+      "community": 87,
       "norm_label": "tasks.md"
     },
     {
       "label": "0. Branch",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_tasks_0_branch",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_0_branch",
+      "community": 87,
       "norm_label": "0. branch"
     },
     {
       "label": "1. Restaurar Design \"Alvorada Arcade\" em Componentes At\u00f4micos (Ingl\u00eas + i18n)",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L4",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_tasks_1_restaurar_design_alvorada_arcade_em_componentes_at\u00f4micos_ingl\u00eas_i18n",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_1_restaurar_design_alvorada_arcade_em_componentes_at\u00f4micos_ingl\u00eas_i18n",
+      "community": 87,
       "norm_label": "1. restaurar design \"alvorada arcade\" em componentes atomicos (ingles + i18n)"
     },
     {
       "label": "2. Testes & Verifica\u00e7\u00e3o Visual",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L9",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_tasks_2_testes_verifica\u00e7\u00e3o_visual",
-      "community": 66,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_2_testes_verifica\u00e7\u00e3o_visual",
+      "community": 87,
       "norm_label": "2. testes & verificacao visual"
     },
     {
       "label": "use-cases.md",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/use-cases.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/use-cases.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_use_cases",
-      "community": 75,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases",
+      "community": 95,
       "norm_label": "use-cases.md"
     },
     {
       "label": "UC-01: Valida\u00e7\u00e3o Visual Alvorada Arcade em `/`, `/repertorio` e `/gerenciar`",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/use-cases.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/use-cases.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_use_cases_uc_01_valida\u00e7\u00e3o_visual_alvorada_arcade_em_repertorio_e_gerenciar",
-      "community": 75,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases_uc_01_valida\u00e7\u00e3o_visual_alvorada_arcade_em_repertorio_e_gerenciar",
+      "community": 95,
       "norm_label": "uc-01: validacao visual alvorada arcade em `/`, `/repertorio` e `/gerenciar`"
     },
     {
       "label": "ux-design.md",
       "file_type": "document",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/ux-design.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/ux-design.md",
       "source_location": "L1",
       "_origin": "ast",
-      "id": "openspec_changes_restaurar_design_alvorada_arcade_ux_design",
-      "community": 77,
+      "id": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_ux_design",
+      "community": 100,
       "norm_label": "ux-design.md"
+    },
+    {
+      "label": "concept.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_concept",
+      "community": 96,
+      "norm_label": "concept.md"
+    },
+    {
+      "label": "Vis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_concept_vis\u00e3o",
+      "community": 96,
+      "norm_label": "visao"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_design",
+      "community": 97,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 A\u00e7\u00f5es e Sync no Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
+      "community": 97,
+      "norm_label": "design \u2014 acoes e sync no repertorio"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_proposal",
+      "community": 88,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela de Repert\u00f3rio",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "community": 88,
+      "norm_label": "proposal \u2014 acoes e sincronizacao na tela de repertorio"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_why",
+      "community": 88,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_proposal_what_changes",
+      "community": 88,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
+      "community": 74,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 A\u00e7\u00f5es e Sincroniza\u00e7\u00e3o na Tela `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "community": 74,
+      "norm_label": "spec \u2014 acoes e sincronizacao na tela `/repertorio`"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "community": 74,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Bot\u00e3o `+ Mais m\u00fasicas` Fiel ao Design Alvorada Arcade",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "community": 74,
+      "norm_label": "requirement: botao `+ mais musicas` fiel ao design alvorada arcade"
+    },
+    {
+      "label": "Scenario: Repert\u00f3rio vazio em modo regente",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "community": 74,
+      "norm_label": "scenario: repertorio vazio em modo regente"
+    },
+    {
+      "label": "Requirement: Sincroniza\u00e7\u00e3o com Provedores de Storage no `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "community": 74,
+      "norm_label": "requirement: sincronizacao com provedores de storage no `/repertorio`"
+    },
+    {
+      "label": "Scenario: Sincronizar m\u00fasicas da nuvem",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "community": 74,
+      "norm_label": "scenario: sincronizar musicas da nuvem"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "community": 83,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_0_branch",
+      "community": 83,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Sync & Use Case",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_1_sync_use_case",
+      "community": 83,
+      "norm_label": "1. sync & use case"
+    },
+    {
+      "label": "2. UI Alvorada Arcade (`/repertorio`) + i18n",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
+      "community": 83,
+      "norm_label": "2. ui alvorada arcade (`/repertorio`) + i18n"
+    },
+    {
+      "label": "3. Testes, Arquivamento & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_tasks_3_testes_arquivamento_pr",
+      "community": 83,
+      "norm_label": "3. testes, arquivamento & pr"
+    },
+    {
+      "label": "use-cases.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_use_cases",
+      "community": 98,
+      "norm_label": "use-cases.md"
+    },
+    {
+      "label": "UC-01: Incluir ou sincronizar m\u00fasicas a partir de `/repertorio`",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
+      "community": 98,
+      "norm_label": "uc-01: incluir ou sincronizar musicas a partir de `/repertorio`"
+    },
+    {
+      "label": "ux-design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_ux_design",
+      "community": 99,
+      "norm_label": "ux-design.md"
+    },
+    {
+      "label": "UX Design \u2014 Tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
+      "community": 99,
+      "norm_label": "ux design \u2014 tela `/repertorio` (`docs/design/coralista-repertorio-*.png`)"
     },
     {
       "label": "spec.md",
@@ -9042,6 +9282,76 @@
       "id": "openspec_specs_acesso_e_seguranca_spec_scenario_tentativa_de_clicar_em_tela_futura_desabilitada",
       "community": 31,
       "norm_label": "scenario: tentativa de clicar em tela futura desabilitada"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec",
+      "community": 75,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "alvorada-arcade-design Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_alvorada_arcade_design_specification",
+      "community": 75,
+      "norm_label": "alvorada-arcade-design specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_purpose",
+      "community": 75,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_requirements",
+      "community": 75,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Fidelidade Visual Completa ao Design \"Alvorada Arcade\"",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "community": 75,
+      "norm_label": "requirement: fidelidade visual completa ao design \"alvorada arcade\""
+    },
+    {
+      "label": "Scenario: In\u00edcio Regente e Coralista com layout Alvorada Arcade",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
+      "community": 75,
+      "norm_label": "scenario: inicio regente e coralista com layout alvorada arcade"
+    },
+    {
+      "label": "Scenario: Repert\u00f3rio e Gerenciar com layout Alvorada Arcade",
+      "file_type": "document",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
+      "community": 75,
+      "norm_label": "scenario: repertorio e gerenciar com layout alvorada arcade"
     },
     {
       "label": "spec.md",
@@ -9462,6 +9772,116 @@
       "id": "openspec_specs_storage_dropbox_spec_requirement_integra\u00e7\u00e3o_dropbox_api_v2_e_sync_via_web_worker_rust_wasm_worker",
       "community": 53,
       "norm_label": "requirement: integracao dropbox api v2 e sync via web worker + rust wasm (`worker/`)"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec",
+      "community": 65,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "storage-google-drive Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_storage_google_drive_specification",
+      "community": 65,
+      "norm_label": "storage-google-drive specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_purpose",
+      "community": 65,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_requirements",
+      "community": 65,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Provedor Google Drive via Service Account",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "community": 65,
+      "norm_label": "requirement: provedor google drive via service account"
+    },
+    {
+      "label": "Scenario: Dropbox e Google Drive ativos simultaneamente",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
+      "community": 65,
+      "norm_label": "scenario: dropbox e google drive ativos simultaneamente"
+    },
+    {
+      "label": "Requirement: Pastas Humanas por M\u00fasica (Padr\u00e3o) ou Apresenta\u00e7\u00e3o (Opcional)",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "community": 65,
+      "norm_label": "requirement: pastas humanas por musica (padrao) ou apresentacao (opcional)"
+    },
+    {
+      "label": "Scenario: M\u00fasica cadastrada diretamente sem pasta de apresenta\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
+      "community": 65,
+      "norm_label": "scenario: musica cadastrada diretamente sem pasta de apresentacao"
+    },
+    {
+      "label": "Scenario: Apresenta\u00e7\u00e3o especial com pasta pr\u00f3pria",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
+      "community": 65,
+      "norm_label": "scenario: apresentacao especial com pasta propria"
+    },
+    {
+      "label": "Requirement: Reconhecimento Autom\u00e1tico de Naipe e Tipo pelo Nome",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "community": 65,
+      "norm_label": "requirement: reconhecimento automatico de naipe e tipo pelo nome"
+    },
+    {
+      "label": "Scenario: Detec\u00e7\u00e3o autom\u00e1tica pelo nome do arquivo/pasta",
+      "file_type": "document",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "openspec_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
+      "community": 65,
+      "norm_label": "scenario: deteccao automatica pelo nome do arquivo/pasta"
     }
   ],
   "links": [
@@ -23465,26 +23885,6 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "agents",
-      "target": "docs_design_system",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "agents",
-      "target": "docs_prd",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "AGENTS.md",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "agents",
       "target": "readme",
       "confidence_score": 1.0
     },
@@ -23576,26 +23976,6 @@
       "weight": 1.0,
       "source": "agents_regra_absoluta_de_triagem_e_desenvolvimento",
       "target": "agents_stack",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "readme",
-      "target": "docs_design_system",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "references",
-      "confidence": "EXTRACTED",
-      "source_file": "README.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "readme",
-      "target": "docs_prd",
       "confidence_score": 1.0
     },
     {
@@ -23714,8 +24094,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "docs_prd",
-      "target": "docs_prd_prd_kit_de_ensaio_do_coral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
       "confidence_score": 1.0
     },
     {
@@ -23724,8 +24104,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L300",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_arquitetura_e_stack",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
       "confidence_score": 1.0
     },
     {
@@ -23734,8 +24114,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L30",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_escopo_por_etapas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_escopo_por_etapas",
       "confidence_score": 1.0
     },
     {
@@ -23744,8 +24124,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L43",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_1_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -23754,8 +24134,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L234",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_2_requisitos_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -23764,8 +24144,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L259",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_3_requisitos_funcionais_login_por_convite",
       "confidence_score": 1.0
     },
     {
@@ -23774,8 +24154,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L267",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_4_requisitos_funcionais_modo_desafio",
       "confidence_score": 1.0
     },
     {
@@ -23784,8 +24164,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L426",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_fora_de_escopo",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_fora_de_escopo",
       "confidence_score": 1.0
     },
     {
@@ -23794,8 +24174,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L362",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_formato_do_pacote_de_treino",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_formato_do_pacote_de_treino",
       "confidence_score": 1.0
     },
     {
@@ -23804,8 +24184,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L395",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -23814,8 +24194,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L279",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_requisitos_n\u00e3o_funcionais",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_requisitos_n\u00e3o_funcionais",
       "confidence_score": 1.0
     },
     {
@@ -23824,8 +24204,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L78",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_telas",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
       "confidence_score": 1.0
     },
     {
@@ -23834,8 +24214,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L20",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_usu\u00e1rios_e_pap\u00e9is",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_usu\u00e1rios_e_pap\u00e9is",
       "confidence_score": 1.0
     },
     {
@@ -23844,8 +24224,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "docs_prd_prd_kit_de_ensaio_do_coral",
-      "target": "docs_prd_vis\u00e3o_geral",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_prd_kit_de_ensaio_do_coral",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_vis\u00e3o_geral",
       "confidence_score": 1.0
     },
     {
@@ -23854,8 +24234,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L45",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_acesso",
       "confidence_score": 1.0
     },
     {
@@ -23864,8 +24244,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L59",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -23874,8 +24254,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L70",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -23884,8 +24264,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L52",
       "weight": 1.0,
-      "source": "docs_prd_etapa_1_requisitos_funcionais",
-      "target": "docs_prd_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_1_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -23894,8 +24274,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L82",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_0_primeiro_acesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_0_primeiro_acesso",
       "confidence_score": 1.0
     },
     {
@@ -23904,8 +24284,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L95",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_1_repert\u00f3rio",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_1_repert\u00f3rio",
       "confidence_score": 1.0
     },
     {
@@ -23914,8 +24294,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L119",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_2_estudo_da_m\u00fasica",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_2_estudo_da_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -23924,8 +24304,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L152",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_3_painel_do_regente",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_3_painel_do_regente",
       "confidence_score": 1.0
     },
     {
@@ -23934,8 +24314,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L186",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_4_membros_do_coral_etapa_3",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_4_membros_do_coral_etapa_3",
       "confidence_score": 1.0
     },
     {
@@ -23944,8 +24324,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_5_treino_de_afina\u00e7\u00e3o_etapa_2",
       "confidence_score": 1.0
     },
     {
@@ -23954,8 +24334,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L221",
       "weight": 1.0,
-      "source": "docs_prd_telas",
-      "target": "docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_telas",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_6_repert\u00f3rio_em_trilha_etapa_4",
       "confidence_score": 1.0
     },
     {
@@ -23964,8 +24344,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L236",
       "weight": 1.0,
-      "source": "docs_prd_etapa_2_requisitos_funcionais",
-      "target": "docs_prd_app_montador_de_treino_desktop",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_app_montador_de_treino_desktop",
       "confidence_score": 1.0
     },
     {
@@ -23974,8 +24354,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L246",
       "weight": 1.0,
-      "source": "docs_prd_etapa_2_requisitos_funcionais",
-      "target": "docs_prd_tela_treinar_pwa",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_etapa_2_requisitos_funcionais",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_tela_treinar_pwa",
       "confidence_score": 1.0
     },
     {
@@ -23984,8 +24364,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L345",
       "weight": 1.0,
-      "source": "docs_prd_arquitetura_e_stack",
-      "target": "docs_prd_modelo_de_dados",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_arquitetura_e_stack",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_modelo_de_dados",
       "confidence_score": 1.0
     },
     {
@@ -23994,8 +24374,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L397",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_m\u00e9tricas_de_sucesso",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_de_sucesso",
       "confidence_score": 1.0
     },
     {
@@ -24004,8 +24384,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L417",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_quest\u00f5es_em_aberto",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_quest\u00f5es_em_aberto",
       "confidence_score": 1.0
     },
     {
@@ -24014,8 +24394,8 @@
       "source_file": "docs/PRD.md",
       "source_location": "L403",
       "weight": 1.0,
-      "source": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "target": "docs_prd_riscos",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_prd_riscos",
       "confidence_score": 1.0
     },
     {
@@ -24024,8 +24404,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L257",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_changelog",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_changelog",
       "confidence_score": 1.0
     },
     {
@@ -24034,8 +24414,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L10",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_colors",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
       "confidence_score": 1.0
     },
     {
@@ -24044,8 +24424,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L247",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_components",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_components",
       "confidence_score": 1.0
     },
     {
@@ -24054,8 +24434,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L200",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_elevation_depth",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_elevation_depth",
       "confidence_score": 1.0
     },
     {
@@ -24064,8 +24444,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L185",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_layout_spacing",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_layout_spacing",
       "confidence_score": 1.0
     },
     {
@@ -24074,8 +24454,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L218",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_motion_micro_interaction",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_motion_micro_interaction",
       "confidence_score": 1.0
     },
     {
@@ -24084,8 +24464,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_overview",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_overview",
       "confidence_score": 1.0
     },
     {
@@ -24094,8 +24474,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L204",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_shapes",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_shapes",
       "confidence_score": 1.0
     },
     {
@@ -24104,8 +24484,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L97",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_typography",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_typography",
       "confidence_score": 1.0
     },
     {
@@ -24114,8 +24494,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L238",
       "weight": 1.0,
-      "source": "docs_design_system",
-      "target": "docs_design_system_voice_content_strategy",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_md",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_voice_content_strategy",
       "confidence_score": 1.0
     },
     {
@@ -24124,8 +24504,8 @@
       "source_file": "docs/design-system.md",
       "source_location": "L88",
       "weight": 1.0,
-      "source": "docs_design_system_colors",
-      "target": "docs_design_system_regras_de_uso_das_cores",
+      "source": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_colors",
+      "target": "c_users_user_documents_ti_lavi_web_genova_src_projetos_genova_cheapskate_app_one_docs_design_system_regras_de_uso_das_cores",
       "confidence_score": 1.0
     },
     {
@@ -25141,6 +25521,216 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/concept.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_concept",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_concept_vis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_design",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_design_design_google_drive_storage_gateway_clean_architecture_dip",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_1_backend_bff_google_drive_service_account_clean_architecture",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_2_frontend_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/tasks.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_tasks_3_testes_documenta\u00e7\u00e3o_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/use-cases.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases_uc_01_selecionar_google_drive_ou_dropbox_no_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/use-cases.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_use_cases_uc_02_uso_autom\u00e1tico_com_apenas_google_drive_configurado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-15-integrar-google-drive/ux-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_15_integrar_google_drive_ux_design",
+      "target": "openspec_changes_archive_2026_12_15_integrar_google_drive_ux_design_ux_design_seletor_dropbox_e_google_drive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/changes/archive/2026-12-15-padronizacao-ingles-i18n-e-atomicos/concept.md",
       "source_location": "L36",
       "weight": 1.0,
@@ -25711,351 +26301,311 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/concept.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/concept.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_concept",
-      "target": "openspec_changes_integrar_google_drive_concept_vis\u00e3o",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_concept",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_concept_vis\u00e3o",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/design.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/design.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_design",
-      "target": "openspec_changes_integrar_google_drive_design_design_google_drive_storage_gateway_clean_architecture_dip",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_design",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_design_design_restaura\u00e7\u00e3o_fiel_alvorada_arcade_at\u00f4mico_i18n_ingl\u00eas",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_proposal",
-      "target": "openspec_changes_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L6",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
-      "target": "openspec_changes_integrar_google_drive_proposal_what_changes",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_what_changes",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/proposal.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/proposal.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_proposal_proposal_integrar_google_drive_como_provedor_de_storage",
-      "target": "openspec_changes_integrar_google_drive_proposal_why",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_proposal_why",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L3",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_spec_integra\u00e7\u00e3o_google_drive_e_pastas_humanas_dropbox_drive",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L5",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L26",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_added_requirements",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L8",
       "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L22",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L18",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/specs/storage-google-drive/spec.md",
-      "source_location": "L29",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
-      "target": "openspec_changes_integrar_google_drive_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_tasks",
-      "target": "openspec_changes_integrar_google_drive_tasks_0_branch",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L4",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_tasks",
-      "target": "openspec_changes_integrar_google_drive_tasks_1_backend_bff_google_drive_service_account_clean_architecture",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_tasks",
-      "target": "openspec_changes_integrar_google_drive_tasks_2_frontend_i18n",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/tasks.md",
-      "source_location": "L15",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_tasks",
-      "target": "openspec_changes_integrar_google_drive_tasks_3_testes_documenta\u00e7\u00e3o_pr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/use-cases.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_use_cases",
-      "target": "openspec_changes_integrar_google_drive_use_cases_uc_01_selecionar_google_drive_ou_dropbox_no_gerenciar",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/use-cases.md",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_use_cases",
-      "target": "openspec_changes_integrar_google_drive_use_cases_uc_02_uso_autom\u00e1tico_com_apenas_google_drive_configurado",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/integrar-google-drive/ux-design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_integrar_google_drive_ux_design",
-      "target": "openspec_changes_integrar_google_drive_ux_design_ux_design_seletor_dropbox_e_google_drive",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/concept.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_concept",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_concept_vis\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_design",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_design_design_restaura\u00e7\u00e3o_fiel_alvorada_arcade_at\u00f4mico_i18n_ingl\u00eas",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_proposal",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
-      "source_location": "L6",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_proposal_what_changes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/proposal.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_proposal_proposal_restaurar_design_completo_alvorada_arcade",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_proposal_why",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_spec_restaura\u00e7\u00e3o_fiel_do_design_alvorada_arcade",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
-      "source_location": "L5",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_added_requirements",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
-      "source_location": "L8",
-      "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/specs/alvorada-arcade-design/spec.md",
       "source_location": "L12",
       "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_tasks",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_tasks_0_branch",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_0_branch",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L4",
       "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_tasks",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_tasks_1_restaurar_design_alvorada_arcade_em_componentes_at\u00f4micos_ingl\u00eas_i18n",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_1_restaurar_design_alvorada_arcade_em_componentes_at\u00f4micos_ingl\u00eas_i18n",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/tasks.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/tasks.md",
       "source_location": "L9",
       "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_tasks",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_tasks_2_testes_verifica\u00e7\u00e3o_visual",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_tasks_2_testes_verifica\u00e7\u00e3o_visual",
       "confidence_score": 1.0
     },
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/restaurar-design-alvorada-arcade/use-cases.md",
+      "source_file": "openspec/changes/archive/2026-12-15-restaurar-design-alvorada-arcade/use-cases.md",
       "source_location": "L1",
       "weight": 1.0,
-      "source": "openspec_changes_restaurar_design_alvorada_arcade_use_cases",
-      "target": "openspec_changes_restaurar_design_alvorada_arcade_use_cases_uc_01_valida\u00e7\u00e3o_visual_alvorada_arcade_em_repertorio_e_gerenciar",
+      "source": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases",
+      "target": "openspec_changes_archive_2026_12_15_restaurar_design_alvorada_arcade_use_cases_uc_01_valida\u00e7\u00e3o_visual_alvorada_arcade_em_repertorio_e_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/concept.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_concept",
+      "target": "openspec_changes_repertorio_acoes_e_sync_concept_vis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_design",
+      "target": "openspec_changes_repertorio_acoes_e_sync_design_design_a\u00e7\u00f5es_e_sync_no_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_proposal",
+      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_proposal_proposal_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_de_repert\u00f3rio",
+      "target": "openspec_changes_repertorio_acoes_e_sync_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_spec_a\u00e7\u00f5es_e_sincroniza\u00e7\u00e3o_na_tela_repertorio",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_added_requirements",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_bot\u00e3o_mais_m\u00fasicas_fiel_ao_design_alvorada_arcade",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_repert\u00f3rio_vazio_em_modo_regente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/specs/repertoire-actions/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_requirement_sincroniza\u00e7\u00e3o_com_provedores_de_storage_no_repertorio",
+      "target": "openspec_changes_repertorio_acoes_e_sync_specs_repertoire_actions_spec_scenario_sincronizar_m\u00fasicas_da_nuvem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_1_sync_use_case",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_2_ui_alvorada_arcade_repertorio_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/tasks.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_tasks",
+      "target": "openspec_changes_repertorio_acoes_e_sync_tasks_3_testes_arquivamento_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/use-cases.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_use_cases",
+      "target": "openspec_changes_repertorio_acoes_e_sync_use_cases_uc_01_incluir_ou_sincronizar_m\u00fasicas_a_partir_de_repertorio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/repertorio-acoes-e-sync/ux-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_repertorio_acoes_e_sync_ux_design",
+      "target": "openspec_changes_repertorio_acoes_e_sync_ux_design_ux_design_tela_repertorio_docs_design_coralista_repertorio_png",
       "confidence_score": 1.0
     },
     {
@@ -26136,6 +26686,66 @@
       "weight": 1.0,
       "source": "openspec_specs_acesso_e_seguranca_spec_requirement_menus_futuros_vis\u00edveis_e_desabilitados",
       "target": "openspec_specs_acesso_e_seguranca_spec_scenario_tentativa_de_clicar_em_tela_futura_desabilitada",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec",
+      "target": "openspec_specs_alvorada_arcade_design_spec_alvorada_arcade_design_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec_alvorada_arcade_design_specification",
+      "target": "openspec_specs_alvorada_arcade_design_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec_alvorada_arcade_design_specification",
+      "target": "openspec_specs_alvorada_arcade_design_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec_requirements",
+      "target": "openspec_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "target": "openspec_specs_alvorada_arcade_design_spec_scenario_in\u00edcio_regente_e_coralista_com_layout_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/alvorada-arcade-design/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_alvorada_arcade_design_spec_requirement_fidelidade_visual_completa_ao_design_alvorada_arcade",
+      "target": "openspec_specs_alvorada_arcade_design_spec_scenario_repert\u00f3rio_e_gerenciar_com_layout_alvorada_arcade",
       "confidence_score": 1.0
     },
     {
@@ -26507,8 +27117,108 @@
       "source": "openspec_specs_storage_dropbox_spec_requirement_configurador_de_provedores_de_storage",
       "target": "openspec_specs_storage_dropbox_spec_scenario_nenhum_provedor_configurado",
       "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec",
+      "target": "openspec_specs_storage_google_drive_spec_storage_google_drive_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_storage_google_drive_specification",
+      "target": "openspec_specs_storage_google_drive_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_storage_google_drive_specification",
+      "target": "openspec_specs_storage_google_drive_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirements",
+      "target": "openspec_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirements",
+      "target": "openspec_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirements",
+      "target": "openspec_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirement_provedor_google_drive_via_service_account",
+      "target": "openspec_specs_storage_google_drive_spec_scenario_dropbox_e_google_drive_ativos_simultaneamente",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "target": "openspec_specs_storage_google_drive_spec_scenario_apresenta\u00e7\u00e3o_especial_com_pasta_pr\u00f3pria",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirement_pastas_humanas_por_m\u00fasica_padr\u00e3o_ou_apresenta\u00e7\u00e3o_opcional",
+      "target": "openspec_specs_storage_google_drive_spec_scenario_m\u00fasica_cadastrada_diretamente_sem_pasta_de_apresenta\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/storage-google-drive/spec.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "openspec_specs_storage_google_drive_spec_requirement_reconhecimento_autom\u00e1tico_de_naipe_e_tipo_pelo_nome",
+      "target": "openspec_specs_storage_google_drive_spec_scenario_detec\u00e7\u00e3o_autom\u00e1tica_pelo_nome_do_arquivo_pasta",
+      "confidence_score": 1.0
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "d30a52b2afe3b4630c24593ba546e613ca559452"
+  "built_at_commit": "3e41d5b194c4917b5eb5c3c2a391d6cc4ecc1db4"
 }

@@ -10,4 +10,4 @@ export const DEFAULT_CHOIR_SLUG =
   process.env.NEXT_PUBLIC_DEFAULT_CORAL_SLUG?.trim() || "ipb-jardim-alvorada";
 
 export const APP_URL =
-  process.env.NEXT_PUBLIC_APP_URL?.trim() || "http://localhost:3000";
+  process.env.NEXT_PUBLIC_APP_URL?.trim() || "http://localhost:3001";

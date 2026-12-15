@@ -15,4 +15,4 @@
 ## 3. Testes, Documentação & PR
 - [x] Adicionar testes unitários (Vitest) para `GoogleDriveApiGateway` e `GoogleDriveFileStorage` e testes E2E (Playwright) cobrindo seleção entre Dropbox e Google Drive (>= 80% dos casos de uso)
 - [x] Executar `npm test`, `npm run build` e `npm run test:e2e` e confirmar 100% verde
-- [ ] Atualizar `README.md`, `AGENTS.md` e `MemoryGraph`, fazer fetch/merge de `origin/develop` e abrir PR (somente após autorização explícita)
+- [x] Atualizar `README.md`, `AGENTS.md` e `MemoryGraph`, fazer fetch/merge de `origin/develop` e abrir PR (somente após autorização explícita)

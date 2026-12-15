@@ -68,7 +68,7 @@ cp apps/web/.env.example apps/web/.env.local
 # preencha com os valores que o `supabase start` mostrou
 
 # 4. PWA
-pnpm --filter web dev      # http://localhost:3000
+pnpm --filter web dev      # http://localhost:3001
 ```
 
 ### Variáveis de ambiente (`apps/web/.env.local`)

@@ -32,7 +32,7 @@ flowchart TD
 
 ```mermaid
 graph LR
-    PW["Playwright Test"] --> APP["Next.js App (localhost:3000)"]
+    PW["Playwright Test"] --> APP["Next.js App (localhost:3001)"]
     PW --> ROUTE["page.route(/api/storage/*) - Stub local determinístico"]
     APP --> IDB[("IndexedDB (populado via UI no E2E)")]
 ```
@@ -40,7 +40,7 @@ graph LR
 ## Funcionalidades por Área
 
 | Funcionalidade | Ator | Prioridade | Complexidade |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Stub determinístico `/api/storage/*` no Playwright | QA | Alta | P |
 | Criação de apresentações e músicas via `/gerenciar` | QA | Alta | M |
 | Validação de `/`, `/repertorio`, busca sem acento e i18n + screenshots | QA | Alta | M |
