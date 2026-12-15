@@ -13,6 +13,8 @@ export interface Translations {
     search: string;
     conductor: string;
     chorister: string;
+    conductorMode: string;
+    choristerMode: string;
     switchRole: string;
     noAudio: string;
     pdf: string;
@@ -22,7 +24,11 @@ export interface Translations {
   nav: {
     home: string;
     repertoire: string;
+    train: string;
+    challenges: string;
     manage: string;
+    profile: string;
+    soon: string;
   };
   home: {
     greeting: string;
@@ -36,6 +42,37 @@ export interface Translations {
     recentSongs: string;
     viewAllRepertoire: string;
     trainNow: string;
+    conductorPanel: string;
+    conductorGreeting: string;
+    choristerGreeting: string;
+    choristerSubtitle: string;
+    loadError: string;
+    yourChoir: string;
+    nextPresentation: string;
+    copyLink: string;
+    linkCopied: string;
+    publishedSongsCount: string;
+    presentationsCount: string;
+    pendingCount: string;
+    newSongShort: string;
+    inviteMembers: string;
+    stage3Badge: string;
+    statistics: string;
+    yourRehearsal: string;
+    continueWhereYouLeftOff: string;
+    noPublishedSongs: string;
+    registerSongsHint: string;
+    waitForNewSongs: string;
+    study: string;
+    studySoonTitle: string;
+    continueStudying: string;
+    pitchTrainingTitle: string;
+    pitchTrainingSoon: string;
+    studyRepertoire: string;
+    trainPitch: string;
+    newsTitle: string;
+    viewRepertoireShort: string;
+    allPresentationsSubtitle: string;
   };
   repertoire: {
     title: string;
@@ -74,6 +111,24 @@ export interface Translations {
     feedbackFileUploaded: string;
     feedbackSongDeleted: string;
     feedbackError: string;
+    editSong: string;
+    copySongLink: string;
+    songLinkCopied: string;
+    pdfSectionTitle: string;
+    noPdfUploaded: string;
+    viewPdf: string;
+    downloadPdf: string;
+    replaceFile: string;
+    audioTracksTitle: string;
+    notUploaded: string;
+    playTrack: string;
+    downloadTrack: string;
+    noLocalBlob: string;
+    uploadAudioToPlay: string;
+    songCountSingular: string;
+    songCountPlural: string;
+    presentationPlaceholder: string;
+    saveSongFirstForFiles: string;
   };
   audioLabels: {
     Full: string;

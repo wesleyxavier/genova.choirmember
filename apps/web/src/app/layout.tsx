@@ -1,8 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Lora, Nunito, Reddit_Mono } from "next/font/google";
 import { I18nProvider } from "@/i18n/context";
-import { BottomNav } from "@/presentation/components/organisms/BottomNav";
-import { TopNav } from "@/presentation/components/organisms/TopNav";
 import "./globals.css";
 
 const nunito = Nunito({
@@ -45,11 +43,7 @@ export default function RootLayout({
       className={`${nunito.variable} ${lora.variable} ${redditMono.variable}`}
     >
       <body className="antialiased min-h-screen bg-[#F8F1E6] text-[#2B2118]">
-        <I18nProvider>
-          <TopNav />
-          <main className="mx-auto max-w-5xl px-4 py-6">{children}</main>
-          <BottomNav />
-        </I18nProvider>
+        <I18nProvider>{children}</I18nProvider>
       </body>
     </html>
   );
