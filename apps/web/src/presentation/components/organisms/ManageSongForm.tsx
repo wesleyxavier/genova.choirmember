@@ -30,6 +30,7 @@ export interface ManageSongFormProps {
   selectedProviderId?: string | null;
   selectedProviderName?: string | null;
   playingStorageKey: string | null;
+  queuedFiles?: ClassifiedUploadFile[];
   onTitleChange: (value: string) => void;
   onPresentationChange: (value: string) => void;
   onNoteChange: (value: string) => void;
@@ -39,6 +40,7 @@ export interface ManageSongFormProps {
   onCopyLink: (songId: string) => void;
   onUploadFile?: (type: FileType, label: "PDF" | AudioLabel, file: File | undefined) => void;
   onFilesSelected: (files: ClassifiedUploadFile[]) => void;
+  onRemoveQueuedFile?: (index: number) => void;
   onViewOrDownload: (storageKey: string, fileName: string, download: boolean) => void;
   onPlayAudio: (storageKey: string) => void;
   onDeleteSong: (songId: string) => void;
@@ -55,6 +57,7 @@ export function ManageSongForm({
   selectedProviderId = null,
   selectedProviderName = null,
   playingStorageKey,
+  queuedFiles = [],
   onTitleChange,
   onPresentationChange,
   onNoteChange,
@@ -63,6 +66,7 @@ export function ManageSongForm({
   onCancel,
   onCopyLink,
   onFilesSelected,
+  onRemoveQueuedFile,
   onViewOrDownload,
   onPlayAudio,
   onDeleteSong,
@@ -148,12 +152,46 @@ export function ManageSongForm({
           <p className="text-xs font-bold text-[#2B2118]">
             {t.manage.uploadedFilesTitle}
           </p>
-          {activeFiles.length === 0 ? (
+          {activeFiles.length === 0 && queuedFiles.length === 0 ? (
             <p className="rounded-xl border border-dashed border-[#EADDCB] bg-[#F8F1E6]/60 px-3 py-4 text-center text-xs text-[#6B5B4B]">
               {t.manage.noFilesUploaded}
             </p>
           ) : (
             <div className="space-y-2">
+              {queuedFiles.map((queued, index) => {
+                const localizedLabel =
+                  queued.label !== "PDF" ? t.audioLabels[queued.label] : queued.label;
+                return (
+                  <div
+                    key={`queued-${queued.file.name}-${index}`}
+                    data-testid={`queued-file-${index}`}
+                    className="rounded-xl border border-dashed border-[#1F5236]/40 bg-[#F8F1E6] p-2.5 flex items-center justify-between gap-2"
+                  >
+                    <div className="flex items-center gap-2 min-w-0">
+                      {queued.type === "pdf" ? (
+                        <FileText className="w-4 h-4 text-[#B83B35] shrink-0" />
+                      ) : (
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#EADDCB]/80 text-[10px] font-bold text-[#2B2118] shrink-0">
+                          {localizedLabel}
+                        </span>
+                      )}
+                      <span className="text-xs font-medium text-[#2B2118] truncate">
+                        {queued.file.name} ({formatFileSize(queued.file.size)})
+                      </span>
+                    </div>
+                    {onRemoveQueuedFile && (
+                      <button
+                        type="button"
+                        aria-label={t.common.delete}
+                        onClick={() => onRemoveQueuedFile(index)}
+                        className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#B83B35] hover:bg-[#B83B35]/10 shrink-0"
+                      >
+                        <Trash2 className="w-3 h-3" />
+                      </button>
+                    )}
+                  </div>
+                );
+              })}
               {activeFiles.map((file) => {
                 if (file.type === "pdf") {
                   return (

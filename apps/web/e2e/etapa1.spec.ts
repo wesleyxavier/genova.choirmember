@@ -34,7 +34,7 @@ async function seedViaManageUi(page: Page) {
     await page.getByLabel("Título da música").fill(title);
     await page.getByRole("button", { name: "Salvar" }).nth(1).click();
     await expect(page.getByText("Música salva com sucesso.")).toBeVisible();
-    await expect(page.getByText(title)).toBeVisible();
+    await expect(page.getByText(title).first()).toBeVisible();
   }
 }
 

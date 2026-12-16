@@ -7,10 +7,12 @@ import { useUserRole } from "@/application/hooks/use-user-role";
 import type { RepertoireDataDto } from "@/application/use-cases/repertoire/list-repertoire.usecase";
 import { listRepertoireUseCase, syncRepertoireFromStorageUseCase } from "@/di/container";
 import { classifySongBadge } from "@/domain/services/song.service";
+import type { Song } from "@/domain/entities/choir";
 import { useI18n } from "@/i18n/use-i18n";
 import { DEFAULT_CHOIR_SLUG } from "@/infrastructure/config/env";
 import { RepertoireFilters } from "../molecules/RepertoireFilters";
 import { SongCard } from "../molecules/SongCard";
+import { SongViewerModal } from "../molecules/SongViewerModal";
 import { BottomNav } from "./BottomNav";
 import { ScreenHeader } from "./ScreenHeader";
 
@@ -25,6 +27,7 @@ export function RepertoireScreen() {
   const [toast, setToast] = useState<string | null>(null);
   const [hasConfiguredProvider, setHasConfiguredProvider] = useState(false);
   const [syncing, setSyncing] = useState(false);
+  const [viewingSong, setViewingSong] = useState<Song | null>(null);
 
   useEffect(() => {
     let active = true;
@@ -187,7 +190,7 @@ export function RepertoireScreen() {
                     badge={badge}
                     onClick={() => {
                       setSeenSongs((prev) => ({ ...prev, [song.id]: true }));
-                      showToast(t.nav.soon);
+                      setViewingSong(song);
                     }}
                   />
                 );
@@ -199,6 +202,14 @@ export function RepertoireScreen() {
           </div>
         )}
       </main>
+
+      {viewingSong && (
+        <SongViewerModal
+          song={viewingSong}
+          presentationName={presentationMap.get(viewingSong.presentationId)}
+          onClose={() => setViewingSong(null)}
+        />
+      )}
 
       {toast && (
         <div className="fixed bottom-20 md:bottom-6 right-4 z-50 bg-[#1F5236] text-white text-xs font-bold px-4 py-2.5 rounded-full shadow-lg">

@@ -29,6 +29,18 @@ export class GoogleDriveApiGateway implements IStorageGateway {
 
   private cachedToken: { token: string; expiresAt: number } | null = null;
 
+  private get clientId(): string | undefined {
+    return process.env.GOOGLE_DRIVE_CLIENT_ID?.trim() || undefined;
+  }
+
+  private get clientSecret(): string | undefined {
+    return process.env.GOOGLE_DRIVE_CLIENT_SECRET?.trim() || undefined;
+  }
+
+  private get refreshToken(): string | undefined {
+    return process.env.GOOGLE_DRIVE_REFRESH_TOKEN?.trim() || undefined;
+  }
+
   private get clientEmail(): string | undefined {
     return process.env.GOOGLE_DRIVE_CLIENT_EMAIL?.trim() || undefined;
   }
@@ -42,8 +54,18 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     return process.env.GOOGLE_DRIVE_FOLDER_ID?.trim() || undefined;
   }
 
+  private get hasOAuthCredentials(): boolean {
+    return Boolean(this.clientId && this.clientSecret && this.refreshToken);
+  }
+
+  private get hasServiceAccountCredentials(): boolean {
+    return Boolean(this.clientEmail && this.privateKey);
+  }
+
   isConfigured(): boolean {
-    return Boolean(this.clientEmail && this.privateKey && this.rootFolderId);
+    return Boolean(
+      this.rootFolderId && (this.hasOAuthCredentials || this.hasServiceAccountCredentials)
+    );
   }
 
   private splitPath(rawPath: string): string[] {
@@ -84,15 +106,27 @@ export class GoogleDriveApiGateway implements IStorageGateway {
       return this.cachedToken.token;
     }
 
-    if (!this.clientEmail || !this.privateKey || !this.rootFolderId) {
+    if (!this.rootFolderId) {
       throw new Error("Google Drive credentials are not configured");
     }
 
-    const assertion = this.createServiceAccountJwt(this.clientEmail, this.privateKey);
-    const body = new URLSearchParams({
-      grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
-      assertion,
-    });
+    let body: URLSearchParams;
+    if (this.clientId && this.clientSecret && this.refreshToken) {
+      body = new URLSearchParams({
+        grant_type: "refresh_token",
+        client_id: this.clientId,
+        client_secret: this.clientSecret,
+        refresh_token: this.refreshToken,
+      });
+    } else if (this.clientEmail && this.privateKey) {
+      const assertion = this.createServiceAccountJwt(this.clientEmail, this.privateKey);
+      body = new URLSearchParams({
+        grant_type: "urn:ietf:params:oauth:grant-type:jwt-bearer",
+        assertion,
+      });
+    } else {
+      throw new Error("Google Drive credentials are not configured");
+    }
 
     const response = await fetch(OAUTH_TOKEN_URL, {
       method: "POST",
@@ -101,7 +135,8 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     });
 
     if (!response.ok) {
-      throw new Error(`Google Drive token exchange failed (${response.status})`);
+      const errBody = await response.text();
+      throw new Error(`Google Drive token exchange failed (${response.status}): ${errBody}`);
     }
 
     const data = (await response.json()) as { access_token: string; expires_in?: number };
@@ -252,7 +287,8 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     });
 
     if (!response.ok) {
-      throw new Error(`Google Drive upload failed (${response.status})`);
+      const errBody = await response.text();
+      throw new Error(`Google Drive upload failed (${response.status}): ${errBody}`);
     }
 
     const data = (await response.json()) as { size?: string };

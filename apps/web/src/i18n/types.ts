@@ -164,4 +164,44 @@ export interface Translations {
     autoSelectedLabel: string;
     selectorLabel: string;
   };
+  folderImport: {
+    selectFolderButton: string;
+    modalTitle: string;
+    modeLabel: string;
+    modeTheme: string;
+    modeStandalone: string;
+    rootFolderLabel: string;
+    lyricsSectionTitle: string;
+    sheetsSectionTitle: string;
+    emptyPdfSection: string;
+    songFoldersTitle: string;
+    newSongFolderButton: string;
+    newSongDefaultTitle: string;
+    songTitleLabel: string;
+    songPdfsLabel: string;
+    tracksLabel: string;
+    emptyTracks: string;
+    dragHint: string;
+    themeRequiresPdfError: string;
+    confirmImport: string;
+    importing: string;
+    importSuccess: string;
+  };
+  themeOrganizer: {
+    title: string;
+    subtitle: string;
+    targetThemeLabel: string;
+    noThemesAvailable: string;
+    noSongsAvailable: string;
+    saveLinks: string;
+    linksSaved: string;
+  };
+  songViewer: {
+    missingPdfAlertTitle: string;
+    missingPdfAlertDescription: string;
+    pdfsTitle: string;
+    tracksTitle: string;
+    noPdfs: string;
+    noTracks: string;
+  };
 }

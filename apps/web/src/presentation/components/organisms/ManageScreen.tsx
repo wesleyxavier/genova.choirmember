@@ -1,12 +1,14 @@
 "use client";
 
-import React, { useCallback, useEffect, useState } from "react";
+import React, { useCallback, useEffect, useRef, useState } from "react";
+import { FolderUp } from "lucide-react";
 import { useStorageProviders } from "@/application/hooks/use-storage-providers";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import type { HomeDataDto } from "@/application/use-cases/home/load-home.usecase";
 import {
   deleteSongPermanentlyUseCase,
   fileStorage,
+  importFolderUseCase,
   loadHomeUseCase,
   savePresentationUseCase,
   saveSongUseCase,
@@ -14,16 +16,22 @@ import {
 } from "@/di/container";
 import type { AudioLabel, FileType } from "@/domain/constants/choir.constants";
 import type { Song } from "@/domain/entities/choir";
-import { DomainError } from "@/domain/errors/domain.error";
+import {
+  parseToStandardHierarchy,
+  type FolderImportEntry,
+  type StandardHierarchyTree,
+} from "@/domain/services/folder-hierarchy-parser.service";
 import { useI18n } from "@/i18n/use-i18n";
 import { DEFAULT_CHOIR_SLUG } from "@/infrastructure/config/env";
 import { EmptyState } from "../molecules/EmptyState";
 import { FeedbackBanner } from "../molecules/FeedbackBanner";
+import { FolderHierarchyOrganizerModal } from "../molecules/FolderHierarchyOrganizerModal";
 import type { ClassifiedUploadFile } from "../molecules/SongDropZone";
 import { BottomNav } from "./BottomNav";
 import { ManageAccordion } from "./ManageAccordion";
 import { ManageSongForm } from "./ManageSongForm";
 import { ScreenHeader } from "./ScreenHeader";
+import { ThemeOrganizerSection } from "./ThemeOrganizerSection";
 
 export function ManageScreen() {
   const { t } = useI18n();
@@ -44,9 +52,14 @@ export function ManageScreen() {
   const [songNote, setSongNote] = useState("");
   const [songFolder, setSongFolder] = useState("");
   const [songPresId, setSongPresId] = useState("");
+  const [queuedFiles, setQueuedFiles] = useState<ClassifiedUploadFile[]>([]);
 
   const [playingKey, setPlayingKey] = useState<string | null>(null);
   const [audioEl, setAudioEl] = useState<HTMLAudioElement | null>(null);
+  const folderInputRef = useRef<HTMLInputElement | null>(null);
+  const [pendingImportTree, setPendingImportTree] =
+    useState<StandardHierarchyTree | null>(null);
+  const [importingFolder, setImportingFolder] = useState(false);
 
   const reload = useCallback(async () => {
     const res = await loadHomeUseCase.execute(DEFAULT_CHOIR_SLUG);
@@ -81,6 +94,7 @@ export function ManageScreen() {
     setSongNote(song.note ?? "");
     setSongFolder("");
     setSongPresId(song.presentationId);
+    setQueuedFiles([]);
     setFeedback(null);
   }
 
@@ -91,6 +105,7 @@ export function ManageScreen() {
     setSongNote("");
     setSongFolder("");
     setSongPresId(data?.presentations[0]?.id ?? "");
+    setQueuedFiles([]);
     setFeedback(null);
   }
 
@@ -111,7 +126,7 @@ export function ManageScreen() {
     } catch (err) {
       setFeedback({
         type: "error",
-        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+        message: err instanceof Error ? err.message : t.manage.feedbackError,
       });
     }
   }
@@ -120,14 +135,47 @@ export function ManageScreen() {
     e.preventDefault();
     if (!data) return;
     try {
+      let targetPresentationId =
+        selectedSong?.presentationId || songPresId || data.presentations[0]?.id || "";
+      let targetPresentationName =
+        data.presentations.find((p) => p.id === targetPresentationId)?.name ?? "";
+
+      if (!selectedSong && !targetPresentationId) {
+        const defaultPres = await savePresentationUseCase.execute({
+          choirId: data.choir.id,
+          name: presentationFolder.trim() || "Repertório Geral",
+          status: "current",
+        });
+        targetPresentationId = defaultPres.id;
+        targetPresentationName = defaultPres.name;
+        setSongPresId(defaultPres.id);
+      }
+
       const saved = await saveSongUseCase.execute({
         id: selectedSong?.id,
         choirId: data.choir.id,
-        presentationId: songPresId || data.presentations[0]?.id || "",
+        presentationId: targetPresentationId,
         title: songTitle,
         note: songNote || null,
         published: true,
       });
+
+      if (queuedFiles.length > 0) {
+        for (const item of queuedFiles) {
+          await uploadFileUseCase.execute({
+            songId: saved.id,
+            type: item.type,
+            label: item.label,
+            file: item.file,
+            fileName: item.file.name,
+            presentationFolder: presentationFolder.trim() || undefined,
+            presentationName: targetPresentationName.trim() || undefined,
+            songFolder: songFolder.trim() || undefined,
+          });
+        }
+        setQueuedFiles([]);
+      }
+
       if (selectedSong) {
         setSelectedSongId(saved.id);
         setIsNewSong(false);
@@ -143,7 +191,7 @@ export function ManageScreen() {
     } catch (err) {
       setFeedback({
         type: "error",
-        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+        message: err instanceof Error ? err.message : t.manage.feedbackError,
       });
     }
   }
@@ -208,7 +256,7 @@ export function ManageScreen() {
     } catch (err) {
       setFeedback({
         type: "error",
-        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+        message: err instanceof Error ? err.message : t.manage.feedbackError,
       });
     }
   }
@@ -219,10 +267,18 @@ export function ManageScreen() {
     file: File | undefined
   ) {
     if (!file) return;
-    await uploadClassifiedFiles([{ file, type, label }]);
+    await handleFilesSelected([{ file, type, label }]);
   }
 
   async function handleFilesSelected(files: ClassifiedUploadFile[]) {
+    if (files.length === 0) return;
+    if (isNewSong || !selectedSong) {
+      setQueuedFiles((prev) => [...prev, ...files]);
+      if (!songTitle.trim()) {
+        setSongTitle(deriveSongTitleFromFileName(files[0].file.name));
+      }
+      return;
+    }
     await uploadClassifiedFiles(files);
   }
 
@@ -275,8 +331,11 @@ export function ManageScreen() {
       }
       setFeedback({ type: "success", message: t.manage.feedbackSongDeleted });
       await reload();
-    } catch {
-      setFeedback({ type: "error", message: t.manage.feedbackError });
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof Error ? err.message : t.manage.feedbackError,
+      });
     }
   }
 
@@ -286,6 +345,54 @@ export function ManageScreen() {
       `${window.location.origin}/repertorio?musica=${songId}`
     );
     setFeedback({ type: "success", message: t.manage.songLinkCopied });
+  }
+
+  function handleFolderInputChange(e: React.ChangeEvent<HTMLInputElement>) {
+    const fileList = e.target.files;
+    if (!fileList || fileList.length === 0) return;
+
+    const files = Array.from(fileList);
+    const firstPath = files[0]?.webkitRelativePath || files[0]?.name || "";
+    const rootName = firstPath.includes("/")
+      ? firstPath.split("/")[0]
+      : "imported_folder";
+
+    const entries: FolderImportEntry[] = files.map((file) => ({
+      relativePath: file.webkitRelativePath || file.name,
+      fileName: file.name,
+      sizeBytes: file.size,
+      file,
+    }));
+
+    const parsed = parseToStandardHierarchy(rootName, entries);
+    setPendingImportTree(parsed);
+    e.target.value = "";
+  }
+
+  async function handleConfirmFolderImport(tree: StandardHierarchyTree) {
+    setImportingFolder(true);
+    try {
+      const result = await importFolderUseCase.execute({
+        choirSlug: DEFAULT_CHOIR_SLUG,
+        tree,
+      });
+      setPendingImportTree(null);
+      setFeedback({
+        type: "success",
+        message: t.folderImport.importSuccess.replace(
+          "{count}",
+          String(result.uploadedCount)
+        ),
+      });
+      await reload();
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof Error ? err.message : t.manage.feedbackError,
+      });
+    } finally {
+      setImportingFolder(false);
+    }
   }
 
   return (
@@ -317,6 +424,26 @@ export function ManageScreen() {
                 onDismiss={() => setFeedback(null)}
               />
             )}
+
+            <div className="flex flex-wrap items-center justify-end gap-2">
+              <input
+                ref={folderInputRef}
+                type="file"
+                multiple
+                data-testid="folder-import-input"
+                onChange={handleFolderInputChange}
+                className="hidden"
+                {...({ webkitdirectory: "", directory: "" } as React.InputHTMLAttributes<HTMLInputElement>)}
+              />
+              <button
+                type="button"
+                onClick={() => folderInputRef.current?.click()}
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:brightness-110 transition"
+              >
+                <FolderUp className="w-4 h-4" />
+                {t.folderImport.selectFolderButton}
+              </button>
+            </div>
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
               <ManageAccordion
@@ -355,6 +482,7 @@ export function ManageScreen() {
                   null
                 }
                 playingStorageKey={playingKey}
+                queuedFiles={queuedFiles}
                 onTitleChange={setSongTitle}
                 onPresentationChange={setSongPresId}
                 onNoteChange={setSongNote}
@@ -366,14 +494,35 @@ export function ManageScreen() {
                 onCopyLink={handleCopyLink}
                 onUploadFile={handleUploadFile}
                 onFilesSelected={handleFilesSelected}
+                onRemoveQueuedFile={(index) =>
+                  setQueuedFiles((prev) => prev.filter((_, i) => i !== index))
+                }
                 onViewOrDownload={handleViewOrDownload}
                 onPlayAudio={handlePlayAudio}
                 onDeleteSong={handleDeleteSong}
               />
             </div>
+
+            <ThemeOrganizerSection
+              presentations={data?.presentations ?? []}
+              songs={data?.allSongs ?? []}
+              onSaved={async () => {
+                await reload();
+              }}
+              onFeedback={setFeedback}
+            />
           </>
         )}
       </main>
+
+      {pendingImportTree && (
+        <FolderHierarchyOrganizerModal
+          initialTree={pendingImportTree}
+          importing={importingFolder}
+          onConfirm={handleConfirmFolderImport}
+          onClose={() => setPendingImportTree(null)}
+        />
+      )}
 
       <BottomNav active="manage" role={role} />
     </div>

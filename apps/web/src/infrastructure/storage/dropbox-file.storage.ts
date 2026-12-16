@@ -12,7 +12,14 @@ export class DropboxFileStorage implements IFileStorage {
     });
 
     if (!response.ok) {
-      throw new Error(`Failed to upload file to Dropbox (${response.status})`);
+      let errorMessage = `Failed to upload file to Dropbox (${response.status})`;
+      try {
+        const payload = (await response.json()) as { error?: string };
+        errorMessage = payload.error || errorMessage;
+      } catch {
+        // Ignore JSON parse errors
+      }
+      throw new Error(errorMessage);
     }
   }
 

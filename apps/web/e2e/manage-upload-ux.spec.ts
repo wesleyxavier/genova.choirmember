@@ -78,7 +78,9 @@ test.describe("Manage Upload UX & Storage Folder Picker", () => {
       });
     });
 
+    let uploadCalls = 0;
     await page.route("**/api/storage/**/upload", async (route) => {
+      uploadCalls += 1;
       await route.fulfill({
         status: 200,
         contentType: "application/json",
@@ -152,10 +154,19 @@ test.describe("Manage Upload UX & Storage Folder Picker", () => {
       },
     ]);
 
-    await expect(page.getByText("Arquivo enviado com sucesso.")).toBeVisible();
+    // Files are queued in Nova Música until Salvar is clicked
+    expect(uploadCalls).toBe(0);
     await expect(page.locator("#song-title-input")).toHaveValue("Hino Novo");
+    await expect(page.getByTestId("queued-file-0")).toBeVisible();
+    await expect(page.getByTestId("queued-file-1")).toBeVisible();
+    await expect(page.getByTestId("queued-file-2")).toBeVisible();
     await expect(page.getByText(/Hino Novo\.pdf/)).toBeVisible();
     await expect(page.getByText(/Hino Novo Partitura\.pdf/)).toBeVisible();
     await expect(page.getByText(/Hino Novo Soprano\.mp3/)).toBeVisible();
+
+    // Click song Salvar button (.nth(1)) to save song and upload queued files
+    await page.getByRole("button", { name: "Salvar" }).nth(1).click();
+    await expect.poll(() => uploadCalls).toBe(3);
+    await expect(page.getByText("Música salva com sucesso.")).toBeVisible();
   });
 });

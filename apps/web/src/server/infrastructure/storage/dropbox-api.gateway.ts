@@ -112,7 +112,8 @@ export class DropboxApiGateway implements IStorageGateway {
     });
 
     if (!response.ok) {
-      throw new Error(`Dropbox upload failed (${response.status})`);
+      const errBody = await response.text();
+      throw new Error(`Dropbox upload failed (${response.status}): ${errBody}`);
     }
 
     const data = (await response.json()) as { path_display?: string; size?: number };
