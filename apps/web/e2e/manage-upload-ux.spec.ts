@@ -95,6 +95,7 @@ test.describe("Manage Upload UX & Storage Folder Picker", () => {
     await page.goto("/gerenciar");
     await expect(page.getByRole("heading", { name: "Gerenciar Coral" })).toBeVisible();
 
+    await page.getByRole("tab", { name: "Apresentações / Temas" }).click();
     const folderInput = page.locator("#presentation-folder-input");
     await expect(folderInput).toBeVisible();
 
@@ -126,7 +127,8 @@ test.describe("Manage Upload UX & Storage Folder Picker", () => {
     await expect(dialog).toBeHidden();
     await expect(folderInput).toHaveValue("Cantata de Páscoa/Ensaio 2026");
 
-    // Nova Música: folder picker, dropzone and suggestion hint are visible before saving
+    // Nova Música: switch to Músicas tab, folder picker, dropzone and suggestion hint are visible before saving
+    await page.getByRole("tab", { name: "Músicas" }).click();
     await expect(page.getByRole("heading", { name: "Nova Música" })).toBeVisible();
     await expect(page.locator("#song-folder-input")).toBeVisible();
     await expect(page.getByTestId("song-dropzone")).toBeVisible();
@@ -164,8 +166,8 @@ test.describe("Manage Upload UX & Storage Folder Picker", () => {
     await expect(page.getByText(/Hino Novo Partitura\.pdf/)).toBeVisible();
     await expect(page.getByText(/Hino Novo Soprano\.mp3/)).toBeVisible();
 
-    // Click song Salvar button (.nth(1)) to save song and upload queued files
-    await page.getByRole("button", { name: "Salvar" }).nth(1).click();
+    // Click song Salvar button to save song and upload queued files
+    await page.getByRole("button", { name: "Salvar" }).first().click();
     await expect.poll(() => uploadCalls).toBe(3);
     await expect(page.getByText("Música salva com sucesso.")).toBeVisible();
   });

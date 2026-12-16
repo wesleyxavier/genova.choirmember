@@ -1,16 +1,16 @@
 # Graph Report - importar-pasta-e-organizar-temas  (2026-12-16)
 
 ## Corpus Check
-- 207 files · ~77,187 words
+- 208 files · ~77,631 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1178 nodes · 2115 edges · 124 communities (89 shown, 35 thin omitted)
+- 1192 nodes · 2128 edges · 120 communities (88 shown, 32 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.5)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `68806a1e`
+- Built from commit: `36d1d624`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -121,10 +121,6 @@
 - CompositeFileStorage
 - ADDED Requirements
 - DropboxFileStorage
-- GoogleDriveFileStorage
-- tasks.md
-- Proposal — Importação de Pasta com Modal de Hierarquia Padrão (Drag & Drop Interno)
-- design.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `Song` - 46 edges
@@ -139,25 +135,25 @@
 10. `Choir` - 17 edges
 
 ## Surprising Connections (you probably didn't know these)
+- `LinkSongsToPresentationResult` --references--> `Song`  [EXTRACTED]
+  apps/web/src/application/use-cases/manage/link-songs-to-presentation.usecase.ts → apps/web/src/domain/entities/choir.ts
 - `PresentationCardProps` --references--> `Presentation`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/domain/entities/choir.ts
-- `RepertoireFiltersProps` --references--> `Presentation`  [EXTRACTED]
-  apps/web/src/presentation/components/molecules/RepertoireFilters.tsx → apps/web/src/domain/entities/choir.ts
-- `SongCardProps` --references--> `Song`  [EXTRACTED]
-  apps/web/src/presentation/components/molecules/SongCard.tsx → apps/web/src/domain/entities/choir.ts
-- `SongViewerModalProps` --references--> `Song`  [EXTRACTED]
-  apps/web/src/presentation/components/molecules/SongViewerModal.tsx → apps/web/src/domain/entities/choir.ts
 - `PresentationCard()` --calls--> `useI18n()`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/i18n/use-i18n.ts
+- `ManageScreen()` --calls--> `useStorageProviders()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/ManageScreen.tsx → apps/web/src/application/hooks/use-storage-providers.ts
+- `HomeDataDto` --references--> `Choir`  [EXTRACTED]
+  apps/web/src/application/use-cases/home/load-home.usecase.ts → apps/web/src/domain/entities/choir.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (124 total, 35 thin omitted)
+## Communities (120 total, 32 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
 Cohesion: 0.07
-Nodes (36): HomeDataDto, LoadHomeUseCase, ImportFolderResult, ImportFolderUseCase, LinkSongsToPresentationInput, LinkSongsToPresentationResult, LinkSongsToPresentationUseCase, SavePresentationUseCase (+28 more)
+Nodes (28): LoadHomeUseCase, ImportFolderResult, LinkSongsToPresentationInput, LinkSongsToPresentationResult, LinkSongsToPresentationUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase (+20 more)
 
 ### Community 1 - "design-system.md"
 Cohesion: 0.06
@@ -172,8 +168,8 @@ Cohesion: 0.08
 Nodes (9): createHandlerBoundToUrl(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popRequest(), _removeRequest() (+1 more)
 
 ### Community 4 - "Telas"
-Cohesion: 0.16
-Nodes (3): DeleteSongPermanentlyUseCase, IFileStorage, MemoryFileStorage
+Cohesion: 0.05
+Nodes (26): useStorageProviders(), DeleteSongPermanentlyUseCase, UploadFileUseCase, choirRepository, deleteSongPermanentlyUseCase, dropboxFileStorage, fileStorage, googleDriveFileStorage (+18 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
 Cohesion: 0.19
@@ -184,12 +180,12 @@ Cohesion: 0.06
 Nodes (31): dependencies, lucide-react, next, pdfjs-dist, react, react-dom, serwist, @serwist/next (+23 more)
 
 ### Community 7 - "choir.constants.ts"
-Cohesion: 0.09
-Nodes (40): createSongPdfFile(), doesPdfMatchSong(), ImportFolderInput, normalizeName(), stripPdfExtension(), UploadedPdfRef, AUDIO_LABELS, ALL_VOICE_TOKENS (+32 more)
+Cohesion: 0.07
+Nodes (55): createSongPdfFile(), doesPdfMatchSong(), ImportFolderInput, ImportFolderUseCase, normalizeName(), stripPdfExtension(), UploadedPdfRef, UploadFileInput (+47 more)
 
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.10
-Nodes (13): createFolderController, createFolderUseCasesByProvider, downloadUseCasesByProvider, dropboxGateway, dropboxUploadController, googleDriveGateway, googleDriveUploadController, listProvidersUseCase (+5 more)
+Cohesion: 0.08
+Nodes (15): UploadStorageFileUseCase, createFolderController, createFolderUseCasesByProvider, downloadUseCasesByProvider, dropboxGateway, dropboxUploadController, googleDriveGateway, googleDriveUploadController (+7 more)
 
 ### Community 9 - "ADDED Requirements"
 Cohesion: 0.10
@@ -276,20 +272,20 @@ Cohesion: 0.20
 Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more)
 
 ### Community 40 - "useI18n"
-Cohesion: 0.06
-Nodes (64): CreateFolderResult, extractUniqueFolders(), StorageFolderEntry, trimSlashes(), useStorageFolders(), useUserRole(), UploadFileInput, AudioLabel (+56 more)
+Cohesion: 0.07
+Nodes (61): CreateFolderResult, extractUniqueFolders(), StorageFolderEntry, trimSlashes(), useStorageFolders(), useUserRole(), HomeDataDto, loadHomeUseCase (+53 more)
 
 ### Community 41 - "getDb"
 Cohesion: 0.18
 Nodes (13): addEntry(), b(), get(), getAllEntriesByQueueName(), getDb(), getEntryCountByQueueName(), getFirstEntryId(), _getId() (+5 more)
 
 ### Community 42 - "IStorageGateway"
-Cohesion: 0.19
-Nodes (6): CreateStorageFolderUseCase, DownloadStorageFileUseCase, ListStorageFilesUseCase, StorageFileEntry, StorageProvider, IStorageGateway
+Cohesion: 0.21
+Nodes (9): ListStorageFilesUseCase, StorageFileEntry, StorageProvider, UploadStorageFileInput, UploadStorageFileResult, IStorageGateway, DropboxListFolderResponse, GoogleDriveFileItem (+1 more)
 
 ### Community 43 - "google-drive-api.gateway.ts"
-Cohesion: 0.19
-Nodes (7): UploadStorageFileUseCase, UploadStorageFileInput, UploadStorageFileResult, DropboxListFolderResponse, GoogleDriveFileItem, GoogleDriveListResponse, DropboxUploadController
+Cohesion: 0.20
+Nodes (9): folder-import-and-themes Specification, Purpose, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Requirements, Scenario: Alerta quando música avulsa não tem letra nem partitura, Scenario: Editar, criar pasta e arrastar faixa no modal (+1 more)
 
 ### Community 47 - "delete"
 Cohesion: 0.22
@@ -309,7 +305,7 @@ Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornada
 
 ### Community 51 - "storage-provider.entity.ts"
 Cohesion: 0.21
-Nodes (4): StorageProviderId, StorageCreateFolderController, StorageDownloadController, StorageListController
+Nodes (4): DownloadStorageFileUseCase, StorageProviderId, StorageDownloadController, StorageListController
 
 ### Community 53 - "ADDED Requirements"
 Cohesion: 0.22
@@ -439,40 +435,36 @@ Nodes (5): 0. Branch, 1. Sync & Use Case, 2. UI Alvorada Arcade (`/repertorio`) 
 Cohesion: 0.50
 Nodes (3): Proposal — Ações e Sincronização na Tela de Repertório, What Changes, Why
 
-### Community 114 - "container.ts"
-Cohesion: 0.14
-Nodes (17): choirRepository, deleteSongPermanentlyUseCase, dropboxFileStorage, googleDriveFileStorage, importFolderUseCase, linkSongsToPresentationUseCase, listRepertoireUseCase, loadHomeUseCase (+9 more)
-
 ### Community 115 - "use-storage-providers.ts"
-Cohesion: 0.23
-Nodes (7): useStorageProviders(), fileStorage, ClientStorageProvider, resolveStorageSelection(), StorageSelectionState, StorageProviderSelectorProps, ManageScreen()
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Scenario: Alerta quando música avulsa não tem letra nem partitura, Scenario: Editar, criar pasta e arrastar faixa no modal, Scenario: Vincular músicas importadas a um Tema, Spec — Importação de Pasta com Modal de Hierarquia Padrão
+
+### Community 116 - "CompositeFileStorage"
+Cohesion: 0.40
+Nodes (4): Padrões Suportados, Proposal — Importação de Pasta com Modal de Hierarquia Padrão (Drag & Drop Interno), What Changes, Why
 
 ### Community 117 - "ADDED Requirements"
-Cohesion: 0.29
-Nodes (6): ADDED Requirements, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Scenario: Alerta quando música avulsa não tem letra nem partitura, Spec — Importação de Pasta com Modal de Hierarquia Padrão
-
-### Community 120 - "tasks.md"
 Cohesion: 0.40
 Nodes (4): 0. Branch, 1. Parser para o Padrão Único & Use Case, 2. Botão Selecionar Pasta + Modal Interativo (Drag & Drop Interno) + Temas + Alerta, 3. Testes, Arquivamento & PR
 
 ## Knowledge Gaps
-- **385 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+380 more)
+- **391 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+386 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **35 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **32 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `useI18n`, `layout.tsx`, `container.ts`, `choir.constants.ts`?**
+- **Why does `Song` connect `useI18n` to `PRD — Kit de Ensaio do Coral`, `layout.tsx`, `choir.constants.ts`?**
   _High betweenness centrality (0.016) - this node is a cross-community bridge._
 - **Why does `Presentation` connect `PRD — Kit de Ensaio do Coral` to `useI18n`, `layout.tsx`, `ux-design.md`, `choir.constants.ts`?**
-  _High betweenness centrality (0.012) - this node is a cross-community bridge._
-- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`, `useI18n`, `layout.tsx`, `CompositeFileStorage`, `DropboxFileStorage`, `GoogleDriveFileStorage`?**
+  _High betweenness centrality (0.011) - this node is a cross-community bridge._
+- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`, `layout.tsx`, `choir.constants.ts`?**
   _High betweenness centrality (0.010) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _386 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _392 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.07083667468591286 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06841046277665996 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05873015873015873 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**

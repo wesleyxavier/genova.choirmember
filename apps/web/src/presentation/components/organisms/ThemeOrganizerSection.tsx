@@ -1,6 +1,6 @@
 "use client";
 
-import { FolderKanban } from "lucide-react";
+import { FolderKanban, Plus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { linkSongsToPresentationUseCase } from "@/di/container";
 import type { Presentation, Song } from "@/domain/entities/choir";
@@ -12,6 +12,7 @@ export interface ThemeOrganizerSectionProps {
   songs: Song[];
   onSaved: () => Promise<void> | void;
   onFeedback: (feedback: { type: "success" | "error"; message: string }) => void;
+  onPullNewSong?: () => void;
 }
 
 export function ThemeOrganizerSection({
@@ -19,6 +20,7 @@ export function ThemeOrganizerSection({
   songs,
   onSaved,
   onFeedback,
+  onPullNewSong,
 }: ThemeOrganizerSectionProps) {
   const { t } = useI18n();
   const [targetPresentationId, setTargetPresentationId] = useState(
@@ -76,16 +78,28 @@ export function ThemeOrganizerSection({
 
   return (
     <section className="coral-card p-5 space-y-4">
-      <div className="flex items-start gap-3">
-        <div className="w-9 h-9 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
-          <FolderKanban className="w-4 h-4 text-[#1F5236]" />
+      <div className="flex flex-wrap items-start justify-between gap-3">
+        <div className="flex items-start gap-3">
+          <div className="w-9 h-9 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
+            <FolderKanban className="w-4 h-4 text-[#1F5236]" />
+          </div>
+          <div>
+            <h2 className="font-bold text-base text-[#2B2118]">
+              {t.themeOrganizer.title}
+            </h2>
+            <p className="text-xs text-[#6B5B4B]">{t.themeOrganizer.subtitle}</p>
+          </div>
         </div>
-        <div>
-          <h2 className="font-bold text-base text-[#2B2118]">
-            {t.themeOrganizer.title}
-          </h2>
-          <p className="text-xs text-[#6B5B4B]">{t.themeOrganizer.subtitle}</p>
-        </div>
+        {onPullNewSong && (
+          <button
+            type="button"
+            onClick={onPullNewSong}
+            className="inline-flex items-center gap-1.5 rounded-full bg-[#E07B2C] px-3.5 py-1.5 text-xs font-bold text-white hover:brightness-95 transition"
+          >
+            <Plus className="w-3.5 h-3.5" />
+            {t.manage.pullNewSong}
+          </button>
+        )}
       </div>
 
       {presentations.length === 0 ? (

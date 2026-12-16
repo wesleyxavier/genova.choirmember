@@ -9,7 +9,7 @@ import { type NavTab, TopNav } from "./TopNav";
 
 export interface ScreenHeaderProps {
   active: NavTab;
-  title: string;
+  title?: string;
   eyebrow?: string;
   subtitle?: string;
   badge?: string;
@@ -31,24 +31,41 @@ export function ScreenHeader({
 
   const currentRole = role ?? hookRole;
   const handleToggleRole = onToggleRole ?? hookToggleRole;
+  const fixedBadge =
+    badge ?? (currentRole === "conductor" ? t.home.conductorPanel : undefined);
+  const fixedEyebrow =
+    eyebrow ??
+    (currentRole === "conductor"
+      ? t.home.conductorGreeting
+      : t.home.choristerGreeting);
+  const fixedChoirName =
+    active === "home" && title ? title : t.common.choirName;
+  const fixedSubtitle =
+    subtitle ?? (currentRole === "chorister" ? t.home.choristerSubtitle : undefined);
 
   return (
     <header className="bg-[#1F5236] text-white border-b-4 border-[#E8913A]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 py-4 flex items-center justify-between gap-4">
         <div className="min-w-0">
-          {badge && (
+          {fixedBadge && (
             <span className="inline-block bg-[#E07B2C] text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full mb-1">
-              {badge}
+              {fixedBadge}
             </span>
           )}
-          {eyebrow && (
-            <p className="text-xs text-white/80 font-semibold">{eyebrow}</p>
+          {fixedEyebrow && (
+            <p className="text-xs text-white/80 font-semibold">{fixedEyebrow}</p>
           )}
-          <h1 className="font-serif-hero text-2xl md:text-3xl font-bold leading-tight">
-            {title}
-          </h1>
-          {subtitle && (
-            <p className="text-xs md:text-sm text-white/80 mt-0.5">{subtitle}</p>
+          {active === "home" ? (
+            <h1 className="font-serif-hero text-2xl md:text-3xl font-bold leading-tight">
+              {fixedChoirName}
+            </h1>
+          ) : (
+            <p className="font-serif-hero text-2xl md:text-3xl font-bold leading-tight">
+              {fixedChoirName}
+            </p>
+          )}
+          {fixedSubtitle && (
+            <p className="text-xs md:text-sm text-white/80 mt-0.5">{fixedSubtitle}</p>
           )}
         </div>
 

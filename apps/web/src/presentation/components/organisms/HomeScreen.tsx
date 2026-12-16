@@ -61,7 +61,7 @@ export function HomeScreen() {
         onToggleRole={toggleRole}
         badge={role === "conductor" ? t.home.conductorPanel : undefined}
         eyebrow={role === "conductor" ? t.home.conductorGreeting : t.home.choristerGreeting}
-        title={data?.choir.name ?? t.common.appName}
+        title={data?.choir.name ?? t.common.choirName}
         subtitle={role === "chorister" ? t.home.choristerSubtitle : undefined}
       />
 

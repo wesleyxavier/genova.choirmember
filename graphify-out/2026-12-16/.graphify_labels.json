@@ -118,9 +118,5 @@
   "116": "CompositeFileStorage",
   "117": "ADDED Requirements",
   "118": "DropboxFileStorage",
-  "119": "GoogleDriveFileStorage",
-  "120": "tasks.md",
-  "121": "import-folder-and-themes.spec.ts",
-  "122": "Proposal — Importação de Pasta com Modal de Hierarquia Padrão (Drag & Drop Interno)",
-  "123": "design.md"
+  "121": "import-folder-and-themes.spec.ts"
 }

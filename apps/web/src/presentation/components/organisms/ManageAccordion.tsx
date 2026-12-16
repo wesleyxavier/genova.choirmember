@@ -18,7 +18,7 @@ export interface ManageAccordionProps {
   onSelectSong: (song: Song) => void;
   onNewSong: () => void;
   onDeleteSong: (songId: string) => void;
-  presentationFormProps: ManagePresentationFormProps;
+  presentationFormProps?: ManagePresentationFormProps;
 }
 
 export function ManageAccordion({
@@ -155,7 +155,9 @@ export function ManageAccordion({
         })}
       </div>
 
-      <ManagePresentationForm {...presentationFormProps} />
+      {presentationFormProps && (
+        <ManagePresentationForm {...presentationFormProps} />
+      )}
     </section>
   );
 }

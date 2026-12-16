@@ -118,5 +118,21 @@
   "116": "CompositeFileStorage",
   "117": "ADDED Requirements",
   "118": "DropboxFileStorage",
-  "121": "import-folder-and-themes.spec.ts"
+  "119": "Song",
+  "120": "RepertoireScreen.tsx",
+  "121": "import-folder-and-themes.spec.ts",
+  "122": "choir.ts",
+  "123": "save-song.usecase.ts",
+  "124": "choir.constants.ts",
+  "125": "google-drive-api.gateway.ts",
+  "126": "sync-repertoire-from-storage.usecase.ts",
+  "127": "Presentation",
+  "128": "container.ts",
+  "129": "Requirements",
+  "130": "ADDED Requirements",
+  "131": "tasks.md",
+  "132": "SongViewerModal.tsx",
+  "133": "Proposal — Menu Consistente, Configurações Globais de Storage e Abas em Gerenciar",
+  "134": "design.md",
+  "135": "settings-and-tabs.spec.ts"
 }

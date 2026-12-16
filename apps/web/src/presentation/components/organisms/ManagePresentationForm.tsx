@@ -1,13 +1,11 @@
 "use client";
 
 import React from "react";
-import { Check } from "lucide-react";
+import { Check, HardDrive } from "lucide-react";
 import { useStorageFolders } from "@/application/hooks/use-storage-folders";
+import type { ClientStorageProvider } from "@/domain/services/storage-configurator.service";
 import { useI18n } from "@/i18n/use-i18n";
 import { StorageFolderPicker } from "../molecules/StorageFolderPicker";
-import { StorageProviderSelector } from "../molecules/StorageProviderSelector";
-
-type StorageSelectorProps = Parameters<typeof StorageProviderSelector>[0];
 
 export interface ManagePresentationFormProps {
   name: string;
@@ -16,10 +14,8 @@ export interface ManagePresentationFormProps {
   onPresentationFolderChange?: (value: string) => void;
   onSubmit: (e: React.FormEvent) => void;
   canCreatePresentation: boolean;
-  providers: StorageSelectorProps["providers"];
-  selectedProviderId: StorageSelectorProps["selectedProviderId"];
-  showSelector: StorageSelectorProps["showSelector"];
-  onSelectProvider: StorageSelectorProps["onSelect"];
+  providers: ClientStorageProvider[];
+  selectedProviderId: string | null;
 }
 
 export function ManagePresentationForm({
@@ -31,8 +27,6 @@ export function ManagePresentationForm({
   canCreatePresentation,
   providers,
   selectedProviderId,
-  showSelector,
-  onSelectProvider,
 }: ManagePresentationFormProps) {
   const { t } = useI18n();
   const { folders, loading: foldersLoading, refresh: refreshFolders } =
@@ -76,12 +70,21 @@ export function ManagePresentationForm({
           providerName={selectedProviderName}
         />
 
-        <StorageProviderSelector
-          providers={providers}
-          selectedProviderId={selectedProviderId}
-          showSelector={showSelector}
-          onSelect={onSelectProvider}
-        />
+        {selectedProviderName ? (
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#E5EFE8] px-3 py-1 text-[11px] font-bold text-[#1F5236]">
+            <HardDrive className="w-3.5 h-3.5" />
+            <span>
+              {t.manage.activeGlobalProvider}: {selectedProviderName}
+            </span>
+          </div>
+        ) : (
+          <div
+            role="alert"
+            className="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-xs text-amber-900"
+          >
+            {t.storage.noProviderWarning}
+          </div>
+        )}
 
         <button
           type="submit"

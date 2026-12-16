@@ -77,6 +77,7 @@ test.describe("Folder Import, Theme Organizer & Missing PDF Alert", () => {
         page.getByRole("heading", { name: "Gerenciar Coral" })
       ).toBeVisible();
 
+      await page.getByRole("tab", { name: "Importar Pasta" }).click();
       const folderInput = page.getByTestId("folder-import-input");
       await folderInput.setInputFiles(themeDir);
 
@@ -113,6 +114,7 @@ test.describe("Folder Import, Theme Organizer & Missing PDF Alert", () => {
       await dialog.getByRole("button", { name: "Confirmar importação" }).click();
       await expect(dialog).toBeHidden();
       await expect(page.getByText(/Pasta importada/)).toBeVisible();
+      await page.getByRole("tab", { name: "Músicas" }).click();
       await expect(page.getByText("Cantata_Pascoa_Editada").first()).toBeVisible();
       await expect(page.getByText("Hosana Editada").first()).toBeVisible();
     } finally {
@@ -131,6 +133,7 @@ test.describe("Folder Import, Theme Organizer & Missing PDF Alert", () => {
         page.getByRole("heading", { name: "Gerenciar Coral" })
       ).toBeVisible();
 
+      await page.getByRole("tab", { name: "Importar Pasta" }).click();
       const folderInput = page.getByTestId("folder-import-input");
       await folderInput.setInputFiles(standaloneDir);
 

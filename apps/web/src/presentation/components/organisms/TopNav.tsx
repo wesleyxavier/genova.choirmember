@@ -6,7 +6,7 @@ import { useUserRole } from "@/application/hooks/use-user-role";
 import type { UserRole } from "@/domain/constants/choir.constants";
 import { useI18n } from "@/i18n/use-i18n";
 
-export type NavTab = "home" | "repertoire" | "manage";
+export type NavTab = "home" | "repertoire" | "manage" | "settings";
 
 export interface TopNavProps {
   active?: NavTab;
@@ -16,6 +16,7 @@ export interface TopNavProps {
 function resolveActiveTab(pathname: string | null): NavTab {
   if (pathname?.startsWith("/repertorio")) return "repertoire";
   if (pathname?.startsWith("/gerenciar")) return "manage";
+  if (pathname?.startsWith("/configuracoes")) return "settings";
   return "home";
 }
 
@@ -50,9 +51,14 @@ export function TopNav({ active, role }: TopNavProps) {
         {t.nav.challenges}
       </button>
       {currentRole === "conductor" ? (
-        <Link href="/gerenciar" className={pill(currentActive === "manage")}>
-          {t.nav.manage}
-        </Link>
+        <>
+          <Link href="/gerenciar" className={pill(currentActive === "manage")}>
+            {t.nav.manage}
+          </Link>
+          <Link href="/configuracoes" className={pill(currentActive === "settings")}>
+            {t.nav.settings}
+          </Link>
+        </>
       ) : (
         <button type="button" disabled aria-disabled="true" title={t.nav.soon} className={disabledPill}>
           {t.nav.profile}
