@@ -51,6 +51,17 @@ export class DropboxApiGateway implements IStorageGateway {
     return clean ? `${this.rootPath}/${clean}` : this.rootPath;
   }
 
+  private stripRootPath(fullPath: string): string {
+    if (!this.rootPath) return fullPath;
+    const lowerFull = fullPath.toLowerCase();
+    const lowerRoot = this.rootPath.toLowerCase();
+    if (lowerFull === lowerRoot) return "";
+    if (lowerFull.startsWith(`${lowerRoot}/`)) {
+      return fullPath.slice(this.rootPath.length);
+    }
+    return fullPath;
+  }
+
   private async getValidToken(): Promise<string> {
     if (this.accessToken) {
       return this.accessToken;
@@ -133,12 +144,55 @@ export class DropboxApiGateway implements IStorageGateway {
     }
 
     const data = (await response.json()) as DropboxListFolderResponse;
-    return data.entries.map((entry) => ({
-      name: entry.name,
-      path: entry.path_display ?? entry.path_lower ?? entry.name,
-      size: entry.size ?? 0,
-      isFolder: entry[".tag"] === "folder",
-    }));
+    const normalizedQuery = path.replace(/^\/+|\/+$/g, "").toLowerCase();
+    return data.entries
+      .map((entry) => {
+        const rawPath = entry.path_display ?? entry.path_lower ?? entry.name;
+        const stripped = this.stripRootPath(rawPath);
+        return {
+          name: entry.name,
+          path: stripped,
+          size: entry.size ?? 0,
+          isFolder: entry[".tag"] === "folder",
+        };
+      })
+      .filter((entry) => {
+        const clean = entry.path.replace(/^\/+|\/+$/g, "");
+        if (!clean) return false;
+        if (normalizedQuery && clean.toLowerCase() === normalizedQuery) return false;
+        return true;
+      });
+  }
+
+  async createFolder(path: string): Promise<{ path: string }> {
+    const clean = path.replace(/^\/+|\/+$/g, "").trim();
+    if (!clean) {
+      throw new Error("Folder path is required");
+    }
+
+    const token = await this.getValidToken();
+    const dropboxPath = this.resolvePath(clean);
+
+    const response = await fetch("https://api.dropboxapi.com/2/files/create_folder_v2", {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${token}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({ path: dropboxPath, autorename: false }),
+    });
+
+    if (!response.ok) {
+      const errBody = await response.text();
+      throw new Error(`Dropbox create folder failed (${response.status}): ${errBody}`);
+    }
+
+    const data = (await response.json()) as {
+      metadata?: { path_display?: string; path_lower?: string };
+    };
+    const createdRaw = data.metadata?.path_display ?? data.metadata?.path_lower ?? dropboxPath;
+    const stripped = this.stripRootPath(createdRaw).replace(/^\/+/, "");
+    return { path: stripped || clean };
   }
 
   async download(path: string): Promise<Uint8Array> {

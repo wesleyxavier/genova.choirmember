@@ -19,6 +19,7 @@ import { useI18n } from "@/i18n/use-i18n";
 import { DEFAULT_CHOIR_SLUG } from "@/infrastructure/config/env";
 import { EmptyState } from "../molecules/EmptyState";
 import { FeedbackBanner } from "../molecules/FeedbackBanner";
+import type { ClassifiedUploadFile } from "../molecules/SongDropZone";
 import { BottomNav } from "./BottomNav";
 import { ManageAccordion } from "./ManageAccordion";
 import { ManageSongForm } from "./ManageSongForm";
@@ -41,6 +42,7 @@ export function ManageScreen() {
   const [isNewSong, setIsNewSong] = useState(true);
   const [songTitle, setSongTitle] = useState("");
   const [songNote, setSongNote] = useState("");
+  const [songFolder, setSongFolder] = useState("");
   const [songPresId, setSongPresId] = useState("");
 
   const [playingKey, setPlayingKey] = useState<string | null>(null);
@@ -77,6 +79,7 @@ export function ManageScreen() {
     setIsNewSong(false);
     setSongTitle(song.title);
     setSongNote(song.note ?? "");
+    setSongFolder("");
     setSongPresId(song.presentationId);
     setFeedback(null);
   }
@@ -86,6 +89,7 @@ export function ManageScreen() {
     setIsNewSong(true);
     setSongTitle("");
     setSongNote("");
+    setSongFolder("");
     setSongPresId(data?.presentations[0]?.id ?? "");
     setFeedback(null);
   }
@@ -130,10 +134,76 @@ export function ManageScreen() {
       } else {
         setSongTitle("");
         setSongNote("");
+        setSongFolder("");
         setSelectedSongId(null);
         setIsNewSong(true);
       }
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
+      await reload();
+    } catch (err) {
+      setFeedback({
+        type: "error",
+        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
+      });
+    }
+  }
+
+  function deriveSongTitleFromFileName(fileName: string): string {
+    return fileName.replace(/\.[^/.]+$/, "").trim() || "Untitled";
+  }
+
+  async function uploadClassifiedFiles(files: ClassifiedUploadFile[]) {
+    if (!data || files.length === 0) return;
+    try {
+      let targetSongId = selectedSong?.id;
+      let targetPresentationId =
+        selectedSong?.presentationId || songPresId || data.presentations[0]?.id || "";
+      let targetPresentationName =
+        data.presentations.find((p) => p.id === targetPresentationId)?.name ?? "";
+
+      if (!targetSongId) {
+        if (!targetPresentationId) {
+          const defaultPres = await savePresentationUseCase.execute({
+            choirId: data.choir.id,
+            name: presentationFolder.trim() || "Repertório Geral",
+            status: "current",
+          });
+          targetPresentationId = defaultPres.id;
+          targetPresentationName = defaultPres.name;
+          setSongPresId(defaultPres.id);
+        }
+
+        const derivedTitle =
+          songTitle.trim() || deriveSongTitleFromFileName(files[0].file.name);
+        const saved = await saveSongUseCase.execute({
+          choirId: data.choir.id,
+          presentationId: targetPresentationId,
+          title: derivedTitle,
+          note: songNote || null,
+          published: true,
+        });
+        targetSongId = saved.id;
+        if (!songTitle.trim()) {
+          setSongTitle(saved.title);
+        }
+        setSelectedSongId(saved.id);
+        setIsNewSong(false);
+      }
+
+      for (const item of files) {
+        await uploadFileUseCase.execute({
+          songId: targetSongId,
+          type: item.type,
+          label: item.label,
+          file: item.file,
+          fileName: item.file.name,
+          presentationFolder: presentationFolder.trim() || undefined,
+          presentationName: targetPresentationName.trim() || undefined,
+          songFolder: songFolder.trim() || undefined,
+        });
+      }
+
+      setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
       await reload();
     } catch (err) {
       setFeedback({
@@ -148,24 +218,12 @@ export function ManageScreen() {
     label: "PDF" | AudioLabel,
     file: File | undefined
   ) {
-    if (!file || !selectedSong) return;
-    try {
-      await uploadFileUseCase.execute({
-        songId: selectedSong.id,
-        type,
-        label,
-        file,
-        fileName: file.name,
-        presentationFolder: presentationFolder.trim() || undefined,
-      });
-      setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
-      await reload();
-    } catch (err) {
-      setFeedback({
-        type: "error",
-        message: err instanceof DomainError ? err.message : t.manage.feedbackError,
-      });
-    }
+    if (!file) return;
+    await uploadClassifiedFiles([{ file, type, label }]);
+  }
+
+  async function handleFilesSelected(files: ClassifiedUploadFile[]) {
+    await uploadClassifiedFiles(files);
   }
 
   async function handleViewOrDownload(
@@ -290,16 +348,24 @@ export function ManageScreen() {
                 title={songTitle}
                 presentationId={songPresId}
                 note={songNote}
+                songFolder={songFolder}
+                selectedProviderId={storage.selectedProviderId}
+                selectedProviderName={
+                  storage.providers.find((p) => p.id === storage.selectedProviderId)?.name ??
+                  null
+                }
                 playingStorageKey={playingKey}
                 onTitleChange={setSongTitle}
                 onPresentationChange={setSongPresId}
                 onNoteChange={setSongNote}
+                onSongFolderChange={setSongFolder}
                 onSubmit={handleSaveSong}
                 onCancel={() =>
                   selectedSong ? handleSelectSong(selectedSong) : handleNewSong()
                 }
                 onCopyLink={handleCopyLink}
                 onUploadFile={handleUploadFile}
+                onFilesSelected={handleFilesSelected}
                 onViewOrDownload={handleViewOrDownload}
                 onPlayAudio={handlePlayAudio}
                 onDeleteSong={handleDeleteSong}

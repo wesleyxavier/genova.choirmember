@@ -102,6 +102,7 @@ export interface Translations {
     statusCurrent: string;
     statusPast: string;
     songTitle: string;
+    songFolder: string;
     songNote: string;
     songPresentation: string;
     published: string;
@@ -132,6 +133,22 @@ export interface Translations {
     songCountSingular: string;
     songCountPlural: string;
     presentationPlaceholder: string;
+    presentationFolderPlaceholder: string;
+    refreshFolders: string;
+    browseFolders: string;
+    folderBrowserTitle: string;
+    folderRoot: string;
+    folderBack: string;
+    folderSelect: string;
+    folderSelectCurrent: string;
+    folderEmpty: string;
+    newFolderPlaceholder: string;
+    createFolder: string;
+    dropZoneTitle: string;
+    dropZoneHint: string;
+    uploadSuggestionHint: string;
+    uploadedFilesTitle: string;
+    noFilesUploaded: string;
     saveSongFirstForFiles: string;
   };
   audioLabels: {

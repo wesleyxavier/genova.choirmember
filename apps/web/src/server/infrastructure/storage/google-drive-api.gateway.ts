@@ -142,7 +142,7 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     return data.files?.[0] ?? null;
   }
 
-  private async createFolder(token: string, parentId: string, name: string): Promise<string> {
+  private async createDriveFolder(token: string, parentId: string, name: string): Promise<string> {
     const response = await fetch(`${DRIVE_FILES_API}?fields=id&supportsAllDrives=true`, {
       method: "POST",
       headers: {
@@ -178,7 +178,7 @@ export class GoogleDriveApiGateway implements IStorageGateway {
       if (existing) {
         currentFolderId = existing.id;
       } else {
-        currentFolderId = await this.createFolder(token, currentFolderId, segment);
+        currentFolderId = await this.createDriveFolder(token, currentFolderId, segment);
       }
     }
 
@@ -321,6 +321,17 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     const results: StorageFileEntry[] = [];
     await this.listFolderRecursive(token, folderId, segments, 0, results);
     return results;
+  }
+
+  async createFolder(path: string): Promise<{ path: string }> {
+    const segments = this.splitPath(path);
+    if (segments.length === 0) {
+      throw new Error("Folder path is required");
+    }
+
+    const token = await this.getValidToken();
+    await this.resolveOrCreateFolderPath(token, segments);
+    return { path: segments.join("/") };
   }
 
   async download(path: string): Promise<Uint8Array> {
