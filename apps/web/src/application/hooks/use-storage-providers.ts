@@ -8,14 +8,19 @@ import {
 } from "@/domain/services/storage-configurator.service";
 import { STORAGE_PROVIDER_STORAGE_KEY } from "@/infrastructure/storage/composite-file.storage";
 
+export function setActiveStorageProvider(providerId: string | null | undefined) {
+  fileStorage.setProvider(providerId);
+}
+
 export function useStorageProviders() {
   const [providers, setProviders] = useState<ClientStorageProvider[]>([]);
+  const [allProviders, setAllProviders] = useState<ClientStorageProvider[]>([]);
   const [selectedProviderId, setSelectedProviderState] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
 
   const selectProvider = useCallback((providerId: string) => {
     setSelectedProviderState(providerId);
-    fileStorage.setProvider(providerId);
+    setActiveStorageProvider(providerId);
   }, []);
 
   useEffect(() => {
@@ -29,14 +34,17 @@ export function useStorageProviders() {
       .then((res) => (res.ok ? res.json() : { providers: [] }))
       .then((data: { providers?: ClientStorageProvider[] }) => {
         if (!active) return;
-        const list = (data.providers ?? []).filter((provider) => provider.configured !== false);
-        setProviders(list);
-        const resolved = resolveStorageSelection(list, savedProvider);
+        const rawList = data.providers ?? [];
+        const configuredList = rawList.filter((provider) => provider.configured !== false);
+        setAllProviders(rawList);
+        setProviders(configuredList);
+        const resolved = resolveStorageSelection(configuredList, savedProvider);
         setSelectedProviderState(resolved.selectedProviderId);
-        fileStorage.setProvider(resolved.selectedProviderId);
+        setActiveStorageProvider(resolved.selectedProviderId);
       })
       .catch(() => {
         if (!active) return;
+        setAllProviders([]);
         setProviders([]);
         setSelectedProviderState(null);
       })
@@ -53,6 +61,7 @@ export function useStorageProviders() {
 
   return {
     providers,
+    allProviders,
     loading,
     canCreatePresentation: selection.canCreatePresentation,
     selectedProviderId: selection.selectedProviderId,

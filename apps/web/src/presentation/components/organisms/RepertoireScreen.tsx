@@ -118,6 +118,9 @@ export function RepertoireScreen() {
       />
 
       <main className="max-w-6xl mx-auto px-4 md:px-8 py-5 space-y-4">
+        <h1 className="font-serif-hero text-2xl font-bold text-[#2B2118]">
+          {t.repertoire.title}
+        </h1>
         <RepertoireFilters
           search={search}
           onSearchChange={setSearch}

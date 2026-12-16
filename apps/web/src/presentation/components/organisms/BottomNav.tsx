@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BarChart2, BookOpen, Home, Settings, Trophy, User } from "lucide-react";
+import { BarChart2, BookOpen, FolderCog, Home, Settings, Trophy, User } from "lucide-react";
 import { useUserRole } from "@/application/hooks/use-user-role";
 import type { UserRole } from "@/domain/constants/choir.constants";
 import { useI18n } from "@/i18n/use-i18n";
@@ -16,6 +16,7 @@ export interface BottomNavProps {
 function resolveActiveTab(pathname: string | null): NavTab {
   if (pathname?.startsWith("/repertorio")) return "repertoire";
   if (pathname?.startsWith("/gerenciar")) return "manage";
+  if (pathname?.startsWith("/configuracoes")) return "settings";
   return "home";
 }
 
@@ -74,13 +75,22 @@ export function BottomNav({ active, role }: BottomNavProps) {
       </button>
 
       {currentRole === "conductor" ? (
-        <Link
-          href="/gerenciar"
-          className={`${itemBase} ${currentActive === "manage" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
-        >
-          <Settings className="w-5 h-5" />
-          <span>{t.nav.manage}</span>
-        </Link>
+        <>
+          <Link
+            href="/gerenciar"
+            className={`${itemBase} ${currentActive === "manage" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
+          >
+            <FolderCog className="w-5 h-5" />
+            <span>{t.nav.manage}</span>
+          </Link>
+          <Link
+            href="/configuracoes"
+            className={`${itemBase} ${currentActive === "settings" ? "text-[#1F5236]" : "text-[#6B5B4B]"}`}
+          >
+            <Settings className="w-5 h-5" />
+            <span>{t.nav.settings}</span>
+          </Link>
+        </>
       ) : (
         <button
           type="button"

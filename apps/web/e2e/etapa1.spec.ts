@@ -24,15 +24,17 @@ async function seedViaManageUi(page: Page) {
   await page.goto("/gerenciar");
   await expect(page.getByRole("heading", { name: "Gerenciar Coral" })).toBeVisible();
 
+  await page.getByRole("tab", { name: "Apresentações / Temas" }).click();
   await page.getByLabel("Nome da apresentação").fill("Culto de Domingo E2E");
   const savePresentationButton = page.getByRole("button", { name: "Salvar" }).first();
   await expect(savePresentationButton).toBeEnabled();
   await savePresentationButton.click();
   await expect(page.getByText("Apresentação salva com sucesso.")).toBeVisible();
 
+  await page.getByRole("tab", { name: "Músicas" }).click();
   for (const title of ["Grandioso És Tu", "Castelo Forte", "Hino Novo E2E"]) {
     await page.getByLabel("Título da música").fill(title);
-    await page.getByRole("button", { name: "Salvar" }).nth(1).click();
+    await page.getByRole("button", { name: "Salvar" }).first().click();
     await expect(page.getByText("Música salva com sucesso.")).toBeVisible();
     await expect(page.getByText(title).first()).toBeVisible();
   }

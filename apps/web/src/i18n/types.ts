@@ -20,6 +20,7 @@ export interface Translations {
     pdf: string;
     audio: string;
     open: string;
+    choirName: string;
   };
   nav: {
     home: string;
@@ -27,6 +28,7 @@ export interface Translations {
     train: string;
     challenges: string;
     manage: string;
+    settings: string;
     profile: string;
     soon: string;
   };
@@ -150,6 +152,25 @@ export interface Translations {
     uploadedFilesTitle: string;
     noFilesUploaded: string;
     saveSongFirstForFiles: string;
+    tabSongs: string;
+    tabImport: string;
+    tabPresentations: string;
+    activeGlobalProvider: string;
+    pullNewSong: string;
+    importSectionTitle: string;
+    importSectionDescription: string;
+  };
+  settings: {
+    title: string;
+    subtitle: string;
+    storageSectionTitle: string;
+    storageSectionDescription: string;
+    providersStatusTitle: string;
+    configuredStatus: string;
+    notConfiguredStatus: string;
+    activeStatus: string;
+    activateProvider: string;
+    activeProviderSaved: string;
   };
   audioLabels: {
     Full: string;

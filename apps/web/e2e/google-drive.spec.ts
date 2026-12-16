@@ -17,8 +17,8 @@ test.describe("Storage Provider Selection — Dropbox & Google Drive", () => {
       });
     });
 
-    await page.goto("/gerenciar");
-    await expect(page.getByRole("heading", { name: "Gerenciar Coral" })).toBeVisible();
+    await page.goto("/configuracoes");
+    await expect(page.getByRole("heading", { name: "Configurações" })).toBeVisible();
 
     const selector = page.getByLabel("Provedor de armazenamento");
     await expect(selector).toBeVisible();
@@ -29,5 +29,9 @@ test.describe("Storage Provider Selection — Dropbox & Google Drive", () => {
 
     await page.reload();
     await expect(page.getByLabel("Provedor de armazenamento")).toHaveValue("google-drive");
+
+    await page.goto("/gerenciar");
+    await page.getByRole("tab", { name: "Apresentações / Temas" }).click();
+    await expect(page.getByText(/Armazenamento global ativo:\s*Google Drive/)).toBeVisible();
   });
 });

@@ -29,9 +29,12 @@ import { FolderHierarchyOrganizerModal } from "../molecules/FolderHierarchyOrgan
 import type { ClassifiedUploadFile } from "../molecules/SongDropZone";
 import { BottomNav } from "./BottomNav";
 import { ManageAccordion } from "./ManageAccordion";
+import { ManagePresentationForm } from "./ManagePresentationForm";
 import { ManageSongForm } from "./ManageSongForm";
 import { ScreenHeader } from "./ScreenHeader";
 import { ThemeOrganizerSection } from "./ThemeOrganizerSection";
+
+type ManageTab = "songs" | "import" | "presentations";
 
 export function ManageScreen() {
   const { t } = useI18n();
@@ -39,6 +42,7 @@ export function ManageScreen() {
   const storage = useStorageProviders();
   const [data, setData] = useState<HomeDataDto | null>(null);
   const [loading, setLoading] = useState(true);
+  const [activeTab, setActiveTab] = useState<ManageTab>("songs");
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
@@ -399,12 +403,15 @@ export function ManageScreen() {
     <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
       <ScreenHeader
         active="manage"
-        title={t.manage.title}
         role={role}
         onToggleRole={toggleRole}
       />
 
       <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 space-y-5">
+        <h1 className="font-serif-hero text-2xl font-bold text-[#2B2118]">
+          {t.manage.title}
+        </h1>
+
         {loading ? (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-5 coral-card h-72 animate-pulse" />
@@ -425,92 +432,152 @@ export function ManageScreen() {
               />
             )}
 
-            <div className="flex flex-wrap items-center justify-end gap-2">
-              <input
-                ref={folderInputRef}
-                type="file"
-                multiple
-                data-testid="folder-import-input"
-                onChange={handleFolderInputChange}
-                className="hidden"
-                {...({ webkitdirectory: "", directory: "" } as React.InputHTMLAttributes<HTMLInputElement>)}
-              />
-              <button
-                type="button"
-                onClick={() => folderInputRef.current?.click()}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:brightness-110 transition"
-              >
-                <FolderUp className="w-4 h-4" />
-                {t.folderImport.selectFolderButton}
-              </button>
+            <div
+              role="tablist"
+              aria-label={t.manage.title}
+              className="flex flex-wrap items-center gap-2"
+            >
+              {(
+                [
+                  { id: "songs", label: t.manage.tabSongs },
+                  { id: "import", label: t.manage.tabImport },
+                  { id: "presentations", label: t.manage.tabPresentations },
+                ] as const
+              ).map((tab) => {
+                const isActive = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    data-testid={`manage-tab-${tab.id}`}
+                    onClick={() => setActiveTab(tab.id)}
+                    className={`px-4 py-2 rounded-full text-xs font-bold transition-colors ${
+                      isActive
+                        ? "bg-[#1F5236] text-white"
+                        : "bg-[#F1E6D6] text-[#2B2118] hover:bg-[#EADDCB]"
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
-              <ManageAccordion
-                presentations={data?.presentations ?? []}
-                songs={data?.allSongs ?? []}
-                selectedSongId={selectedSongId}
-                isNewSong={isNewSong}
-                onSelectSong={handleSelectSong}
-                onNewSong={handleNewSong}
-                onDeleteSong={handleDeleteSong}
-                presentationFormProps={{
-                  name: presName,
-                  onNameChange: setPresName,
-                  presentationFolder,
-                  onPresentationFolderChange: setPresentationFolder,
-                  onSubmit: handleCreatePresentation,
-                  canCreatePresentation: storage.canCreatePresentation,
-                  providers: storage.providers,
-                  selectedProviderId: storage.selectedProviderId,
-                  showSelector: storage.showSelector,
-                  onSelectProvider: storage.setSelectedProviderId,
-                }}
-              />
+            {activeTab === "songs" && (
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                <ManageAccordion
+                  presentations={data?.presentations ?? []}
+                  songs={data?.allSongs ?? []}
+                  selectedSongId={selectedSongId}
+                  isNewSong={isNewSong}
+                  onSelectSong={handleSelectSong}
+                  onNewSong={handleNewSong}
+                  onDeleteSong={handleDeleteSong}
+                />
 
-              <ManageSongForm
-                selectedSong={selectedSong}
-                isNewSong={isNewSong}
-                presentations={data?.presentations ?? []}
-                title={songTitle}
-                presentationId={songPresId}
-                note={songNote}
-                songFolder={songFolder}
-                selectedProviderId={storage.selectedProviderId}
-                selectedProviderName={
-                  storage.providers.find((p) => p.id === storage.selectedProviderId)?.name ??
-                  null
-                }
-                playingStorageKey={playingKey}
-                queuedFiles={queuedFiles}
-                onTitleChange={setSongTitle}
-                onPresentationChange={setSongPresId}
-                onNoteChange={setSongNote}
-                onSongFolderChange={setSongFolder}
-                onSubmit={handleSaveSong}
-                onCancel={() =>
-                  selectedSong ? handleSelectSong(selectedSong) : handleNewSong()
-                }
-                onCopyLink={handleCopyLink}
-                onUploadFile={handleUploadFile}
-                onFilesSelected={handleFilesSelected}
-                onRemoveQueuedFile={(index) =>
-                  setQueuedFiles((prev) => prev.filter((_, i) => i !== index))
-                }
-                onViewOrDownload={handleViewOrDownload}
-                onPlayAudio={handlePlayAudio}
-                onDeleteSong={handleDeleteSong}
-              />
-            </div>
+                <ManageSongForm
+                  selectedSong={selectedSong}
+                  isNewSong={isNewSong}
+                  presentations={data?.presentations ?? []}
+                  title={songTitle}
+                  presentationId={songPresId}
+                  note={songNote}
+                  songFolder={songFolder}
+                  selectedProviderId={storage.selectedProviderId}
+                  selectedProviderName={
+                    storage.providers.find((p) => p.id === storage.selectedProviderId)?.name ??
+                    null
+                  }
+                  playingStorageKey={playingKey}
+                  queuedFiles={queuedFiles}
+                  onTitleChange={setSongTitle}
+                  onPresentationChange={setSongPresId}
+                  onNoteChange={setSongNote}
+                  onSongFolderChange={setSongFolder}
+                  onSubmit={handleSaveSong}
+                  onCancel={() =>
+                    selectedSong ? handleSelectSong(selectedSong) : handleNewSong()
+                  }
+                  onCopyLink={handleCopyLink}
+                  onUploadFile={handleUploadFile}
+                  onFilesSelected={handleFilesSelected}
+                  onRemoveQueuedFile={(index) =>
+                    setQueuedFiles((prev) => prev.filter((_, i) => i !== index))
+                  }
+                  onViewOrDownload={handleViewOrDownload}
+                  onPlayAudio={handlePlayAudio}
+                  onDeleteSong={handleDeleteSong}
+                />
+              </div>
+            )}
 
-            <ThemeOrganizerSection
-              presentations={data?.presentations ?? []}
-              songs={data?.allSongs ?? []}
-              onSaved={async () => {
-                await reload();
-              }}
-              onFeedback={setFeedback}
-            />
+            {activeTab === "import" && (
+              <section className="coral-card p-6 space-y-4">
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
+                    <FolderUp className="w-5 h-5 text-[#1F5236]" />
+                  </div>
+                  <div className="space-y-1">
+                    <h2 className="font-serif-hero text-lg font-bold text-[#2B2118]">
+                      {t.manage.importSectionTitle}
+                    </h2>
+                    <p className="text-sm text-[#6B5B4B]">
+                      {t.manage.importSectionDescription}
+                    </p>
+                  </div>
+                </div>
+
+                <div>
+                  <input
+                    ref={folderInputRef}
+                    type="file"
+                    multiple
+                    data-testid="folder-import-input"
+                    onChange={handleFolderInputChange}
+                    className="hidden"
+                    {...({ webkitdirectory: "", directory: "" } as React.InputHTMLAttributes<HTMLInputElement>)}
+                  />
+                  <button
+                    type="button"
+                    onClick={() => folderInputRef.current?.click()}
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:brightness-110 transition"
+                  >
+                    <FolderUp className="w-4 h-4" />
+                    {t.folderImport.selectFolderButton}
+                  </button>
+                </div>
+              </section>
+            )}
+
+            {activeTab === "presentations" && (
+              <div className="space-y-6">
+                <ManagePresentationForm
+                  name={presName}
+                  onNameChange={setPresName}
+                  presentationFolder={presentationFolder}
+                  onPresentationFolderChange={setPresentationFolder}
+                  onSubmit={handleCreatePresentation}
+                  canCreatePresentation={storage.canCreatePresentation}
+                  providers={storage.providers}
+                  selectedProviderId={storage.selectedProviderId}
+                />
+
+                <ThemeOrganizerSection
+                  presentations={data?.presentations ?? []}
+                  songs={data?.allSongs ?? []}
+                  onSaved={async () => {
+                    await reload();
+                  }}
+                  onFeedback={setFeedback}
+                  onPullNewSong={() => {
+                    handleNewSong();
+                    setActiveTab("songs");
+                  }}
+                />
+              </div>
+            )}
           </>
         )}
       </main>
