@@ -44,6 +44,16 @@
       "norm_label": "google-drive.spec.ts"
     },
     {
+      "label": "manage-upload-ux.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/e2e/manage-upload-ux.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_e2e_manage_upload_ux_spec",
+      "community": 113,
+      "norm_label": "manage-upload-ux.spec.ts"
+    },
+    {
       "label": "repertoire-actions.spec.ts",
       "file_type": "code",
       "source_file": "apps/web/e2e/repertoire-actions.spec.ts",
@@ -1536,6 +1546,26 @@
     {
       "label": "route.ts",
       "file_type": "code",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_app_api_storage_folder_route",
+      "community": 51,
+      "norm_label": "route.ts"
+    },
+    {
+      "label": "POST()",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "apps_web_src_app_api_storage_folder_route_post",
+      "community": 51,
+      "norm_label": "post()"
+    },
+    {
+      "label": "route.ts",
+      "file_type": "code",
       "source_file": "apps/web/src/app/api/storage/google-drive/upload/route.ts",
       "source_location": "L1",
       "_origin": "ast",
@@ -1710,7 +1740,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 40,
+      "community": 0,
       "norm_label": "page.tsx"
     },
     {
@@ -1720,7 +1750,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 40,
+      "community": 0,
       "norm_label": "homepage()"
     },
     {
@@ -1772,6 +1802,76 @@
       "id": "apps_web_src_app_sw_serwist",
       "community": 21,
       "norm_label": "serwist"
+    },
+    {
+      "label": "use-storage-folders.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_spec",
+      "community": 40,
+      "norm_label": "use-storage-folders.spec.ts"
+    },
+    {
+      "label": "use-storage-folders.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders",
+      "community": 40,
+      "norm_label": "use-storage-folders.ts"
+    },
+    {
+      "label": "StorageFolderEntry",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_storagefolderentry",
+      "community": 40,
+      "norm_label": "storagefolderentry"
+    },
+    {
+      "label": "CreateFolderResult",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_createfolderresult",
+      "community": 40,
+      "norm_label": "createfolderresult"
+    },
+    {
+      "label": "trimSlashes()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_trimslashes",
+      "community": 40,
+      "norm_label": "trimslashes()"
+    },
+    {
+      "label": "extractUniqueFolders()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_extractuniquefolders",
+      "community": 40,
+      "norm_label": "extractuniquefolders()"
+    },
+    {
+      "label": "useStorageFolders()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "community": 40,
+      "norm_label": "usestoragefolders()"
     },
     {
       "label": "use-storage-providers.ts",
@@ -1830,7 +1930,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase_homedatadto",
-      "community": 40,
+      "community": 0,
       "norm_label": "homedatadto"
     },
     {
@@ -1870,7 +1970,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 0,
+      "community": 4,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -2000,7 +2100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 0,
+      "community": 7,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2010,24 +2110,24 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 0,
+      "community": 7,
       "norm_label": "uploadfileinput"
     },
     {
       "label": "UploadFileUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L17",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
-      "community": 0,
+      "community": 7,
       "norm_label": "uploadfileusecase"
     },
     {
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L18",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
       "community": 4,
@@ -2037,10 +2137,10 @@
       "label": ".execute()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L23",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 0,
+      "community": 7,
       "norm_label": ".execute()"
     },
     {
@@ -2490,7 +2590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 0,
+      "community": 7,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2500,7 +2600,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 0,
+      "community": 7,
       "norm_label": "audiolabel"
     },
     {
@@ -2510,7 +2610,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 0,
+      "community": 7,
       "norm_label": "filetype"
     },
     {
@@ -2540,7 +2640,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audio_labels",
-      "community": 0,
+      "community": 7,
       "norm_label": "audio_labels"
     },
     {
@@ -2620,7 +2720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 0,
+      "community": 7,
       "norm_label": "song-file.ts"
     },
     {
@@ -2630,7 +2730,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 0,
+      "community": 7,
       "norm_label": "songfile"
     },
     {
@@ -2970,7 +3070,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 40,
+      "community": 0,
       "norm_label": "songstatus"
     },
     {
@@ -2980,7 +3080,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 40,
+      "community": 0,
       "norm_label": "computesongstatus()"
     },
     {
@@ -3020,7 +3120,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 0,
+      "community": 7,
       "norm_label": "validatefileupload()"
     },
     {
@@ -3030,7 +3130,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_formatfilesize",
-      "community": 0,
+      "community": 40,
       "norm_label": "formatfilesize()"
     },
     {
@@ -3040,7 +3140,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 40,
+      "community": 0,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -3100,7 +3200,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_spec",
-      "community": 0,
+      "community": 7,
       "norm_label": "storage-path.service.spec.ts"
     },
     {
@@ -3110,7 +3210,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 0,
+      "community": 7,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -3120,67 +3220,77 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 0,
+      "community": 7,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
       "label": "DetectedVoiceLabelResult",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 0,
+      "community": 7,
       "norm_label": "detectedvoicelabelresult"
     },
     {
       "label": "sanitizeFolderName()",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L15",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
-      "community": 0,
+      "community": 7,
       "norm_label": "sanitizefoldername()"
+    },
+    {
+      "label": "toSnakeFolderName()",
+      "file_type": "code",
+      "source_file": "apps/web/src/domain/services/storage-path.service.ts",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "apps_web_src_domain_services_storage_path_service_tosnakefoldername",
+      "community": 7,
+      "norm_label": "tosnakefoldername()"
     },
     {
       "label": "buildHumanStorageKey()",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L19",
+      "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
-      "community": 0,
+      "community": 7,
       "norm_label": "buildhumanstoragekey()"
     },
     {
       "label": "normalizeForMatch()",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L36",
+      "source_location": "L51",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 0,
+      "community": 7,
       "norm_label": "normalizeformatch()"
     },
     {
       "label": "hasToken()",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L43",
+      "source_location": "L58",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 0,
+      "community": 7,
       "norm_label": "hastoken()"
     },
     {
       "label": "detectVoiceLabelFromPath()",
       "file_type": "code",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L49",
+      "source_location": "L64",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 0,
+      "community": 7,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -4324,6 +4434,106 @@
       "norm_label": "songcard()"
     },
     {
+      "label": "SongDropZone.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_songdropzone",
+      "community": 7,
+      "norm_label": "songdropzone.tsx"
+    },
+    {
+      "label": "ClassifiedUploadFile",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
+      "community": 7,
+      "norm_label": "classifieduploadfile"
+    },
+    {
+      "label": "SongDropZoneProps",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_songdropzone_songdropzoneprops",
+      "community": 7,
+      "norm_label": "songdropzoneprops"
+    },
+    {
+      "label": "SongDropZone()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_songdropzone_songdropzone",
+      "community": 40,
+      "norm_label": "songdropzone()"
+    },
+    {
+      "label": "StorageFolderBrowserModal.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "community": 40,
+      "norm_label": "storagefolderbrowsermodal.tsx"
+    },
+    {
+      "label": "StorageFolderBrowserModalProps",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodalprops",
+      "community": 40,
+      "norm_label": "storagefolderbrowsermodalprops"
+    },
+    {
+      "label": "StorageFolderBrowserModal()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L24",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodal",
+      "community": 40,
+      "norm_label": "storagefolderbrowsermodal()"
+    },
+    {
+      "label": "StorageFolderPicker.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "community": 40,
+      "norm_label": "storagefolderpicker.tsx"
+    },
+    {
+      "label": "StorageFolderPickerProps",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpickerprops",
+      "community": 40,
+      "norm_label": "storagefolderpickerprops"
+    },
+    {
+      "label": "StorageFolderPicker()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
+      "community": 40,
+      "norm_label": "storagefolderpicker()"
+    },
+    {
       "label": "StorageProviderSelector.tsx",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/molecules/StorageProviderSelector.tsx",
@@ -4400,7 +4610,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -4410,7 +4620,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersectionprops",
-      "community": 40,
+      "community": 0,
       "norm_label": "homechoristersectionprops"
     },
     {
@@ -4420,7 +4630,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homechoristersection()"
     },
     {
@@ -4430,7 +4640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -4440,7 +4650,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsectionprops",
-      "community": 40,
+      "community": 0,
       "norm_label": "homeconductorsectionprops"
     },
     {
@@ -4450,7 +4660,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 40,
+      "community": 0,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -4460,7 +4670,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 40,
+      "community": 0,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -4470,7 +4680,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 40,
+      "community": 0,
       "norm_label": "homescreen()"
     },
     {
@@ -4517,7 +4727,7 @@
       "label": "StorageSelectorProps",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L8",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
       "community": 40,
@@ -4527,7 +4737,7 @@
       "label": "ManagePresentationFormProps",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L10",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
       "community": 40,
@@ -4537,7 +4747,7 @@
       "label": "ManagePresentationForm()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L23",
+      "source_location": "L25",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
       "community": 40,
@@ -4557,7 +4767,7 @@
       "label": "ManageScreen()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "community": 40,
@@ -4570,27 +4780,27 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform",
-      "community": 0,
+      "community": 40,
       "norm_label": "managesongform.tsx"
     },
     {
       "label": "ManageSongFormProps",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L19",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 0,
+      "community": 7,
       "norm_label": "managesongformprops"
     },
     {
       "label": "ManageSongForm()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L39",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
-      "community": 0,
+      "community": 40,
       "norm_label": "managesongform()"
     },
     {
@@ -4694,13 +4904,53 @@
       "norm_label": "topnav()"
     },
     {
+      "label": "create-storage-folder.usecase.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "community": 42,
+      "norm_label": "create-storage-folder.usecase.ts"
+    },
+    {
+      "label": "CreateStorageFolderUseCase",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "community": 42,
+      "norm_label": "createstoragefolderusecase"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_constructor",
+      "community": 42,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".execute()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_execute",
+      "community": 42,
+      "norm_label": ".execute()"
+    },
+    {
       "label": "download-storage-file.usecase.ts",
       "file_type": "code",
       "source_file": "apps/web/src/server/application/use-cases/storage/download-storage-file.usecase.ts",
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "download-storage-file.usecase.ts"
     },
     {
@@ -4710,7 +4960,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "downloadstoragefileusecase"
     },
     {
@@ -4720,7 +4970,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_constructor",
-      "community": 8,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -4730,7 +4980,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_execute",
-      "community": 8,
+      "community": 42,
       "norm_label": ".execute()"
     },
     {
@@ -4740,7 +4990,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "list-storage-files.usecase.ts"
     },
     {
@@ -4750,7 +5000,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "liststoragefilesusecase"
     },
     {
@@ -4760,7 +5010,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_constructor",
-      "community": 8,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -4770,7 +5020,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase_execute",
-      "community": 8,
+      "community": 42,
       "norm_label": ".execute()"
     },
     {
@@ -4780,7 +5030,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase",
-      "community": 8,
+      "community": 42,
       "norm_label": "list-storage-providers.usecase.ts"
     },
     {
@@ -4790,7 +5040,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase",
-      "community": 8,
+      "community": 74,
       "norm_label": "liststorageprovidersusecase"
     },
     {
@@ -4800,7 +5050,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_constructor",
-      "community": 8,
+      "community": 74,
       "norm_label": ".constructor()"
     },
     {
@@ -4810,7 +5060,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase_execute",
-      "community": 8,
+      "community": 74,
       "norm_label": ".execute()"
     },
     {
@@ -4820,17 +5070,17 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
-      "community": 8,
+      "community": 42,
       "norm_label": "storage-usecases.spec.ts"
     },
     {
       "label": "createMockGateway()",
       "file_type": "code",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec_createmockgateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "createmockgateway()"
     },
     {
@@ -4840,7 +5090,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
-      "community": 8,
+      "community": 43,
       "norm_label": "upload-storage-file.usecase.ts"
     },
     {
@@ -4850,7 +5100,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase",
-      "community": 8,
+      "community": 43,
       "norm_label": "uploadstoragefileusecase"
     },
     {
@@ -4860,7 +5110,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -4870,7 +5120,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_execute",
-      "community": 8,
+      "community": 43,
       "norm_label": ".execute()"
     },
     {
@@ -4887,7 +5137,7 @@
       "label": "dropboxGateway",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L13",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_dropboxgateway",
       "community": 8,
@@ -4897,7 +5147,7 @@
       "label": "googleDriveGateway",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L14",
+      "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_googledrivegateway",
       "community": 8,
@@ -4907,7 +5157,7 @@
       "label": "listProvidersUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L16",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_listprovidersusecase",
       "community": 8,
@@ -4917,7 +5167,7 @@
       "label": "uploadUseCasesByProvider",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L21",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_uploadusecasesbyprovider",
       "community": 8,
@@ -4927,7 +5177,7 @@
       "label": "listUseCasesByProvider",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L26",
+      "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_listusecasesbyprovider",
       "community": 8,
@@ -4937,17 +5187,27 @@
       "label": "downloadUseCasesByProvider",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L31",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_downloadusecasesbyprovider",
       "community": 8,
       "norm_label": "downloadusecasesbyprovider"
     },
     {
+      "label": "createFolderUseCasesByProvider",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "apps_web_src_server_di_storage_container_createfolderusecasesbyprovider",
+      "community": 8,
+      "norm_label": "createfolderusecasesbyprovider"
+    },
+    {
       "label": "storageProvidersController",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L36",
+      "source_location": "L46",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_storageproviderscontroller",
       "community": 8,
@@ -4957,7 +5217,7 @@
       "label": "dropboxUploadController",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L37",
+      "source_location": "L47",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_dropboxuploadcontroller",
       "community": 8,
@@ -4967,7 +5227,7 @@
       "label": "googleDriveUploadController",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L40",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_googledriveuploadcontroller",
       "community": 8,
@@ -4977,7 +5237,7 @@
       "label": "storageListController",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L43",
+      "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_storagelistcontroller",
       "community": 8,
@@ -4987,11 +5247,21 @@
       "label": "storageDownloadController",
       "file_type": "code",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L44",
+      "source_location": "L54",
       "_origin": "ast",
       "id": "apps_web_src_server_di_storage_container_storagedownloadcontroller",
       "community": 8,
       "norm_label": "storagedownloadcontroller"
+    },
+    {
+      "label": "createFolderController",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L55",
+      "_origin": "ast",
+      "id": "apps_web_src_server_di_storage_container_createfoldercontroller",
+      "community": 8,
+      "norm_label": "createfoldercontroller"
     },
     {
       "label": "storage-provider.entity.ts",
@@ -5000,7 +5270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity",
-      "community": 8,
+      "community": 51,
       "norm_label": "storage-provider.entity.ts"
     },
     {
@@ -5010,7 +5280,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
-      "community": 8,
+      "community": 51,
       "norm_label": "storageproviderid"
     },
     {
@@ -5020,7 +5290,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storageprovider",
-      "community": 8,
+      "community": 42,
       "norm_label": "storageprovider"
     },
     {
@@ -5030,7 +5300,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
-      "community": 8,
+      "community": 42,
       "norm_label": "storagefileentry"
     },
     {
@@ -5040,7 +5310,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileinput",
-      "community": 8,
+      "community": 43,
       "norm_label": "uploadstoragefileinput"
     },
     {
@@ -5050,7 +5320,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileresult",
-      "community": 8,
+      "community": 43,
       "norm_label": "uploadstoragefileresult"
     },
     {
@@ -5060,7 +5330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
-      "community": 8,
+      "community": 42,
       "norm_label": "storage-gateway.interface.ts"
     },
     {
@@ -5070,7 +5340,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
-      "community": 8,
+      "community": 42,
       "norm_label": "istoragegateway"
     },
     {
@@ -5080,7 +5350,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_isconfigured",
-      "community": 8,
+      "community": 42,
       "norm_label": ".isconfigured()"
     },
     {
@@ -5090,7 +5360,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_upload",
-      "community": 8,
+      "community": 43,
       "norm_label": ".upload()"
     },
     {
@@ -5100,7 +5370,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_list",
-      "community": 8,
+      "community": 42,
       "norm_label": ".list()"
     },
     {
@@ -5110,8 +5380,18 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_download",
-      "community": 8,
+      "community": 42,
       "norm_label": ".download()"
+    },
+    {
+      "label": ".createFolder()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/domain/interfaces/storage-gateway.interface.ts",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_createfolder",
+      "community": 42,
+      "norm_label": ".createfolder()"
     },
     {
       "label": "dropbox-api.gateway.ts",
@@ -5120,7 +5400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway",
-      "community": 8,
+      "community": 43,
       "norm_label": "dropbox-api.gateway.ts"
     },
     {
@@ -5130,7 +5410,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxlistfolderresponse",
-      "community": 8,
+      "community": 43,
       "norm_label": "dropboxlistfolderresponse"
     },
     {
@@ -5140,7 +5420,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
-      "community": 8,
+      "community": 57,
       "norm_label": "dropboxapigateway"
     },
     {
@@ -5150,7 +5430,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_accesstoken",
-      "community": 8,
+      "community": 57,
       "norm_label": ".accesstoken()"
     },
     {
@@ -5160,7 +5440,7 @@
       "source_location": "L26",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_refreshtoken",
-      "community": 8,
+      "community": 57,
       "norm_label": ".refreshtoken()"
     },
     {
@@ -5170,7 +5450,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appkey",
-      "community": 8,
+      "community": 57,
       "norm_label": ".appkey()"
     },
     {
@@ -5180,7 +5460,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_appsecret",
-      "community": 8,
+      "community": 57,
       "norm_label": ".appsecret()"
     },
     {
@@ -5190,7 +5470,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_rootpath",
-      "community": 8,
+      "community": 57,
       "norm_label": ".rootpath()"
     },
     {
@@ -5200,7 +5480,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_isconfigured",
-      "community": 8,
+      "community": 57,
       "norm_label": ".isconfigured()"
     },
     {
@@ -5210,47 +5490,67 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
-      "community": 8,
+      "community": 57,
       "norm_label": ".resolvepath()"
+    },
+    {
+      "label": ".stripRootPath()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_striprootpath",
+      "community": 57,
+      "norm_label": ".striprootpath()"
     },
     {
       "label": ".getValidToken()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L54",
+      "source_location": "L65",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
-      "community": 8,
+      "community": 57,
       "norm_label": ".getvalidtoken()"
     },
     {
       "label": ".upload()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L84",
+      "source_location": "L95",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
-      "community": 8,
+      "community": 43,
       "norm_label": ".upload()"
     },
     {
       "label": ".list()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L114",
+      "source_location": "L125",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
-      "community": 8,
+      "community": 57,
       "norm_label": ".list()"
+    },
+    {
+      "label": ".createFolder()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L167",
+      "_origin": "ast",
+      "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_createfolder",
+      "community": 57,
+      "norm_label": ".createfolder()"
     },
     {
       "label": ".download()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L144",
+      "source_location": "L198",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
-      "community": 8,
+      "community": 57,
       "norm_label": ".download()"
     },
     {
@@ -5270,7 +5570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
-      "community": 8,
+      "community": 43,
       "norm_label": "google-drive-api.gateway.ts"
     },
     {
@@ -5280,7 +5580,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivefileitem",
-      "community": 8,
+      "community": 43,
       "norm_label": "googledrivefileitem"
     },
     {
@@ -5290,7 +5590,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivelistresponse",
-      "community": 8,
+      "community": 43,
       "norm_label": "googledrivelistresponse"
     },
     {
@@ -5394,14 +5694,14 @@
       "norm_label": ".findchildbyname()"
     },
     {
-      "label": ".createFolder()",
+      "label": ".createDriveFolder()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
       "source_location": "L145",
       "_origin": "ast",
-      "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createdrivefolder",
       "community": 39,
-      "norm_label": ".createfolder()"
+      "norm_label": ".createdrivefolder()"
     },
     {
       "label": ".resolveOrCreateFolderPath()",
@@ -5464,10 +5764,20 @@
       "norm_label": ".list()"
     },
     {
-      "label": ".download()",
+      "label": ".createFolder()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
       "source_location": "L326",
+      "_origin": "ast",
+      "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "community": 39,
+      "norm_label": ".createfolder()"
+    },
+    {
+      "label": ".download()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L337",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "community": 39,
@@ -5480,7 +5790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller",
-      "community": 8,
+      "community": 43,
       "norm_label": "dropbox-upload.controller.ts"
     },
     {
@@ -5490,7 +5800,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller",
-      "community": 8,
+      "community": 43,
       "norm_label": "dropboxuploadcontroller"
     },
     {
@@ -5500,7 +5810,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_constructor",
-      "community": 8,
+      "community": 43,
       "norm_label": ".constructor()"
     },
     {
@@ -5510,7 +5820,47 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_handle",
-      "community": 8,
+      "community": 43,
+      "norm_label": ".handle()"
+    },
+    {
+      "label": "storage-create-folder.controller.ts",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "community": 51,
+      "norm_label": "storage-create-folder.controller.ts"
+    },
+    {
+      "label": "StorageCreateFolderController",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
+      "community": 51,
+      "norm_label": "storagecreatefoldercontroller"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_constructor",
+      "community": 51,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".handle()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_handle",
+      "community": 51,
       "norm_label": ".handle()"
     },
     {
@@ -5520,7 +5870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller",
-      "community": 8,
+      "community": 51,
       "norm_label": "storage-download.controller.ts"
     },
     {
@@ -5530,7 +5880,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller",
-      "community": 8,
+      "community": 51,
       "norm_label": "storagedownloadcontroller"
     },
     {
@@ -5540,7 +5890,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_constructor",
-      "community": 8,
+      "community": 51,
       "norm_label": ".constructor()"
     },
     {
@@ -5550,7 +5900,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller_handle",
-      "community": 8,
+      "community": 51,
       "norm_label": ".handle()"
     },
     {
@@ -5560,7 +5910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller",
-      "community": 8,
+      "community": 51,
       "norm_label": "storage-list.controller.ts"
     },
     {
@@ -5570,7 +5920,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller",
-      "community": 8,
+      "community": 51,
       "norm_label": "storagelistcontroller"
     },
     {
@@ -5580,7 +5930,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_constructor",
-      "community": 8,
+      "community": 51,
       "norm_label": ".constructor()"
     },
     {
@@ -5590,7 +5940,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller_handle",
-      "community": 8,
+      "community": 51,
       "norm_label": ".handle()"
     },
     {
@@ -5600,7 +5950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller",
-      "community": 8,
+      "community": 74,
       "norm_label": "storage-providers.controller.ts"
     },
     {
@@ -5610,7 +5960,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller",
-      "community": 8,
+      "community": 74,
       "norm_label": "storageproviderscontroller"
     },
     {
@@ -5620,7 +5970,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_constructor",
-      "community": 8,
+      "community": 74,
       "norm_label": ".constructor()"
     },
     {
@@ -5630,7 +5980,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller_handle",
-      "community": 8,
+      "community": 74,
       "norm_label": ".handle()"
     },
     {
@@ -9404,6 +9754,256 @@
       "norm_label": "ux-design.md"
     },
     {
+      "label": "concept.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_concept",
+      "community": 103,
+      "norm_label": "concept.md"
+    },
+    {
+      "label": "Vis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/concept.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_concept_vis\u00e3o",
+      "community": 103,
+      "norm_label": "visao"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_design",
+      "community": 111,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 Upload Drag & Drop e Seletor de Pastas",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_design_design_upload_drag_drop_e_seletor_de_pastas",
+      "community": 111,
+      "norm_label": "design \u2014 upload drag & drop e seletor de pastas"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal",
+      "community": 98,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_proposal_drag_drop_seletor_de_pastas_e_upload_direto_no_gerenciar",
+      "community": 98,
+      "norm_label": "proposal \u2014 drag & drop, seletor de pastas e upload direto no gerenciar"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_why",
+      "community": 98,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L6",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_what_changes",
+      "community": 98,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec",
+      "community": 83,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 UX de Upload e Sele\u00e7\u00e3o de Pastas no `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_spec_ux_de_upload_e_sele\u00e7\u00e3o_de_pastas_no_gerenciar",
+      "community": 83,
+      "norm_label": "spec \u2014 ux de upload e selecao de pastas no `/gerenciar`"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_added_requirements",
+      "community": 83,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "community": 83,
+      "norm_label": "requirement: seletor e modal explorador de pastas (dropbox / google drive)"
+    },
+    {
+      "label": "Scenario: Regente navega, cria ou deixa pasta padr\u00e3o snake_case",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_scenario_regente_navega_cria_ou_deixa_pasta_padr\u00e3o_snake_case",
+      "community": 83,
+      "norm_label": "scenario: regente navega, cria ou deixa pasta padrao snake_case"
+    },
+    {
+      "label": "Requirement: Drag & Drop, M\u00faltiplos PDFs e Lista Din\u00e2mica de Arquivos Enviados",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "community": 83,
+      "norm_label": "requirement: drag & drop, multiplos pdfs e lista dinamica de arquivos enviados"
+    },
+    {
+      "label": "Scenario: Arrastar m\u00faltiplos PDFs e \u00e1udios na m\u00fasica",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_scenario_arrastar_m\u00faltiplos_pdfs_e_\u00e1udios_na_m\u00fasica",
+      "community": 83,
+      "norm_label": "scenario: arrastar multiplos pdfs e audios na musica"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks",
+      "community": 88,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_0_branch",
+      "community": 88,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Seletor de Pastas Existentes (Dropbox & Google Drive)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_1_seletor_de_pastas_existentes_dropbox_google_drive",
+      "community": 88,
+      "norm_label": "1. seletor de pastas existentes (dropbox & google drive)"
+    },
+    {
+      "label": "2. Drag & Drop + Upload Direto em `Nova M\u00fasica`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_2_drag_drop_upload_direto_em_nova_m\u00fasica",
+      "community": 88,
+      "norm_label": "2. drag & drop + upload direto em `nova musica`"
+    },
+    {
+      "label": "3. Testes, Arquivamento & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_3_testes_arquivamento_pr",
+      "community": 88,
+      "norm_label": "3. testes, arquivamento & pr"
+    },
+    {
+      "label": "use-cases.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases",
+      "community": 101,
+      "norm_label": "use-cases.md"
+    },
+    {
+      "label": "UC-01: Selecionar pasta existente do Drive/Dropbox no `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/use-cases.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases_uc_01_selecionar_pasta_existente_do_drive_dropbox_no_gerenciar",
+      "community": 101,
+      "norm_label": "uc-01: selecionar pasta existente do drive/dropbox no `/gerenciar`"
+    },
+    {
+      "label": "UC-02: Upload via Drag & Drop com detec\u00e7\u00e3o de naipe e cria\u00e7\u00e3o autom\u00e1tica",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/use-cases.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases_uc_02_upload_via_drag_drop_com_detec\u00e7\u00e3o_de_naipe_e_cria\u00e7\u00e3o_autom\u00e1tica",
+      "community": 101,
+      "norm_label": "uc-02: upload via drag & drop com deteccao de naipe e criacao automatica"
+    },
+    {
+      "label": "ux-design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_ux_design",
+      "community": 112,
+      "norm_label": "ux-design.md"
+    },
+    {
+      "label": "UX Design \u2014 `/gerenciar` Upload Drag & Drop + Seletor de Pastas",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/ux-design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_ux_design_ux_design_gerenciar_upload_drag_drop_seletor_de_pastas",
+      "community": 112,
+      "norm_label": "ux design \u2014 `/gerenciar` upload drag & drop + seletor de pastas"
+    },
+    {
       "label": "spec.md",
       "file_type": "document",
       "source_file": "openspec/specs/acesso-e-seguranca/spec.md",
@@ -9702,6 +10302,86 @@
       "id": "openspec_specs_e2e_test_data_spec_scenario_e2e_cria_apresenta\u00e7\u00e3o_e_m\u00fasica_e_valida_no_repert\u00f3rio",
       "community": 60,
       "norm_label": "scenario: e2e cria apresentacao e musica e valida no repertorio"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec",
+      "community": 73,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "manage-upload-ux Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_manage_upload_ux_specification",
+      "community": 73,
+      "norm_label": "manage-upload-ux specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_purpose",
+      "community": 73,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_requirements",
+      "community": 73,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive)",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "community": 73,
+      "norm_label": "requirement: seletor e modal explorador de pastas (dropbox / google drive)"
+    },
+    {
+      "label": "Scenario: Regente navega, cria ou deixa pasta padr\u00e3o snake_case",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_scenario_regente_navega_cria_ou_deixa_pasta_padr\u00e3o_snake_case",
+      "community": 73,
+      "norm_label": "scenario: regente navega, cria ou deixa pasta padrao snake_case"
+    },
+    {
+      "label": "Requirement: Drag & Drop, M\u00faltiplos PDFs e Lista Din\u00e2mica de Arquivos Enviados",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "community": 73,
+      "norm_label": "requirement: drag & drop, multiplos pdfs e lista dinamica de arquivos enviados"
+    },
+    {
+      "label": "Scenario: Arrastar m\u00faltiplos PDFs e \u00e1udios na m\u00fasica",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_upload_ux_spec_scenario_arrastar_m\u00faltiplos_pdfs_e_\u00e1udios_na_m\u00fasica",
+      "community": 73,
+      "norm_label": "scenario: arrastar multiplos pdfs e audios na musica"
     },
     {
       "label": "spec.md",
@@ -13082,6 +13762,60 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_app_api_storage_folder_route",
+      "target": "apps_web_src_app_api_storage_folder_route_post",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_app_api_storage_folder_route",
+      "target": "apps_web_src_server_di_storage_container",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_app_api_storage_folder_route",
+      "target": "apps_web_src_server_di_storage_container_createfoldercontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_api_storage_folder_route",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/api/storage/folder/route.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_api_storage_folder_route",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/app/api/storage/google-drive/upload/route.ts",
       "source_location": "L4",
       "weight": 1.0,
@@ -13406,6 +14140,210 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders_spec",
+      "target": "apps_web_src_application_hooks_use_storage_folders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders_spec",
+      "target": "apps_web_src_application_hooks_use_storage_folders_extractuniquefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_createfolderresult",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_extractuniquefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_storagefolderentry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_trimslashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_application_hooks_use_storage_folders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_application_hooks_use_storage_folders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_application_hooks_use_storage_folders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders_extractuniquefolders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_trimslashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_trimslashes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-folders.ts",
+      "source_location": "L86",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "target": "apps_web_src_application_hooks_use_storage_folders_extractuniquefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodal",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L72",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
+      "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
@@ -13520,7 +14458,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L30",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "target": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders"
@@ -13717,7 +14655,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L29",
+      "source_location": "L30",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
@@ -14845,7 +15783,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L17",
+      "source_location": "L19",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase",
       "target": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
@@ -15031,7 +15969,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
       "target": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
@@ -15041,7 +15979,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
       "target": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
@@ -15063,7 +16001,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
       "target": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage",
@@ -15074,7 +16012,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L18",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
@@ -15085,7 +16023,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_entities_song_file_songfile",
@@ -15097,7 +16035,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L37",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_put"
@@ -15108,7 +16046,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L26",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_findbyid"
@@ -15119,7 +16057,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L57",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save"
@@ -15130,7 +16068,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L24",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_services_song_service_validatefileupload"
@@ -15141,7 +16079,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/manage/upload-file.usecase.ts",
-      "source_location": "L31",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
       "target": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey"
@@ -16756,6 +17694,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_domain_constants_choir_constants",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
       "source_location": "L7",
       "weight": 1.0,
@@ -16779,7 +17728,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_constants_choir_constants",
@@ -16845,7 +17794,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
       "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
@@ -16856,9 +17805,31 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
+      "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
       "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
       "confidence_score": 1.0
     },
@@ -16878,7 +17849,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
@@ -16889,7 +17860,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L33",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
       "target": "apps_web_src_domain_constants_choir_constants_audiolabel",
@@ -16944,9 +17915,31 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
+      "target": "apps_web_src_domain_constants_choir_constants_filetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_domain_constants_choir_constants_filetype",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
       "target": "apps_web_src_domain_constants_choir_constants_filetype",
       "confidence_score": 1.0
     },
@@ -16966,7 +17959,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L14",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_constants_choir_constants_filetype",
@@ -16977,7 +17970,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L33",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
       "target": "apps_web_src_domain_constants_choir_constants_filetype",
@@ -17102,17 +18095,6 @@
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_topnav_topnavprops",
       "target": "apps_web_src_domain_constants_choir_constants_userrole",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "imports",
-      "context": "import",
-      "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L14",
-      "weight": 1.0,
-      "source": "apps_web_src_presentation_components_organisms_managesongform",
-      "target": "apps_web_src_domain_constants_choir_constants_audio_labels",
       "confidence_score": 1.0
     },
     {
@@ -17357,7 +18339,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_entities_choir",
@@ -17588,7 +18570,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_entities_choir_presentation",
@@ -17599,7 +18581,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L22",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
       "target": "apps_web_src_domain_entities_choir_presentation",
@@ -17852,7 +18834,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_entities_choir_song",
@@ -17863,7 +18845,7 @@
       "context": "field",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L20",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
       "target": "apps_web_src_domain_entities_choir_song",
@@ -18741,7 +19723,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_services_song_service",
@@ -18884,7 +19866,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_domain_services_song_service_formatfilesize",
@@ -18896,7 +19878,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L148",
+      "source_location": "L167",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
       "target": "apps_web_src_domain_services_song_service_formatfilesize"
@@ -19075,10 +20057,21 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/storage-path.service.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_storage_path_service_spec",
+      "target": "apps_web_src_domain_services_storage_path_service_tosnakefoldername",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L19",
+      "source_location": "L30",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
@@ -19098,7 +20091,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
@@ -19108,7 +20101,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L49",
+      "source_location": "L64",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
@@ -19118,7 +20111,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L43",
+      "source_location": "L58",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_hastoken",
@@ -19128,7 +20121,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L36",
+      "source_location": "L51",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
@@ -19138,10 +20131,31 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L15",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service",
       "target": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/storage-path.service.ts",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_storage_path_service",
+      "target": "apps_web_src_domain_services_storage_path_service_tosnakefoldername",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_domain_services_storage_path_service",
       "confidence_score": 1.0
     },
     {
@@ -19149,7 +20163,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L21",
+      "source_location": "L32",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
       "target": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
@@ -19160,7 +20174,18 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L50",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
+      "target": "apps_web_src_domain_services_storage_path_service_tosnakefoldername",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/domain/services/storage-path.service.ts",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
       "target": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
@@ -19171,10 +20196,21 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/domain/services/storage-path.service.ts",
-      "source_location": "L56",
+      "source_location": "L71",
       "weight": 1.0,
       "source": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
       "target": "apps_web_src_domain_services_storage_path_service_hastoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
       "confidence_score": 1.0
     },
     {
@@ -19632,6 +20668,39 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_i18n_use_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_i18n_use_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_i18n_use_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/molecules/StorageProviderSelector.tsx",
       "source_location": "L4",
       "weight": 1.0,
@@ -19699,7 +20768,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n",
@@ -19721,7 +20790,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_i18n_use_i18n",
@@ -19846,6 +20915,72 @@
       "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_molecules_songcard_songcard",
+      "target": "apps_web_src_i18n_use_i18n_usei18n"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_i18n_use_i18n_usei18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone_songdropzone",
+      "target": "apps_web_src_i18n_use_i18n_usei18n"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_i18n_use_i18n_usei18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodal",
+      "target": "apps_web_src_i18n_use_i18n_usei18n"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_i18n_use_i18n_usei18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
     },
     {
@@ -19985,7 +21120,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n_usei18n",
@@ -19997,7 +21132,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L35",
+      "source_location": "L37",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -20019,7 +21154,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L28",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -20029,7 +21164,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_i18n_use_i18n_usei18n",
@@ -20041,7 +21176,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L58",
+      "source_location": "L70",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -21528,6 +22663,208 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_songdropzone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/SongDropZone.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_songdropzone",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_songdropzoneprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L41",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_presentation_components_molecules_songdropzone_songdropzone",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderBrowserModal.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodalprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderbrowsermodal_storagefolderbrowsermodal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/molecules/StorageFolderPicker.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpickerprops",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managesongform",
+      "target": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/molecules/StorageProviderSelector.tsx",
       "source_location": "L13",
       "weight": 1.0,
@@ -21550,7 +22887,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_molecules_storageproviderselector",
@@ -21561,7 +22898,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselector",
@@ -21635,7 +22972,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_bottomnav",
@@ -21690,7 +23027,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
@@ -21881,7 +23218,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_manageaccordion",
@@ -21903,7 +23240,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordion",
@@ -21913,7 +23250,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
@@ -21923,7 +23260,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
@@ -21933,7 +23270,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L8",
+      "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
@@ -21943,7 +23280,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
@@ -21954,7 +23291,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_managesongform",
@@ -21965,7 +23302,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
@@ -21976,7 +23313,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader",
@@ -21987,7 +23324,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader_screenheader",
@@ -21997,7 +23334,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L39",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
@@ -22007,7 +23344,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageSongForm.tsx",
-      "source_location": "L19",
+      "source_location": "L22",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managesongform",
       "target": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
@@ -22163,6 +23500,168 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_execute",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_constructor",
+      "target": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_constructor",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_execute",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_createfolder"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_execute",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_isconfigured"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/download-storage-file.usecase.ts",
       "source_location": "L3",
       "weight": 1.0,
@@ -22197,7 +23696,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
@@ -22208,7 +23707,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
@@ -22250,7 +23749,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
@@ -22261,7 +23760,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L1",
+      "source_location": "L2",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
@@ -22381,7 +23880,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase",
@@ -22392,7 +23891,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase",
@@ -22434,7 +23933,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase",
@@ -22445,7 +23944,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L2",
+      "source_location": "L3",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_files_usecase_liststoragefilesusecase",
@@ -22565,7 +24064,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase",
@@ -22576,7 +24075,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase",
@@ -22618,7 +24117,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase",
@@ -22629,7 +24128,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L3",
+      "source_location": "L4",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_list_storage_providers_usecase_liststorageprovidersusecase",
@@ -22694,7 +24193,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec_createmockgateway",
@@ -22705,7 +24204,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
@@ -22716,7 +24215,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase",
@@ -22727,7 +24226,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
@@ -22738,7 +24237,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_server_application_use_cases_storage_storage_usecases_spec",
       "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
@@ -22814,7 +24313,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
@@ -22856,7 +24355,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L4",
+      "source_location": "L5",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase",
@@ -22954,7 +24453,27 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L31",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_di_storage_container_createfoldercontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_di_storage_container_createfolderusecasesbyprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_downloadusecasesbyprovider",
@@ -22964,7 +24483,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L13",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_dropboxgateway",
@@ -22974,7 +24493,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L37",
+      "source_location": "L47",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_dropboxuploadcontroller",
@@ -22984,7 +24503,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L14",
+      "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_googledrivegateway",
@@ -22994,7 +24513,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L40",
+      "source_location": "L50",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_googledriveuploadcontroller",
@@ -23004,7 +24523,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_listprovidersusecase",
@@ -23014,7 +24533,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L26",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_listusecasesbyprovider",
@@ -23024,7 +24543,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L44",
+      "source_location": "L54",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_storagedownloadcontroller",
@@ -23034,7 +24553,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L43",
+      "source_location": "L53",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_storagelistcontroller",
@@ -23044,7 +24563,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L36",
+      "source_location": "L46",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_storageproviderscontroller",
@@ -23054,7 +24573,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L21",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_di_storage_container_uploadusecasesbyprovider",
@@ -23065,7 +24584,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity",
@@ -23076,7 +24595,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
@@ -23087,7 +24606,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway",
@@ -23098,7 +24617,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
@@ -23109,7 +24628,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
@@ -23120,7 +24639,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
@@ -23131,7 +24650,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller",
@@ -23142,7 +24661,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L8",
+      "source_location": "L9",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller",
@@ -23153,7 +24672,29 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L9",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_server_di_storage_container",
+      "target": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/di/storage.container.ts",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_download_controller",
@@ -23164,7 +24705,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L9",
+      "source_location": "L11",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_download_controller_storagedownloadcontroller",
@@ -23175,7 +24716,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_list_controller",
@@ -23186,7 +24727,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L10",
+      "source_location": "L12",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_list_controller_storagelistcontroller",
@@ -23197,7 +24738,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller",
@@ -23208,7 +24749,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/di/storage.container.ts",
-      "source_location": "L11",
+      "source_location": "L13",
       "weight": 1.0,
       "source": "apps_web_src_server_di_storage_container",
       "target": "apps_web_src_server_presentation_controllers_storage_storage_providers_controller_storageproviderscontroller",
@@ -23301,6 +24842,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/presentation/controllers/storage/storage-download.controller.ts",
       "source_location": "L2",
       "weight": 1.0,
@@ -23317,6 +24869,39 @@
       "weight": 1.0,
       "source": "apps_web_src_server_presentation_controllers_storage_storage_list_controller",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_constructor",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_handle",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity_storageproviderid",
       "confidence_score": 1.0
     },
     {
@@ -23445,7 +25030,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L114",
+      "source_location": "L125",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
@@ -23522,7 +25107,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L84",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileinput",
@@ -23588,7 +25173,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L84",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileresult",
@@ -23646,6 +25231,16 @@
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
       "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/domain/interfaces/storage-gateway.interface.ts",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway",
+      "target": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_createfolder",
       "confidence_score": 1.0
     },
     {
@@ -23786,7 +25381,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L144",
+      "source_location": "L167",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_createfolder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L198",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
@@ -23796,7 +25401,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L54",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
@@ -23816,7 +25421,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L114",
+      "source_location": "L125",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
@@ -23856,7 +25461,17 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L84",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_striprootpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L95",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
@@ -23867,7 +25482,18 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L146",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L200",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
@@ -23878,7 +25504,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L116",
+      "source_location": "L127",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
@@ -23889,7 +25515,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L86",
+      "source_location": "L97",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
@@ -23900,7 +25526,40 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L145",
+      "source_location": "L194",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_striprootpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L151",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_striprootpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L173",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
+      "source_location": "L199",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
@@ -23911,7 +25570,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L115",
+      "source_location": "L126",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_list",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
@@ -23922,7 +25581,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L85",
+      "source_location": "L96",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
@@ -24007,6 +25666,16 @@
       "source_location": "L145",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createdrivefolder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L326",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
       "confidence_score": 1.0
     },
@@ -24024,7 +25693,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L326",
+      "source_location": "L337",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
@@ -24157,6 +25826,17 @@
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
       "source_location": "L327",
       "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_splitpath",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L338",
+      "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_splitpath",
       "confidence_score": 1.0
@@ -24221,7 +25901,18 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L334",
+      "source_location": "L332",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_getvalidtoken",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L345",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_getvalidtoken",
@@ -24254,7 +25945,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L341",
+      "source_location": "L352",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_findchildbyname",
@@ -24301,7 +25992,18 @@
       "source_location": "L181",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_resolveorcreatefolderpath",
-      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createdrivefolder",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L333",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_createfolder",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_resolveorcreatefolderpath",
       "confidence_score": 1.0
     },
     {
@@ -24320,7 +26022,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L335",
+      "source_location": "L346",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_resolvefolderpath",
@@ -24387,6 +26089,36 @@
       "weight": 1.0,
       "source": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller",
       "target": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_handle",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
+      "target": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
+      "target": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_constructor",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
+      "target": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_handle",
       "confidence_score": 1.0
     },
     {
@@ -27692,6 +29424,186 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/concept.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_concept",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_concept_vis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_design",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_design_design_upload_drag_drop_e_seletor_de_pastas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_proposal_drag_drop_seletor_de_pastas_e_upload_direto_no_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_proposal_drag_drop_seletor_de_pastas_e_upload_direto_no_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_proposal_drag_drop_seletor_de_pastas_e_upload_direto_no_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_spec_ux_de_upload_e_sele\u00e7\u00e3o_de_pastas_no_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_spec_ux_de_upload_e_sele\u00e7\u00e3o_de_pastas_no_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_scenario_regente_navega_cria_ou_deixa_pasta_padr\u00e3o_snake_case",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/specs/manage-upload-ux/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_specs_manage_upload_ux_spec_scenario_arrastar_m\u00faltiplos_pdfs_e_\u00e1udios_na_m\u00fasica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_1_seletor_de_pastas_existentes_dropbox_google_drive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_2_drag_drop_upload_direto_em_nova_m\u00fasica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/tasks.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_tasks_3_testes_arquivamento_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/use-cases.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases_uc_01_selecionar_pasta_existente_do_drive_dropbox_no_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/use-cases.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_use_cases_uc_02_upload_via_drag_drop_com_detec\u00e7\u00e3o_de_naipe_e_cria\u00e7\u00e3o_autom\u00e1tica",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/ux-design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_ux_design",
+      "target": "openspec_changes_archive_2026_12_16_gerenciar_upload_drag_drop_e_pastas_ux_design_ux_design_gerenciar_upload_drag_drop_seletor_de_pastas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/acesso-e-seguranca/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -27947,6 +29859,76 @@
       "weight": 1.0,
       "source": "openspec_specs_e2e_test_data_spec_requirement_popula\u00e7\u00e3o_de_dados_via_fluxo_real_e2e",
       "target": "openspec_specs_e2e_test_data_spec_scenario_e2e_cria_apresenta\u00e7\u00e3o_e_m\u00fasica_e_valida_no_repert\u00f3rio",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec",
+      "target": "openspec_specs_manage_upload_ux_spec_manage_upload_ux_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_manage_upload_ux_specification",
+      "target": "openspec_specs_manage_upload_ux_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_manage_upload_ux_specification",
+      "target": "openspec_specs_manage_upload_ux_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_requirements",
+      "target": "openspec_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_requirements",
+      "target": "openspec_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_requirement_seletor_e_modal_explorador_de_pastas_dropbox_google_drive",
+      "target": "openspec_specs_manage_upload_ux_spec_scenario_regente_navega_cria_ou_deixa_pasta_padr\u00e3o_snake_case",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-upload-ux/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_upload_ux_spec_requirement_drag_drop_m\u00faltiplos_pdfs_e_lista_din\u00e2mica_de_arquivos_enviados",
+      "target": "openspec_specs_manage_upload_ux_spec_scenario_arrastar_m\u00faltiplos_pdfs_e_\u00e1udios_na_m\u00fasica",
       "confidence_score": 1.0
     },
     {
@@ -28391,5 +30373,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "9532012967135417265e7add457de65da546794b"
+  "built_at_commit": "98e8a729f17fa97047dbf0f453558cc63516ef5b"
 }

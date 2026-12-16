@@ -1,16 +1,16 @@
-# Graph Report - repertorio-acoes-e-sync  (2026-12-15)
+# Graph Report - gerenciar-upload-drag-drop-e-pastas  (2026-12-16)
 
 ## Corpus Check
-- 177 files · ~64,877 words
+- 194 files · ~69,506 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 1019 nodes · 1731 edges · 99 communities (75 shown, 24 thin omitted)
+- 1087 nodes · 1854 edges · 114 communities (84 shown, 30 thin omitted)
 - Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `95320129`
+- Built from commit: `98e8a729`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -22,6 +22,7 @@
 - Telas
 - Etapa 1 — Requisitos funcionais
 - Métricas, riscos e questões em aberto
+- choir.constants.ts
 - ADDED Requirements
 - ADDED Requirements
 - idbPut
@@ -51,16 +52,20 @@
 - container.ts
 - useI18n
 - getDb
+- IStorageGateway
+- google-drive-api.gateway.ts
 - presentation-sync.client.ts
 - delete
 - concept.md
 - concept.md
 - concept.md
+- storage-provider.entity.ts
 - RepertoireScreen.tsx
 - ADDED Requirements
 - ADDED Requirements
 - tasks.md
 - tasks.md
+- DropboxApiGateway
 - Proposal — Suite E2E para Criação de Dados de Teste
 - ADDED Requirements
 - Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos
@@ -76,6 +81,8 @@
 - ux-design.md
 - design.md
 - ux-design.md
+- manage-upload-ux Specification
+- ListStorageProvidersUseCase
 - use-cases.md
 - ux-design.md
 - ux-design.md
@@ -83,8 +90,10 @@
 - ux-design.md
 - use-cases.md
 - ux-design.md
+- ADDED Requirements
 - design.md
 - ux-design.md
+- tasks.md
 - tasks.md
 - use-cases.md
 - concept.md
@@ -95,25 +104,30 @@
 - use-cases.md
 - concept.md
 - design.md
+- Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar
 - ux-design.md
+- use-cases.md
 - IndexedDbFileStorage
+- concept.md
 - Proposal — Ações e Sincronização na Tela de Repertório
 - concept.md
 - design.md
 - use-cases.md
 - ux-design.md
+- design.md
+- ux-design.md
 
 ## God Nodes (most connected - your core abstractions)
-1. `Song` - 34 edges
-2. `useI18n()` - 33 edges
+1. `useI18n()` - 39 edges
+2. `Song` - 34 edges
 3. `Presentation` - 27 edges
 4. `ISongRepository` - 22 edges
-5. `IFileStorage` - 21 edges
-6. `GoogleDriveApiGateway` - 21 edges
-7. `IStorageGateway` - 19 edges
+5. `IStorageGateway` - 22 edges
+6. `GoogleDriveApiGateway` - 22 edges
+7. `IFileStorage` - 21 edges
 8. `IPresentationRepository` - 16 edges
-9. `compilerOptions` - 16 edges
-10. `useUserRole()` - 14 edges
+9. `DropboxApiGateway` - 16 edges
+10. `compilerOptions` - 16 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `PresentationCardProps` --references--> `Presentation`  [EXTRACTED]
@@ -124,17 +138,17 @@
   apps/web/src/presentation/components/molecules/SongCard.tsx → apps/web/src/domain/entities/choir.ts
 - `PresentationCard()` --calls--> `useI18n()`  [EXTRACTED]
   apps/web/src/presentation/components/molecules/PresentationCard.tsx → apps/web/src/i18n/use-i18n.ts
-- `HomeDataDto` --references--> `Choir`  [EXTRACTED]
-  apps/web/src/application/use-cases/home/load-home.usecase.ts → apps/web/src/domain/entities/choir.ts
+- `HomeScreen()` --calls--> `useUserRole()`  [EXTRACTED]
+  apps/web/src/presentation/components/organisms/HomeScreen.tsx → apps/web/src/application/hooks/use-user-role.ts
 
 ## Import Cycles
 - None detected.
 
-## Communities (99 total, 24 thin omitted)
+## Communities (114 total, 30 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.06
-Nodes (44): LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, UploadFileInput, UploadFileUseCase, ListRepertoireUseCase, RepertoireDataDto, GroupedSongEntries (+36 more)
+Cohesion: 0.07
+Nodes (36): HomeDataDto, LoadHomeUseCase, SavePresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, RepertoireDataDto, GroupedSongEntries, inferMimeType() (+28 more)
 
 ### Community 1 - "design-system.md"
 Cohesion: 0.06
@@ -160,9 +174,13 @@ Nodes (22): c(), cacheMatch(), cachePut(), _ensureResponseSafeToCache(), fetch()
 Cohesion: 0.06
 Nodes (31): dependencies, lucide-react, next, pdfjs-dist, react, react-dom, serwist, @serwist/next (+23 more)
 
+### Community 7 - "choir.constants.ts"
+Cohesion: 0.20
+Nodes (18): UploadFileInput, UploadFileUseCase, AUDIO_LABELS, AudioLabel, FileType, SongFile, validateFileUpload(), buildHumanStorageKey() (+10 more)
+
 ### Community 8 - "ADDED Requirements"
-Cohesion: 0.05
-Nodes (29): DownloadStorageFileUseCase, ListStorageFilesUseCase, ListStorageProvidersUseCase, UploadStorageFileUseCase, downloadUseCasesByProvider, dropboxGateway, dropboxUploadController, googleDriveGateway (+21 more)
+Cohesion: 0.10
+Nodes (13): createFolderController, createFolderUseCasesByProvider, downloadUseCasesByProvider, dropboxGateway, dropboxUploadController, googleDriveGateway, googleDriveUploadController, listProvidersUseCase (+5 more)
 
 ### Community 9 - "ADDED Requirements"
 Cohesion: 0.10
@@ -250,11 +268,19 @@ Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more
 
 ### Community 40 - "useI18n"
 Cohesion: 0.06
-Nodes (57): useStorageProviders(), useUserRole(), HomeDataDto, choirRepository, deleteSongPermanentlyUseCase, dropboxFileStorage, fileStorage, googleDriveFileStorage (+49 more)
+Nodes (60): CreateFolderResult, extractUniqueFolders(), StorageFolderEntry, trimSlashes(), useStorageFolders(), useStorageProviders(), useUserRole(), choirRepository (+52 more)
 
 ### Community 41 - "getDb"
 Cohesion: 0.18
 Nodes (13): addEntry(), b(), get(), getAllEntriesByQueueName(), getDb(), getEntryCountByQueueName(), getFirstEntryId(), _getId() (+5 more)
+
+### Community 42 - "IStorageGateway"
+Cohesion: 0.19
+Nodes (6): CreateStorageFolderUseCase, DownloadStorageFileUseCase, ListStorageFilesUseCase, StorageFileEntry, StorageProvider, IStorageGateway
+
+### Community 43 - "google-drive-api.gateway.ts"
+Cohesion: 0.19
+Nodes (7): UploadStorageFileUseCase, UploadStorageFileInput, UploadStorageFileResult, DropboxListFolderResponse, GoogleDriveFileItem, GoogleDriveListResponse, DropboxUploadController
 
 ### Community 47 - "delete"
 Cohesion: 0.22
@@ -271,6 +297,10 @@ Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornada
 ### Community 50 - "concept.md"
 Cohesion: 0.22
 Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 51 - "storage-provider.entity.ts"
+Cohesion: 0.21
+Nodes (4): StorageProviderId, StorageCreateFolderController, StorageDownloadController, StorageListController
 
 ### Community 53 - "ADDED Requirements"
 Cohesion: 0.22
@@ -336,6 +366,10 @@ Nodes (3): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend 
 Cohesion: 0.50
 Nodes (3): UC-01: Configurador de Storage e Criação de Apresentação, UC-02: Upload e Leitura de Músicas no Dropbox, UC-03: Download em Background (Web Worker + Rust WASM `worker/`)
 
+### Community 73 - "manage-upload-ux Specification"
+Cohesion: 0.25
+Nodes (7): manage-upload-ux Specification, Purpose, Requirement: Drag & Drop, Múltiplos PDFs e Lista Dinâmica de Arquivos Enviados, Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive), Requirements, Scenario: Arrastar múltiplos PDFs e áudios na música, Scenario: Regente navega, cria ou deixa pasta padrão snake_case
+
 ### Community 75 - "use-cases.md"
 Cohesion: 0.29
 Nodes (6): alvorada-arcade-design Specification, Purpose, Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade", Requirements, Scenario: Início Regente e Coralista com layout Alvorada Arcade, Scenario: Repertório e Gerenciar com layout Alvorada Arcade
@@ -352,6 +386,10 @@ Nodes (3): ButtonProps, SIZE_CLASSES, VARIANT_CLASSES
 Cohesion: 0.40
 Nodes (4): 0. Branch, 1. Backend BFF Google Drive (Service Account + Clean Architecture), 2. Frontend & i18n, 3. Testes, Documentação & PR
 
+### Community 83 - "ADDED Requirements"
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, Requirement: Drag & Drop, Múltiplos PDFs e Lista Dinâmica de Arquivos Enviados, Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive), Scenario: Arrastar múltiplos PDFs e áudios na música, Scenario: Regente navega, cria ou deixa pasta padrão snake_case, Spec — UX de Upload e Seleção de Pastas no `/gerenciar`
+
 ### Community 84 - "design.md"
 Cohesion: 0.50
 Nodes (3): Proposal — Integrar Google Drive como Provedor de Storage, What Changes, Why
@@ -364,6 +402,10 @@ Nodes (3): Proposal — Restaurar Design Completo "Alvorada Arcade", What Change
 Cohesion: 0.50
 Nodes (3): 0. Branch, 1. Restaurar Design "Alvorada Arcade" em Componentes Atômicos (Inglês + i18n), 2. Testes & Verificação Visual
 
+### Community 88 - "tasks.md"
+Cohesion: 0.40
+Nodes (4): 0. Branch, 1. Seletor de Pastas Existentes (Dropbox & Google Drive), 2. Drag & Drop + Upload Direto em `Nova Música`, 3. Testes, Arquivamento & PR
+
 ### Community 96 - "concept.md"
 Cohesion: 0.20
 Nodes (9): Purpose, repertoire-actions Specification, Requirement: Botão `+ Mais músicas` Fiel ao Design Alvorada Arcade, Requirement: Docker Compose com `.env` e Script de Deploy Fly.io, Requirement: Sincronização com Provedores de Storage no `/repertorio`, Requirements, Scenario: Repertório vazio em modo regente, Scenario: Sincronizar músicas da nuvem (+1 more)
@@ -371,6 +413,10 @@ Nodes (9): Purpose, repertoire-actions Specification, Requirement: Botão `+ Mai
 ### Community 97 - "design.md"
 Cohesion: 0.22
 Nodes (8): ADDED Requirements, Requirement: Botão `+ Mais músicas` Fiel ao Design Alvorada Arcade, Requirement: Docker Compose com `.env` e Script de Deploy Fly.io, Requirement: Sincronização com Provedores de Storage no `/repertorio`, Scenario: Repertório vazio em modo regente, Scenario: Sincronizar músicas da nuvem, Scenario: Subir container local e publicar no Fly.io, Spec — Ações e Sincronização na Tela `/repertorio`
+
+### Community 98 - "Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar"
+Cohesion: 0.50
+Nodes (3): Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar, What Changes, Why
 
 ### Community 99 - "ux-design.md"
 Cohesion: 0.19
@@ -385,23 +431,23 @@ Cohesion: 0.50
 Nodes (3): Proposal — Ações e Sincronização na Tela de Repertório, What Changes, Why
 
 ## Knowledge Gaps
-- **349 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+344 more)
+- **372 isolated node(s):** `withSerwist`, `nextConfig`, `name`, `version`, `private` (+367 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **30 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `IFileStorage` connect `Telas` to `PRD — Kit de Ensaio do Coral`, `layout.tsx`?**
+- **Why does `useI18n()` connect `useI18n` to `PRD — Kit de Ensaio do Coral`, `ux-design.md`, `choir.constants.ts`?**
   _High betweenness centrality (0.010) - this node is a cross-community bridge._
-- **Why does `CompositeFileStorage` connect `Telas` to `useI18n`?**
-  _High betweenness centrality (0.009) - this node is a cross-community bridge._
-- **Why does `Presentation` connect `PRD — Kit de Ensaio do Coral` to `useI18n`, `layout.tsx`, `ux-design.md`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+- **Why does `Presentation` connect `PRD — Kit de Ensaio do Coral` to `useI18n`, `layout.tsx`, `ux-design.md`, `choir.constants.ts`?**
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
+- **Why does `Song` connect `PRD — Kit de Ensaio do Coral` to `useI18n`, `layout.tsx`, `choir.constants.ts`?**
+  _High betweenness centrality (0.006) - this node is a cross-community bridge._
 - **What connects `NOTE: This file should not be edited`, `withSerwist`, `nextConfig` to the rest of the system?**
-  _350 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _373 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.06472564389697648 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `design-system.md` be split into smaller, more focused modules?**
   _Cohesion score 0.05873015873015873 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
