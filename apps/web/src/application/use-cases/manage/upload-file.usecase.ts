@@ -12,6 +12,8 @@ export interface UploadFileInput {
   file: File | Blob;
   fileName: string;
   presentationFolder?: string;
+  presentationName?: string;
+  songFolder?: string;
 }
 
 export class UploadFileUseCase {
@@ -30,6 +32,8 @@ export class UploadFileUseCase {
 
     const storageKey = buildHumanStorageKey({
       presentationFolder: input.presentationFolder,
+      presentationName: input.presentationName,
+      songFolder: input.songFolder,
       songTitle: song.title,
       label: input.label,
       fileName: input.fileName,
@@ -50,7 +54,11 @@ export class UploadFileUseCase {
     };
 
     const updatedFiles = song.files.map((f) =>
-      f.type === input.type && f.label === input.label ? { ...f, active: false } : f
+      f.type === input.type &&
+      f.label === input.label &&
+      f.fileName === input.fileName
+        ? { ...f, active: false }
+        : f
     );
     updatedFiles.push(newFile);
 

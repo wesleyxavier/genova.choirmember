@@ -2,6 +2,8 @@ import type { AudioLabel, FileType } from "../constants/choir.constants";
 
 export interface BuildHumanStorageKeyInput {
   presentationFolder?: string;
+  presentationName?: string;
+  songFolder?: string;
   songTitle: string;
   label: "PDF" | AudioLabel | string;
   fileName: string;
@@ -16,21 +18,34 @@ export function sanitizeFolderName(name: string): string {
   return name.replace(/[/\\:*?"<>|]/g, "").trim();
 }
 
+export function toSnakeFolderName(name: string): string {
+  return name
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "_")
+    .replace(/^_+|_+$/g, "");
+}
+
 export function buildHumanStorageKey(input: BuildHumanStorageKeyInput): string {
-  const safePresentation = input.presentationFolder
+  const safePresentation = input.presentationFolder?.trim()
     ? sanitizeFolderName(input.presentationFolder)
-    : "";
-  const safeSongTitle = sanitizeFolderName(input.songTitle) || "Untitled";
+    : input.presentationName?.trim()
+      ? toSnakeFolderName(input.presentationName)
+      : "";
+  const safeSongFolder = input.songFolder?.trim()
+    ? sanitizeFolderName(input.songFolder)
+    : toSnakeFolderName(input.songTitle) || "untitled";
   const safeLabel = sanitizeFolderName(input.label);
   const safeFileName = sanitizeFolderName(input.fileName);
 
   const leaf = safeLabel ? `${safeLabel} - ${safeFileName}` : safeFileName;
 
   if (safePresentation) {
-    return `${safePresentation}/${safeSongTitle}/${leaf}`;
+    return `${safePresentation}/${safeSongFolder}/${leaf}`;
   }
 
-  return `${safeSongTitle}/${leaf}`;
+  return `${safeSongFolder}/${leaf}`;
 }
 
 function normalizeForMatch(value: string): string {

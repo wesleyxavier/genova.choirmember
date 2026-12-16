@@ -11,10 +11,13 @@ import {
   Play,
   Trash2,
 } from "lucide-react";
-import { AUDIO_LABELS, type AudioLabel, type FileType } from "@/domain/constants/choir.constants";
+import { useStorageFolders } from "@/application/hooks/use-storage-folders";
+import type { AudioLabel, FileType } from "@/domain/constants/choir.constants";
 import type { Presentation, Song } from "@/domain/entities/choir";
 import { formatFileSize } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
+import { SongDropZone, type ClassifiedUploadFile } from "../molecules/SongDropZone";
+import { StorageFolderPicker } from "../molecules/StorageFolderPicker";
 
 export interface ManageSongFormProps {
   selectedSong: Song | null;
@@ -23,14 +26,19 @@ export interface ManageSongFormProps {
   title: string;
   presentationId: string;
   note: string;
+  songFolder?: string;
+  selectedProviderId?: string | null;
+  selectedProviderName?: string | null;
   playingStorageKey: string | null;
   onTitleChange: (value: string) => void;
   onPresentationChange: (value: string) => void;
   onNoteChange: (value: string) => void;
+  onSongFolderChange?: (value: string) => void;
   onSubmit: (e: React.FormEvent) => void;
   onCancel: () => void;
   onCopyLink: (songId: string) => void;
-  onUploadFile: (type: FileType, label: "PDF" | AudioLabel, file: File | undefined) => void;
+  onUploadFile?: (type: FileType, label: "PDF" | AudioLabel, file: File | undefined) => void;
+  onFilesSelected: (files: ClassifiedUploadFile[]) => void;
   onViewOrDownload: (storageKey: string, fileName: string, download: boolean) => void;
   onPlayAudio: (storageKey: string) => void;
   onDeleteSong: (songId: string) => void;
@@ -43,20 +51,26 @@ export function ManageSongForm({
   title,
   presentationId,
   note,
+  songFolder = "",
+  selectedProviderId = null,
+  selectedProviderName = null,
   playingStorageKey,
   onTitleChange,
   onPresentationChange,
   onNoteChange,
+  onSongFolderChange,
   onSubmit,
   onCancel,
   onCopyLink,
-  onUploadFile,
+  onFilesSelected,
   onViewOrDownload,
   onPlayAudio,
   onDeleteSong,
 }: ManageSongFormProps) {
   const { t } = useI18n();
-  const activePdf = selectedSong?.files.find((f) => f.type === "pdf" && f.active) ?? null;
+  const { folders, loading: foldersLoading, refresh: refreshFolders } =
+    useStorageFolders(selectedProviderId);
+  const activeFiles = selectedSong?.files.filter((f) => f.active) ?? [];
 
   return (
     <section className="lg:col-span-7 coral-card p-5 space-y-4">
@@ -77,44 +91,21 @@ export function ManageSongForm({
       </div>
 
       <form onSubmit={onSubmit} className="space-y-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-          <div>
-            <label
-              htmlFor="song-title-input"
-              className="block text-xs font-bold text-[#2B2118] mb-1"
-            >
-              {t.manage.songTitle}
-            </label>
-            <input
-              id="song-title-input"
-              type="text"
-              required
-              value={title}
-              onChange={(e) => onTitleChange(e.target.value)}
-              className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
-            />
-          </div>
-          <div>
-            <label
-              htmlFor="song-presentation-select"
-              className="block text-xs font-bold text-[#2B2118] mb-1"
-            >
-              {t.manage.songPresentation}
-            </label>
-            <select
-              id="song-presentation-select"
-              value={presentationId}
-              onChange={(e) => onPresentationChange(e.target.value)}
-              aria-label={t.manage.songPresentation}
-              className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
-            >
-              {presentations.map((pres) => (
-                <option key={pres.id} value={pres.id}>
-                  {pres.name}
-                </option>
-              ))}
-            </select>
-          </div>
+        <div>
+          <label
+            htmlFor="song-title-input"
+            className="block text-xs font-bold text-[#2B2118] mb-1"
+          >
+            {t.manage.songTitle}
+          </label>
+          <input
+            id="song-title-input"
+            type="text"
+            required
+            value={title}
+            onChange={(e) => onTitleChange(e.target.value)}
+            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+          />
         </div>
 
         <div>
@@ -134,151 +125,130 @@ export function ManageSongForm({
           />
         </div>
 
-        {selectedSong ? (
-          <>
-            <div className="space-y-2">
-              <p className="text-xs font-bold text-[#2B2118]">
-                {t.manage.pdfSectionTitle}
-              </p>
-              <div className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-3 flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs min-w-0">
-                  <FileText className="w-4 h-4 text-[#B83B35] shrink-0" />
-                  <span className="font-bold text-[#2B2118] truncate">
-                    {activePdf
-                      ? `${activePdf.fileName} (${formatFileSize(activePdf.sizeBytes)})`
-                      : t.manage.noPdfUploaded}
-                  </span>
-                </div>
-                <div className="flex items-center gap-1.5">
-                  {activePdf && (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          onViewOrDownload(
-                            activePdf.storageKey,
-                            activePdf.fileName,
-                            false
-                          )
-                        }
-                        className="px-3 py-1 rounded-full border border-[#EADDCB] bg-white text-xs font-bold text-[#2B2118]"
-                      >
-                        <Eye className="w-3.5 h-3.5 inline mr-1" />
-                        {t.manage.viewPdf}
-                      </button>
-                      <button
-                        type="button"
-                        aria-label={t.manage.downloadPdf}
-                        onClick={() =>
-                          onViewOrDownload(
-                            activePdf.storageKey,
-                            activePdf.fileName,
-                            true
-                          )
-                        }
-                        className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118]"
-                      >
-                        <Download className="w-3.5 h-3.5" />
-                      </button>
-                    </>
-                  )}
-                  <label className="px-3 py-1 rounded-full border border-[#EADDCB] bg-white text-xs font-bold text-[#2B2118] cursor-pointer hover:bg-[#F1E6D6]">
-                    {t.manage.replaceFile}
-                    <input
-                      type="file"
-                      accept="application/pdf"
-                      className="hidden"
-                      onChange={(e) =>
-                        onUploadFile("pdf", "PDF", e.target.files?.[0])
-                      }
-                    />
-                  </label>
-                </div>
-              </div>
-            </div>
+        <StorageFolderPicker
+          id="song-folder-input"
+          label={t.manage.songFolder}
+          value={songFolder}
+          onChange={(value) => onSongFolderChange?.(value)}
+          folders={folders}
+          loading={foldersLoading}
+          onRefresh={() => void refreshFolders()}
+          providerId={selectedProviderId}
+          providerName={selectedProviderName}
+        />
 
+        <div className="space-y-1.5">
+          <SongDropZone onFilesSelected={onFilesSelected} />
+          <p className="text-[11px] text-[#6B5B4B] px-1">
+            {t.manage.uploadSuggestionHint}
+          </p>
+        </div>
+
+        <div className="space-y-2">
+          <p className="text-xs font-bold text-[#2B2118]">
+            {t.manage.uploadedFilesTitle}
+          </p>
+          {activeFiles.length === 0 ? (
+            <p className="rounded-xl border border-dashed border-[#EADDCB] bg-[#F8F1E6]/60 px-3 py-4 text-center text-xs text-[#6B5B4B]">
+              {t.manage.noFilesUploaded}
+            </p>
+          ) : (
             <div className="space-y-2">
-              <p className="text-xs font-bold text-[#2B2118]">
-                {t.manage.audioTracksTitle}
-              </p>
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-                {AUDIO_LABELS.map((label) => {
-                  const file = selectedSong.files.find(
-                    (f) => f.label === label && f.active
-                  );
-                  const isPlaying = file && playingStorageKey === file.storageKey;
-                  const localizedLabel = t.audioLabels[label];
+              {activeFiles.map((file) => {
+                if (file.type === "pdf") {
                   return (
                     <div
-                      key={label}
-                      className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-2.5 flex items-center justify-between gap-2"
+                      key={file.id}
+                      className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-3 flex flex-wrap items-center justify-between gap-2"
                     >
-                      <div className="flex items-center gap-2 min-w-0">
+                      <div className="flex items-center gap-2 text-xs min-w-0">
+                        <FileText className="w-4 h-4 text-[#B83B35] shrink-0" />
+                        <span className="font-bold text-[#2B2118] truncate">
+                          {file.fileName} ({formatFileSize(file.sizeBytes)})
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-1.5 shrink-0">
                         <button
                           type="button"
-                          aria-label={`${t.manage.playTrack} ${localizedLabel}`}
-                          onClick={() => file && onPlayAudio(file.storageKey)}
-                          disabled={!file}
-                          className="w-8 h-8 rounded-full bg-[#1F5236] text-white flex items-center justify-center shrink-0 disabled:opacity-40"
+                          onClick={() =>
+                            onViewOrDownload(
+                              file.storageKey,
+                              file.fileName,
+                              false
+                            )
+                          }
+                          className="px-3 py-1 rounded-full border border-[#EADDCB] bg-white text-xs font-bold text-[#2B2118]"
                         >
-                          {isPlaying ? (
-                            <Pause className="w-3.5 h-3.5" />
-                          ) : (
-                            <Play className="w-3.5 h-3.5" />
-                          )}
+                          <Eye className="w-3.5 h-3.5 inline mr-1" />
+                          {t.manage.viewPdf}
                         </button>
-                        <div className="min-w-0">
-                          <p className="text-xs font-bold text-[#2B2118]">
-                            {localizedLabel}
-                          </p>
-                          <p className="text-[11px] text-[#6B5B4B] truncate">
-                            {file
-                              ? `${file.fileName} (${formatFileSize(file.sizeBytes)})`
-                              : t.manage.notUploaded}
-                          </p>
-                        </div>
-                      </div>
-
-                      <div className="flex items-center gap-1 shrink-0">
-                        <label className="px-2.5 py-1 rounded-full border border-[#EADDCB] bg-white text-[11px] font-bold text-[#2B2118] cursor-pointer">
-                          {t.manage.replaceFile}
-                          <input
-                            type="file"
-                            accept="audio/*"
-                            className="hidden"
-                            onChange={(e) =>
-                              onUploadFile("audio", label, e.target.files?.[0])
-                            }
-                          />
-                        </label>
-                        {file && (
-                          <button
-                            type="button"
-                            aria-label={`${t.manage.downloadTrack} ${localizedLabel}`}
-                            onClick={() =>
-                              onViewOrDownload(
-                                file.storageKey,
-                                file.fileName,
-                                true
-                              )
-                            }
-                            className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118]"
-                          >
-                            <Download className="w-3 h-3" />
-                          </button>
-                        )}
+                        <button
+                          type="button"
+                          aria-label={t.manage.downloadPdf}
+                          onClick={() =>
+                            onViewOrDownload(
+                              file.storageKey,
+                              file.fileName,
+                              true
+                            )
+                          }
+                          className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118]"
+                        >
+                          <Download className="w-3.5 h-3.5" />
+                        </button>
                       </div>
                     </div>
                   );
-                })}
-              </div>
+                }
+
+                const isPlaying = playingStorageKey === file.storageKey;
+                const localizedLabel =
+                  file.label !== "PDF" ? t.audioLabels[file.label] : file.label;
+
+                return (
+                  <div
+                    key={file.id}
+                    className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-2.5 flex items-center justify-between gap-2"
+                  >
+                    <div className="flex items-center gap-2 min-w-0">
+                      <button
+                        type="button"
+                        aria-label={`${t.manage.playTrack} ${localizedLabel}`}
+                        onClick={() => onPlayAudio(file.storageKey)}
+                        className="w-8 h-8 rounded-full bg-[#1F5236] text-white flex items-center justify-center shrink-0"
+                      >
+                        {isPlaying ? (
+                          <Pause className="w-3.5 h-3.5" />
+                        ) : (
+                          <Play className="w-3.5 h-3.5" />
+                        )}
+                      </button>
+                      <div className="min-w-0 flex flex-wrap items-center gap-1.5">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#EADDCB]/80 text-[10px] font-bold text-[#2B2118] shrink-0">
+                          {localizedLabel}
+                        </span>
+                        <span className="text-xs font-medium text-[#2B2118] truncate">
+                          {file.fileName} ({formatFileSize(file.sizeBytes)})
+                        </span>
+                      </div>
+                    </div>
+
+                    <button
+                      type="button"
+                      aria-label={`${t.manage.downloadTrack} ${localizedLabel}`}
+                      onClick={() =>
+                        onViewOrDownload(file.storageKey, file.fileName, true)
+                      }
+                      className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118] shrink-0"
+                    >
+                      <Download className="w-3 h-3" />
+                    </button>
+                  </div>
+                );
+              })}
             </div>
-          </>
-        ) : (
-          <p className="text-xs text-[#6B5B4B] rounded-xl border border-dashed border-[#EADDCB] bg-[#FCF8F2] px-3 py-2.5">
-            {t.manage.saveSongFirstForFiles}
-          </p>
-        )}
+          )}
+        </div>
 
         <div className="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#EADDCB]">
           {selectedSong ? (

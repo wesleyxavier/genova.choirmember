@@ -2,7 +2,9 @@
 
 import React from "react";
 import { Check } from "lucide-react";
+import { useStorageFolders } from "@/application/hooks/use-storage-folders";
 import { useI18n } from "@/i18n/use-i18n";
+import { StorageFolderPicker } from "../molecules/StorageFolderPicker";
 import { StorageProviderSelector } from "../molecules/StorageProviderSelector";
 
 type StorageSelectorProps = Parameters<typeof StorageProviderSelector>[0];
@@ -33,6 +35,10 @@ export function ManagePresentationForm({
   onSelectProvider,
 }: ManagePresentationFormProps) {
   const { t } = useI18n();
+  const { folders, loading: foldersLoading, refresh: refreshFolders } =
+    useStorageFolders(selectedProviderId);
+  const selectedProviderName =
+    providers.find((provider) => provider.id === selectedProviderId)?.name ?? null;
 
   return (
     <div className="rounded-2xl border border-[#EADDCB] bg-[#FCF8F2] p-4 space-y-3">
@@ -58,21 +64,17 @@ export function ManagePresentationForm({
           />
         </div>
 
-        <div>
-          <label
-            htmlFor="presentation-folder-input"
-            className="block text-xs font-bold text-[#2B2118] mb-1"
-          >
-            {t.manage.presentationFolder}
-          </label>
-          <input
-            id="presentation-folder-input"
-            type="text"
-            value={presentationFolder}
-            onChange={(e) => onPresentationFolderChange?.(e.target.value)}
-            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
-          />
-        </div>
+        <StorageFolderPicker
+          id="presentation-folder-input"
+          label={t.manage.presentationFolder}
+          value={presentationFolder}
+          onChange={(value) => onPresentationFolderChange?.(value)}
+          folders={folders}
+          loading={foldersLoading}
+          onRefresh={() => void refreshFolders()}
+          providerId={selectedProviderId}
+          providerName={selectedProviderName}
+        />
 
         <StorageProviderSelector
           providers={providers}
