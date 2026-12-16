@@ -55,8 +55,8 @@
     "semantic_hash": ""
   },
   "apps/web/public/sw.js": {
-    "mtime": 1797377860.703465,
-    "ast_hash": "0fb5c1e9eaef2d543ef0b3c5059047e1",
+    "mtime": 1797379667.926234,
+    "ast_hash": "2b76753ba3ba9736c3996e2f04b6f798",
     "semantic_hash": ""
   },
   "apps/web/src/app/layout.tsx": {
@@ -465,8 +465,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx": {
-    "mtime": 1797377811.5176573,
-    "ast_hash": "0d84d663b2e832bddecdde656b5a70cc",
+    "mtime": 1797379636.7731633,
+    "ast_hash": "e89e74e835b0f569e2fc839c95d9e1ea",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/components/organisms/TopNav.tsx": {
@@ -575,8 +575,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts": {
-    "mtime": 1797377684.2262926,
-    "ast_hash": "22cc9a60b764e9d93b5aabd26db6b5a9",
+    "mtime": 1797379636.7799668,
+    "ast_hash": "178435b1ed6922ed02ad02b1c7655b59",
     "semantic_hash": ""
   },
   "apps/web/src/server/presentation/controllers/storage/dropbox-upload.controller.ts": {
@@ -820,8 +820,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts": {
-    "mtime": 1797377684.2272913,
-    "ast_hash": "06c2d5119c8dc50cd49b505e8395d356",
+    "mtime": 1797379636.7884152,
+    "ast_hash": "260a6979832207441f05afe50d8ba0cb",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-15-integrar-google-drive/.openspec.yaml": {
@@ -920,13 +920,13 @@
     "semantic_hash": ""
   },
   "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts": {
-    "mtime": 1797377819.2814186,
-    "ast_hash": "6f5cefdb492c551bb4f783010768c757",
+    "mtime": 1797379636.807345,
+    "ast_hash": "cfd641710536452097c53cf4711eba3e",
     "semantic_hash": ""
   },
   "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts": {
-    "mtime": 1797377793.923143,
-    "ast_hash": "227596c3a20f1887cdcf7765b5741625",
+    "mtime": 1797379636.7973597,
+    "ast_hash": "85f3e05533fd911fa5e9d12e3ad8bb6d",
     "semantic_hash": ""
   },
   "scripts/deploy-fly.ps1": {

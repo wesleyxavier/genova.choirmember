@@ -82,6 +82,7 @@ describe("SyncRepertoireFromStorageUseCase", () => {
 
     const result = await useCase.execute("ipb-jardim-alvorada");
     expect(result.importedCount).toBe(0);
+    expect(result.errors).toEqual([]);
     expect(mockFetch).toHaveBeenCalledTimes(1);
   });
 
@@ -144,6 +145,7 @@ describe("SyncRepertoireFromStorageUseCase", () => {
 
     const first = await useCase.execute("ipb-jardim-alvorada");
     expect(first.importedCount).toBe(3);
+    expect(first.errors).toEqual([]);
     expect(presentations.size).toBe(1);
     expect(songs.size).toBe(2);
 
@@ -159,7 +161,43 @@ describe("SyncRepertoireFromStorageUseCase", () => {
     // Re-syncing the same entries should not duplicate storageKey
     const second = await useCase.execute("ipb-jardim-alvorada");
     expect(second.importedCount).toBe(0);
+    expect(second.errors).toEqual([]);
     expect(songs.size).toBe(2);
     expect([...songs.values()].find((s) => s.title === "Grandioso Es Tu")?.files).toHaveLength(2);
+  });
+
+  it("records HTTP errors from /api/storage/list in result.errors", async () => {
+    const { choirRepo, presentationRepo, songRepo } = createInMemoryRepos();
+
+    const mockFetch = vi.fn(async (input: RequestInfo | URL) => {
+      const url = String(input);
+      if (url.includes("/api/storage/providers")) {
+        return {
+          ok: true,
+          json: async () => ({
+            providers: [{ id: "dropbox", name: "Dropbox", configured: true }],
+          }),
+        };
+      }
+      if (url.includes("/api/storage/list?provider=dropbox")) {
+        return {
+          ok: false,
+          status: 500,
+          json: async () => ({ error: "Dropbox list failed (500)" }),
+        };
+      }
+      return { ok: false, status: 404, json: async () => ({}) };
+    });
+
+    const useCase = new SyncRepertoireFromStorageUseCase(
+      choirRepo,
+      presentationRepo,
+      songRepo,
+      mockFetch as unknown as typeof fetch
+    );
+
+    const result = await useCase.execute("ipb-jardim-alvorada");
+    expect(result.importedCount).toBe(0);
+    expect(result.errors).toEqual(["Dropbox: Dropbox list failed (500)"]);
   });
 });

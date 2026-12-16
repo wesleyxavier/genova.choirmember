@@ -27,6 +27,7 @@ interface GroupedSongEntries {
 
 export interface SyncRepertoireResult {
   importedCount: number;
+  errors: string[];
 }
 
 function parseEntryPath(entry: StorageEntryDto): {
@@ -88,7 +89,10 @@ export class SyncRepertoireFromStorageUseCase {
   async execute(choirSlug: string): Promise<SyncRepertoireResult> {
     const providersRes = await this.fetcher("/api/storage/providers");
     if (!providersRes.ok) {
-      return { importedCount: 0 };
+      return {
+        importedCount: 0,
+        errors: [`Failed to fetch storage providers (${providersRes.status})`],
+      };
     }
 
     const providersPayload = (await providersRes.json()) as {
@@ -99,16 +103,29 @@ export class SyncRepertoireFromStorageUseCase {
     );
 
     if (configuredProviders.length === 0) {
-      return { importedCount: 0 };
+      return { importedCount: 0, errors: [] };
     }
 
     const grouped = new Map<string, GroupedSongEntries>();
+    const errors: string[] = [];
 
     for (const provider of configuredProviders) {
       const listRes = await this.fetcher(
         `/api/storage/list?provider=${encodeURIComponent(provider.id)}`
       );
       if (!listRes.ok) {
+        let errorMessage = `${provider.name} (${listRes.status})`;
+        try {
+          const errPayload = (await listRes.json()) as { error?: string; message?: string };
+          if (errPayload?.error) {
+            errorMessage = `${provider.name}: ${errPayload.error}`;
+          } else if (errPayload?.message) {
+            errorMessage = `${provider.name}: ${errPayload.message}`;
+          }
+        } catch {
+          // Ignore JSON parse errors on error response
+        }
+        errors.push(errorMessage);
         continue;
       }
 
@@ -136,7 +153,7 @@ export class SyncRepertoireFromStorageUseCase {
     }
 
     if (grouped.size === 0) {
-      return { importedCount: 0 };
+      return { importedCount: 0, errors };
     }
 
     const choir = await this.ensureChoir(choirSlug);
@@ -213,7 +230,7 @@ export class SyncRepertoireFromStorageUseCase {
       }
     }
 
-    return { importedCount };
+    return { importedCount, errors };
   }
 
   private async ensureChoir(choirSlug: string): Promise<Choir> {

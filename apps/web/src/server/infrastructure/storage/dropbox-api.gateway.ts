@@ -121,11 +121,15 @@ export class DropboxApiGateway implements IStorageGateway {
         Authorization: `Bearer ${token}`,
         "Content-Type": "application/json",
       },
-      body: JSON.stringify({ path: dropboxPath }),
+      body: JSON.stringify({ path: dropboxPath, recursive: true }),
     });
 
     if (!response.ok) {
-      throw new Error(`Dropbox list failed (${response.status})`);
+      const errBody = await response.text();
+      if (response.status === 409 && errBody.includes("not_found")) {
+        return [];
+      }
+      throw new Error(`Dropbox list failed (${response.status}): ${errBody}`);
     }
 
     const data = (await response.json()) as DropboxListFolderResponse;

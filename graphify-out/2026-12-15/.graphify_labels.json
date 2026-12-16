@@ -101,5 +101,13 @@
   "99": "ux-design.md",
   "100": "ux-design.md",
   "101": "IndexedDbPresentationRepository",
-  "102": "IndexedDbFileStorage"
+  "102": "IndexedDbFileStorage",
+  "103": "Badge.tsx",
+  "104": "Proposal — Ações e Sincronização na Tela de Repertório",
+  "105": "concept.md",
+  "106": "design.md",
+  "107": "use-cases.md",
+  "108": "ux-design.md",
+  "109": "repertoire-actions.spec.ts",
+  "110": "deploy-fly.ps1"
 }

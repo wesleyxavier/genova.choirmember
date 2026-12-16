@@ -1710,7 +1710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 42,
+      "community": 40,
       "norm_label": "page.tsx"
     },
     {
@@ -1720,7 +1720,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 42,
+      "community": 40,
       "norm_label": "homepage()"
     },
     {
@@ -1780,7 +1780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers",
-      "community": 83,
+      "community": 40,
       "norm_label": "use-storage-providers.ts"
     },
     {
@@ -1790,7 +1790,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
-      "community": 83,
+      "community": 40,
       "norm_label": "usestorageproviders()"
     },
     {
@@ -1820,7 +1820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase",
-      "community": 42,
+      "community": 0,
       "norm_label": "load-home.usecase.ts"
     },
     {
@@ -1830,7 +1830,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase_homedatadto",
-      "community": 42,
+      "community": 40,
       "norm_label": "homedatadto"
     },
     {
@@ -1870,7 +1870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 73,
+      "community": 0,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -1880,7 +1880,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase",
-      "community": 88,
+      "community": 4,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -1890,7 +1890,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_constructor",
-      "community": 88,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -1900,7 +1900,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_execute",
-      "community": 88,
+      "community": 4,
       "norm_label": ".execute()"
     },
     {
@@ -1910,7 +1910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_manage_usecase_spec",
-      "community": 73,
+      "community": 0,
       "norm_label": "manage.usecase.spec.ts"
     },
     {
@@ -1960,7 +1960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase",
-      "community": 73,
+      "community": 0,
       "norm_label": "save-song.usecase.ts"
     },
     {
@@ -1970,7 +1970,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase",
-      "community": 73,
+      "community": 0,
       "norm_label": "savesongusecase"
     },
     {
@@ -1980,7 +1980,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_constructor",
-      "community": 73,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -1990,7 +1990,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_execute",
-      "community": 73,
+      "community": 0,
       "norm_label": ".execute()"
     },
     {
@@ -2000,7 +2000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 74,
+      "community": 0,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2010,7 +2010,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 74,
+      "community": 0,
       "norm_label": "uploadfileinput"
     },
     {
@@ -2020,7 +2020,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
-      "community": 88,
+      "community": 0,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2030,7 +2030,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
-      "community": 88,
+      "community": 4,
       "norm_label": ".constructor()"
     },
     {
@@ -2040,7 +2040,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 88,
+      "community": 0,
       "norm_label": ".execute()"
     },
     {
@@ -2100,7 +2100,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_list_repertoire_usecase_listrepertoireusecase_filterbytitle",
-      "community": 42,
+      "community": 0,
       "norm_label": ".filterbytitle()"
     },
     {
@@ -2177,7 +2177,7 @@
       "label": "parseEntryPath()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L32",
+      "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
       "community": 0,
@@ -2187,7 +2187,7 @@
       "label": "inferMimeType()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L68",
+      "source_location": "L69",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
       "community": 0,
@@ -2197,7 +2197,7 @@
       "label": "SyncRepertoireFromStorageUseCase",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L80",
+      "source_location": "L81",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
       "community": 0,
@@ -2207,7 +2207,7 @@
       "label": ".constructor()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
       "community": 0,
@@ -2217,7 +2217,7 @@
       "label": ".execute()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L88",
+      "source_location": "L89",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "community": 0,
@@ -2227,7 +2227,7 @@
       "label": ".ensureChoir()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L219",
+      "source_location": "L236",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
       "community": 0,
@@ -2237,7 +2237,7 @@
       "label": ".ensurePresentation()",
       "file_type": "code",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L235",
+      "source_location": "L252",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
       "community": 0,
@@ -2350,7 +2350,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 7,
+      "community": 40,
       "norm_label": "container.ts"
     },
     {
@@ -2360,7 +2360,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_di_container_choirrepository",
-      "community": 7,
+      "community": 40,
       "norm_label": "choirrepository"
     },
     {
@@ -2370,7 +2370,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_di_container_presentationrepository",
-      "community": 7,
+      "community": 40,
       "norm_label": "presentationrepository"
     },
     {
@@ -2380,7 +2380,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_di_container_songrepository",
-      "community": 7,
+      "community": 40,
       "norm_label": "songrepository"
     },
     {
@@ -2390,7 +2390,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_dropboxfilestorage",
-      "community": 7,
+      "community": 40,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -2400,7 +2400,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_di_container_googledrivefilestorage",
-      "community": 7,
+      "community": 40,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -2410,7 +2410,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_di_container_filestorage",
-      "community": 83,
+      "community": 40,
       "norm_label": "filestorage"
     },
     {
@@ -2420,7 +2420,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_di_container_loadhomeusecase",
-      "community": 42,
+      "community": 40,
       "norm_label": "loadhomeusecase"
     },
     {
@@ -2430,7 +2430,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "apps_web_src_di_container_listrepertoireusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "listrepertoireusecase"
     },
     {
@@ -2440,7 +2440,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "apps_web_src_di_container_syncrepertoirefromstorageusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "syncrepertoirefromstorageusecase"
     },
     {
@@ -2450,7 +2450,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savepresentationusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "savepresentationusecase"
     },
     {
@@ -2460,7 +2460,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savesongusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "savesongusecase"
     },
     {
@@ -2470,7 +2470,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "apps_web_src_di_container_uploadfileusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2480,7 +2480,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_di_container_deletesongpermanentlyusecase",
-      "community": 7,
+      "community": 40,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -2490,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 40,
+      "community": 0,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2500,7 +2500,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 74,
+      "community": 0,
       "norm_label": "audiolabel"
     },
     {
@@ -2510,7 +2510,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 74,
+      "community": 0,
       "norm_label": "filetype"
     },
     {
@@ -2540,7 +2540,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audio_labels",
-      "community": 74,
+      "community": 0,
       "norm_label": "audio_labels"
     },
     {
@@ -2570,7 +2570,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto_savesongdto",
-      "community": 73,
+      "community": 0,
       "norm_label": "savesongdto"
     },
     {
@@ -2610,7 +2610,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_song",
-      "community": 42,
+      "community": 0,
       "norm_label": "song"
     },
     {
@@ -2620,7 +2620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 74,
+      "community": 0,
       "norm_label": "song-file.ts"
     },
     {
@@ -2630,7 +2630,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 74,
+      "community": 0,
       "norm_label": "songfile"
     },
     {
@@ -2640,7 +2640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 42,
+      "community": 0,
       "norm_label": "domain.error.ts"
     },
     {
@@ -2650,7 +2650,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 42,
+      "community": 0,
       "norm_label": "domainerror"
     },
     {
@@ -2660,7 +2660,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 42,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2670,7 +2670,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror",
-      "community": 42,
+      "community": 0,
       "norm_label": "filelimiterror"
     },
     {
@@ -2680,7 +2680,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror_constructor",
-      "community": 42,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2690,7 +2690,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror",
-      "community": 73,
+      "community": 0,
       "norm_label": "validationerror"
     },
     {
@@ -2700,7 +2700,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror_constructor",
-      "community": 73,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2780,7 +2780,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_put",
-      "community": 88,
+      "community": 4,
       "norm_label": ".put()"
     },
     {
@@ -2800,7 +2800,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_delete",
-      "community": 88,
+      "community": 4,
       "norm_label": ".delete()"
     },
     {
@@ -2870,7 +2870,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository",
-      "community": 73,
+      "community": 0,
       "norm_label": "isong.repository.ts"
     },
     {
@@ -2880,7 +2880,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
-      "community": 73,
+      "community": 0,
       "norm_label": "isongrepository"
     },
     {
@@ -2900,7 +2900,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_listbypresentation",
-      "community": 73,
+      "community": 0,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -2910,7 +2910,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_findbyid",
-      "community": 88,
+      "community": 0,
       "norm_label": ".findbyid()"
     },
     {
@@ -2920,7 +2920,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save",
-      "community": 73,
+      "community": 0,
       "norm_label": ".save()"
     },
     {
@@ -2930,7 +2930,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_deletepermanently",
-      "community": 88,
+      "community": 4,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -2940,7 +2940,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_spec",
-      "community": 42,
+      "community": 0,
       "norm_label": "song.service.spec.ts"
     },
     {
@@ -2950,7 +2950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service",
-      "community": 42,
+      "community": 0,
       "norm_label": "song.service.ts"
     },
     {
@@ -2960,7 +2960,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_normalizesearchtext",
-      "community": 42,
+      "community": 0,
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -2970,7 +2970,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 57,
+      "community": 40,
       "norm_label": "songstatus"
     },
     {
@@ -2980,7 +2980,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 42,
+      "community": 40,
       "norm_label": "computesongstatus()"
     },
     {
@@ -2990,7 +2990,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_pendingsong",
-      "community": 42,
+      "community": 0,
       "norm_label": "pendingsong"
     },
     {
@@ -3000,7 +3000,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_listpendingattention",
-      "community": 42,
+      "community": 0,
       "norm_label": "listpendingattention()"
     },
     {
@@ -3020,7 +3020,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 42,
+      "community": 0,
       "norm_label": "validatefileupload()"
     },
     {
@@ -3030,7 +3030,7 @@
       "source_location": "L67",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_formatfilesize",
-      "community": 74,
+      "community": 0,
       "norm_label": "formatfilesize()"
     },
     {
@@ -3040,7 +3040,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 42,
+      "community": 40,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -3050,7 +3050,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_spec",
-      "community": 83,
+      "community": 40,
       "norm_label": "storage-configurator.service.spec.ts"
     },
     {
@@ -3060,7 +3060,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service",
-      "community": 83,
+      "community": 40,
       "norm_label": "storage-configurator.service.ts"
     },
     {
@@ -3070,7 +3070,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
-      "community": 83,
+      "community": 40,
       "norm_label": "clientstorageprovider"
     },
     {
@@ -3080,7 +3080,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_storageselectionstate",
-      "community": 83,
+      "community": 40,
       "norm_label": "storageselectionstate"
     },
     {
@@ -3090,7 +3090,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_resolvestorageselection",
-      "community": 83,
+      "community": 40,
       "norm_label": "resolvestorageselection()"
     },
     {
@@ -3100,7 +3100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_spec",
-      "community": 98,
+      "community": 0,
       "norm_label": "storage-path.service.spec.ts"
     },
     {
@@ -3110,7 +3110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 98,
+      "community": 0,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -3120,7 +3120,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 98,
+      "community": 0,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
@@ -3130,7 +3130,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 74,
+      "community": 0,
       "norm_label": "detectedvoicelabelresult"
     },
     {
@@ -3140,7 +3140,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_sanitizefoldername",
-      "community": 98,
+      "community": 0,
       "norm_label": "sanitizefoldername()"
     },
     {
@@ -3150,7 +3150,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekey",
-      "community": 98,
+      "community": 0,
       "norm_label": "buildhumanstoragekey()"
     },
     {
@@ -3160,7 +3160,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 98,
+      "community": 0,
       "norm_label": "normalizeformatch()"
     },
     {
@@ -3170,7 +3170,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 98,
+      "community": 0,
       "norm_label": "hastoken()"
     },
     {
@@ -3180,7 +3180,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 98,
+      "community": 0,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -3360,7 +3360,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_i18n_use_i18n_usei18n",
-      "community": 57,
+      "community": 40,
       "norm_label": "usei18n()"
     },
     {
@@ -3520,7 +3520,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository",
-      "community": 101,
+      "community": 17,
       "norm_label": "indexeddbpresentationrepository"
     },
     {
@@ -3530,7 +3530,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_listbychoir",
-      "community": 101,
+      "community": 17,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3540,7 +3540,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_findbyid",
-      "community": 101,
+      "community": 17,
       "norm_label": ".findbyid()"
     },
     {
@@ -3550,7 +3550,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_save",
-      "community": 101,
+      "community": 17,
       "norm_label": ".save()"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_delete",
-      "community": 101,
+      "community": 17,
       "norm_label": ".delete()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository",
-      "community": 43,
+      "community": 17,
       "norm_label": "indexeddbsongrepository"
     },
     {
@@ -3590,7 +3590,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbychoir",
-      "community": 43,
+      "community": 17,
       "norm_label": ".listbychoir()"
     },
     {
@@ -3600,7 +3600,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbypresentation",
-      "community": 43,
+      "community": 17,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -3610,7 +3610,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_findbyid",
-      "community": 43,
+      "community": 17,
       "norm_label": ".findbyid()"
     },
     {
@@ -3620,7 +3620,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_save",
-      "community": 43,
+      "community": 17,
       "norm_label": ".save()"
     },
     {
@@ -3630,7 +3630,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_deletepermanently",
-      "community": 43,
+      "community": 17,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -3750,7 +3750,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_spec",
-      "community": 51,
+      "community": 4,
       "norm_label": "dropbox-file.storage.spec.ts"
     },
     {
@@ -3760,7 +3760,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage",
-      "community": 51,
+      "community": 4,
       "norm_label": "dropbox-file.storage.ts"
     },
     {
@@ -3770,7 +3770,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage",
-      "community": 51,
+      "community": 4,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -3780,7 +3780,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_put",
-      "community": 51,
+      "community": 4,
       "norm_label": ".put()"
     },
     {
@@ -3790,7 +3790,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_get",
-      "community": 51,
+      "community": 4,
       "norm_label": ".get()"
     },
     {
@@ -3800,7 +3800,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_dropbox_file_storage_dropboxfilestorage_delete",
-      "community": 51,
+      "community": 4,
       "norm_label": ".delete()"
     },
     {
@@ -3810,7 +3810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_spec",
-      "community": 7,
+      "community": 4,
       "norm_label": "google-drive-file.storage.spec.ts"
     },
     {
@@ -3820,7 +3820,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage",
-      "community": 7,
+      "community": 4,
       "norm_label": "google-drive-file.storage.ts"
     },
     {
@@ -3830,7 +3830,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage",
-      "community": 7,
+      "community": 4,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -3840,7 +3840,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_put",
-      "community": 7,
+      "community": 4,
       "norm_label": ".put()"
     },
     {
@@ -3850,7 +3850,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_get",
-      "community": 7,
+      "community": 4,
       "norm_label": ".get()"
     },
     {
@@ -3860,7 +3860,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_storage_google_drive_file_storage_googledrivefilestorage_delete",
-      "community": 7,
+      "community": 4,
       "norm_label": ".delete()"
     },
     {
@@ -4000,7 +4000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge",
-      "community": 103,
+      "community": 99,
       "norm_label": "badge.tsx"
     },
     {
@@ -4010,7 +4010,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badgeprops",
-      "community": 103,
+      "community": 99,
       "norm_label": "badgeprops"
     },
     {
@@ -4020,7 +4020,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_variant_classes",
-      "community": 103,
+      "community": 99,
       "norm_label": "variant_classes"
     },
     {
@@ -4030,7 +4030,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_atoms_badge_badge",
-      "community": 103,
+      "community": 99,
       "norm_label": "badge()"
     },
     {
@@ -4210,7 +4210,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector",
-      "community": 57,
+      "community": 40,
       "norm_label": "languageselector.tsx"
     },
     {
@@ -4220,7 +4220,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector_options",
-      "community": 57,
+      "community": 40,
       "norm_label": "options"
     },
     {
@@ -4230,7 +4230,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_languageselector_languageselector",
-      "community": 57,
+      "community": 40,
       "norm_label": "languageselector()"
     },
     {
@@ -4240,7 +4240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard",
-      "community": 57,
+      "community": 99,
       "norm_label": "presentationcard.tsx"
     },
     {
@@ -4250,7 +4250,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcardprops",
-      "community": 57,
+      "community": 99,
       "norm_label": "presentationcardprops"
     },
     {
@@ -4260,7 +4260,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_presentationcard_presentationcard",
-      "community": 57,
+      "community": 99,
       "norm_label": "presentationcard()"
     },
     {
@@ -4270,7 +4270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters",
-      "community": 57,
+      "community": 40,
       "norm_label": "repertoirefilters.tsx"
     },
     {
@@ -4280,7 +4280,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefiltersprops",
-      "community": 57,
+      "community": 40,
       "norm_label": "repertoirefiltersprops"
     },
     {
@@ -4290,7 +4290,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefilters",
-      "community": 57,
+      "community": 40,
       "norm_label": "repertoirefilters()"
     },
     {
@@ -4300,7 +4300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard",
-      "community": 57,
+      "community": 40,
       "norm_label": "songcard.tsx"
     },
     {
@@ -4310,7 +4310,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcardprops",
-      "community": 57,
+      "community": 40,
       "norm_label": "songcardprops"
     },
     {
@@ -4320,7 +4320,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcard",
-      "community": 57,
+      "community": 40,
       "norm_label": "songcard()"
     },
     {
@@ -4330,7 +4330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector",
-      "community": 83,
+      "community": 40,
       "norm_label": "storageproviderselector.tsx"
     },
     {
@@ -4340,7 +4340,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselectorprops",
-      "community": 83,
+      "community": 40,
       "norm_label": "storageproviderselectorprops"
     },
     {
@@ -4350,7 +4350,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselector",
-      "community": 57,
+      "community": 40,
       "norm_label": "storageproviderselector()"
     },
     {
@@ -4400,7 +4400,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 42,
+      "community": 40,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -4410,7 +4410,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersectionprops",
-      "community": 42,
+      "community": 40,
       "norm_label": "homechoristersectionprops"
     },
     {
@@ -4420,7 +4420,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 42,
+      "community": 40,
       "norm_label": "homechoristersection()"
     },
     {
@@ -4430,7 +4430,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 42,
+      "community": 40,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -4440,7 +4440,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsectionprops",
-      "community": 42,
+      "community": 40,
       "norm_label": "homeconductorsectionprops"
     },
     {
@@ -4450,7 +4450,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 42,
+      "community": 40,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -4460,7 +4460,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 42,
+      "community": 40,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -4470,7 +4470,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 42,
+      "community": 40,
       "norm_label": "homescreen()"
     },
     {
@@ -4480,7 +4480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion",
-      "community": 57,
+      "community": 40,
       "norm_label": "manageaccordion.tsx"
     },
     {
@@ -4490,7 +4490,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordionprops",
-      "community": 57,
+      "community": 40,
       "norm_label": "manageaccordionprops"
     },
     {
@@ -4500,7 +4500,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_manageaccordion_manageaccordion",
-      "community": 57,
+      "community": 40,
       "norm_label": "manageaccordion()"
     },
     {
@@ -4510,7 +4510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform",
-      "community": 57,
+      "community": 40,
       "norm_label": "managepresentationform.tsx"
     },
     {
@@ -4520,7 +4520,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
-      "community": 57,
+      "community": 40,
       "norm_label": "storageselectorprops"
     },
     {
@@ -4530,7 +4530,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
-      "community": 57,
+      "community": 40,
       "norm_label": "managepresentationformprops"
     },
     {
@@ -4540,7 +4540,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
-      "community": 57,
+      "community": 40,
       "norm_label": "managepresentationform()"
     },
     {
@@ -4570,7 +4570,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform",
-      "community": 74,
+      "community": 0,
       "norm_label": "managesongform.tsx"
     },
     {
@@ -4580,7 +4580,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 74,
+      "community": 0,
       "norm_label": "managesongformprops"
     },
     {
@@ -4590,7 +4590,7 @@
       "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
-      "community": 74,
+      "community": 0,
       "norm_label": "managesongform()"
     },
     {
@@ -5247,7 +5247,7 @@
       "label": ".download()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L140",
+      "source_location": "L144",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
       "community": 8,
@@ -5444,10 +5444,20 @@
       "norm_label": ".upload()"
     },
     {
-      "label": ".list()",
+      "label": ".listFolderRecursive()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
       "source_location": "L265",
+      "_origin": "ast",
+      "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_listfolderrecursive",
+      "community": 39,
+      "norm_label": ".listfolderrecursive()"
+    },
+    {
+      "label": ".list()",
+      "file_type": "code",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L312",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
       "community": 39,
@@ -5457,7 +5467,7 @@
       "label": ".download()",
       "file_type": "code",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L297",
+      "source_location": "L326",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "community": 39,
@@ -15639,7 +15649,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L68",
+      "source_location": "L69",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
@@ -15649,7 +15659,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L32",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
@@ -15679,7 +15689,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L80",
+      "source_location": "L81",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
@@ -15887,7 +15897,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L123",
+      "source_location": "L140",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
@@ -15898,7 +15908,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L185",
+      "source_location": "L202",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
@@ -15908,7 +15918,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
@@ -15918,7 +15928,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L219",
+      "source_location": "L236",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
@@ -15928,7 +15938,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L235",
+      "source_location": "L252",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
@@ -15938,7 +15948,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L88",
+      "source_location": "L89",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
@@ -15960,7 +15970,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
       "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository",
@@ -15971,7 +15981,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
       "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository",
@@ -15982,7 +15992,7 @@
       "context": "parameter_type",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L81",
+      "source_location": "L82",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
@@ -15993,7 +16003,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L142",
+      "source_location": "L159",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
@@ -16004,7 +16014,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L148",
+      "source_location": "L165",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
@@ -16016,7 +16026,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L143",
+      "source_location": "L160",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_listbychoir"
@@ -16027,7 +16037,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L144",
+      "source_location": "L161",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_listbychoir"
@@ -16038,7 +16048,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L206",
+      "source_location": "L223",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save"
@@ -16049,7 +16059,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L124",
+      "source_location": "L141",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_domain_services_song_service_normalizesearchtext"
@@ -16060,7 +16070,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L177",
+      "source_location": "L194",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
       "target": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath"
@@ -16070,7 +16080,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L219",
+      "source_location": "L236",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
       "target": "apps_web_src_domain_entities_choir_choir",
@@ -16082,7 +16092,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L220",
+      "source_location": "L237",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
       "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository_findbyslug"
@@ -16093,7 +16103,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L231",
+      "source_location": "L248",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurechoir",
       "target": "apps_web_src_domain_interfaces_ichoir_repository_ichoirrepository_save"
@@ -16103,7 +16113,7 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L235",
+      "source_location": "L252",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
       "target": "apps_web_src_domain_entities_choir_presentation",
@@ -16115,7 +16125,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L256",
+      "source_location": "L273",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
       "target": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_save"
@@ -16126,7 +16136,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts",
-      "source_location": "L241",
+      "source_location": "L258",
       "weight": 1.0,
       "source": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
       "target": "apps_web_src_domain_services_song_service_normalizesearchtext"
@@ -18864,7 +18874,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L174",
+      "source_location": "L175",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "target": "apps_web_src_domain_services_song_service_classifysongbadge"
@@ -23457,9 +23467,20 @@
       "context": "generic_arg",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L265",
+      "source_location": "L312",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
+      "target": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L265",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_listfolderrecursive",
       "target": "apps_web_src_server_domain_entities_storage_provider_entity_storagefileentry",
       "confidence_score": 1.0
     },
@@ -23765,7 +23786,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L140",
+      "source_location": "L144",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
@@ -23846,7 +23867,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L142",
+      "source_location": "L146",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_resolvepath",
@@ -23879,7 +23900,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts",
-      "source_location": "L141",
+      "source_location": "L145",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_getvalidtoken",
@@ -24003,7 +24024,7 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L297",
+      "source_location": "L326",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
@@ -24053,10 +24074,20 @@
       "relation": "method",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L265",
+      "source_location": "L312",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L265",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_listfolderrecursive",
       "confidence_score": 1.0
     },
     {
@@ -24124,7 +24155,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L298",
+      "source_location": "L327",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_splitpath",
@@ -24135,7 +24166,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L267",
+      "source_location": "L314",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_splitpath",
@@ -24168,9 +24199,9 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L274",
+      "source_location": "L276",
       "weight": 1.0,
-      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_listfolderrecursive",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_escapedrivequery",
       "confidence_score": 1.0
     },
@@ -24190,7 +24221,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L305",
+      "source_location": "L334",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_getvalidtoken",
@@ -24201,7 +24232,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L266",
+      "source_location": "L313",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_getvalidtoken",
@@ -24223,7 +24254,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L312",
+      "source_location": "L341",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_findchildbyname",
@@ -24289,7 +24320,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L306",
+      "source_location": "L335",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_download",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_resolvefolderpath",
@@ -24300,7 +24331,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
-      "source_location": "L268",
+      "source_location": "L315",
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_resolvefolderpath",
@@ -24315,6 +24346,17 @@
       "weight": 1.0,
       "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_upload",
       "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_buildmultipartbody",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts",
+      "source_location": "L322",
+      "weight": 1.0,
+      "source": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_list",
+      "target": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledriveapigateway_listfolderrecursive",
       "confidence_score": 1.0
     },
     {
@@ -28349,5 +28391,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "ae7172b64d57bec60b05c471194ef45b842148c1"
+  "built_at_commit": "9532012967135417265e7add457de65da546794b"
 }

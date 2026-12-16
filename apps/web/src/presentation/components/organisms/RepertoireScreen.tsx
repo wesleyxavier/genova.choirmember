@@ -59,7 +59,16 @@ export function RepertoireScreen() {
       const result = await syncRepertoireFromStorageUseCase.execute(DEFAULT_CHOIR_SLUG);
       const refreshed = await listRepertoireUseCase.execute(DEFAULT_CHOIR_SLUG, true);
       setData(refreshed);
-      showToast(t.repertoire.syncSuccess.replace("{count}", String(result.importedCount)));
+      if (result.errors.length > 0) {
+        const errorMessage = result.errors.join("; ");
+        showToast(
+          result.importedCount > 0
+            ? `${t.repertoire.syncSuccess.replace("{count}", String(result.importedCount))} (${errorMessage})`
+            : errorMessage
+        );
+      } else {
+        showToast(t.repertoire.syncSuccess.replace("{count}", String(result.importedCount)));
+      }
     } catch {
       showToast(t.manage.feedbackError);
     } finally {
@@ -94,15 +103,7 @@ export function RepertoireScreen() {
       <Link href="/gerenciar" className={moreSongsClassName}>
         {t.repertoire.moreSongs}
       </Link>
-    ) : (
-      <button
-        type="button"
-        onClick={() => (hasConfiguredProvider ? void handleSync() : showToast(t.nav.soon))}
-        className={moreSongsClassName}
-      >
-        {t.repertoire.moreSongs}
-      </button>
-    );
+    ) : null;
 
   return (
     <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
@@ -192,7 +193,9 @@ export function RepertoireScreen() {
                 );
               })}
             </div>
-            <div className="flex justify-center pt-1">{moreSongsButton}</div>
+            {moreSongsButton && (
+              <div className="flex justify-center pt-1">{moreSongsButton}</div>
+            )}
           </div>
         )}
       </main>
