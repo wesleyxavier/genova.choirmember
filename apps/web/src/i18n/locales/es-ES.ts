@@ -86,6 +86,9 @@ export const esES: Translations = {
     statusNoPdf: "Sin PDF",
     statusNoAudio: "Sin audio",
     statusDraft: "Borrador",
+    moreSongs: "+ Más canciones",
+    syncStorage: "Sincronizar nube",
+    syncSuccess: "Sincronización completa ({count} archivo(s))",
   },
   manage: {
     title: "Gestionar Coro",

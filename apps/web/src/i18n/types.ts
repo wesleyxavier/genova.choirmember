@@ -86,6 +86,9 @@ export interface Translations {
     statusNoPdf: string;
     statusNoAudio: string;
     statusDraft: string;
+    moreSongs: string;
+    syncStorage: string;
+    syncSuccess: string;
   };
   manage: {
     title: string;

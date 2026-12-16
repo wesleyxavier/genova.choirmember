@@ -86,6 +86,9 @@ export const enUS: Translations = {
     statusNoPdf: "No PDF",
     statusNoAudio: "No audio",
     statusDraft: "Draft",
+    moreSongs: "+ More songs",
+    syncStorage: "Sync cloud",
+    syncSuccess: "Sync complete ({count} file(s))",
   },
   manage: {
     title: "Manage Choir",

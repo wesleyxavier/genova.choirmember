@@ -262,13 +262,15 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     };
   }
 
-  async list(path: string): Promise<StorageFileEntry[]> {
-    const token = await this.getValidToken();
-    const segments = this.splitPath(path);
-    const folderId = await this.resolveFolderPath(token, segments);
-
-    if (!folderId) {
-      return [];
+  private async listFolderRecursive(
+    token: string,
+    folderId: string,
+    prefixSegments: string[],
+    depth: number,
+    results: StorageFileEntry[]
+  ): Promise<void> {
+    if (depth > 5) {
+      return;
     }
 
     const escapedFolderId = this.escapeDriveQuery(folderId);
@@ -284,14 +286,41 @@ export class GoogleDriveApiGateway implements IStorageGateway {
     }
 
     const data = (await response.json()) as GoogleDriveListResponse;
-    const basePath = segments.join("/");
+    for (const file of data.files ?? []) {
+      const isFolder = file.mimeType === FOLDER_MIME_TYPE;
+      const entryPath = [...prefixSegments, file.name].join("/");
 
-    return (data.files ?? []).map((file) => ({
-      name: file.name,
-      path: basePath ? `${basePath}/${file.name}` : file.name,
-      size: file.size ? Number(file.size) : 0,
-      isFolder: file.mimeType === FOLDER_MIME_TYPE,
-    }));
+      results.push({
+        name: file.name,
+        path: entryPath,
+        size: file.size ? Number(file.size) : 0,
+        isFolder,
+      });
+
+      if (isFolder && depth < 5) {
+        await this.listFolderRecursive(
+          token,
+          file.id,
+          [...prefixSegments, file.name],
+          depth + 1,
+          results
+        );
+      }
+    }
+  }
+
+  async list(path: string): Promise<StorageFileEntry[]> {
+    const token = await this.getValidToken();
+    const segments = this.splitPath(path);
+    const folderId = await this.resolveFolderPath(token, segments);
+
+    if (!folderId) {
+      return [];
+    }
+
+    const results: StorageFileEntry[] = [];
+    await this.listFolderRecursive(token, folderId, segments, 0, results);
+    return results;
   }
 
   async download(path: string): Promise<Uint8Array> {
