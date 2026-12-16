@@ -1124,29 +1124,34 @@
     "ast_hash": "9c16c81d441442fa77bbadae62b88143",
     "semantic_hash": ""
   },
-  "openspec/changes/importar-pasta-e-organizar-temas/.openspec.yaml": {
+  "openspec/changes/archive/2026-12-16-importar-pasta-e-organizar-temas/.openspec.yaml": {
     "mtime": 1797396534.5114257,
     "ast_hash": "ed953c4751de678f09905e74f22e8223",
     "semantic_hash": ""
   },
-  "openspec/changes/importar-pasta-e-organizar-temas/design.md": {
+  "openspec/changes/archive/2026-12-16-importar-pasta-e-organizar-temas/design.md": {
     "mtime": 1797396553.6048286,
     "ast_hash": "6511b007e384f5138a5a84c73eda7a90",
     "semantic_hash": ""
   },
-  "openspec/changes/importar-pasta-e-organizar-temas/proposal.md": {
-    "mtime": 1797396553.501108,
-    "ast_hash": "1f851de33c8889473cc479de2f54f6fa",
+  "openspec/changes/archive/2026-12-16-importar-pasta-e-organizar-temas/proposal.md": {
+    "mtime": 1797442983.005075,
+    "ast_hash": "8f0213a4def0891e6b5a6b4accbf8f4e",
     "semantic_hash": ""
   },
-  "openspec/changes/importar-pasta-e-organizar-temas/specs/folder-import-and-themes/spec.md": {
-    "mtime": 1797396553.5528946,
-    "ast_hash": "db891c4ff758c6aabb8d25e80db14791",
+  "openspec/changes/archive/2026-12-16-importar-pasta-e-organizar-temas/specs/folder-import-and-themes/spec.md": {
+    "mtime": 1797442983.0535064,
+    "ast_hash": "1c6b3e26402977b444b5b8afdd43eac6",
     "semantic_hash": ""
   },
-  "openspec/changes/importar-pasta-e-organizar-temas/tasks.md": {
+  "openspec/changes/archive/2026-12-16-importar-pasta-e-organizar-temas/tasks.md": {
     "mtime": 1797442900.0978272,
     "ast_hash": "6d2b5c54bb1cfb05de9457bc2a1cc865",
+    "semantic_hash": ""
+  },
+  "openspec/specs/folder-import-and-themes/spec.md": {
+    "mtime": 1797443229.624804,
+    "ast_hash": "2142c7b10c2a71daa193629314aa5ca1",
     "semantic_hash": ""
   }
 }
