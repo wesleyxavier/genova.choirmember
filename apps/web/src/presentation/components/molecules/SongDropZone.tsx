@@ -73,8 +73,8 @@ export function SongDropZone({ onFilesSelected, disabled = false }: SongDropZone
       }}
       className={`rounded-2xl border-dashed border-2 p-4 text-center transition-colors cursor-pointer ${
         isDragging
-          ? "border-[#1F5236] bg-[#E5EFE8]"
-          : "border-[#E5C99E] bg-[#F8F1E6] hover:bg-[#F3E9D8]"
+          ? "border-[#1F6B4A] bg-[#EAF4EE]"
+          : "border-[#E5C99E] bg-[#F6F7F6] hover:bg-[#EEF0EF]"
       } ${disabled ? "opacity-50 cursor-not-allowed" : ""}`}
     >
       <input
@@ -91,9 +91,9 @@ export function SongDropZone({ onFilesSelected, disabled = false }: SongDropZone
         }}
       />
       <div className="flex flex-col items-center gap-1.5">
-        <UploadCloud className="w-6 h-6 text-[#1F5236]" />
-        <p className="text-xs font-bold text-[#2B2118]">{t.manage.dropZoneTitle}</p>
-        <p className="text-[11px] text-[#6B5B4B]">{t.manage.dropZoneHint}</p>
+        <UploadCloud className="w-6 h-6 text-[#1F6B4A]" />
+        <p className="text-xs font-bold text-[#111827]">{t.manage.dropZoneTitle}</p>
+        <p className="text-[11px] text-[#4B5563]">{t.manage.dropZoneHint}</p>
       </div>
     </div>
   );

@@ -1,82 +1,110 @@
 @import "tailwindcss";
 
 :root {
-  --bg-cream: #f8f1e6;
-  --card-surface: #fcf8f2;
-  --card-border: #eaddcb;
-  --card-accent: #e5c99e;
-  --pill-inactive: #f1e6d6;
-  --forest-green: #1f5236;
-  --forest-green-dark: #173f29;
-  --warm-orange: #e07b2c;
-  --warm-amber: #e8913a;
-  --peach-note: #f8e2c2;
-  --peach-btn: #f6e0bf;
-  --ink-primary: #2b2118;
-  --ink-secondary: #6b5b4b;
-  --divider-tan: #e2c9a4;
-  --error: #b83b35;
+  --bg-cream: #F6F7F6;
+  --bg-cream-alt: #EEF0EF;
+  --card-surface: #ffffff;
+  --card-border: #E5E7E6;
+  --card-accent: #2F7D5B;
+  --pill-inactive: #EEF0EF;
+  --forest-green: #1F6B4A;
+  --forest-green-mid: #2F7D5B;
+  --forest-green-dark: #14502F;
+  --forest-green-tint: #EAF4EE;
+  --ink-primary: #111827;
+  --ink-secondary: #4B5563;
+  --divider-stone: #E5E7E6;
+  --error: #b71c1c;
+  --error-bg: #fdecea;
+  --warning: #92400e;
+  --warning-bg: #fef3c7;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html,
 body {
   background-color: var(--bg-cream);
   color: var(--ink-primary);
-  font-family: var(--font-nunito), system-ui, sans-serif;
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
   margin: 0;
   min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
 }
 
 .font-display {
-  font-family: var(--font-nunito), system-ui, sans-serif;
-  font-weight: 800;
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-weight: 700;
 }
 
 .font-serif-hero {
-  font-family: var(--font-lora), Georgia, serif;
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.015em;
 }
 
 .font-mono-code {
-  font-family: var(--font-reddit-mono), monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
 .coral-card {
   background-color: var(--card-surface);
-  border: 1px solid var(--card-border);
-  border-radius: 18px;
-  box-shadow: 0 4px 14px rgba(64, 51, 26, 0.08);
+  border: 1px solid #E5E7E6;
+  border-radius: 16px;
 }
 
 .coral-music-card {
   background-color: var(--card-surface);
-  border: 1px solid var(--card-border);
-  border-left: 6px solid var(--card-accent);
-  border-radius: 14px;
-  box-shadow: 0 3px 10px rgba(71, 42, 14, 0.07);
+  border: 1px solid #E5E7E6;
+  border-left: 4px solid var(--card-accent);
+  border-radius: 16px;
 }
 
 .coral-btn-primary {
-  background-color: var(--forest-green);
+  background-color: #2F7D5B;
   color: #ffffff;
-  border-radius: 9999px;
-  border-bottom: 3px solid var(--forest-green-dark);
+  border: 1px solid #2F7D5B;
+  border-radius: 10px;
   min-height: 44px;
-  font-weight: 800;
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.coral-btn-primary:hover:not(:disabled) {
+  background-color: #1F6B4A;
+  border-color: #1F6B4A;
 }
 
 .coral-btn-primary:active:not(:disabled) {
   transform: translateY(1px);
-  border-bottom-width: 1px;
 }
 
 .coral-pill-btn {
-  background-color: var(--card-surface);
-  color: var(--ink-primary);
-  border: 1px solid var(--card-border);
-  border-radius: 9999px;
-  box-shadow: 0 2px 6px rgba(64, 51, 26, 0.07);
+  background-color: #FFFFFF;
+  color: #1F6B4A;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
   min-height: 44px;
+  font-weight: 600;
+  transition: background-color 150ms ease;
+}
+
+.coral-pill-btn:hover:not(:disabled) {
+  background-color: var(--bg-cream-alt);
 }

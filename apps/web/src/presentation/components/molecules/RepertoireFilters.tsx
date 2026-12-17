@@ -24,23 +24,23 @@ export function RepertoireFilters({
   return (
     <div className="space-y-4">
       <div className="relative">
-        <Search className="w-4 h-4 text-[#6B5B4B] absolute left-4 top-1/2 -translate-y-1/2" />
+        <Search className="w-4 h-4 text-[#4B5563] absolute left-4 top-1/2 -translate-y-1/2" aria-hidden="true" />
         <input
           type="search"
           aria-label={t.common.search}
           value={search}
           onChange={(e) => onSearchChange(e.target.value)}
           placeholder={t.repertoire.searchPlaceholder}
-          className="w-full rounded-full bg-white border border-[#EADDCB] pl-10 pr-10 py-2.5 text-sm text-[#2B2118] placeholder:text-[#6B5B4B] focus:outline-none focus:ring-2 focus:ring-[#1F5236]"
+          className="min-h-[44px] w-full rounded-full bg-white border border-[#E5E7E6] pl-10 pr-12 py-2.5 text-sm text-[#111827] placeholder:text-[#5F6672] focus:outline-none focus:ring-2 focus:ring-[#1F6B4A]"
         />
         {search && (
           <button
             type="button"
             aria-label={t.common.cancel}
             onClick={() => onSearchChange("")}
-            className="absolute right-3 top-1/2 -translate-y-1/2 text-[#6B5B4B] p-1"
+            className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center absolute right-1 top-1/2 -translate-y-1/2 text-[#4B5563]"
           >
-            <X className="w-4 h-4" />
+            <X className="w-4 h-4" aria-hidden="true" />
           </button>
         )}
       </div>
@@ -50,10 +50,10 @@ export function RepertoireFilters({
           <button
             type="button"
             onClick={() => onSelectPresentation("all")}
-            className={`px-4 py-2 rounded-full text-xs md:text-sm font-bold transition-colors ${
+            className={`min-h-[44px] px-4 py-2 rounded-full text-xs md:text-sm font-bold transition-colors ${
               selectedPresentationId === "all"
-                ? "bg-[#1F5236] text-white"
-                : "bg-[#F1E6D6] text-[#2B2118] hover:bg-[#EADDCB]"
+                ? "bg-[#1F6B4A] text-white"
+                : "border border-[#E5E7E6] bg-white text-[#111827] hover:bg-[#EEF0EF]"
             }`}
           >
             {t.repertoire.allPresentations}
@@ -65,10 +65,10 @@ export function RepertoireFilters({
                 key={pres.id}
                 type="button"
                 onClick={() => onSelectPresentation(pres.id)}
-                className={`px-4 py-2 rounded-full text-xs md:text-sm font-bold transition-colors ${
+                className={`min-h-[44px] px-4 py-2 rounded-full text-xs md:text-sm font-bold transition-colors ${
                   isSelected
-                    ? "bg-[#1F5236] text-white"
-                    : "bg-[#F1E6D6] text-[#2B2118] hover:bg-[#EADDCB]"
+                    ? "bg-[#1F6B4A] text-white"
+                    : "border border-[#E5E7E6] bg-white text-[#111827] hover:bg-[#EEF0EF]"
                 }`}
               >
                 {pres.name}

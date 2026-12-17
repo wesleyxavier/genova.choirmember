@@ -104,6 +104,16 @@
       "norm_label": "repertoire-actions.spec.ts"
     },
     {
+      "label": "settings-and-tabs.spec.ts",
+      "file_type": "code",
+      "source_file": "apps/web/e2e/settings-and-tabs.spec.ts",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_e2e_settings_and_tabs_spec",
+      "community": 135,
+      "norm_label": "settings-and-tabs.spec.ts"
+    },
+    {
       "label": "next-env.d.ts",
       "file_type": "code",
       "source_file": "apps/web/next-env.d.ts",
@@ -1590,7 +1600,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_api_storage_folder_route",
-      "community": 8,
+      "community": 51,
       "norm_label": "route.ts"
     },
     {
@@ -1600,7 +1610,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_app_api_storage_folder_route_post",
-      "community": 8,
+      "community": 51,
       "norm_label": "post()"
     },
     {
@@ -1666,11 +1676,31 @@
     {
       "label": "page.tsx",
       "file_type": "code",
+      "source_file": "apps/web/src/app/configuracoes/page.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_app_configuracoes_page",
+      "community": 114,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "SettingsPage()",
+      "file_type": "code",
+      "source_file": "apps/web/src/app/configuracoes/page.tsx",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "apps_web_src_app_configuracoes_page_settingspage",
+      "community": 114,
+      "norm_label": "settingspage()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
       "source_file": "apps/web/src/app/gerenciar/page.tsx",
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_gerenciar_page",
-      "community": 40,
+      "community": 114,
       "norm_label": "page.tsx"
     },
     {
@@ -1680,7 +1710,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_gerenciar_page_managepage",
-      "community": 40,
+      "community": 114,
       "norm_label": "managepage()"
     },
     {
@@ -1780,7 +1810,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_page",
-      "community": 40,
+      "community": 122,
       "norm_label": "page.tsx"
     },
     {
@@ -1790,7 +1820,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_page_homepage",
-      "community": 40,
+      "community": 122,
       "norm_label": "homepage()"
     },
     {
@@ -1800,7 +1830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_app_repertorio_page",
-      "community": 40,
+      "community": 120,
       "norm_label": "page.tsx"
     },
     {
@@ -1810,7 +1840,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_app_repertorio_page_repertoirepage",
-      "community": 40,
+      "community": 120,
       "norm_label": "repertoirepage()"
     },
     {
@@ -1920,17 +1950,27 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers",
-      "community": 4,
+      "community": 114,
       "norm_label": "use-storage-providers.ts"
+    },
+    {
+      "label": "setActiveStorageProvider()",
+      "file_type": "code",
+      "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "apps_web_src_application_hooks_use_storage_providers_setactivestorageprovider",
+      "community": 114,
+      "norm_label": "setactivestorageprovider()"
     },
     {
       "label": "useStorageProviders()",
       "file_type": "code",
       "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
-      "source_location": "L11",
+      "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
-      "community": 4,
+      "community": 114,
       "norm_label": "usestorageproviders()"
     },
     {
@@ -1940,7 +1980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_user_role",
-      "community": 40,
+      "community": 120,
       "norm_label": "use-user-role.ts"
     },
     {
@@ -1950,7 +1990,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_hooks_use_user_role_useuserrole",
-      "community": 40,
+      "community": 120,
       "norm_label": "useuserrole()"
     },
     {
@@ -1960,7 +2000,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase",
-      "community": 40,
+      "community": 122,
       "norm_label": "load-home.usecase.ts"
     },
     {
@@ -1970,7 +2010,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_home_load_home_usecase_homedatadto",
-      "community": 40,
+      "community": 122,
       "norm_label": "homedatadto"
     },
     {
@@ -2010,7 +2050,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 4,
+      "community": 119,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -2020,7 +2060,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase",
-      "community": 4,
+      "community": 119,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -2030,7 +2070,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_constructor",
-      "community": 4,
+      "community": 119,
       "norm_label": ".constructor()"
     },
     {
@@ -2040,7 +2080,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_execute",
-      "community": 4,
+      "community": 119,
       "norm_label": ".execute()"
     },
     {
@@ -2160,7 +2200,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_import_folder_usecase_importfolderusecase_constructor",
-      "community": 4,
+      "community": 0,
       "norm_label": ".constructor()"
     },
     {
@@ -2190,7 +2230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase",
-      "community": 0,
+      "community": 119,
       "norm_label": "link-songs-to-presentation.usecase.ts"
     },
     {
@@ -2200,7 +2240,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase_linksongstopresentationinput",
-      "community": 0,
+      "community": 119,
       "norm_label": "linksongstopresentationinput"
     },
     {
@@ -2210,7 +2250,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase_linksongstopresentationresult",
-      "community": 0,
+      "community": 119,
       "norm_label": "linksongstopresentationresult"
     },
     {
@@ -2220,7 +2260,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase_linksongstopresentationusecase",
-      "community": 0,
+      "community": 119,
       "norm_label": "linksongstopresentationusecase"
     },
     {
@@ -2230,7 +2270,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase_linksongstopresentationusecase_constructor",
-      "community": 0,
+      "community": 119,
       "norm_label": ".constructor()"
     },
     {
@@ -2240,7 +2280,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_link_songs_to_presentation_usecase_linksongstopresentationusecase_execute",
-      "community": 0,
+      "community": 119,
       "norm_label": ".execute()"
     },
     {
@@ -2250,7 +2290,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_manage_usecase_spec",
-      "community": 0,
+      "community": 123,
       "norm_label": "manage.usecase.spec.ts"
     },
     {
@@ -2260,7 +2300,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_presentation_usecase",
-      "community": 0,
+      "community": 123,
       "norm_label": "save-presentation.usecase.ts"
     },
     {
@@ -2270,7 +2310,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_presentation_usecase_savepresentationusecase",
-      "community": 0,
+      "community": 123,
       "norm_label": "savepresentationusecase"
     },
     {
@@ -2280,7 +2320,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_presentation_usecase_savepresentationusecase_constructor",
-      "community": 0,
+      "community": 123,
       "norm_label": ".constructor()"
     },
     {
@@ -2290,7 +2330,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_presentation_usecase_savepresentationusecase_execute",
-      "community": 0,
+      "community": 123,
       "norm_label": ".execute()"
     },
     {
@@ -2300,7 +2340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase",
-      "community": 0,
+      "community": 123,
       "norm_label": "save-song.usecase.ts"
     },
     {
@@ -2310,7 +2350,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase",
-      "community": 0,
+      "community": 123,
       "norm_label": "savesongusecase"
     },
     {
@@ -2320,7 +2360,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_constructor",
-      "community": 0,
+      "community": 123,
       "norm_label": ".constructor()"
     },
     {
@@ -2330,7 +2370,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_save_song_usecase_savesongusecase_execute",
-      "community": 0,
+      "community": 123,
       "norm_label": ".execute()"
     },
     {
@@ -2340,7 +2380,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase",
-      "community": 7,
+      "community": 124,
       "norm_label": "upload-file.usecase.ts"
     },
     {
@@ -2350,7 +2390,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileinput",
-      "community": 7,
+      "community": 124,
       "norm_label": "uploadfileinput"
     },
     {
@@ -2360,7 +2400,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase",
-      "community": 4,
+      "community": 124,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2370,7 +2410,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_constructor",
-      "community": 4,
+      "community": 119,
       "norm_label": ".constructor()"
     },
     {
@@ -2380,7 +2420,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_upload_file_usecase_uploadfileusecase_execute",
-      "community": 7,
+      "community": 124,
       "norm_label": ".execute()"
     },
     {
@@ -2440,7 +2480,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_list_repertoire_usecase_listrepertoireusecase_filterbytitle",
-      "community": 40,
+      "community": 126,
       "norm_label": ".filterbytitle()"
     },
     {
@@ -2450,7 +2490,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec",
-      "community": 0,
+      "community": 119,
       "norm_label": "sync-repertoire-from-storage.usecase.spec.ts"
     },
     {
@@ -2460,7 +2500,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_spec_createinmemoryrepos",
-      "community": 0,
+      "community": 119,
       "norm_label": "createinmemoryrepos()"
     },
     {
@@ -2470,7 +2510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase",
-      "community": 0,
+      "community": 126,
       "norm_label": "sync-repertoire-from-storage.usecase.ts"
     },
     {
@@ -2480,7 +2520,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageproviderdto",
-      "community": 0,
+      "community": 126,
       "norm_label": "storageproviderdto"
     },
     {
@@ -2490,7 +2530,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_storageentrydto",
-      "community": 0,
+      "community": 126,
       "norm_label": "storageentrydto"
     },
     {
@@ -2500,7 +2540,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_groupedsongentries",
-      "community": 0,
+      "community": 126,
       "norm_label": "groupedsongentries"
     },
     {
@@ -2510,7 +2550,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoireresult",
-      "community": 0,
+      "community": 126,
       "norm_label": "syncrepertoireresult"
     },
     {
@@ -2520,7 +2560,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_parseentrypath",
-      "community": 0,
+      "community": 126,
       "norm_label": "parseentrypath()"
     },
     {
@@ -2530,7 +2570,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_infermimetype",
-      "community": 0,
+      "community": 126,
       "norm_label": "infermimetype()"
     },
     {
@@ -2540,7 +2580,7 @@
       "source_location": "L81",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase",
-      "community": 0,
+      "community": 126,
       "norm_label": "syncrepertoirefromstorageusecase"
     },
     {
@@ -2550,7 +2590,7 @@
       "source_location": "L82",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_constructor",
-      "community": 0,
+      "community": 126,
       "norm_label": ".constructor()"
     },
     {
@@ -2560,7 +2600,7 @@
       "source_location": "L89",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_execute",
-      "community": 0,
+      "community": 126,
       "norm_label": ".execute()"
     },
     {
@@ -2580,7 +2620,7 @@
       "source_location": "L252",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_repertoire_sync_repertoire_from_storage_usecase_syncrepertoirefromstorageusecase_ensurepresentation",
-      "community": 0,
+      "community": 126,
       "norm_label": ".ensurepresentation()"
     },
     {
@@ -2690,7 +2730,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_di_container",
-      "community": 4,
+      "community": 128,
       "norm_label": "container.ts"
     },
     {
@@ -2700,7 +2740,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_di_container_choirrepository",
-      "community": 4,
+      "community": 128,
       "norm_label": "choirrepository"
     },
     {
@@ -2710,7 +2750,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_di_container_presentationrepository",
-      "community": 4,
+      "community": 128,
       "norm_label": "presentationrepository"
     },
     {
@@ -2720,7 +2760,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_di_container_songrepository",
-      "community": 4,
+      "community": 128,
       "norm_label": "songrepository"
     },
     {
@@ -2730,7 +2770,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_di_container_dropboxfilestorage",
-      "community": 4,
+      "community": 128,
       "norm_label": "dropboxfilestorage"
     },
     {
@@ -2740,7 +2780,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_di_container_googledrivefilestorage",
-      "community": 4,
+      "community": 128,
       "norm_label": "googledrivefilestorage"
     },
     {
@@ -2750,7 +2790,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_di_container_filestorage",
-      "community": 4,
+      "community": 114,
       "norm_label": "filestorage"
     },
     {
@@ -2760,7 +2800,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_web_src_di_container_loadhomeusecase",
-      "community": 40,
+      "community": 128,
       "norm_label": "loadhomeusecase"
     },
     {
@@ -2770,7 +2810,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_di_container_listrepertoireusecase",
-      "community": 4,
+      "community": 128,
       "norm_label": "listrepertoireusecase"
     },
     {
@@ -2780,7 +2820,7 @@
       "source_location": "L42",
       "_origin": "ast",
       "id": "apps_web_src_di_container_syncrepertoirefromstorageusecase",
-      "community": 4,
+      "community": 128,
       "norm_label": "syncrepertoirefromstorageusecase"
     },
     {
@@ -2790,7 +2830,7 @@
       "source_location": "L48",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savepresentationusecase",
-      "community": 4,
+      "community": 114,
       "norm_label": "savepresentationusecase"
     },
     {
@@ -2800,7 +2840,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_web_src_di_container_savesongusecase",
-      "community": 4,
+      "community": 114,
       "norm_label": "savesongusecase"
     },
     {
@@ -2810,7 +2850,7 @@
       "source_location": "L50",
       "_origin": "ast",
       "id": "apps_web_src_di_container_uploadfileusecase",
-      "community": 4,
+      "community": 114,
       "norm_label": "uploadfileusecase"
     },
     {
@@ -2820,7 +2860,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "apps_web_src_di_container_deletesongpermanentlyusecase",
-      "community": 4,
+      "community": 128,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -2830,7 +2870,7 @@
       "source_location": "L55",
       "_origin": "ast",
       "id": "apps_web_src_di_container_importfolderusecase",
-      "community": 4,
+      "community": 114,
       "norm_label": "importfolderusecase"
     },
     {
@@ -2840,7 +2880,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_di_container_linksongstopresentationusecase",
-      "community": 4,
+      "community": 127,
       "norm_label": "linksongstopresentationusecase"
     },
     {
@@ -2850,7 +2890,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants",
-      "community": 40,
+      "community": 124,
       "norm_label": "choir.constants.ts"
     },
     {
@@ -2860,7 +2900,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_audiolabel",
-      "community": 7,
+      "community": 124,
       "norm_label": "audiolabel"
     },
     {
@@ -2870,7 +2910,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_filetype",
-      "community": 7,
+      "community": 124,
       "norm_label": "filetype"
     },
     {
@@ -2880,7 +2920,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_presentationstatus",
-      "community": 0,
+      "community": 123,
       "norm_label": "presentationstatus"
     },
     {
@@ -2890,7 +2930,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_domain_constants_choir_constants_userrole",
-      "community": 40,
+      "community": 120,
       "norm_label": "userrole"
     },
     {
@@ -2910,7 +2950,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto",
-      "community": 0,
+      "community": 123,
       "norm_label": "manage.dto.ts"
     },
     {
@@ -2920,7 +2960,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto_savepresentationdto",
-      "community": 0,
+      "community": 123,
       "norm_label": "savepresentationdto"
     },
     {
@@ -2930,7 +2970,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto_savesongdto",
-      "community": 0,
+      "community": 123,
       "norm_label": "savesongdto"
     },
     {
@@ -2940,7 +2980,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir",
-      "community": 40,
+      "community": 122,
       "norm_label": "choir.ts"
     },
     {
@@ -2960,7 +3000,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_presentation",
-      "community": 0,
+      "community": 127,
       "norm_label": "presentation"
     },
     {
@@ -2970,7 +3010,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_choir_song",
-      "community": 40,
+      "community": 119,
       "norm_label": "song"
     },
     {
@@ -2980,7 +3020,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file",
-      "community": 7,
+      "community": 124,
       "norm_label": "song-file.ts"
     },
     {
@@ -2990,7 +3030,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_entities_song_file_songfile",
-      "community": 7,
+      "community": 124,
       "norm_label": "songfile"
     },
     {
@@ -3000,7 +3040,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error",
-      "community": 0,
+      "community": 123,
       "norm_label": "domain.error.ts"
     },
     {
@@ -3010,7 +3050,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror",
-      "community": 0,
+      "community": 123,
       "norm_label": "domainerror"
     },
     {
@@ -3020,7 +3060,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_domainerror_constructor",
-      "community": 0,
+      "community": 123,
       "norm_label": ".constructor()"
     },
     {
@@ -3030,7 +3070,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror",
-      "community": 0,
+      "community": 123,
       "norm_label": "filelimiterror"
     },
     {
@@ -3040,7 +3080,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_filelimiterror_constructor",
-      "community": 0,
+      "community": 123,
       "norm_label": ".constructor()"
     },
     {
@@ -3050,7 +3090,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror",
-      "community": 0,
+      "community": 123,
       "norm_label": "validationerror"
     },
     {
@@ -3060,7 +3100,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_errors_domain_error_validationerror_constructor",
-      "community": 0,
+      "community": 123,
       "norm_label": ".constructor()"
     },
     {
@@ -3140,7 +3180,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_put",
-      "community": 7,
+      "community": 4,
       "norm_label": ".put()"
     },
     {
@@ -3160,7 +3200,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_delete",
-      "community": 4,
+      "community": 119,
       "norm_label": ".delete()"
     },
     {
@@ -3200,7 +3240,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_findbyid",
-      "community": 0,
+      "community": 119,
       "norm_label": ".findbyid()"
     },
     {
@@ -3210,7 +3250,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ipresentation_repository_ipresentationrepository_save",
-      "community": 0,
+      "community": 126,
       "norm_label": ".save()"
     },
     {
@@ -3230,7 +3270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository",
-      "community": 0,
+      "community": 119,
       "norm_label": "isong.repository.ts"
     },
     {
@@ -3240,7 +3280,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository",
-      "community": 0,
+      "community": 119,
       "norm_label": "isongrepository"
     },
     {
@@ -3260,7 +3300,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_listbypresentation",
-      "community": 0,
+      "community": 119,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -3270,7 +3310,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_findbyid",
-      "community": 0,
+      "community": 119,
       "norm_label": ".findbyid()"
     },
     {
@@ -3280,7 +3320,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_save",
-      "community": 0,
+      "community": 119,
       "norm_label": ".save()"
     },
     {
@@ -3290,7 +3330,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_isong_repository_isongrepository_deletepermanently",
-      "community": 4,
+      "community": 119,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -3330,7 +3370,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_folder_hierarchy_parser_service_folderimportentry",
-      "community": 7,
+      "community": 114,
       "norm_label": "folderimportentry"
     },
     {
@@ -3610,7 +3650,7 @@
       "source_location": "L443",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_folder_hierarchy_parser_service_hasmissingstandalonepdfs",
-      "community": 7,
+      "community": 132,
       "norm_label": "hasmissingstandalonepdfs()"
     },
     {
@@ -3620,7 +3660,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_spec",
-      "community": 40,
+      "community": 122,
       "norm_label": "song.service.spec.ts"
     },
     {
@@ -3630,7 +3670,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service",
-      "community": 40,
+      "community": 122,
       "norm_label": "song.service.ts"
     },
     {
@@ -3640,7 +3680,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_normalizesearchtext",
-      "community": 40,
+      "community": 126,
       "norm_label": "normalizesearchtext()"
     },
     {
@@ -3650,7 +3690,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_songstatus",
-      "community": 40,
+      "community": 122,
       "norm_label": "songstatus"
     },
     {
@@ -3660,7 +3700,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_computesongstatus",
-      "community": 40,
+      "community": 122,
       "norm_label": "computesongstatus()"
     },
     {
@@ -3670,7 +3710,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_pendingsong",
-      "community": 40,
+      "community": 122,
       "norm_label": "pendingsong"
     },
     {
@@ -3680,7 +3720,7 @@
       "source_location": "L33",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_listpendingattention",
-      "community": 40,
+      "community": 122,
       "norm_label": "listpendingattention()"
     },
     {
@@ -3690,7 +3730,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_classifysongbadge",
-      "community": 40,
+      "community": 120,
       "norm_label": "classifysongbadge()"
     },
     {
@@ -3700,7 +3740,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_validatefileupload",
-      "community": 7,
+      "community": 122,
       "norm_label": "validatefileupload()"
     },
     {
@@ -3720,7 +3760,7 @@
       "source_location": "L74",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_song_service_summarizeaudiotracks",
-      "community": 40,
+      "community": 122,
       "norm_label": "summarizeaudiotracks()"
     },
     {
@@ -3730,7 +3770,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_spec",
-      "community": 4,
+      "community": 114,
       "norm_label": "storage-configurator.service.spec.ts"
     },
     {
@@ -3740,7 +3780,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service",
-      "community": 4,
+      "community": 114,
       "norm_label": "storage-configurator.service.ts"
     },
     {
@@ -3750,7 +3790,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
-      "community": 4,
+      "community": 114,
       "norm_label": "clientstorageprovider"
     },
     {
@@ -3760,7 +3800,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_storageselectionstate",
-      "community": 4,
+      "community": 114,
       "norm_label": "storageselectionstate"
     },
     {
@@ -3770,7 +3810,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_configurator_service_resolvestorageselection",
-      "community": 4,
+      "community": 114,
       "norm_label": "resolvestorageselection()"
     },
     {
@@ -3790,7 +3830,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service",
-      "community": 7,
+      "community": 124,
       "norm_label": "storage-path.service.ts"
     },
     {
@@ -3800,7 +3840,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_buildhumanstoragekeyinput",
-      "community": 7,
+      "community": 124,
       "norm_label": "buildhumanstoragekeyinput"
     },
     {
@@ -3810,7 +3850,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectedvoicelabelresult",
-      "community": 7,
+      "community": 124,
       "norm_label": "detectedvoicelabelresult"
     },
     {
@@ -3850,7 +3890,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_normalizeformatch",
-      "community": 7,
+      "community": 124,
       "norm_label": "normalizeformatch()"
     },
     {
@@ -3860,7 +3900,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_hastoken",
-      "community": 7,
+      "community": 124,
       "norm_label": "hastoken()"
     },
     {
@@ -3870,7 +3910,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "apps_web_src_domain_services_storage_path_service_detectvoicelabelfrompath",
-      "community": 7,
+      "community": 124,
       "norm_label": "detectvoicelabelfrompath()"
     },
     {
@@ -4060,7 +4100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_config_env",
-      "community": 40,
+      "community": 120,
       "norm_label": "env.ts"
     },
     {
@@ -4070,7 +4110,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_config_env_getuserrole",
-      "community": 40,
+      "community": 120,
       "norm_label": "getuserrole()"
     },
     {
@@ -4210,7 +4250,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository",
-      "community": 17,
+      "community": 127,
       "norm_label": "indexeddbpresentationrepository"
     },
     {
@@ -4220,7 +4260,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_listbychoir",
-      "community": 17,
+      "community": 127,
       "norm_label": ".listbychoir()"
     },
     {
@@ -4230,7 +4270,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_findbyid",
-      "community": 17,
+      "community": 127,
       "norm_label": ".findbyid()"
     },
     {
@@ -4240,7 +4280,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_save",
-      "community": 17,
+      "community": 127,
       "norm_label": ".save()"
     },
     {
@@ -4250,7 +4290,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_presentation_repository_indexeddbpresentationrepository_delete",
-      "community": 17,
+      "community": 127,
       "norm_label": ".delete()"
     },
     {
@@ -4270,7 +4310,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository",
-      "community": 17,
+      "community": 119,
       "norm_label": "indexeddbsongrepository"
     },
     {
@@ -4280,7 +4320,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbychoir",
-      "community": 17,
+      "community": 119,
       "norm_label": ".listbychoir()"
     },
     {
@@ -4290,7 +4330,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_listbypresentation",
-      "community": 17,
+      "community": 119,
       "norm_label": ".listbypresentation()"
     },
     {
@@ -4300,7 +4340,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_findbyid",
-      "community": 17,
+      "community": 119,
       "norm_label": ".findbyid()"
     },
     {
@@ -4310,7 +4350,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_save",
-      "community": 17,
+      "community": 119,
       "norm_label": ".save()"
     },
     {
@@ -4320,7 +4360,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_indexeddb_song_repository_indexeddbsongrepository_deletepermanently",
-      "community": 17,
+      "community": 119,
       "norm_label": ".deletepermanently()"
     },
     {
@@ -4840,7 +4880,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate",
-      "community": 99,
+      "community": 114,
       "norm_label": "emptystate.tsx"
     },
     {
@@ -4850,7 +4890,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystateprops",
-      "community": 99,
+      "community": 114,
       "norm_label": "emptystateprops"
     },
     {
@@ -4860,7 +4900,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_emptystate_emptystate",
-      "community": 99,
+      "community": 114,
       "norm_label": "emptystate()"
     },
     {
@@ -4870,7 +4910,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_feedbackbanner",
-      "community": 40,
+      "community": 114,
       "norm_label": "feedbackbanner.tsx"
     },
     {
@@ -4880,7 +4920,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_feedbackbanner_feedbackbannerprops",
-      "community": 40,
+      "community": 114,
       "norm_label": "feedbackbannerprops"
     },
     {
@@ -4890,7 +4930,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_feedbackbanner_feedbackbanner",
-      "community": 40,
+      "community": 114,
       "norm_label": "feedbackbanner()"
     },
     {
@@ -4940,7 +4980,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_folderhierarchyorganizermodal_folderhierarchyorganizermodal",
-      "community": 40,
+      "community": 7,
       "norm_label": "folderhierarchyorganizermodal()"
     },
     {
@@ -5020,7 +5060,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_repertoirefilters_repertoirefiltersprops",
-      "community": 0,
+      "community": 127,
       "norm_label": "repertoirefiltersprops"
     },
     {
@@ -5050,7 +5090,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songcard_songcardprops",
-      "community": 40,
+      "community": 119,
       "norm_label": "songcardprops"
     },
     {
@@ -5070,7 +5110,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songdropzone",
-      "community": 40,
+      "community": 124,
       "norm_label": "songdropzone.tsx"
     },
     {
@@ -5080,7 +5120,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songdropzone_classifieduploadfile",
-      "community": 7,
+      "community": 124,
       "norm_label": "classifieduploadfile"
     },
     {
@@ -5090,7 +5130,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songdropzone_songdropzoneprops",
-      "community": 40,
+      "community": 124,
       "norm_label": "songdropzoneprops"
     },
     {
@@ -5110,7 +5150,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songviewermodal",
-      "community": 40,
+      "community": 132,
       "norm_label": "songviewermodal.tsx"
     },
     {
@@ -5120,7 +5160,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songviewermodal_songviewermodalprops",
-      "community": 40,
+      "community": 132,
       "norm_label": "songviewermodalprops"
     },
     {
@@ -5130,7 +5170,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_songviewermodal_songviewermodal",
-      "community": 40,
+      "community": 132,
       "norm_label": "songviewermodal()"
     },
     {
@@ -5200,7 +5240,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector",
-      "community": 4,
+      "community": 114,
       "norm_label": "storageproviderselector.tsx"
     },
     {
@@ -5210,7 +5250,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselectorprops",
-      "community": 4,
+      "community": 114,
       "norm_label": "storageproviderselectorprops"
     },
     {
@@ -5220,7 +5260,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselector",
-      "community": 40,
+      "community": 114,
       "norm_label": "storageproviderselector()"
     },
     {
@@ -5230,7 +5270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_bottomnav",
-      "community": 40,
+      "community": 120,
       "norm_label": "bottomnav.tsx"
     },
     {
@@ -5240,7 +5280,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_bottomnav_bottomnavprops",
-      "community": 40,
+      "community": 120,
       "norm_label": "bottomnavprops"
     },
     {
@@ -5250,17 +5290,17 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_bottomnav_resolveactivetab",
-      "community": 40,
+      "community": 120,
       "norm_label": "resolveactivetab()"
     },
     {
       "label": "BottomNav()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
-      "community": 40,
+      "community": 120,
       "norm_label": "bottomnav()"
     },
     {
@@ -5270,7 +5310,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection",
-      "community": 40,
+      "community": 122,
       "norm_label": "homechoristersection.tsx"
     },
     {
@@ -5280,7 +5320,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersectionprops",
-      "community": 40,
+      "community": 122,
       "norm_label": "homechoristersectionprops"
     },
     {
@@ -5290,7 +5330,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homechoristersection_homechoristersection",
-      "community": 40,
+      "community": 122,
       "norm_label": "homechoristersection()"
     },
     {
@@ -5300,7 +5340,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection",
-      "community": 40,
+      "community": 122,
       "norm_label": "homeconductorsection.tsx"
     },
     {
@@ -5310,7 +5350,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsectionprops",
-      "community": 40,
+      "community": 122,
       "norm_label": "homeconductorsectionprops"
     },
     {
@@ -5320,7 +5360,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homeconductorsection_homeconductorsection",
-      "community": 40,
+      "community": 122,
       "norm_label": "homeconductorsection()"
     },
     {
@@ -5330,7 +5370,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen",
-      "community": 40,
+      "community": 122,
       "norm_label": "homescreen.tsx"
     },
     {
@@ -5340,7 +5380,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_homescreen_homescreen",
-      "community": 40,
+      "community": 122,
       "norm_label": "homescreen()"
     },
     {
@@ -5384,20 +5424,10 @@
       "norm_label": "managepresentationform.tsx"
     },
     {
-      "label": "StorageSelectorProps",
-      "file_type": "code",
-      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L10",
-      "_origin": "ast",
-      "id": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
-      "community": 40,
-      "norm_label": "storageselectorprops"
-    },
-    {
       "label": "ManagePresentationFormProps",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L12",
+      "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
       "community": 40,
@@ -5407,7 +5437,7 @@
       "label": "ManagePresentationForm()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L25",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
       "community": 40,
@@ -5420,17 +5450,27 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managescreen",
-      "community": 40,
+      "community": 114,
       "norm_label": "managescreen.tsx"
+    },
+    {
+      "label": "ManageTab",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L37",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_organisms_managescreen_managetab",
+      "community": 114,
+      "norm_label": "managetab"
     },
     {
       "label": "ManageScreen()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L36",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
-      "community": 40,
+      "community": 114,
       "norm_label": "managescreen()"
     },
     {
@@ -5450,7 +5490,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_managesongform_managesongformprops",
-      "community": 7,
+      "community": 124,
       "norm_label": "managesongformprops"
     },
     {
@@ -5470,7 +5510,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_repertoirescreen",
-      "community": 40,
+      "community": 120,
       "norm_label": "repertoirescreen.tsx"
     },
     {
@@ -5480,7 +5520,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
-      "community": 40,
+      "community": 120,
       "norm_label": "repertoirescreen()"
     },
     {
@@ -5490,7 +5530,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_screenheader",
-      "community": 40,
+      "community": 120,
       "norm_label": "screenheader.tsx"
     },
     {
@@ -5500,7 +5540,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_screenheader_screenheaderprops",
-      "community": 40,
+      "community": 120,
       "norm_label": "screenheaderprops"
     },
     {
@@ -5510,8 +5550,38 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_screenheader_screenheader",
-      "community": 40,
+      "community": 120,
       "norm_label": "screenheader()"
+    },
+    {
+      "label": "SettingsScreen.tsx",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "community": 114,
+      "norm_label": "settingsscreen.tsx"
+    },
+    {
+      "label": "KNOWN_PROVIDERS",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L18",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_organisms_settingsscreen_known_providers",
+      "community": 114,
+      "norm_label": "known_providers"
+    },
+    {
+      "label": "SettingsScreen()",
+      "file_type": "code",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "community": 114,
+      "norm_label": "settingsscreen()"
     },
     {
       "label": "ThemeOrganizerSection.tsx",
@@ -5520,7 +5590,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_themeorganizersection",
-      "community": 40,
+      "community": 127,
       "norm_label": "themeorganizersection.tsx"
     },
     {
@@ -5530,17 +5600,17 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_themeorganizersection_themeorganizersectionprops",
-      "community": 40,
+      "community": 127,
       "norm_label": "themeorganizersectionprops"
     },
     {
       "label": "ThemeOrganizerSection()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/ThemeOrganizerSection.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_themeorganizersection_themeorganizersection",
-      "community": 40,
+      "community": 127,
       "norm_label": "themeorganizersection()"
     },
     {
@@ -5550,7 +5620,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_topnav",
-      "community": 40,
+      "community": 120,
       "norm_label": "topnav.tsx"
     },
     {
@@ -5560,7 +5630,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_topnav_navtab",
-      "community": 40,
+      "community": 120,
       "norm_label": "navtab"
     },
     {
@@ -5570,7 +5640,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_topnav_topnavprops",
-      "community": 40,
+      "community": 120,
       "norm_label": "topnavprops"
     },
     {
@@ -5580,17 +5650,17 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_topnav_resolveactivetab",
-      "community": 40,
+      "community": 120,
       "norm_label": "resolveactivetab()"
     },
     {
       "label": "TopNav()",
       "file_type": "code",
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "_origin": "ast",
       "id": "apps_web_src_presentation_components_organisms_topnav_topnav",
-      "community": 40,
+      "community": 120,
       "norm_label": "topnav()"
     },
     {
@@ -5600,7 +5670,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase",
-      "community": 114,
+      "community": 42,
       "norm_label": "create-storage-folder.usecase.ts"
     },
     {
@@ -5610,7 +5680,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase",
-      "community": 114,
+      "community": 42,
       "norm_label": "createstoragefolderusecase"
     },
     {
@@ -5620,7 +5690,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_constructor",
-      "community": 114,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -5630,7 +5700,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_create_storage_folder_usecase_createstoragefolderusecase_execute",
-      "community": 114,
+      "community": 42,
       "norm_label": ".execute()"
     },
     {
@@ -5640,7 +5710,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase",
-      "community": 51,
+      "community": 42,
       "norm_label": "download-storage-file.usecase.ts"
     },
     {
@@ -5650,7 +5720,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase",
-      "community": 51,
+      "community": 42,
       "norm_label": "downloadstoragefileusecase"
     },
     {
@@ -5660,7 +5730,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_constructor",
-      "community": 51,
+      "community": 42,
       "norm_label": ".constructor()"
     },
     {
@@ -5670,7 +5740,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_download_storage_file_usecase_downloadstoragefileusecase_execute",
-      "community": 51,
+      "community": 42,
       "norm_label": ".execute()"
     },
     {
@@ -5780,7 +5850,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase",
-      "community": 42,
+      "community": 125,
       "norm_label": "upload-storage-file.usecase.ts"
     },
     {
@@ -5790,7 +5860,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase",
-      "community": 8,
+      "community": 125,
       "norm_label": "uploadstoragefileusecase"
     },
     {
@@ -5800,7 +5870,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_constructor",
-      "community": 8,
+      "community": 125,
       "norm_label": ".constructor()"
     },
     {
@@ -5810,7 +5880,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_server_application_use_cases_storage_upload_storage_file_usecase_uploadstoragefileusecase_execute",
-      "community": 42,
+      "community": 125,
       "norm_label": ".execute()"
     },
     {
@@ -5960,7 +6030,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity",
-      "community": 42,
+      "community": 51,
       "norm_label": "storage-provider.entity.ts"
     },
     {
@@ -6000,7 +6070,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileinput",
-      "community": 42,
+      "community": 125,
       "norm_label": "uploadstoragefileinput"
     },
     {
@@ -6010,7 +6080,7 @@
       "source_location": "L21",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_entities_storage_provider_entity_uploadstoragefileresult",
-      "community": 42,
+      "community": 125,
       "norm_label": "uploadstoragefileresult"
     },
     {
@@ -6050,7 +6120,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_upload",
-      "community": 42,
+      "community": 125,
       "norm_label": ".upload()"
     },
     {
@@ -6070,7 +6140,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_download",
-      "community": 51,
+      "community": 42,
       "norm_label": ".download()"
     },
     {
@@ -6080,7 +6150,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "apps_web_src_server_domain_interfaces_storage_gateway_interface_istoragegateway_createfolder",
-      "community": 114,
+      "community": 42,
       "norm_label": ".createfolder()"
     },
     {
@@ -6090,7 +6160,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway",
-      "community": 42,
+      "community": 125,
       "norm_label": "dropbox-api.gateway.ts"
     },
     {
@@ -6100,7 +6170,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxlistfolderresponse",
-      "community": 42,
+      "community": 125,
       "norm_label": "dropboxlistfolderresponse"
     },
     {
@@ -6210,7 +6280,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_dropbox_api_gateway_dropboxapigateway_upload",
-      "community": 57,
+      "community": 125,
       "norm_label": ".upload()"
     },
     {
@@ -6250,7 +6320,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_spec",
-      "community": 42,
+      "community": 39,
       "norm_label": "google-drive-api.gateway.spec.ts"
     },
     {
@@ -6260,7 +6330,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway",
-      "community": 42,
+      "community": 125,
       "norm_label": "google-drive-api.gateway.ts"
     },
     {
@@ -6270,7 +6340,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivefileitem",
-      "community": 42,
+      "community": 125,
       "norm_label": "googledrivefileitem"
     },
     {
@@ -6280,7 +6350,7 @@
       "source_location": "L16",
       "_origin": "ast",
       "id": "apps_web_src_server_infrastructure_storage_google_drive_api_gateway_googledrivelistresponse",
-      "community": 42,
+      "community": 125,
       "norm_label": "googledrivelistresponse"
     },
     {
@@ -6530,7 +6600,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller",
-      "community": 8,
+      "community": 125,
       "norm_label": "dropbox-upload.controller.ts"
     },
     {
@@ -6540,7 +6610,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller",
-      "community": 8,
+      "community": 125,
       "norm_label": "dropboxuploadcontroller"
     },
     {
@@ -6550,7 +6620,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_constructor",
-      "community": 8,
+      "community": 125,
       "norm_label": ".constructor()"
     },
     {
@@ -6560,7 +6630,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_dropbox_upload_controller_dropboxuploadcontroller_handle",
-      "community": 8,
+      "community": 125,
       "norm_label": ".handle()"
     },
     {
@@ -6570,7 +6640,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller",
-      "community": 114,
+      "community": 51,
       "norm_label": "storage-create-folder.controller.ts"
     },
     {
@@ -6580,7 +6650,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller",
-      "community": 114,
+      "community": 51,
       "norm_label": "storagecreatefoldercontroller"
     },
     {
@@ -6590,7 +6660,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_constructor",
-      "community": 114,
+      "community": 51,
       "norm_label": ".constructor()"
     },
     {
@@ -6600,7 +6670,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_web_src_server_presentation_controllers_storage_storage_create_folder_controller_storagecreatefoldercontroller_handle",
-      "community": 114,
+      "community": 51,
       "norm_label": ".handle()"
     },
     {
@@ -10494,6 +10564,206 @@
       "norm_label": "ux-design.md"
     },
     {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_design",
+      "community": 134,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 Menu Fixo, `/configuracoes` e Abas em `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_design_design_menu_fixo_configuracoes_e_abas_em_gerenciar",
+      "community": 134,
+      "norm_label": "design \u2014 menu fixo, `/configuracoes` e abas em `/gerenciar`"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal",
+      "community": 133,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 Menu Consistente, Configura\u00e7\u00f5es Globais de Storage e Abas em Gerenciar",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_proposal_menu_consistente_configura\u00e7\u00f5es_globais_de_storage_e_abas_em_gerenciar",
+      "community": 133,
+      "norm_label": "proposal \u2014 menu consistente, configuracoes globais de storage e abas em gerenciar"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_why",
+      "community": 133,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_what_changes",
+      "community": 133,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec",
+      "community": 130,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 Menu Consistente, Configura\u00e7\u00f5es Globais e Abas em `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_spec_menu_consistente_configura\u00e7\u00f5es_globais_e_abas_em_gerenciar",
+      "community": 130,
+      "norm_label": "spec \u2014 menu consistente, configuracoes globais e abas em `/gerenciar`"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_added_requirements",
+      "community": 130,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Menu e Cabe\u00e7alho Consistentes em Todas as Telas",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "community": 130,
+      "norm_label": "requirement: menu e cabecalho consistentes em todas as telas"
+    },
+    {
+      "label": "Scenario: Navega\u00e7\u00e3o mant\u00e9m cabe\u00e7alho e menu fixos",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_navega\u00e7\u00e3o_mant\u00e9m_cabe\u00e7alho_e_menu_fixos",
+      "community": 130,
+      "norm_label": "scenario: navegacao mantem cabecalho e menu fixos"
+    },
+    {
+      "label": "Requirement: Configura\u00e7\u00f5es Globais de Provedor de Storage",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "community": 130,
+      "norm_label": "requirement: configuracoes globais de provedor de storage"
+    },
+    {
+      "label": "Scenario: Regente define provedor padr\u00e3o em Configura\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_regente_define_provedor_padr\u00e3o_em_configura\u00e7\u00f5es",
+      "community": 130,
+      "norm_label": "scenario: regente define provedor padrao em configuracoes"
+    },
+    {
+      "label": "Requirement: Separa\u00e7\u00e3o por Abas em `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "community": 130,
+      "norm_label": "requirement: separacao por abas em `/gerenciar`"
+    },
+    {
+      "label": "Scenario: Regente alterna entre M\u00fasicas, Importar Pasta e Apresenta\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_regente_alterna_entre_m\u00fasicas_importar_pasta_e_apresenta\u00e7\u00f5es",
+      "community": 130,
+      "norm_label": "scenario: regente alterna entre musicas, importar pasta e apresentacoes"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks",
+      "community": 131,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_0_branch",
+      "community": 131,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Menu Consistente & Configura\u00e7\u00f5es Globais (`/configuracoes`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L4",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_1_menu_consistente_configura\u00e7\u00f5es_globais_configuracoes",
+      "community": 131,
+      "norm_label": "1. menu consistente & configuracoes globais (`/configuracoes`)"
+    },
+    {
+      "label": "2. Abas Claras em `/gerenciar` + i18n",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_2_abas_claras_em_gerenciar_i18n",
+      "community": 131,
+      "norm_label": "2. abas claras em `/gerenciar` + i18n"
+    },
+    {
+      "label": "3. Testes, Arquivamento & PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L13",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_3_testes_arquivamento_pr",
+      "community": 131,
+      "norm_label": "3. testes, arquivamento & pr"
+    },
+    {
       "label": "concept.md",
       "file_type": "document",
       "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/concept.md",
@@ -11352,6 +11622,106 @@
       "id": "openspec_specs_folder_import_and_themes_spec_scenario_vincular_m\u00fasicas_importadas_a_um_tema",
       "community": 43,
       "norm_label": "scenario: vincular musicas importadas a um tema"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec",
+      "community": 129,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "manage-navigation-and-settings Specification",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_manage_navigation_and_settings_specification",
+      "community": 129,
+      "norm_label": "manage-navigation-and-settings specification"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_purpose",
+      "community": 129,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "Requirements",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_requirements",
+      "community": 129,
+      "norm_label": "requirements"
+    },
+    {
+      "label": "Requirement: Menu e Cabe\u00e7alho Consistentes em Todas as Telas",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "community": 129,
+      "norm_label": "requirement: menu e cabecalho consistentes em todas as telas"
+    },
+    {
+      "label": "Scenario: Navega\u00e7\u00e3o mant\u00e9m cabe\u00e7alho e menu fixos",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_scenario_navega\u00e7\u00e3o_mant\u00e9m_cabe\u00e7alho_e_menu_fixos",
+      "community": 129,
+      "norm_label": "scenario: navegacao mantem cabecalho e menu fixos"
+    },
+    {
+      "label": "Requirement: Configura\u00e7\u00f5es Globais de Provedor de Storage",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "community": 129,
+      "norm_label": "requirement: configuracoes globais de provedor de storage"
+    },
+    {
+      "label": "Scenario: Regente define provedor padr\u00e3o em Configura\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_scenario_regente_define_provedor_padr\u00e3o_em_configura\u00e7\u00f5es",
+      "community": 129,
+      "norm_label": "scenario: regente define provedor padrao em configuracoes"
+    },
+    {
+      "label": "Requirement: Separa\u00e7\u00e3o por Abas em `/gerenciar`",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "community": 129,
+      "norm_label": "requirement: separacao por abas em `/gerenciar`"
+    },
+    {
+      "label": "Scenario: Regente alterna entre M\u00fasicas, Importar Pasta e Apresenta\u00e7\u00f5es",
+      "file_type": "document",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L29",
+      "_origin": "ast",
+      "id": "openspec_specs_manage_navigation_and_settings_spec_scenario_regente_alterna_entre_m\u00fasicas_importar_pasta_e_apresenta\u00e7\u00f5es",
+      "community": 129,
+      "norm_label": "scenario: regente alterna entre musicas, importar pasta e apresentacoes"
     },
     {
       "label": "spec.md",
@@ -15014,6 +15384,38 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/configuracoes/page.tsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "apps_web_src_app_configuracoes_page",
+      "target": "apps_web_src_app_configuracoes_page_settingspage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/configuracoes/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_configuracoes_page",
+      "target": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/app/configuracoes/page.tsx",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "apps_web_src_app_configuracoes_page",
+      "target": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/app/gerenciar/page.tsx",
       "source_location": "L3",
       "weight": 1.0,
@@ -15396,7 +15798,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L39",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
       "target": "apps_web_src_application_hooks_use_storage_folders_usestoragefolders"
@@ -15428,6 +15830,16 @@
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
       "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_providers",
+      "target": "apps_web_src_application_hooks_use_storage_providers_setactivestorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
+      "source_location": "L15",
       "weight": 1.0,
       "source": "apps_web_src_application_hooks_use_storage_providers",
       "target": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
@@ -15511,12 +15923,56 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_storage_providers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
+      "target": "apps_web_src_application_hooks_use_storage_providers_setactivestorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_storage_providers_setactivestorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_storage_providers_setactivestorageprovider"
+    },
+    {
       "relation": "calls",
       "context": "call",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/application/hooks/use-storage-providers.ts",
-      "source_location": "L34",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
       "target": "apps_web_src_domain_services_storage_configurator_service_resolvestorageselection"
@@ -15538,9 +15994,31 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L39",
+      "source_location": "L42",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
+      "target": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
       "target": "apps_web_src_application_hooks_use_storage_providers_usestorageproviders"
     },
     {
@@ -15656,6 +16134,17 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_user_role",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
       "source_location": "L5",
       "weight": 1.0,
@@ -15691,7 +16180,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
@@ -15735,7 +16224,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L38",
+      "source_location": "L41",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
@@ -15788,6 +16277,28 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_user_role_useuserrole",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
       "source_location": "L5",
       "weight": 1.0,
@@ -15801,7 +16312,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
-      "source_location": "L24",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_topnav_topnav",
       "target": "apps_web_src_application_hooks_use_user_role_useuserrole"
@@ -23252,7 +23763,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/RepertoireScreen.tsx",
-      "source_location": "L178",
+      "source_location": "L181",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen_repertoirescreen",
       "target": "apps_web_src_domain_services_song_service_classifysongbadge"
@@ -23387,6 +23898,28 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_domain_services_storage_configurator_service",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_domain_services_storage_configurator_service",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -23405,6 +23938,39 @@
       "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselectorprops",
+      "target": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "target": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "field",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
+      "target": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_domain_services_storage_configurator_service_clientstorageprovider",
       "confidence_score": 1.0
     },
@@ -24208,7 +24774,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n",
@@ -24255,6 +24821,17 @@
       "source_location": "L6",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_screenheader",
+      "target": "apps_web_src_i18n_use_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_i18n_use_i18n",
       "confidence_score": 1.0
     },
@@ -24517,7 +25094,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -24615,7 +25192,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L6",
+      "source_location": "L7",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n_usei18n",
@@ -24627,7 +25204,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L37",
+      "source_location": "L31",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -24649,7 +25226,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L37",
+      "source_location": "L40",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -24724,6 +25301,28 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_i18n_use_i18n_usei18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "target": "apps_web_src_i18n_use_i18n_usei18n"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ThemeOrganizerSection.tsx",
       "source_location": "L8",
       "weight": 1.0,
@@ -24737,7 +25336,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/ThemeOrganizerSection.tsx",
-      "source_location": "L23",
+      "source_location": "L25",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_themeorganizersection_themeorganizersection",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -24759,7 +25358,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_topnav_topnav",
       "target": "apps_web_src_i18n_use_i18n_usei18n"
@@ -25979,6 +26578,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_molecules_emptystate",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -25986,6 +26596,17 @@
       "source_location": "L26",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_molecules_emptystate_emptystate",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_presentation_components_molecules_emptystate_emptystate",
       "confidence_score": 1.0
     },
@@ -26021,6 +26642,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_molecules_feedbackbanner",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -26028,6 +26660,17 @@
       "source_location": "L27",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_molecules_feedbackbanner_feedbackbanner",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_presentation_components_molecules_feedbackbanner_feedbackbanner",
       "confidence_score": 1.0
     },
@@ -26444,7 +27087,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_molecules_storagefolderpicker",
@@ -26466,7 +27109,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_molecules_storagefolderpicker_storagefolderpicker",
@@ -26507,10 +27150,10 @@
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L8",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L14",
       "weight": 1.0,
-      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_presentation_components_molecules_storageproviderselector",
       "confidence_score": 1.0
     },
@@ -26518,10 +27161,10 @@
       "relation": "imports",
       "context": "import",
       "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L8",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L14",
       "weight": 1.0,
-      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_presentation_components_molecules_storageproviderselector_storageproviderselector",
       "confidence_score": 1.0
     },
@@ -26529,7 +27172,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_bottomnav",
       "target": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
@@ -26611,6 +27254,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_organisms_bottomnav",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "context": "field",
       "confidence": "EXTRACTED",
@@ -26626,7 +27280,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/BottomNav.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
       "target": "apps_web_src_presentation_components_organisms_bottomnav_resolveactivetab",
@@ -26662,6 +27316,17 @@
       "source_location": "L16",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_repertoirescreen",
+      "target": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
       "target": "apps_web_src_presentation_components_organisms_bottomnav_bottomnav",
       "confidence_score": 1.0
     },
@@ -26871,7 +27536,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L25",
+      "source_location": "L21",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
       "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
@@ -26881,30 +27546,10 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "apps_web_src_presentation_components_organisms_managepresentationform",
-      "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/organisms/ManagePresentationForm.tsx",
       "source_location": "L10",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managepresentationform",
-      "target": "apps_web_src_presentation_components_organisms_managepresentationform_storageselectorprops",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L36",
-      "weight": 1.0,
-      "source": "apps_web_src_presentation_components_organisms_managescreen",
-      "target": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
+      "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationformprops",
       "confidence_score": 1.0
     },
     {
@@ -26913,6 +27558,48 @@
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
       "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_organisms_managepresentationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_organisms_managepresentationform_managepresentationform",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_organisms_managescreen_managescreen",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_managescreen",
+      "target": "apps_web_src_presentation_components_organisms_managescreen_managetab",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_managesongform",
@@ -26923,7 +27610,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L32",
+      "source_location": "L33",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_managesongform_managesongform",
@@ -26934,7 +27621,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L33",
+      "source_location": "L34",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader",
@@ -26945,7 +27632,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L33",
+      "source_location": "L34",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_screenheader_screenheader",
@@ -26956,7 +27643,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_themeorganizersection",
@@ -26967,7 +27654,7 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ManageScreen.tsx",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_managescreen",
       "target": "apps_web_src_presentation_components_organisms_themeorganizersection_themeorganizersection",
@@ -27079,6 +27766,17 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_organisms_screenheader",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "references",
       "context": "field",
       "confidence": "EXTRACTED",
@@ -27090,10 +27788,41 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_organisms_screenheader_screenheader",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_organisms_settingsscreen_known_providers",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "apps/web/src/presentation/components/organisms/SettingsScreen.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "apps_web_src_presentation_components_organisms_settingsscreen",
+      "target": "apps_web_src_presentation_components_organisms_settingsscreen_settingsscreen",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/ThemeOrganizerSection.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_themeorganizersection",
       "target": "apps_web_src_presentation_components_organisms_themeorganizersection_themeorganizersection",
@@ -27133,7 +27862,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_topnav",
       "target": "apps_web_src_presentation_components_organisms_topnav_topnav",
@@ -27154,7 +27883,7 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/src/presentation/components/organisms/TopNav.tsx",
-      "source_location": "L27",
+      "source_location": "L28",
       "weight": 1.0,
       "source": "apps_web_src_presentation_components_organisms_topnav_topnav",
       "target": "apps_web_src_presentation_components_organisms_topnav_resolveactivetab",
@@ -33137,6 +33866,166 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_design",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_design_design_menu_fixo_configuracoes_e_abas_em_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_proposal_menu_consistente_configura\u00e7\u00f5es_globais_de_storage_e_abas_em_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_proposal_menu_consistente_configura\u00e7\u00f5es_globais_de_storage_e_abas_em_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_proposal_menu_consistente_configura\u00e7\u00f5es_globais_de_storage_e_abas_em_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_spec_menu_consistente_configura\u00e7\u00f5es_globais_e_abas_em_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_spec_menu_consistente_configura\u00e7\u00f5es_globais_e_abas_em_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_navega\u00e7\u00e3o_mant\u00e9m_cabe\u00e7alho_e_menu_fixos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_regente_define_provedor_padr\u00e3o_em_configura\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_specs_manage_navigation_and_settings_spec_scenario_regente_alterna_entre_m\u00fasicas_importar_pasta_e_apresenta\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_1_menu_consistente_configura\u00e7\u00f5es_globais_configuracoes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_2_abas_claras_em_gerenciar_i18n",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-16-configuracoes-storage-e-abas-gerenciar/tasks.md",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks",
+      "target": "openspec_changes_archive_2026_12_16_configuracoes_storage_e_abas_gerenciar_tasks_3_testes_arquivamento_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/concept.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -33837,6 +34726,96 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_manage_navigation_and_settings_specification",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_manage_navigation_and_settings_specification",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_manage_navigation_and_settings_specification",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirements",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirements",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirements",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirement_menu_e_cabe\u00e7alho_consistentes_em_todas_as_telas",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_scenario_navega\u00e7\u00e3o_mant\u00e9m_cabe\u00e7alho_e_menu_fixos",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirement_configura\u00e7\u00f5es_globais_de_provedor_de_storage",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_scenario_regente_define_provedor_padr\u00e3o_em_configura\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/specs/manage-navigation-and-settings/spec.md",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "openspec_specs_manage_navigation_and_settings_spec_requirement_separa\u00e7\u00e3o_por_abas_em_gerenciar",
+      "target": "openspec_specs_manage_navigation_and_settings_spec_scenario_regente_alterna_entre_m\u00fasicas_importar_pasta_e_apresenta\u00e7\u00f5es",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/manage-upload-ux/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -34346,5 +35325,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "36d1d624c862ef1b1917f7916a622872b348fccb"
+  "built_at_commit": "3de3d009e6aebee6cc9718a0ca5e634c10dc2851"
 }

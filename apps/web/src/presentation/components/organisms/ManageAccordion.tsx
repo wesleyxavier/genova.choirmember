@@ -54,7 +54,7 @@ export function ManageAccordion({
   return (
     <section className="lg:col-span-5 coral-card p-4 space-y-4">
       <div className="flex items-center justify-between gap-2">
-        <h2 className="font-serif-hero text-xl font-bold text-[#2B2118]">
+        <h2 className="font-serif-hero text-xl font-bold text-[#111827]">
           {t.repertoire.title}
         </h2>
         <button
@@ -74,7 +74,7 @@ export function ManageAccordion({
           return (
             <div
               key={pres.id}
-              className="rounded-2xl border border-[#EADDCB] bg-[#FCF8F2] p-3"
+              className="rounded-2xl border border-[#E5E7E6] bg-[#F6F7F6] p-3"
             >
               <button
                 type="button"
@@ -83,10 +83,10 @@ export function ManageAccordion({
               >
                 <div className="flex items-center gap-2 min-w-0">
                   <Folder className="w-4 h-4 text-[#E07B2C] shrink-0" />
-                  <span className="font-bold text-sm text-[#2B2118] truncate">
+                  <span className="font-bold text-sm text-[#111827] truncate">
                     {pres.name}
                   </span>
-                  <span className="text-[11px] text-[#6B5B4B] shrink-0">
+                  <span className="text-[11px] text-[#4B5563] shrink-0">
                     {presSongs.length}{" "}
                     {presSongs.length === 1
                       ? t.manage.songCountSingular
@@ -94,7 +94,7 @@ export function ManageAccordion({
                   </span>
                 </div>
                 <ChevronDown
-                  className={`w-4 h-4 text-[#6B5B4B] shrink-0 transition-transform ${
+                  className={`w-4 h-4 text-[#4B5563] shrink-0 transition-transform ${
                     isCollapsed ? "-rotate-90" : ""
                   }`}
                 />
@@ -110,8 +110,8 @@ export function ManageAccordion({
                         key={song.id}
                         className={`flex items-center justify-between gap-2 rounded-xl px-2.5 py-1.5 transition ${
                           active
-                            ? "bg-[#1F5236] text-white"
-                            : "hover:bg-[#F1E6D6] text-[#2B2118]"
+                            ? "bg-[#1F6B4A] text-white"
+                            : "hover:bg-[#EEF0EF] text-[#111827]"
                         }`}
                       >
                         <button
@@ -126,8 +126,8 @@ export function ManageAccordion({
                           <span
                             className={`text-[10px] px-2 py-0.5 rounded-full shrink-0 ${
                               status === "ready"
-                                ? "bg-[#E5EFE8] text-[#1F5236]"
-                                : "bg-[#F8E2C2] text-[#2B2118]"
+                                ? "bg-[#EAF4EE] text-[#1F6B4A]"
+                                : "bg-[#F8E2C2] text-[#111827]"
                             }`}
                           >
                             {statusLabel(status)}

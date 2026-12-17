@@ -13,4 +13,5 @@ export interface IStorageGateway {
   list(path: string): Promise<StorageFileEntry[]>;
   download(path: string): Promise<Uint8Array>;
   createFolder?(path: string): Promise<{ path: string }>;
+  delete?(path: string): Promise<void>;
 }

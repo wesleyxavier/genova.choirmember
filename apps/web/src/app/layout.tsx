@@ -1,33 +1,30 @@
 import type { Metadata, Viewport } from "next";
-import { Lora, Nunito, Reddit_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import { I18nProvider } from "@/i18n/context";
 import "./globals.css";
 
-const nunito = Nunito({
-  weight: ["400", "600", "700", "800"],
-  subsets: ["latin"],
-  variable: "--font-nunito",
+const inter = localFont({
+  src: "./fonts/Inter-Variable.ttf",
+  weight: "100 900",
+  display: "swap",
+  variable: "--font-inter",
 });
 
-const lora = Lora({
-  weight: ["600", "700"],
-  subsets: ["latin"],
-  variable: "--font-lora",
-});
-
-const redditMono = Reddit_Mono({
-  weight: ["400", "600", "700"],
-  subsets: ["latin"],
-  variable: "--font-reddit-mono",
+const fredoka = localFont({
+  src: "./fonts/FredokaOne-Regular.ttf",
+  weight: "400",
+  display: "swap",
+  variable: "--font-fredoka",
 });
 
 export const metadata: Metadata = {
   title: "Kit de Ensaio do Coral — IPB",
-  description: "Partitura em PDF e áudios por naipe para estudar ouvindo e lendo na mesma tela.",
+  description:
+    "Partitura em PDF e áudios por naipe para estudar ouvindo e lendo na mesma tela.",
 };
 
 export const viewport: Viewport = {
-  themeColor: "#1F5236",
+  themeColor: "#1F6B4A",
   width: "device-width",
   initialScale: 1,
 };
@@ -38,11 +35,8 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="pt-BR"
-      className={`${nunito.variable} ${lora.variable} ${redditMono.variable}`}
-    >
-      <body className="antialiased min-h-screen bg-[#F8F1E6] text-[#2B2118]">
+    <html lang="pt-BR" className={`${inter.variable} ${fredoka.variable}`}>
+      <body className={`${inter.className} antialiased min-h-screen bg-[#F6F7F6] text-[#111827] overflow-x-hidden`}>
         <I18nProvider>{children}</I18nProvider>
       </body>
     </html>

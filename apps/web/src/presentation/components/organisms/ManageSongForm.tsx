@@ -79,14 +79,14 @@ export function ManageSongForm({
   return (
     <section className="lg:col-span-7 coral-card p-5 space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="font-serif-hero text-xl font-bold text-[#2B2118]">
+        <h2 className="font-serif-hero text-xl font-bold text-[#111827]">
           {isNewSong || !selectedSong ? t.manage.newSong : t.manage.editSong}
         </h2>
         {selectedSong && (
           <button
             type="button"
             onClick={() => onCopyLink(selectedSong.id)}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#EADDCB] text-xs font-bold text-[#2B2118] hover:bg-[#F1E6D6]"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-[#E5E7E6] text-xs font-bold text-[#111827] hover:bg-[#EEF0EF]"
           >
             <Copy className="w-3.5 h-3.5" />
             {t.manage.copySongLink}
@@ -98,7 +98,7 @@ export function ManageSongForm({
         <div>
           <label
             htmlFor="song-title-input"
-            className="block text-xs font-bold text-[#2B2118] mb-1"
+            className="block text-xs font-bold text-[#111827] mb-1"
           >
             {t.manage.songTitle}
           </label>
@@ -108,14 +108,14 @@ export function ManageSongForm({
             required
             value={title}
             onChange={(e) => onTitleChange(e.target.value)}
-            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+            className="w-full rounded-xl border border-[#E5E7E6] bg-white px-3 py-2 text-sm text-[#111827]"
           />
         </div>
 
         <div>
           <label
             htmlFor="song-note-input"
-            className="block text-xs font-bold text-[#2B2118] mb-1"
+            className="block text-xs font-bold text-[#111827] mb-1"
           >
             {t.manage.songNote}
           </label>
@@ -125,7 +125,7 @@ export function ManageSongForm({
             maxLength={200}
             value={note}
             onChange={(e) => onNoteChange(e.target.value)}
-            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+            className="w-full rounded-xl border border-[#E5E7E6] bg-white px-3 py-2 text-sm text-[#111827]"
           />
         </div>
 
@@ -143,17 +143,17 @@ export function ManageSongForm({
 
         <div className="space-y-1.5">
           <SongDropZone onFilesSelected={onFilesSelected} />
-          <p className="text-[11px] text-[#6B5B4B] px-1">
+          <p className="text-[11px] text-[#4B5563] px-1">
             {t.manage.uploadSuggestionHint}
           </p>
         </div>
 
         <div className="space-y-2">
-          <p className="text-xs font-bold text-[#2B2118]">
+          <p className="text-xs font-bold text-[#111827]">
             {t.manage.uploadedFilesTitle}
           </p>
           {activeFiles.length === 0 && queuedFiles.length === 0 ? (
-            <p className="rounded-xl border border-dashed border-[#EADDCB] bg-[#F8F1E6]/60 px-3 py-4 text-center text-xs text-[#6B5B4B]">
+            <p className="rounded-xl border border-dashed border-[#E5E7E6] bg-[#F6F7F6]/60 px-3 py-4 text-center text-xs text-[#4B5563]">
               {t.manage.noFilesUploaded}
             </p>
           ) : (
@@ -165,17 +165,17 @@ export function ManageSongForm({
                   <div
                     key={`queued-${queued.file.name}-${index}`}
                     data-testid={`queued-file-${index}`}
-                    className="rounded-xl border border-dashed border-[#1F5236]/40 bg-[#F8F1E6] p-2.5 flex items-center justify-between gap-2"
+                    className="rounded-xl border border-dashed border-[#1F6B4A]/40 bg-[#F6F7F6] p-2.5 flex items-center justify-between gap-2"
                   >
                     <div className="flex items-center gap-2 min-w-0">
                       {queued.type === "pdf" ? (
                         <FileText className="w-4 h-4 text-[#B83B35] shrink-0" />
                       ) : (
-                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#EADDCB]/80 text-[10px] font-bold text-[#2B2118] shrink-0">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#E5E7E6]/80 text-[10px] font-bold text-[#111827] shrink-0">
                           {localizedLabel}
                         </span>
                       )}
-                      <span className="text-xs font-medium text-[#2B2118] truncate">
+                      <span className="text-xs font-medium text-[#111827] truncate">
                         {queued.file.name} ({formatFileSize(queued.file.size)})
                       </span>
                     </div>
@@ -184,7 +184,7 @@ export function ManageSongForm({
                         type="button"
                         aria-label={t.common.delete}
                         onClick={() => onRemoveQueuedFile(index)}
-                        className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#B83B35] hover:bg-[#B83B35]/10 shrink-0"
+                        className="p-1.5 rounded-full border border-[#E5E7E6] bg-white text-[#B83B35] hover:bg-[#B83B35]/10 shrink-0"
                       >
                         <Trash2 className="w-3 h-3" />
                       </button>
@@ -197,11 +197,11 @@ export function ManageSongForm({
                   return (
                     <div
                       key={file.id}
-                      className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-3 flex flex-wrap items-center justify-between gap-2"
+                      className="rounded-xl border border-[#E5E7E6] bg-[#F6F7F6] p-3 flex flex-wrap items-center justify-between gap-2"
                     >
                       <div className="flex items-center gap-2 text-xs min-w-0">
                         <FileText className="w-4 h-4 text-[#B83B35] shrink-0" />
-                        <span className="font-bold text-[#2B2118] truncate">
+                        <span className="font-bold text-[#111827] truncate">
                           {file.fileName} ({formatFileSize(file.sizeBytes)})
                         </span>
                       </div>
@@ -215,7 +215,7 @@ export function ManageSongForm({
                               false
                             )
                           }
-                          className="px-3 py-1 rounded-full border border-[#EADDCB] bg-white text-xs font-bold text-[#2B2118]"
+                          className="px-3 py-1 rounded-full border border-[#E5E7E6] bg-white text-xs font-bold text-[#111827]"
                         >
                           <Eye className="w-3.5 h-3.5 inline mr-1" />
                           {t.manage.viewPdf}
@@ -230,7 +230,7 @@ export function ManageSongForm({
                               true
                             )
                           }
-                          className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118]"
+                          className="p-1.5 rounded-full border border-[#E5E7E6] bg-white text-[#111827]"
                         >
                           <Download className="w-3.5 h-3.5" />
                         </button>
@@ -246,14 +246,14 @@ export function ManageSongForm({
                 return (
                   <div
                     key={file.id}
-                    className="rounded-xl border border-[#EADDCB] bg-[#F8F1E6] p-2.5 flex items-center justify-between gap-2"
+                    className="rounded-xl border border-[#E5E7E6] bg-[#F6F7F6] p-2.5 flex items-center justify-between gap-2"
                   >
                     <div className="flex items-center gap-2 min-w-0">
                       <button
                         type="button"
                         aria-label={`${t.manage.playTrack} ${localizedLabel}`}
                         onClick={() => onPlayAudio(file.storageKey)}
-                        className="w-8 h-8 rounded-full bg-[#1F5236] text-white flex items-center justify-center shrink-0"
+                        className="w-8 h-8 rounded-full bg-[#1F6B4A] text-white flex items-center justify-center shrink-0"
                       >
                         {isPlaying ? (
                           <Pause className="w-3.5 h-3.5" />
@@ -262,10 +262,10 @@ export function ManageSongForm({
                         )}
                       </button>
                       <div className="min-w-0 flex flex-wrap items-center gap-1.5">
-                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#EADDCB]/80 text-[10px] font-bold text-[#2B2118] shrink-0">
+                        <span className="inline-flex items-center px-2 py-0.5 rounded-full bg-[#E5E7E6]/80 text-[10px] font-bold text-[#111827] shrink-0">
                           {localizedLabel}
                         </span>
-                        <span className="text-xs font-medium text-[#2B2118] truncate">
+                        <span className="text-xs font-medium text-[#111827] truncate">
                           {file.fileName} ({formatFileSize(file.sizeBytes)})
                         </span>
                       </div>
@@ -277,7 +277,7 @@ export function ManageSongForm({
                       onClick={() =>
                         onViewOrDownload(file.storageKey, file.fileName, true)
                       }
-                      className="p-1.5 rounded-full border border-[#EADDCB] bg-white text-[#2B2118] shrink-0"
+                      className="p-1.5 rounded-full border border-[#E5E7E6] bg-white text-[#111827] shrink-0"
                     >
                       <Download className="w-3 h-3" />
                     </button>
@@ -288,7 +288,7 @@ export function ManageSongForm({
           )}
         </div>
 
-        <div className="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#EADDCB]">
+        <div className="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5E7E6]">
           {selectedSong ? (
             <button
               type="button"
@@ -306,13 +306,13 @@ export function ManageSongForm({
             <button
               type="button"
               onClick={onCancel}
-              className="px-4 py-2 rounded-full border border-[#EADDCB] text-xs font-bold text-[#2B2118] hover:bg-[#F1E6D6]"
+              className="px-4 py-2 rounded-full border border-[#E5E7E6] text-xs font-bold text-[#111827] hover:bg-[#EEF0EF]"
             >
               {t.common.cancel}
             </button>
             <button
               type="submit"
-              className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:bg-[#173F29]"
+              className="inline-flex items-center gap-1.5 px-5 py-2 rounded-full bg-[#1F6B4A] text-white text-xs font-bold hover:bg-[#14502F]"
             >
               <Check className="w-4 h-4" />
               {t.common.save}

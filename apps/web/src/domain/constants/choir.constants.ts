@@ -8,7 +8,13 @@ export type AudioLabel =
 
 export type FileType = "pdf" | "audio";
 
-export type PresentationStatus = "current" | "past";
+export type PresentationStatus =
+  | "current"
+  | "past"
+  | "preparacao"
+  | "publicada"
+  | "realizada"
+  | "arquivada";
 
 export type UserRole = "conductor" | "chorister";
 
@@ -22,4 +28,5 @@ export const AUDIO_LABELS: AudioLabel[] = [
 ];
 
 export const MAX_PDF_BYTES = 10 * 1024 * 1024;
+export const MAX_AUDIO_BYTES = 10 * 1024 * 1024;
 export const MAX_NOTE_LENGTH = 200;

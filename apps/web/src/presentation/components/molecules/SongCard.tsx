@@ -40,27 +40,27 @@ export function SongCard({
   const content = (
     <>
       {badgeText && (
-        <span className="absolute -top-2 right-3 bg-[#E07B2C] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">
+        <span className="absolute -top-2 right-3 bg-[#1F6B4A] text-white text-[10px] font-bold px-2.5 py-0.5 rounded-full">
           {badgeText}
         </span>
       )}
       <div className="flex items-center gap-3 min-w-0">
-        <div className="w-9 h-9 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
-          <Music className="w-4 h-4 text-[#1F5236]" />
+        <div className="w-9 h-9 rounded-full bg-[#EAF4EE] flex items-center justify-center shrink-0">
+          <Music className="w-4 h-4 text-[#1F6B4A]" aria-hidden="true" />
         </div>
         <div className="min-w-0">
-          <h3 className="font-bold text-sm md:text-base text-[#2B2118] truncate">
+          <h3 className="font-bold text-sm md:text-base text-[#111827] truncate">
             {song.title}
           </h3>
-          <p className="text-xs text-[#6B5B4B] truncate">{audioSummary}</p>
+          <p className="text-xs text-[#4B5563] truncate">{audioSummary}</p>
           {presentationName && (
-            <p className="text-[11px] text-[#6B5B4B]/80 truncate mt-0.5">
+            <p className="text-[11px] text-[#4B5563]/90 truncate mt-0.5">
               {presentationName}
             </p>
           )}
         </div>
       </div>
-      <ChevronRight className="w-4 h-4 text-[#6B5B4B] shrink-0" />
+      <ChevronRight className="w-4 h-4 text-[#4B5563] shrink-0" aria-hidden="true" />
     </>
   );
 
