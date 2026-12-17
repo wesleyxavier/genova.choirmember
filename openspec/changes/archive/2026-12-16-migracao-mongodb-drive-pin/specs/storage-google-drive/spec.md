@@ -1,4 +1,4 @@
-## MODIFIED Requirements
+## ADDED Requirements
 
 ### Requirement: Integração Google Drive via StorageProvider sem Playground
 O gateway do Google Drive SHALL operar atrás da interface `StorageProvider` / `IStorageGateway` usando OAuth2 (`GOOGLE_DRIVE_CLIENT_ID`, `GOOGLE_DRIVE_CLIENT_SECRET`, `GOOGLE_DRIVE_REFRESH_TOKEN`, `GOOGLE_DRIVE_FOLDER_ID`) sem depender de OAuth Playground, suportando fake em disco para desenvolvimento/E2E.

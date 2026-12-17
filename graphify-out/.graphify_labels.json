@@ -164,13 +164,5 @@
   "162": "design.md",
   "163": "Requirement: Naipes cadastráveis e perfil do coral em Configurações",
   "164": "Requirement: Importação com revisão e conversão Opus via Rust WebAssembly",
-  "165": "Requirement: Navegação e Telas da Etapa 1 com nova identidade visual",
-  "166": "Requirement: Integração Google Drive via StorageProvider sem Playground",
-  "167": "UX Design — Kit de Ensaio v3 (Etapa 1 Completa)",
-  "168": "listPendingAttention",
-  "169": "Métricas, riscos e questões em aberto",
-  "170": "MODIFIED Requirements",
-  "171": "AGENTS.md",
-  "172": "prd-v3-etapa1.spec.ts",
-  "173": "Etapa 2 — Requisitos funcionais"
+  "172": "prd-v3-etapa1.spec.ts"
 }

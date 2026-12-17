@@ -25,3 +25,5 @@ graphify-out/cache/
 playwright-report/
 test-results/
 supabase/.temp/
+docs/prints/
+docs/funcionalidades/
