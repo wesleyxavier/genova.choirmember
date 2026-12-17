@@ -80,14 +80,14 @@ export function ThemeOrganizerSection({
     <section className="coral-card p-5 space-y-4">
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="flex items-start gap-3">
-          <div className="w-9 h-9 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
-            <FolderKanban className="w-4 h-4 text-[#1F5236]" />
+          <div className="w-9 h-9 rounded-full bg-[#EAF4EE] flex items-center justify-center shrink-0">
+            <FolderKanban className="w-4 h-4 text-[#1F6B4A]" />
           </div>
           <div>
-            <h2 className="font-bold text-base text-[#2B2118]">
+            <h2 className="font-bold text-base text-[#111827]">
               {t.themeOrganizer.title}
             </h2>
-            <p className="text-xs text-[#6B5B4B]">{t.themeOrganizer.subtitle}</p>
+            <p className="text-xs text-[#4B5563]">{t.themeOrganizer.subtitle}</p>
           </div>
         </div>
         {onPullNewSong && (
@@ -103,11 +103,11 @@ export function ThemeOrganizerSection({
       </div>
 
       {presentations.length === 0 ? (
-        <p className="text-xs text-[#6B5B4B]">
+        <p className="text-xs text-[#4B5563]">
           {t.themeOrganizer.noThemesAvailable}
         </p>
       ) : songs.length === 0 ? (
-        <p className="text-xs text-[#6B5B4B]">
+        <p className="text-xs text-[#4B5563]">
           {t.themeOrganizer.noSongsAvailable}
         </p>
       ) : (
@@ -115,7 +115,7 @@ export function ThemeOrganizerSection({
           <div>
             <label
               htmlFor="theme-organizer-select"
-              className="text-xs font-bold text-[#2B2118] block mb-1"
+              className="text-xs font-bold text-[#111827] block mb-1"
             >
               {t.themeOrganizer.targetThemeLabel}
             </label>
@@ -123,7 +123,7 @@ export function ThemeOrganizerSection({
               id="theme-organizer-select"
               value={targetPresentationId}
               onChange={(e) => setTargetPresentationId(e.target.value)}
-              className="w-full md:w-80 rounded-xl border border-[#E5D7C3] bg-[#FFFDF9] px-3 py-2 text-sm text-[#2B2118]"
+              className="w-full md:w-80 rounded-xl border border-[#E5E7E6] bg-[#FFFFFF] px-3 py-2 text-sm text-[#111827]"
             >
               {presentations.map((pres) => (
                 <option key={pres.id} value={pres.id}>
@@ -141,17 +141,17 @@ export function ThemeOrganizerSection({
                   key={song.id}
                   className={`flex items-center gap-2.5 rounded-xl border px-3 py-2 cursor-pointer transition-colors ${
                     checked
-                      ? "border-[#1F5236] bg-[#E5EFE8]/60"
-                      : "border-[#E5D7C3] bg-[#FFFDF9]"
+                      ? "border-[#1F6B4A] bg-[#EAF4EE]/60"
+                      : "border-[#E5E7E6] bg-[#FFFFFF]"
                   }`}
                 >
                   <input
                     type="checkbox"
                     checked={checked}
                     onChange={() => toggleSong(song.id)}
-                    className="rounded accent-[#1F5236]"
+                    className="rounded accent-[#1F6B4A]"
                   />
-                  <span className="text-xs font-semibold text-[#2B2118] truncate">
+                  <span className="text-xs font-semibold text-[#111827] truncate">
                     {song.title}
                   </span>
                 </label>
@@ -163,7 +163,7 @@ export function ThemeOrganizerSection({
             <button
               type="submit"
               disabled={!targetPresentationId || checkedSongIds.length === 0 || saving}
-              className="px-5 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold disabled:opacity-50"
+              className="px-5 py-2 rounded-full bg-[#1F6B4A] text-white text-xs font-bold disabled:opacity-50"
             >
               {t.themeOrganizer.saveLinks}
             </button>

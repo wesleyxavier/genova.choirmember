@@ -7,6 +7,10 @@ import { SaveSongUseCase } from "@/application/use-cases/manage/save-song.usecas
 import { UploadFileUseCase } from "@/application/use-cases/manage/upload-file.usecase";
 import { ListRepertoireUseCase } from "@/application/use-cases/repertoire/list-repertoire.usecase";
 import { SyncRepertoireFromStorageUseCase } from "@/application/use-cases/repertoire/sync-repertoire-from-storage.usecase";
+import { HttpChoirRepository } from "@/infrastructure/db/http-choir.repository";
+import { HttpNoticeRepository } from "@/infrastructure/db/http-notice.repository";
+import { HttpPresentationRepository } from "@/infrastructure/db/http-presentation.repository";
+import { HttpSongRepository } from "@/infrastructure/db/http-song.repository";
 import { IndexedDbChoirRepository } from "@/infrastructure/db/indexeddb-choir.repository";
 import { IndexedDbPresentationRepository } from "@/infrastructure/db/indexeddb-presentation.repository";
 import { IndexedDbSongRepository } from "@/infrastructure/db/indexeddb-song.repository";
@@ -14,17 +18,20 @@ import { CompositeFileStorage } from "@/infrastructure/storage/composite-file.st
 import { DropboxFileStorage } from "@/infrastructure/storage/dropbox-file.storage";
 import { GoogleDriveFileStorage } from "@/infrastructure/storage/google-drive-file.storage";
 
-export const choirRepository = new IndexedDbChoirRepository();
-export const presentationRepository = new IndexedDbPresentationRepository();
-export const songRepository = new IndexedDbSongRepository();
+export const choirRepository = new HttpChoirRepository(new IndexedDbChoirRepository());
+export const presentationRepository = new HttpPresentationRepository(
+  new IndexedDbPresentationRepository()
+);
+export const songRepository = new HttpSongRepository(new IndexedDbSongRepository());
+export const noticeRepository = new HttpNoticeRepository();
 export const dropboxFileStorage = new DropboxFileStorage();
 export const googleDriveFileStorage = new GoogleDriveFileStorage();
 export const fileStorage = new CompositeFileStorage(
   {
-    dropbox: dropboxFileStorage,
     "google-drive": googleDriveFileStorage,
+    dropbox: dropboxFileStorage,
   },
-  "dropbox"
+  "google-drive"
 );
 
 export const loadHomeUseCase = new LoadHomeUseCase(

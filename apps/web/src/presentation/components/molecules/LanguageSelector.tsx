@@ -29,7 +29,7 @@ export function LanguageSelector() {
             aria-pressed={active}
             className={`rounded-full px-2.5 py-1 text-xs font-bold transition-colors ${
               active
-                ? "bg-[#173F29] text-white"
+                ? "bg-[#14502F] text-white"
                 : "text-white/80 hover:text-white"
             }`}
           >

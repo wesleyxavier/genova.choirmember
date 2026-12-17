@@ -1,129 +1,166 @@
 "use client";
 
 import Link from "next/link";
-import { BookOpen, ChevronRight, Mic, Music, Play, Trophy, Volume2 } from "lucide-react";
-import type { HomeDataDto } from "@/application/use-cases/home/load-home.usecase";
-import type { Song } from "@/domain/entities/choir";
-import { computeSongStatus, summarizeAudioTracks } from "@/domain/services/song.service";
+import { ChevronDown, ChevronRight } from "lucide-react";
+import type { Choir, Notice, Presentation, Song } from "@/domain/entities/choir";
+import { computeSongStatus } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
+import {
+  type ChoristerProfile,
+  formatGreetingByHour,
+} from "@/presentation/lib/api-client";
 
 export interface HomeChoristerSectionProps {
-  data: HomeDataDto;
-  featuredSong: Song | null;
+  choir: Choir;
+  currentPresentation: Presentation | null;
   currentSongs: Song[];
+  activeNotice: Notice | null;
+  profile: ChoristerProfile;
 }
 
 export function HomeChoristerSection({
-  data,
-  featuredSong,
+  choir,
+  currentPresentation,
   currentSongs,
+  activeNotice,
+  profile,
 }: HomeChoristerSectionProps) {
   const { t } = useI18n();
+  const greetingPrefix = formatGreetingByHour(t);
+  const displayName = profile.name?.trim() || t.welcome.choristerFallback;
+  const greetingTitle = `${greetingPrefix}, ${displayName}`;
+
+  const songsCountText = t.presentations.songsCount.replace(
+    "{count}",
+    String(currentSongs.length)
+  );
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-start">
-      <section className="space-y-4">
-        <div className="rounded-2xl bg-[#1F5236] text-white p-5 space-y-4 shadow-md">
-          <p className="text-[11px] font-bold tracking-wider uppercase text-[#E8913A]">
-            {t.home.continueWhereYouLeftOff}
-          </p>
-          <div>
-            <p className="font-serif-hero text-xl font-bold">
-              {featuredSong?.title ?? t.home.noPublishedSongs}
-            </p>
-            <p className="text-xs text-white/75 mt-0.5">
-              {featuredSong
-                ? summarizeAudioTracks(featuredSong.files) || t.common.noAudio
-                : t.home.waitForNewSongs}
-            </p>
-          </div>
-          <div className="h-2 rounded-full bg-white/20 overflow-hidden">
-            <div className="h-full w-1/3 bg-[#E8913A] rounded-full" />
-          </div>
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            title={t.home.studySoonTitle}
-            className="w-full rounded-full bg-[#E8913A]/80 text-[#2B2118] font-bold py-3 px-4 text-sm flex items-center justify-center gap-2 cursor-not-allowed"
+    <div className="flex flex-col gap-4 sm:gap-6">
+      {/* Greeting + Meu naipe pill */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1
+            data-testid="chorister-greeting"
+            className="m-0 text-[24px] sm:text-[28px] font-semibold text-[#111827] leading-tight"
           >
-            <Play className="w-4 h-4" />
-            {t.home.continueStudying}
-          </button>
+            {greetingTitle}
+          </h1>
+          <p className="m-0 mt-0.5 text-[13px] text-[#5F6672]">{choir.name}</p>
         </div>
 
-        <div className="coral-card p-4">
-          <p className="text-xs text-[#6B5B4B] font-semibold">
-            {t.home.nextPresentation}
-          </p>
-          <p className="text-base font-extrabold text-[#2B2118] mt-0.5">
-            {data.currentPresentation?.name ?? t.home.noPresentation}
-          </p>
-        </div>
+        <Link
+          href="/bem-vindo"
+          className="inline-flex items-center gap-1.5 min-h-[36px] px-3 rounded-full border border-[#D1D5DB] bg-white text-[#1F6B4A] text-[13px] font-semibold hover:bg-[#F6F7F6] transition-colors"
+        >
+          <span>
+            {t.home.myVoice}:{" "}
+            {profile.voiceName || t.navV3.noVoiceSelected}
+          </span>
+          <ChevronDown className="w-3 h-3 shrink-0" aria-hidden="true" />
+        </Link>
+      </div>
 
-        <div className="rounded-2xl bg-[#F8E2C2] p-4 flex items-start gap-3">
-          <Volume2 className="w-5 h-5 text-[#E07B2C] shrink-0 mt-0.5" />
-          <div>
-            <p className="text-sm font-bold text-[#2B2118]">
-              {t.home.conductorNoteTitle}
+      <div className="grid grid-cols-1 lg:grid-cols-[1.5fr_1fr] gap-4 sm:gap-6 items-start">
+        <div className="flex flex-col gap-4">
+          {/* Hero Card: Próxima apresentação */}
+          <section className="bg-[#2F7D5B] text-white rounded-[16px] p-[18px] sm:p-6">
+            <p className="m-0 mb-1.5 text-[12px] font-semibold tracking-[0.06em] uppercase text-[#D7E5DC]">
+              {t.home.nextPresentation}
             </p>
-            <p className="text-xs text-[#2B2118]/90 mt-1">
-              {data.choir.conductorNote || t.home.noConductorNote}
-            </p>
-          </div>
-        </div>
-      </section>
+            <h2 className="m-0 mb-1 text-[22px] font-semibold text-white">
+              {currentPresentation?.name ?? t.home.noPresentation}
+            </h2>
+            {currentPresentation && (
+              <p className="m-0 mb-4 text-[13px] text-[#D7E5DC]">
+                {songsCountText}
+              </p>
+            )}
+            <Link
+              href={
+                currentPresentation
+                  ? `/apresentacoes/${currentPresentation.id}`
+                  : "/repertorio"
+              }
+              className="flex items-center justify-center gap-2 min-h-[48px] rounded-[12px] bg-white/15 hover:bg-white/25 text-white text-[15px] font-bold transition-colors"
+            >
+              <span>
+                {currentPresentation ? t.home.viewSongs : t.home.studyRepertoire}
+              </span>
+              <ChevronRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
+          </section>
 
-      <section className="space-y-4">
-        <div className="coral-card p-4">
-          <div className="flex items-center justify-between mb-3">
-            <h2 className="font-serif-hero text-lg font-bold text-[#2B2118]">
+          {/* Recado do regente */}
+          <section className="bg-white border border-[#E5E7E6] rounded-[16px] px-4 py-3.5 sm:px-6 sm:py-5">
+            <div className="flex items-center justify-between gap-2 mb-1">
+              <p className="m-0 text-[13px] font-bold text-[#4B5563]">
+                {t.home.conductorNoteTitle}
+              </p>
+              <Link
+                href="/recados"
+                className="text-[12px] font-semibold text-[#1F6B4A] hover:underline"
+              >
+                {t.common.open}
+              </Link>
+            </div>
+            <p className="m-0 text-[14px] leading-[1.5] text-[#374151] whitespace-pre-wrap break-words">
+              {activeNotice?.text ||
+                choir.conductorNote ||
+                t.home.noConductorNote}
+            </p>
+          </section>
+        </div>
+
+        {/* Novidades */}
+        <section>
+          <div className="flex items-center justify-between mb-2">
+            <h2 className="m-0 text-[16px] font-semibold text-[#111827]">
               {t.home.newsTitle}
             </h2>
             <Link
               href="/repertorio"
-              className="text-xs font-bold text-[#1F5236] hover:underline flex items-center gap-0.5"
+              className="text-[13px] font-semibold text-[#1F6B4A] hover:underline inline-flex items-center gap-1"
             >
-              {t.home.viewRepertoireShort}
-              <ChevronRight className="w-4 h-4" />
+              <span>{t.home.viewRepertoireShort}</span>
+              <ChevronRight className="w-3.5 h-3.5" aria-hidden="true" />
             </Link>
           </div>
-
           {currentSongs.length === 0 ? (
-            <p className="text-xs text-[#6B5B4B]">{t.repertoire.emptyTitle}</p>
+            <div className="bg-white border border-[#E5E7E6] rounded-[14px] px-4 py-4">
+              <p className="m-0 text-[13px] text-[#4B5563]">
+                {t.repertoire.emptyTitle}
+              </p>
+            </div>
           ) : (
-            <ul className="divide-y divide-[#EADDCB]">
-              {currentSongs.slice(0, 4).map((song, idx) => {
+            <ul className="list-none m-0 p-0 bg-white border border-[#E5E7E6] rounded-[14px] overflow-hidden divide-y divide-[#F3F4F3]">
+              {currentSongs.slice(0, 5).map((song, idx) => {
                 const status = computeSongStatus(song);
                 const badgeText =
                   idx === 0
                     ? t.repertoire.badgeNew
                     : status === "ready"
-                      ? t.repertoire.badgeUpdated
+                      ? t.home.audioUpdated
                       : t.repertoire.statusNoAudio;
-
+                const badgeClass =
+                  idx === 0
+                    ? "bg-[#2F7D5B] text-white"
+                    : status === "ready"
+                      ? "bg-[#EAF4EE] text-[#1F6B4A]"
+                      : "bg-[#F1F2F1] text-[#4B5563]";
                 return (
                   <li
                     key={song.id}
-                    className="py-2.5 flex items-center justify-between gap-2"
+                    className="flex justify-between items-center gap-3 px-3.5 py-3"
                   >
-                    <div className="flex items-center gap-2.5 min-w-0">
-                      <Music className="w-4 h-4 text-[#1F5236] shrink-0" />
-                      <div className="min-w-0">
-                        <p className="text-sm font-bold text-[#2B2118] truncate">
-                          {song.title}
-                        </p>
-                        <p className="text-xs text-[#6B5B4B] truncate">
-                          {summarizeAudioTracks(song.files) || t.common.noAudio}
-                        </p>
-                      </div>
-                    </div>
+                    <Link
+                      href={`/repertorio`}
+                      className="text-[14px] font-semibold text-[#111827] hover:text-[#1F6B4A] truncate"
+                    >
+                      {song.title}
+                    </Link>
                     <span
-                      className={`text-[11px] font-bold px-2.5 py-0.5 rounded-full shrink-0 ${
-                        idx === 0
-                          ? "bg-[#E07B2C] text-white"
-                          : "bg-[#F8E2C2] text-[#2B2118]"
-                      }`}
+                      className={`inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[12px] font-semibold whitespace-nowrap shrink-0 ${badgeClass}`}
                     >
                       {badgeText}
                     </span>
@@ -132,38 +169,8 @@ export function HomeChoristerSection({
               })}
             </ul>
           )}
-        </div>
-
-        <div className="grid grid-cols-2 gap-3">
-          <Link href="/repertorio" className="coral-card p-4 hover:bg-[#F1E6D6]">
-            <BookOpen className="w-5 h-5 text-[#1F5236] mb-2" />
-            <p className="text-sm font-bold text-[#2B2118]">{t.nav.repertoire}</p>
-            <p className="text-xs text-[#6B5B4B]">
-              {t.home.allPresentationsSubtitle}
-            </p>
-          </Link>
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            className="coral-card p-4 text-left opacity-55 cursor-not-allowed"
-          >
-            <Mic className="w-5 h-5 text-[#E07B2C] mb-2" />
-            <p className="text-sm font-bold text-[#2B2118]">{t.home.trainNow}</p>
-            <p className="text-xs text-[#6B5B4B]">{t.nav.soon}</p>
-          </button>
-          <button
-            type="button"
-            disabled
-            aria-disabled="true"
-            className="coral-card p-4 text-left opacity-55 cursor-not-allowed"
-          >
-            <Trophy className="w-5 h-5 text-[#E8913A] mb-2" />
-            <p className="text-sm font-bold text-[#2B2118]">{t.nav.challenges}</p>
-            <p className="text-xs text-[#6B5B4B]">{t.nav.soon}</p>
-          </button>
-        </div>
-      </section>
+        </section>
+      </div>
     </div>
   );
 }

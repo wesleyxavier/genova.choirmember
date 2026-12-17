@@ -38,7 +38,7 @@ export function StorageFolderPicker({
     <div className="space-y-1.5">
       <label
         htmlFor={id}
-        className="block text-xs font-bold text-[#2B2118]"
+        className="block text-xs font-bold text-[#111827]"
       >
         {label}
       </label>
@@ -51,7 +51,7 @@ export function StorageFolderPicker({
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder ?? t.manage.presentationFolderPlaceholder}
-          className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+          className="w-full rounded-xl border border-[#E5E7E6] bg-white px-3 py-2 text-sm text-[#111827]"
         />
         <button
           type="button"
@@ -59,7 +59,7 @@ export function StorageFolderPicker({
           title={t.manage.browseFolders}
           onClick={() => setBrowserOpen(true)}
           disabled={!providerId}
-          className="shrink-0 inline-flex items-center gap-1 rounded-xl border border-[#EADDCB] bg-white px-2.5 py-2 text-xs font-bold text-[#2B2118] hover:bg-[#F1E6D6] disabled:opacity-50"
+          className="shrink-0 inline-flex items-center gap-1 rounded-xl border border-[#E5E7E6] bg-white px-2.5 py-2 text-xs font-bold text-[#111827] hover:bg-[#EEF0EF] disabled:opacity-50"
         >
           <FolderOpen className="w-4 h-4" />
           <span className="hidden sm:inline">{t.manage.browseFolders}</span>
@@ -70,7 +70,7 @@ export function StorageFolderPicker({
             aria-label={t.manage.refreshFolders}
             onClick={onRefresh}
             disabled={loading}
-            className="shrink-0 rounded-xl border border-[#EADDCB] bg-white p-2 text-[#2B2118] hover:bg-[#F1E6D6] disabled:opacity-50"
+            className="shrink-0 rounded-xl border border-[#E5E7E6] bg-white p-2 text-[#111827] hover:bg-[#EEF0EF] disabled:opacity-50"
           >
             <RefreshCw className={`w-4 h-4 ${loading ? "animate-spin" : ""}`} />
           </button>
@@ -94,8 +94,8 @@ export function StorageFolderPicker({
                 onClick={() => onChange(folder)}
                 className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[11px] font-bold transition-colors ${
                   selected
-                    ? "border-[#1F5236] bg-[#E5EFE8] text-[#1F5236]"
-                    : "border-[#EADDCB] bg-white text-[#2B2118] hover:bg-[#F1E6D6]"
+                    ? "border-[#1F6B4A] bg-[#EAF4EE] text-[#1F6B4A]"
+                    : "border-[#E5E7E6] bg-white text-[#111827] hover:bg-[#EEF0EF]"
                 }`}
               >
                 <Folder className="w-3 h-3 shrink-0" />

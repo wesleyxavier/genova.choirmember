@@ -35,15 +35,15 @@ export function ManagePresentationForm({
     providers.find((provider) => provider.id === selectedProviderId)?.name ?? null;
 
   return (
-    <div className="rounded-2xl border border-[#EADDCB] bg-[#FCF8F2] p-4 space-y-3">
-      <h3 className="font-serif-hero text-base font-bold text-[#2B2118]">
+    <div className="rounded-2xl border border-[#E5E7E6] bg-[#F6F7F6] p-4 space-y-3">
+      <h3 className="font-serif-hero text-base font-bold text-[#111827]">
         {t.manage.newPresentation}
       </h3>
       <form onSubmit={onSubmit} className="space-y-3">
         <div>
           <label
             htmlFor="presentation-name-input"
-            className="block text-xs font-bold text-[#2B2118] mb-1"
+            className="block text-xs font-bold text-[#111827] mb-1"
           >
             {t.manage.presentationName}
           </label>
@@ -54,7 +54,7 @@ export function ManagePresentationForm({
             value={name}
             onChange={(e) => onNameChange(e.target.value)}
             placeholder={t.manage.presentationPlaceholder}
-            className="w-full rounded-xl border border-[#EADDCB] bg-white px-3 py-2 text-sm text-[#2B2118]"
+            className="w-full rounded-xl border border-[#E5E7E6] bg-white px-3 py-2 text-sm text-[#111827]"
           />
         </div>
 
@@ -71,7 +71,7 @@ export function ManagePresentationForm({
         />
 
         {selectedProviderName ? (
-          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#E5EFE8] px-3 py-1 text-[11px] font-bold text-[#1F5236]">
+          <div className="inline-flex items-center gap-1.5 rounded-full bg-[#EAF4EE] px-3 py-1 text-[11px] font-bold text-[#1F6B4A]">
             <HardDrive className="w-3.5 h-3.5" />
             <span>
               {t.manage.activeGlobalProvider}: {selectedProviderName}
@@ -89,7 +89,7 @@ export function ManagePresentationForm({
         <button
           type="submit"
           disabled={!canCreatePresentation}
-          className="w-full inline-flex items-center justify-center gap-1.5 rounded-full bg-[#1F5236] px-4 py-2 text-xs font-bold text-white hover:bg-[#173F29] disabled:opacity-50"
+          className="w-full inline-flex items-center justify-center gap-1.5 rounded-full bg-[#1F6B4A] px-4 py-2 text-xs font-bold text-white hover:bg-[#14502F] disabled:opacity-50"
         >
           <Check className="w-3.5 h-3.5" />
           {t.common.save}

@@ -1,7 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
+import { requireConductorSession } from "@/lib/auth/regente";
 import { dropboxUploadController } from "@/server/di/storage.container";
 
 export async function POST(request: NextRequest) {
+  const authError = await requireConductorSession(request);
+  if (authError) return authError;
+
   const formData = await request.formData();
   const path = formData.get("path")?.toString();
   const file = formData.get("file");

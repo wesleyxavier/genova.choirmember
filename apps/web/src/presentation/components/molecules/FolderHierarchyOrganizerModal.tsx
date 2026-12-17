@@ -232,7 +232,7 @@ export function FolderHierarchyOrganizerModal({
   ) {
     if (pdfs.length === 0) {
       return (
-        <p className="text-xs text-[#6B5B4B] italic">
+        <p className="text-xs text-[#4B5563] italic">
           {t.folderImport.emptyPdfSection}
         </p>
       );
@@ -254,9 +254,9 @@ export function FolderHierarchyOrganizerModal({
               setDragPayload(payload);
               e.dataTransfer?.setData("application/json", JSON.stringify(payload));
             }}
-            className="flex items-center gap-2 bg-[#FFFDF9] border border-[#E5D7C3] rounded-xl px-2.5 py-1.5 cursor-grab"
+            className="flex items-center gap-2 bg-[#FFFFFF] border border-[#E5E7E6] rounded-xl px-2.5 py-1.5 cursor-grab"
           >
-            <GripVertical className="w-3.5 h-3.5 text-[#6B5B4B] shrink-0" />
+            <GripVertical className="w-3.5 h-3.5 text-[#4B5563] shrink-0" />
             <input
               type="text"
               value={pdf.fileName}
@@ -264,7 +264,7 @@ export function FolderHierarchyOrganizerModal({
                 handlePdfNameChange(bucket, pdf.id, e.target.value)
               }
               aria-label={pdf.fileName}
-              className="flex-1 bg-transparent text-xs font-medium text-[#2B2118] focus:outline-none"
+              className="flex-1 bg-transparent text-xs font-medium text-[#111827] focus:outline-none"
             />
           </div>
         ))}
@@ -284,11 +284,11 @@ export function FolderHierarchyOrganizerModal({
           <div>
             <h2
               id="folder-organizer-title"
-              className="font-bold text-lg text-[#2B2118]"
+              className="font-bold text-lg text-[#111827]"
             >
               {t.folderImport.modalTitle}
             </h2>
-            <p className="text-xs text-[#6B5B4B] mt-0.5">
+            <p className="text-xs text-[#4B5563] mt-0.5">
               {t.folderImport.dragHint}
             </p>
           </div>
@@ -296,7 +296,7 @@ export function FolderHierarchyOrganizerModal({
             type="button"
             onClick={onClose}
             aria-label={t.common.close}
-            className="p-1.5 rounded-full hover:bg-[#E5EFE8] text-[#2B2118]"
+            className="p-1.5 rounded-full hover:bg-[#EAF4EE] text-[#111827]"
           >
             <X className="w-4 h-4" />
           </button>
@@ -304,7 +304,7 @@ export function FolderHierarchyOrganizerModal({
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div className="space-y-1.5">
-            <span className="text-xs font-bold text-[#2B2118] block">
+            <span className="text-xs font-bold text-[#111827] block">
               {t.folderImport.modeLabel}
             </span>
             <div className="flex gap-2">
@@ -313,8 +313,8 @@ export function FolderHierarchyOrganizerModal({
                 onClick={() => handleModeChange("theme")}
                 className={`px-3 py-1.5 rounded-full text-xs font-bold transition-colors ${
                   tree.mode === "theme"
-                    ? "bg-[#1F5236] text-white"
-                    : "bg-[#F1E6D6] text-[#2B2118]"
+                    ? "bg-[#1F6B4A] text-white"
+                    : "bg-[#EEF0EF] text-[#111827]"
                 }`}
               >
                 {t.folderImport.modeTheme}
@@ -324,8 +324,8 @@ export function FolderHierarchyOrganizerModal({
                 onClick={() => handleModeChange("standalone")}
                 className={`px-3 py-1.5 rounded-full text-xs font-bold transition-colors ${
                   tree.mode === "standalone"
-                    ? "bg-[#1F5236] text-white"
-                    : "bg-[#F1E6D6] text-[#2B2118]"
+                    ? "bg-[#1F6B4A] text-white"
+                    : "bg-[#EEF0EF] text-[#111827]"
                 }`}
               >
                 {t.folderImport.modeStandalone}
@@ -336,7 +336,7 @@ export function FolderHierarchyOrganizerModal({
           <div>
             <label
               htmlFor="root-folder-name-input"
-              className="text-xs font-bold text-[#2B2118] block mb-1"
+              className="text-xs font-bold text-[#111827] block mb-1"
             >
               {t.folderImport.rootFolderLabel}
             </label>
@@ -345,7 +345,7 @@ export function FolderHierarchyOrganizerModal({
               type="text"
               value={tree.rootFolderName}
               onChange={(e) => handleRootFolderChange(e.target.value)}
-              className="w-full rounded-xl border border-[#E5D7C3] bg-[#FFFDF9] px-3 py-2 text-sm text-[#2B2118]"
+              className="w-full rounded-xl border border-[#E5E7E6] bg-[#FFFFFF] px-3 py-2 text-sm text-[#111827]"
             />
           </div>
         </div>
@@ -374,9 +374,9 @@ export function FolderHierarchyOrganizerModal({
               data-testid="dropzone-lyrics"
               onDragOver={(e) => e.preventDefault()}
               onDrop={(e) => handleDropPdf(e, "lyrics")}
-              className="rounded-2xl border border-dashed border-[#B7CCB9] bg-[#F8F1E6] p-3.5 space-y-2.5"
+              className="rounded-2xl border border-dashed border-[#D1D5DB] bg-[#F6F7F6] p-3.5 space-y-2.5"
             >
-              <h3 className="text-xs font-extrabold uppercase tracking-wide text-[#1F5236]">
+              <h3 className="text-xs font-extrabold uppercase tracking-wide text-[#1F6B4A]">
                 {t.folderImport.lyricsSectionTitle}
               </h3>
               {renderPdfList(tree.lyricsPdfs, "lyrics")}
@@ -386,9 +386,9 @@ export function FolderHierarchyOrganizerModal({
               data-testid="dropzone-sheets"
               onDragOver={(e) => e.preventDefault()}
               onDrop={(e) => handleDropPdf(e, "sheet")}
-              className="rounded-2xl border border-dashed border-[#B7CCB9] bg-[#F8F1E6] p-3.5 space-y-2.5"
+              className="rounded-2xl border border-dashed border-[#D1D5DB] bg-[#F6F7F6] p-3.5 space-y-2.5"
             >
-              <h3 className="text-xs font-extrabold uppercase tracking-wide text-[#1F5236]">
+              <h3 className="text-xs font-extrabold uppercase tracking-wide text-[#1F6B4A]">
                 {t.folderImport.sheetsSectionTitle}
               </h3>
               {renderPdfList(tree.sheetPdfs, "sheet")}
@@ -398,13 +398,13 @@ export function FolderHierarchyOrganizerModal({
 
         <div className="space-y-3">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="font-bold text-sm text-[#2B2118]">
+            <h3 className="font-bold text-sm text-[#111827]">
               {t.folderImport.songFoldersTitle} ({tree.songs.length})
             </h3>
             <button
               type="button"
               onClick={handleAddSongFolder}
-              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#E5EFE8] text-[#1F5236] hover:bg-[#D5E6DA] text-xs font-bold transition-colors"
+              className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#EAF4EE] text-[#1F6B4A] hover:bg-[#DCEEE3] text-xs font-bold transition-colors"
             >
               <FolderPlus className="w-3.5 h-3.5" />
               {t.folderImport.newSongFolderButton}
@@ -418,25 +418,25 @@ export function FolderHierarchyOrganizerModal({
                 data-testid={`song-folder-${song.id}`}
                 onDragOver={(e) => e.preventDefault()}
                 onDrop={(e) => handleDropTrack(e, song.id)}
-                className="rounded-2xl border border-[#E5D7C3] bg-[#FFFDF9] p-4 space-y-3"
+                className="rounded-2xl border border-[#E5E7E6] bg-[#FFFFFF] p-4 space-y-3"
               >
                 <div className="flex items-center gap-2">
-                  <Music className="w-4 h-4 text-[#1F5236] shrink-0" />
+                  <Music className="w-4 h-4 text-[#1F6B4A] shrink-0" />
                   <input
                     type="text"
                     value={song.title}
                     onChange={(e) => handleSongTitleChange(song.id, e.target.value)}
                     aria-label={`${t.folderImport.songTitleLabel}: ${song.title}`}
-                    className="flex-1 rounded-lg border border-[#E5D7C3] bg-[#F8F1E6] px-2.5 py-1 text-sm font-bold text-[#2B2118]"
+                    className="flex-1 rounded-lg border border-[#E5E7E6] bg-[#F6F7F6] px-2.5 py-1 text-sm font-bold text-[#111827]"
                   />
                 </div>
-                <p className="text-[11px] text-[#6B5B4B]">
+                <p className="text-[11px] text-[#4B5563]">
                   {song.folderName}/
                 </p>
 
                 {tree.mode === "standalone" && (song.pdfs?.length ?? 0) > 0 && (
                   <div className="space-y-1.5">
-                    <p className="text-[11px] font-bold text-[#6B5B4B]">
+                    <p className="text-[11px] font-bold text-[#4B5563]">
                       {t.folderImport.songPdfsLabel}
                     </p>
                     {(song.pdfs ?? []).map((pdf) => (
@@ -448,18 +448,18 @@ export function FolderHierarchyOrganizerModal({
                           handleSongPdfNameChange(song.id, pdf.id, e.target.value)
                         }
                         aria-label={pdf.fileName}
-                        className="w-full rounded-lg border border-[#E5D7C3] bg-[#F8F1E6] px-2.5 py-1 text-xs text-[#2B2118]"
+                        className="w-full rounded-lg border border-[#E5E7E6] bg-[#F6F7F6] px-2.5 py-1 text-xs text-[#111827]"
                       />
                     ))}
                   </div>
                 )}
 
                 <div className="space-y-1.5">
-                  <p className="text-[11px] font-bold text-[#6B5B4B]">
+                  <p className="text-[11px] font-bold text-[#4B5563]">
                     {t.folderImport.tracksLabel}
                   </p>
                   {song.tracks.length === 0 ? (
-                    <p className="text-xs text-[#6B5B4B] italic border border-dashed border-[#E5D7C3] rounded-xl px-3 py-2">
+                    <p className="text-xs text-[#4B5563] italic border border-dashed border-[#E5E7E6] rounded-xl px-3 py-2">
                       {t.folderImport.emptyTracks}
                     </p>
                   ) : (
@@ -481,15 +481,15 @@ export function FolderHierarchyOrganizerModal({
                               JSON.stringify(payload)
                             );
                           }}
-                          className="flex items-center justify-between gap-2 rounded-xl border border-[#E5D7C3] bg-[#F8F1E6] px-2.5 py-1.5 cursor-grab"
+                          className="flex items-center justify-between gap-2 rounded-xl border border-[#E5E7E6] bg-[#F6F7F6] px-2.5 py-1.5 cursor-grab"
                         >
                           <div className="flex items-center gap-2 min-w-0">
-                            <GripVertical className="w-3.5 h-3.5 text-[#6B5B4B] shrink-0" />
-                            <span className="text-xs font-medium text-[#2B2118] truncate">
+                            <GripVertical className="w-3.5 h-3.5 text-[#4B5563] shrink-0" />
+                            <span className="text-xs font-medium text-[#111827] truncate">
                               {track.standardizedFileName}
                             </span>
                           </div>
-                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#E5EFE8] text-[#1F5236] shrink-0">
+                          <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-[#EAF4EE] text-[#1F6B4A] shrink-0">
                             {t.audioLabels[track.label] ?? track.label}
                           </span>
                         </div>
@@ -502,11 +502,11 @@ export function FolderHierarchyOrganizerModal({
           </div>
         </div>
 
-        <div className="flex items-center justify-end gap-3 pt-2 border-t border-[#E5D7C3]">
+        <div className="flex items-center justify-end gap-3 pt-2 border-t border-[#E5E7E6]">
           <button
             type="button"
             onClick={onClose}
-            className="px-4 py-2 rounded-full bg-[#F1E6D6] text-[#2B2118] text-xs font-bold"
+            className="px-4 py-2 rounded-full bg-[#EEF0EF] text-[#111827] text-xs font-bold"
           >
             {t.common.cancel}
           </button>
@@ -514,7 +514,7 @@ export function FolderHierarchyOrganizerModal({
             type="button"
             disabled={!validation.valid || importing}
             onClick={() => void onConfirm(tree)}
-            className="px-5 py-2 rounded-full bg-[#1F5236] text-white text-xs font-bold disabled:opacity-50"
+            className="px-5 py-2 rounded-full bg-[#1F6B4A] text-white text-xs font-bold disabled:opacity-50"
           >
             {importing
               ? t.folderImport.importing

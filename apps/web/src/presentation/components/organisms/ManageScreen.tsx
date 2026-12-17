@@ -400,7 +400,7 @@ export function ManageScreen() {
   }
 
   return (
-    <div className="min-h-screen bg-[#F8F1E6] pb-20 md:pb-10">
+    <div className="min-h-screen bg-[#F6F7F6] pb-20 md:pb-10">
       <ScreenHeader
         active="manage"
         role={role}
@@ -408,7 +408,7 @@ export function ManageScreen() {
       />
 
       <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 space-y-5">
-        <h1 className="font-serif-hero text-2xl font-bold text-[#2B2118]">
+        <h1 className="font-serif-hero text-2xl font-bold text-[#111827]">
           {t.manage.title}
         </h1>
 
@@ -455,8 +455,8 @@ export function ManageScreen() {
                     onClick={() => setActiveTab(tab.id)}
                     className={`px-4 py-2 rounded-full text-xs font-bold transition-colors ${
                       isActive
-                        ? "bg-[#1F5236] text-white"
-                        : "bg-[#F1E6D6] text-[#2B2118] hover:bg-[#EADDCB]"
+                        ? "bg-[#1F6B4A] text-white"
+                        : "bg-[#EEF0EF] text-[#111827] hover:bg-[#E5E7E6]"
                     }`}
                   >
                     {tab.label}
@@ -516,14 +516,14 @@ export function ManageScreen() {
             {activeTab === "import" && (
               <section className="coral-card p-6 space-y-4">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#E5EFE8] flex items-center justify-center shrink-0">
-                    <FolderUp className="w-5 h-5 text-[#1F5236]" />
+                  <div className="w-10 h-10 rounded-full bg-[#EAF4EE] flex items-center justify-center shrink-0">
+                    <FolderUp className="w-5 h-5 text-[#1F6B4A]" />
                   </div>
                   <div className="space-y-1">
-                    <h2 className="font-serif-hero text-lg font-bold text-[#2B2118]">
+                    <h2 className="font-serif-hero text-lg font-bold text-[#111827]">
                       {t.manage.importSectionTitle}
                     </h2>
-                    <p className="text-sm text-[#6B5B4B]">
+                    <p className="text-sm text-[#4B5563]">
                       {t.manage.importSectionDescription}
                     </p>
                   </div>
@@ -542,7 +542,7 @@ export function ManageScreen() {
                   <button
                     type="button"
                     onClick={() => folderInputRef.current?.click()}
-                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1F5236] text-white text-xs font-bold hover:brightness-110 transition"
+                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1F6B4A] text-white text-xs font-bold hover:brightness-110 transition"
                   >
                     <FolderUp className="w-4 h-4" />
                     {t.folderImport.selectFolderButton}
