@@ -1,4 +1,4 @@
-import { DomainError } from "@/domain/errors/domain.error";
+import { DomainError } from "@/shared/domain/errors/domain.error";
 
 export class RepositoryConflictError extends DomainError {
   readonly status = 409;

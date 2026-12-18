@@ -1,0 +1,913 @@
+# Graph Report - fix-seguranca-e-upload-com-fallback  (2026-12-18)
+
+## Corpus Check
+- 372 files · ~254,738 words
+- Verdict: corpus is large enough that graph structure adds value.
+
+## Summary
+- 2343 nodes · 4689 edges · 213 communities (170 shown, 43 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 20 edges (avg confidence: 0.62)
+- Token cost: 0 input · 0 output
+
+## Graph Freshness
+- Built from commit: `1475afc2`
+- Run `git rev-parse HEAD` and compare to check if the graph is stale.
+- Run `graphify update .` after code changes (no API cost).
+
+## Community Hubs (Navigation)
+- PRD — Kit de Ensaio do Coral
+- design-system.md
+- Kit de Ensaio do Coral — IPB
+- Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA
+- Telas
+- Etapa 1 — Requisitos funcionais
+- Métricas, riscos e questões em aberto
+- choir.constants.ts
+- ADDED Requirements
+- ADDED Requirements
+- idbPut
+- compilerOptions
+- getDb
+- constructor
+- clone
+- scripts
+- cachedResponseWillBeUsed
+- layout.tsx
+- _awaitComplete
+- index.ts
+- next.config.ts
+- sw.ts
+- PdfViewer.tsx
+- next-env.d.ts
+- postcss.config.mjs
+- etapa1.spec.ts
+- playwright.config.ts
+- concept.md
+- ADDED Requirements
+- acesso-e-seguranca Specification
+- repertorio-e-estudo Specification
+- scripts
+- ADDED Requirements
+- ADDED Requirements
+- Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)
+- Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
+- scripts
+- container.ts
+- useI18n
+- getDb
+- IStorageGateway
+- google-drive-api.gateway.ts
+- presentation-sync.client.ts
+- delete
+- concept.md
+- concept.md
+- concept.md
+- storage-provider.entity.ts
+- RepertoireScreen.tsx
+- ADDED Requirements
+- ADDED Requirements
+- tasks.md
+- tasks.md
+- DropboxApiGateway
+- Proposal — Suite E2E para Criação de Dados de Teste
+- ADDED Requirements
+- Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos
+- Proposal — Remover Mocks Estáticos e Integrar Dropbox API
+- tasks.md
+- UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)
+- use-cases.md
+- Proposal — Restaurar Design Completo "Alvorada Arcade"
+- tasks.md
+- design.md
+- use-cases.md
+- design.md
+- ux-design.md
+- design.md
+- ux-design.md
+- manage-upload-ux Specification
+- ListStorageProvidersUseCase
+- use-cases.md
+- ux-design.md
+- ux-design.md
+- design.md
+- ux-design.md
+- use-cases.md
+- ux-design.md
+- ADDED Requirements
+- design.md
+- ux-design.md
+- google-drive.spec.ts
+- tasks.md
+- tasks.md
+- use-cases.md
+- concept.md
+- design.md
+- ux-design.md
+- concept.md
+- design.md
+- use-cases.md
+- concept.md
+- design.md
+- Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar
+- ux-design.md
+- use-cases.md
+- IndexedDbFileStorage
+- concept.md
+- Proposal — Ações e Sincronização na Tela de Repertório
+- concept.md
+- design.md
+- use-cases.md
+- ux-design.md
+- repertoire-actions.spec.ts
+- design.md
+- ux-design.md
+- manage-upload-ux.spec.ts
+- container.ts
+- use-storage-providers.ts
+- CompositeFileStorage
+- ADDED Requirements
+- DropboxFileStorage
+- Song
+- RepertoireScreen.tsx
+- import-folder-and-themes.spec.ts
+- choir.ts
+- save-song.usecase.ts
+- choir.constants.ts
+- google-drive-api.gateway.ts
+- sync-repertoire-from-storage.usecase.ts
+- Presentation
+- container.ts
+- Requirements
+- ADDED Requirements
+- tasks.md
+- SongViewerModal.tsx
+- Proposal — Menu Consistente, Configurações Globais de Storage e Abas em Gerenciar
+- design.md
+- settings-and-tabs.spec.ts
+- opus-wasm.encoder.ts
+- mongodb-repositories.spec.ts
+- route.ts
+- MongoSongRepository
+- mongodb-drive-connection.repository.ts
+- Etapas de Implementação (Ordem Reordenada)
+- page.tsx
+- route.ts
+- LocalDiskStorageGateway
+- Notice
+- ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO
+- page.tsx
+- MongoChoirRepository
+- tasks.md
+- Casos de Uso — Kit de Ensaio v3 (Etapa 1 Completa)
+- concept.md
+- Requirement: Persistência server-side no MongoDB Atlas
+- lib.rs
+- Telas
+- collect_c_files
+- Kit de Ensaio do Coral — Casos de uso para testes E2E (Etapa 1)
+- proposal.md
+- Requirement: Autenticação do Regente por PIN via iron-session
+- MongoRateLimitStore
+- Etapa 1 — Requisitos funcionais
+- design.md
+- Requirement: Naipes cadastráveis e perfil do coral em Configurações
+- Requirement: Importação com revisão e conversão Opus via Rust WebAssembly
+- handleApiError
+- useI18n
+- song.service.ts
+- devDependencies
+- api-client.ts
+- storage.container.ts
+- IPresentationRepository
+- opus-wasm.encoder.ts
+- sw.js
+- Choir
+- Use cases
+- ISongRepository
+- GoogleDriveApiGateway
+- IStorageGateway
+- useI18n
+- ADDED Requirements
+- MongoSongRepository
+- compilerOptions
+- normalizeSearchText
+- http-repositories.spec.ts
+- handle
+- container.ts
+- getDb
+- Tasks
+- route.spec.ts
+- IImportStaging
+- DropboxApiGateway
+- PRD — Kit de Ensaio do Coral
+- constructor
+- Decisions
+- ADDED Requirements
+- ADDED Requirements
+- Auditoria: código atual × PRD v4 × design novo (Etapa 1)
+- ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO
+- proposal.md
+- concept.md
+- Telas
+- route.ts
+- MODIFIED Requirements
+- REMOVED Requirements
+- REMOVED Requirements
+- REMOVED Requirements
+- REMOVED Requirements
+- REMOVED Requirements
+- REMOVED Requirements
+
+## God Nodes (most connected - your core abstractions)
+1. `Song` - 105 edges
+2. `useI18n()` - 93 edges
+3. `Presentation` - 73 edges
+4. `Choir` - 34 edges
+5. `ISongRepository` - 33 edges
+6. `GoogleDriveApiGateway` - 27 edges
+7. `IPresentationRepository` - 27 edges
+8. `useUserRole()` - 26 edges
+9. `IStorageGateway` - 26 edges
+10. `MongoSongRepository` - 26 edges
+
+## Surprising Connections (you probably didn't know these)
+- `runImportJob()` --indirect_call--> `file()`  [INFERRED]
+  apps/web/src/client/presentation/lib/import-job.client.ts → apps/web/src/shared/domain/services/home.service.spec.ts
+- `matchesFilter()` --indirect_call--> `v()`  [INFERRED]
+  apps/web/src/server/infrastructure/db/mongodb-repositories.spec.ts → apps/web/public/sw.js
+- `sessionCookie()` --calls--> `buildRegenteSessionOptions()`  [EXTRACTED]
+  apps/web/src/app/api/files/files-routes.spec.ts → apps/web/src/server/auth/session-edge.ts
+- `FileStatus()` --calls--> `useI18n()`  [EXTRACTED]
+  apps/web/src/client/presentation/components/molecules/ImportSongProgressList.tsx → apps/web/src/client/i18n/use-i18n.ts
+- `PresentationCard()` --calls--> `useI18n()`  [EXTRACTED]
+  apps/web/src/client/presentation/components/molecules/PresentationCard.tsx → apps/web/src/client/i18n/use-i18n.ts
+
+## Import Cycles
+- None detected.
+
+## Communities (213 total, 43 thin omitted)
+
+### Community 0 - "PRD — Kit de Ensaio do Coral"
+Cohesion: 0.09
+Nodes (41): createSongPdfFile(), doesPdfMatchSong(), ImportFolderInput, stripPdfExtension(), UploadedPdfRef, DragPayload, FolderHierarchyOrganizerModal(), FolderHierarchyOrganizerModalProps (+33 more)
+
+### Community 1 - "design-system.md"
+Cohesion: 0.17
+Nodes (12): Como rodar localmente, Convenções, Estrutura do repositório, Identidade visual, Kit de Ensaio do Coral — IPB, O que o app faz, Pacote de treino (etapa 2), Pré-requisitos (+4 more)
+
+### Community 2 - "Kit de Ensaio do Coral — IPB"
+Cohesion: 0.09
+Nodes (45): MaterialChip(), HomeChoristerNewsList(), HomeChoristerNextCard(), HomeChoristerNoticeCard(), HomeConductorAside(), HomeNextPresentationCard(), HomeChoristerView(), HomeConductorView() (+37 more)
+
+### Community 3 - "Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA"
+Cohesion: 0.08
+Nodes (10): createHandlerBoundToUrl(), deleteEntry(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popEntry() (+2 more)
+
+### Community 5 - "Etapa 1 — Requisitos funcionais"
+Cohesion: 0.21
+Nodes (20): c(), cacheMatch(), cachePut(), _ensureResponseSafeToCache(), fetch(), fetchAndCachePut(), findMatchingRoute(), getCacheKey() (+12 more)
+
+### Community 6 - "Métricas, riscos e questões em aberto"
+Cohesion: 0.06
+Nodes (34): dependencies, iron-session, lucide-react, mongodb, next, pdfjs-dist, react, react-dom (+26 more)
+
+### Community 7 - "choir.constants.ts"
+Cohesion: 0.09
+Nodes (6): DeleteSongPermanentlyUseCase, CompositeFileStorage, DropboxFileStorage, GoogleDriveFileStorage, MemoryFileStorage, IFileStorage
+
+### Community 9 - "ADDED Requirements"
+Cohesion: 0.10
+Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+11 more)
+
+### Community 10 - "idbPut"
+Cohesion: 0.24
+Nodes (4): FileAudience, GetSongFileUseCase, SongFileAccessSources, OpenedFile
+
+### Community 11 - "compilerOptions"
+Cohesion: 0.12
+Nodes (16): 1. Início (`/`), 2. Repertório (`/repertorio`), 3. Gerenciar Repertório (`/gerenciar`), Arquitetura de Pastas da Apresentação e Camadas (Clean Architecture + DIP), Componentes & Ações, Componentes & Ações, Componentes & Ações, Estados da Tela (+8 more)
+
+### Community 12 - "getDb"
+Cohesion: 0.12
+Nodes (15): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+7 more)
+
+### Community 13 - "constructor"
+Cohesion: 0.20
+Nodes (12): addToPrecacheList(), constructor(), delete(), deleteCacheAndMetadata(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), h(), handleActivate() (+4 more)
+
+### Community 14 - "clone"
+Cohesion: 0.24
+Nodes (10): _addRequest(), clone(), fromRequest(), popRequest(), pushRequest(), _removeRequest(), replayRequests(), shiftRequest() (+2 more)
+
+### Community 15 - "scripts"
+Cohesion: 0.17
+Nodes (11): 0. Branch, 1.1 Commit Group 1, 1. Limpeza Legacy & Camada `domain/` + Interfaces DIP, 2.1 Commit Group 2, 2. Camadas `application/`, `infrastructure/` (`IndexedDB`) e `di/`, 3.1 Commit Group 3, 3. Telas `presentation/` + `app/` Fiéis aos Prints ("Alvorada Arcade"), 4.1 Commit Group 4 (+3 more)
+
+### Community 16 - "cachedResponseWillBeUsed"
+Cohesion: 0.22
+Nodes (11): _addSyncListener(), cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), handleCache(), _isResponseDateFresh() (+3 more)
+
+### Community 17 - "layout.tsx"
+Cohesion: 0.12
+Nodes (27): handleOpusWorkerMessage(), OpusWorkerRequest, OpusWorkerResponse, buildOggPage(), buildOpusHead(), buildOpusTags(), computeOggCrc32(), concatUint8Arrays() (+19 more)
+
+### Community 18 - "_awaitComplete"
+Cohesion: 0.40
+Nodes (6): _awaitComplete(), destroy(), doneWaiting(), _getResponse(), handleAll(), runCallbacks()
+
+### Community 19 - "index.ts"
+Cohesion: 0.08
+Nodes (42): POST(), POST(), POST(), GET(), makeAuthedRequest(), {
+  mockDeleteStorage,
+  mockFindById,
+  mockFindByIds,
+  mockListExpiredTrash,
+  mockDeletePermanently,
+}, ClientSessionState, CONDUCTOR_ONLY_PREFIXES (+34 more)
+
+### Community 21 - "sw.ts"
+Cohesion: 0.11
+Nodes (16): keyContext, { mockAttach, mockGet }, sessionCookie(), songContext, GET(), POST(), textField(), choirCaching (+8 more)
+
+### Community 22 - "PdfViewer.tsx"
+Cohesion: 0.20
+Nodes (9): painel-do-regente Specification, Purpose, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira), Requirement: Layout Mestre-Detalhe de Gerenciar Repertório, Requirements, Scenario: Criar ou editar apresentação (`atual` / `passado` + link Drive), Scenario: Regente exclui música permanentemente (+1 more)
+
+### Community 26 - "etapa1.spec.ts"
+Cohesion: 0.15
+Nodes (13): ImportHistoryContent(), ImportReviewContent(), broadcastSession(), cachedSession, clearClientSession(), hasUnsavedChanges(), setConductorAuthenticated(), setSessionAuthenticated() (+5 more)
+
+### Community 29 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 30 - "ADDED Requirements"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira), Requirement: Layout Mestre-Detalhe de Gerenciar Repertório, Scenario: Criar ou editar apresentação (`atual` / `passado` + link Drive), Scenario: Regente exclui música permanentemente, Scenario: Regente sobe PDF e áudios no IndexedDB, Spec — Painel do Regente / Gerenciar Repertório (Etapa 1 — Fase Atual)
+
+### Community 31 - "acesso-e-seguranca Specification"
+Cohesion: 0.22
+Nodes (8): acesso-e-seguranca Specification, Purpose, Requirement: Entrada Direta no App e Alternância de Papel por Variável de Ambiente, Requirement: Menus Futuros Visíveis e Desabilitados, Requirements, Scenario: Acesso em modo coralista via variável de ambiente, Scenario: Acesso em modo regente (padrão), Scenario: Tentativa de clicar em tela futura desabilitada
+
+### Community 32 - "repertorio-e-estudo Specification"
+Cohesion: 0.22
+Nodes (8): Purpose, repertorio-e-estudo Specification, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Requirements, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente
+
+### Community 33 - "scripts"
+Cohesion: 0.10
+Nodes (23): fredoka, inter, metadata, viewport, DICTIONARIES, I18nContext, I18nContextValue, I18nProvider() (+15 more)
+
+### Community 34 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Entrada Direta no App e Alternância de Papel por Variável de Ambiente, Requirement: Menus Futuros Visíveis e Desabilitados, Scenario: Acesso em modo coralista via variável de ambiente, Scenario: Acesso em modo regente (padrão), Scenario: Tentativa de clicar em tela futura desabilitada, Spec — Acesso e Segurança (Etapa 1 — Fase Atual Sem Login)
+
+### Community 35 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente, Spec — Início e Repertório por Apresentações (Etapa 1 — Fase Atual)
+
+### Community 36 - "Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`)"
+Cohesion: 0.33
+Nodes (5): Impact, Out of Scope, Proposal — Etapa 1: Hub de Repertório (`genova.choirmember`), What Changes, Why
+
+### Community 37 - "Design — Etapa 1: Hub de Repertório (`genova.choirmember`)"
+Cohesion: 0.50
+Nodes (3): Arquitetura Geral (Clean Architecture + Inversão de Dependência), Design — Etapa 1: Hub de Repertório (`genova.choirmember`), Estratégia de Testes (Obrigatória por `openspec/config.yaml`)
+
+### Community 38 - "scripts"
+Cohesion: 0.20
+Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more)
+
+### Community 40 - "useI18n"
+Cohesion: 0.11
+Nodes (13): normalizeName(), SavePresentationUseCase, RepertoireDataDto, HttpPresentationRepository, IndexedDbPresentationRepository, RepertoireFiltersProps, ManageData, PresentationFormModalProps (+5 more)
+
+### Community 41 - "getDb"
+Cohesion: 0.18
+Nodes (13): addEntry(), get(), getAllEntriesByQueueName(), getDb(), getEntryCountByQueueName(), getFirstEntryId(), _getId(), getTimestamp() (+5 more)
+
+### Community 42 - "IStorageGateway"
+Cohesion: 0.09
+Nodes (22): CreateStorageFolderUseCase, DownloadStorageFileUseCase, ListStorageFilesUseCase, createFolderController, createFolderUseCasesByProvider, downloadUseCasesByProvider, dropboxGateway, dropboxUploadController (+14 more)
+
+### Community 43 - "google-drive-api.gateway.ts"
+Cohesion: 0.20
+Nodes (9): folder-import-and-themes Specification, Purpose, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Requirements, Scenario: Alerta quando música avulsa não tem letra nem partitura, Scenario: Editar, criar pasta e arrastar faixa no modal (+1 more)
+
+### Community 44 - "presentation-sync.client.ts"
+Cohesion: 0.13
+Nodes (17): ImportUpload, RunImportJobDeps, RunImportJobResult, RunImportJobUseCase, createHarness(), makeSong(), songWithFiles(), FileStatus() (+9 more)
+
+### Community 47 - "delete"
+Cohesion: 0.12
+Nodes (10): ImportFolderUseCase, LinkSongsToPresentationInput, LinkSongsToPresentationUseCase, SaveSongUseCase, UploadFileUseCase, HttpSongRepository, SaveSongDto, SongFile (+2 more)
+
+### Community 48 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 49 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 50 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 52 - "RepertoireScreen.tsx"
+Cohesion: 0.27
+Nodes (9): decryptRefreshToken(), encryptRefreshToken(), MongoDriveConnectionRepository, resolveEncryptionKey(), toDriveConnection(), RateLimitDocument, createFakeCollection(), matchesFilter() (+1 more)
+
+### Community 53 - "ADDED Requirements"
+Cohesion: 0.22
+Nodes (8): Purpose, Requirement: Configurador de Provedores de Storage, Requirement: Integração Dropbox API v2 e Sync via Web Worker + Rust WASM (`worker/`), Requirement: Remoção de Mocks Estáticos, Requirements, Scenario: Nenhum provedor configurado, Scenario: Primeira abertura com banco vazio, storage-dropbox Specification
+
+### Community 54 - "ADDED Requirements"
+Cohesion: 0.25
+Nodes (7): ADDED Requirements, Requirement: Configurador de Provedores de Storage, Requirement: Integração Dropbox API v2 e Sync via Web Worker + Rust WASM (`worker/`), Requirement: Remoção de Mocks Estáticos, Scenario: Nenhum provedor configurado, Scenario: Primeira abertura com banco vazio, Spec — Storage Dropbox, Configurador e Sync em Background
+
+### Community 55 - "tasks.md"
+Cohesion: 0.25
+Nodes (7): code-standards-and-i18n Specification, Purpose, Requirement: Componentização Atômica React, Requirement: Nomenclatura 100% em Inglês, Requirement: Suporte i18n em 3 Idiomas (`pt-BR`, `en-US`, `es-ES`), Requirements, Scenario: Troca de idioma para inglês ou espanhol
+
+### Community 56 - "tasks.md"
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, Requirement: Componentização Atômica React, Requirement: Nomenclatura 100% em Inglês, Requirement: Suporte i18n em 3 Idiomas (`pt-BR`, `en-US`, `es-ES`), Scenario: Troca de idioma para inglês ou espanhol, Spec — Padrões de Código (Inglês), i18n e Componentes Atômicos
+
+### Community 58 - "Proposal — Suite E2E para Criação de Dados de Teste"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Documentação Obrigatória (`README.md` e `AGENTS.md`), 2. Refatoração 100% Inglês (`domain/`, `application/`, `infrastructure/`, `di/`), 3. Sistema i18n (`pt-BR`, `en-US`, `es-ES`) + Componentes Atômicos, 4. Testes & Archive
+
+### Community 59 - "ADDED Requirements"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Remoção de Mocks & Configurador de Storage, 2. BFF Clean Architecture + Dropbox API (`src/server/`), 3. Web Worker + Rust WASM (`worker/`), 4. Testes & Archive
+
+### Community 60 - "Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos"
+Cohesion: 0.33
+Nodes (5): e2e-test-data Specification, Purpose, Requirement: População de Dados via Fluxo Real E2E, Requirements, Scenario: E2E cria apresentação e música e valida no Repertório
+
+### Community 61 - "Proposal — Remover Mocks Estáticos e Integrar Dropbox API"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Suite E2E para Criação de Dados de Teste, What Changes, Why
+
+### Community 62 - "tasks.md"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: População de Dados via Fluxo Real E2E, Scenario: E2E cria apresentação e música e valida no Repertório, Spec — E2E Criação de Dados de Teste
+
+### Community 63 - "UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Padronização em Inglês, i18n (pt-BR/en-US/es-ES) e Componentes Atômicos, What Changes, Why
+
+### Community 64 - "use-cases.md"
+Cohesion: 0.40
+Nodes (4): Out of Scope, Proposal — Remover Mocks Estáticos e Integrar Dropbox API, What Changes, Why
+
+### Community 65 - "Proposal — Restaurar Design Completo "Alvorada Arcade""
+Cohesion: 0.18
+Nodes (10): Purpose, Requirement: Pastas Humanas por Música (Padrão) ou Apresentação (Opcional), Requirement: Provedor Google Drive via Service Account, Requirement: Reconhecimento Automático de Naipe e Tipo pelo Nome, Requirements, Scenario: Apresentação especial com pasta própria, Scenario: Detecção automática pelo nome do arquivo/pasta, Scenario: Dropbox e Google Drive ativos simultaneamente (+2 more)
+
+### Community 66 - "tasks.md"
+Cohesion: 0.20
+Nodes (9): ADDED Requirements, Requirement: Pastas Humanas por Música (Padrão) ou Apresentação (Opcional), Requirement: Provedor Google Drive via Service Account, Requirement: Reconhecimento Automático de Naipe e Tipo pelo Nome, Scenario: Apresentação especial com pasta própria, Scenario: Detecção automática pelo nome do arquivo/pasta, Scenario: Dropbox e Google Drive ativos simultaneamente, Scenario: Música cadastrada diretamente sem pasta de apresentação (+1 more)
+
+### Community 67 - "design.md"
+Cohesion: 0.50
+Nodes (3): 0. Branch, 1. Suite E2E Playwright (`apps/web/e2e/etapa1.spec.ts`), 2. Archive & PR
+
+### Community 68 - "use-cases.md"
+Cohesion: 0.50
+Nodes (3): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, UC-01: Troca de Idioma (i18n `pt-BR` / `en-US` / `es-ES`)
+
+### Community 69 - "design.md"
+Cohesion: 0.50
+Nodes (3): UC-01: Configurador de Storage e Criação de Apresentação, UC-02: Upload e Leitura de Músicas no Dropbox, UC-03: Download em Background (Web Worker + Rust WASM `worker/`)
+
+### Community 73 - "manage-upload-ux Specification"
+Cohesion: 0.25
+Nodes (7): manage-upload-ux Specification, Purpose, Requirement: Drag & Drop, Múltiplos PDFs e Lista Dinâmica de Arquivos Enviados, Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive), Requirements, Scenario: Arrastar múltiplos PDFs e áudios na música, Scenario: Regente navega, cria ou deixa pasta padrão snake_case
+
+### Community 74 - "ListStorageProvidersUseCase"
+Cohesion: 0.11
+Nodes (15): HomeDataDto, LoadHomeUseCase, ImportFolderResult, GroupedSongEntries, inferMimeType(), parseEntryPath(), StorageEntryDto, StorageProviderDto (+7 more)
+
+### Community 75 - "use-cases.md"
+Cohesion: 0.29
+Nodes (6): alvorada-arcade-design Specification, Purpose, Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade", Requirements, Scenario: Início Regente e Coralista com layout Alvorada Arcade, Scenario: Repertório e Gerenciar com layout Alvorada Arcade
+
+### Community 77 - "ux-design.md"
+Cohesion: 0.33
+Nodes (5): ADDED Requirements, Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade", Scenario: Início Regente e Coralista com layout Alvorada Arcade, Scenario: Repertório e Gerenciar com layout Alvorada Arcade, Spec — Restauração Fiel do Design "Alvorada Arcade"
+
+### Community 79 - "ux-design.md"
+Cohesion: 0.11
+Nodes (20): LoginPage(), NoticesPage(), setHasUnsavedChanges(), useI18n(), BrandLogo(), OfflineBanner(), useOnlineStatus(), PinModal() (+12 more)
+
+### Community 81 - "use-cases.md"
+Cohesion: 0.40
+Nodes (4): 0. Branch, 1. Backend BFF Google Drive (Service Account + Clean Architecture), 2. Frontend & i18n, 3. Testes, Documentação & PR
+
+### Community 83 - "ADDED Requirements"
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, Requirement: Drag & Drop, Múltiplos PDFs e Lista Dinâmica de Arquivos Enviados, Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive), Scenario: Arrastar múltiplos PDFs e áudios na música, Scenario: Regente navega, cria ou deixa pasta padrão snake_case, Spec — UX de Upload e Seleção de Pastas no `/gerenciar`
+
+### Community 84 - "design.md"
+Cohesion: 0.50
+Nodes (3): Proposal — Integrar Google Drive como Provedor de Storage, What Changes, Why
+
+### Community 85 - "ux-design.md"
+Cohesion: 0.50
+Nodes (3): Proposal — Restaurar Design Completo "Alvorada Arcade", What Changes, Why
+
+### Community 86 - "google-drive.spec.ts"
+Cohesion: 0.13
+Nodes (19): InitialsAvatar(), buildNavItems(), NavItem, NavTab, DesktopNav(), MenuLanguageSwitch(), MenuModeSwitch(), MenuModeSwitchProps (+11 more)
+
+### Community 87 - "tasks.md"
+Cohesion: 0.50
+Nodes (3): 0. Branch, 1. Restaurar Design "Alvorada Arcade" em Componentes Atômicos (Inglês + i18n), 2. Testes & Verificação Visual
+
+### Community 88 - "tasks.md"
+Cohesion: 0.40
+Nodes (4): 0. Branch, 1. Seletor de Pastas Existentes (Dropbox & Google Drive), 2. Drag & Drop + Upload Direto em `Nova Música`, 3. Testes, Arquivamento & PR
+
+### Community 96 - "concept.md"
+Cohesion: 0.20
+Nodes (9): Purpose, repertoire-actions Specification, Requirement: Botão `+ Mais músicas` Fiel ao Design Alvorada Arcade, Requirement: Docker Compose com `.env` e Script de Deploy Fly.io, Requirement: Sincronização com Provedores de Storage no `/repertorio`, Requirements, Scenario: Repertório vazio em modo regente, Scenario: Sincronizar músicas da nuvem (+1 more)
+
+### Community 97 - "design.md"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Botão `+ Mais músicas` Fiel ao Design Alvorada Arcade, Requirement: Docker Compose com `.env` e Script de Deploy Fly.io, Requirement: Sincronização com Provedores de Storage no `/repertorio`, Scenario: Repertório vazio em modo regente, Scenario: Sincronizar músicas da nuvem, Scenario: Subir container local e publicar no Fly.io, Spec — Ações e Sincronização na Tela `/repertorio`
+
+### Community 98 - "Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar"
+Cohesion: 0.50
+Nodes (3): Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar, What Changes, Why
+
+### Community 99 - "ux-design.md"
+Cohesion: 0.32
+Nodes (7): idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbFileStorage
+
+### Community 102 - "IndexedDbFileStorage"
+Cohesion: 0.33
+Nodes (5): 0. Branch, 1. Sync & Use Case, 2. UI Alvorada Arcade (`/repertorio`) + i18n, 3. Infraestrutura Docker Compose & Fly.io, 4. Testes, Arquivamento & PR
+
+### Community 104 - "Proposal — Ações e Sincronização na Tela de Repertório"
+Cohesion: 0.50
+Nodes (3): Proposal — Ações e Sincronização na Tela de Repertório, What Changes, Why
+
+### Community 109 - "repertoire-actions.spec.ts"
+Cohesion: 0.29
+Nodes (6): GET(), noticeRepository, POST(), MongoNoticeRepository, toNotice(), Notice
+
+### Community 113 - "manage-upload-ux.spec.ts"
+Cohesion: 0.32
+Nodes (7): containsSong(), isPresentationActive(), isPresentationScheduled(), isSongActiveForChoristers(), isSongReadableByChoristers(), isSongVisibleBase(), isWithinActivePeriod()
+
+### Community 114 - "container.ts"
+Cohesion: 0.14
+Nodes (24): UploadFileInput, ClassifiedUploadFile, SongDropZone(), SongDropZoneProps, ManageAccordion(), ManageTab, ManageSongForm(), ManageSongFormProps (+16 more)
+
+### Community 115 - "use-storage-providers.ts"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Scenario: Alerta quando música avulsa não tem letra nem partitura, Scenario: Editar, criar pasta e arrastar faixa no modal, Scenario: Vincular músicas importadas a um Tema, Spec — Importação de Pasta com Modal de Hierarquia Padrão
+
+### Community 116 - "CompositeFileStorage"
+Cohesion: 0.40
+Nodes (4): Padrões Suportados, Proposal — Importação de Pasta com Modal de Hierarquia Padrão (Drag & Drop Interno), What Changes, Why
+
+### Community 117 - "ADDED Requirements"
+Cohesion: 0.40
+Nodes (4): 0. Branch, 1. Parser para o Padrão Único & Use Case, 2. Botão Selecionar Pasta + Modal Interativo (Drag & Drop Interno) + Temas + Alerta, 3. Testes, Arquivamento & PR
+
+### Community 119 - "Song"
+Cohesion: 0.12
+Nodes (11): POST(), POST(), songRepository, LinkSongsToPresentationResult, IndexedDbSongRepository, SongCardProps, MongoSongRepository, normalizeSongTitle() (+3 more)
+
+### Community 121 - "import-folder-and-themes.spec.ts"
+Cohesion: 0.09
+Nodes (19): attach(), createPresentation(), createSong(), pdfBytes, play(), seedActiveSong(), StoredFile, track() (+11 more)
+
+### Community 122 - "choir.ts"
+Cohesion: 0.26
+Nodes (3): HttpNoticeRepository, INoticeRepository, Notice
+
+### Community 123 - "save-song.usecase.ts"
+Cohesion: 0.09
+Nodes (22): 0. Preparação do ambiente de teste, 10. Estados transversais e robustez, 11. PWA e visual, 12. Fluxos completos (jornadas de ponta a ponta), 13. Matriz de execução sugerida, 14. Decisões que definem os resultados esperados, 15. Verificações técnicas do arquivo no aparelho (Etapa 0 / Estudo), 1.1 Proteção das rotas de escrita (nível de API) (+14 more)
+
+### Community 124 - "choir.constants.ts"
+Cohesion: 0.19
+Nodes (9): Badge(), BadgeProps, VARIANT_CLASSES, Card(), CardProps, EmptyState(), EmptyStateProps, PresentationCard() (+1 more)
+
+### Community 125 - "google-drive-api.gateway.ts"
+Cohesion: 0.21
+Nodes (8): StorageFileEntry, StorageProvider, UploadStorageFileInput, UploadStorageFileResult, IStorageGateway, DropboxListFolderResponse, GoogleDriveFileItem, GoogleDriveListResponse
+
+### Community 126 - "sync-repertoire-from-storage.usecase.ts"
+Cohesion: 0.09
+Nodes (22): 0. Login — `/entrar` (tela cheia; toda rota sem sessão cai aqui) · R16 ✎ / C0 ✎, 10. Escolha de naipe no modo coralista [C] — `/bem-vindo` · C1 ✎, 11. Etapas futuras (fora do menu hoje), 12. Estados que valem em todas as listas (tela "Estados" ✓), 1.1. Logo e nome do app [R+C] ✓, 1.2. Itens de navegação, 1.3. Perfil (menu do avatar, à direita), 1. Menu superior (todas as telas) (+14 more)
+
+### Community 127 - "Presentation"
+Cohesion: 0.18
+Nodes (10): choirRepository, linkSongsToPresentationUseCase, listRepertoireUseCase, loadHomeUseCase, noticeRepository, presentationRepository, savePresentationUseCase, saveSongUseCase (+2 more)
+
+### Community 128 - "container.ts"
+Cohesion: 0.20
+Nodes (13): ImportProgressContent(), ImportHubContent(), uploadQueuedFile(), saveImportJob(), savePresentationApi(), saveSongApi(), uploadSongFileApi(), convertAudioToOpusInBrowser() (+5 more)
+
+### Community 129 - "Requirements"
+Cohesion: 0.20
+Nodes (9): manage-navigation-and-settings Specification, Purpose, Requirement: Configurações Globais de Provedor de Storage, Requirement: Menu e Cabeçalho Consistentes em Todas as Telas, Requirement: Separação por Abas em `/gerenciar`, Requirements, Scenario: Navegação mantém cabeçalho e menu fixos, Scenario: Regente alterna entre Músicas, Importar Pasta e Apresentações (+1 more)
+
+### Community 130 - "ADDED Requirements"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Configurações Globais de Provedor de Storage, Requirement: Menu e Cabeçalho Consistentes em Todas as Telas, Requirement: Separação por Abas em `/gerenciar`, Scenario: Navegação mantém cabeçalho e menu fixos, Scenario: Regente alterna entre Músicas, Importar Pasta e Apresentações, Scenario: Regente define provedor padrão em Configurações, Spec — Menu Consistente, Configurações Globais e Abas em `/gerenciar`
+
+### Community 131 - "tasks.md"
+Cohesion: 0.40
+Nodes (4): 0. Branch, 1. Menu Consistente & Configurações Globais (`/configuracoes`), 2. Abas Claras em `/gerenciar` + i18n, 3. Testes, Arquivamento & PR
+
+### Community 132 - "SongViewerModal.tsx"
+Cohesion: 0.23
+Nodes (6): IndexedDbImportStaging, keyOf(), openDb(), StagedFile, withStore(), IImportStaging
+
+### Community 133 - "Proposal — Menu Consistente, Configurações Globais de Storage e Abas em Gerenciar"
+Cohesion: 0.50
+Nodes (3): Proposal — Menu Consistente, Configurações Globais de Storage e Abas em Gerenciar, What Changes, Why
+
+### Community 135 - "settings-and-tabs.spec.ts"
+Cohesion: 0.19
+Nodes (7): AttachSongFileInput, AttachSongFileUseCase, resolveDuration(), resolveMimeType(), resolveReplaceMode(), resolveType(), IFileStore
+
+### Community 136 - "opus-wasm.encoder.ts"
+Cohesion: 0.17
+Nodes (11): ArquivoMusica, Coral, LoopAB, Musica, Naipe, NAIPES, PapelMembro, Pasta (+3 more)
+
+### Community 137 - "mongodb-repositories.spec.ts"
+Cohesion: 0.24
+Nodes (10): ensureMongoIndexes(), getMongoClient(), getMongoCollection(), getMongoDb(), globalForMongo, GlobalMongoState, MONGO_COLLECTIONS, MongoCollectionName (+2 more)
+
+### Community 138 - "route.ts"
+Cohesion: 0.44
+Nodes (3): MongoImportJobRepository, toImportJob(), ImportJob
+
+### Community 139 - "MongoSongRepository"
+Cohesion: 0.15
+Nodes (21): choirRepository, GET(), POST(), GET(), optionalField(), parseDatesField(), POST(), presentationRepository (+13 more)
+
+### Community 140 - "mongodb-drive-connection.repository.ts"
+Cohesion: 0.33
+Nodes (7): CreateFolderResult, extractUniqueFolders(), StorageFolderEntry, trimSlashes(), useStorageFolders(), StorageFolderBrowserModal(), StorageFolderBrowserModalProps
+
+### Community 141 - "Etapas de Implementação (Ordem Reordenada)"
+Cohesion: 0.11
+Nodes (17): Arquivos Afetados e Novos em `apps/web/src/` e `crates/`, Arquivos alterados, Cenários cobertos, Decisões de Arquitetura Fechadas (Itens 1 a 8), Estados de um áudio/PDF no aparelho, Etapa 0 — Provas Técnicas (antes de codar features), Etapa 1 — Autenticação do Regente (`iron-session` + PIN), Etapa 2 — MongoDB (Docker em Dev / Atlas em Prod) + `StorageProvider` Fake + Lixeira Cron (+9 more)
+
+### Community 143 - "page.tsx"
+Cohesion: 0.31
+Nodes (3): listPresentations(), MongoPresentationRepository, toPresentation()
+
+### Community 144 - "route.ts"
+Cohesion: 0.21
+Nodes (7): InvalidSongFileError, SongNotFoundError, StoredFileNotFoundError, RepositoryConflictError, RepositoryNotFoundError, RepositoryValidationError, DomainError
+
+### Community 147 - "⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO"
+Cohesion: 0.13
+Nodes (15): 0.1. O que mudou do v5 para o v6, 0.2. O que mudou do v4 para o v5, 0. O que mudou desde o v6, 10. Importação e conversão para Opus, 11. Lixeira, 15. Requisitos não funcionais, 16. Critérios de aceitação da Etapa 1, 17. Plano de testes (+7 more)
+
+### Community 148 - "page.tsx"
+Cohesion: 0.20
+Nodes (9): 0. Branch, 1. Etapa 0 — Prova Técnica (CORS, Range, Opus e libopus WASM), 2. Etapa 1 — PIN do Regente (`iron-session` + `rateLimits`), 3. Etapa 2 — MongoDB + Repositórios + Cache Offline + `StorageProvider` Fake, 4. Etapa 3 — Telas de Cadastro e Nova Identidade Visual (`R1–R17`, `C1–C5`), 5. Etapa 4 — Importação pelo Google Drive (`R8–R12`), 6. Etapa 5 — Conversão para Opus (Rust/WASM em Web Worker), 7. Etapa 6 — Lixeira (`R15`) e Limpeza Final (+1 more)
+
+### Community 149 - "MongoChoirRepository"
+Cohesion: 0.22
+Nodes (5): ChoirDocument, DEFAULT_CHOIR_VOICES, MongoChoirRepository, SongAssetRefDoc, toChoir()
+
+### Community 150 - "tasks.md"
+Cohesion: 0.20
+Nodes (9): Casos de Uso — Kit de Ensaio v3 (Etapa 1 Completa), UC01 — Entrar e sair do modo Regente com PIN (`R16`, `R17`), UC02 — Primeiro acesso e painel do Coralista (`C1–C5`), UC03 — Configurar naipes, nomes e storage (`/configuracoes` · `R14`), UC04 — Cadastro individual e Biblioteca (`R5`, `R6`, `R7`), UC05 — Importação do Computador e Google Drive com Revisão (`R8–R12`), UC06 — Conversão Opus em Rust WebAssembly (Web Worker), UC07 — Montar e publicar Apresentações e Recados (`R2`, `R3`, `R4`, `R4b`, `R13`) (+1 more)
+
+### Community 151 - "Casos de Uso — Kit de Ensaio v3 (Etapa 1 Completa)"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 152 - "concept.md"
+Cohesion: 0.22
+Nodes (8): ADDED Requirements, Requirement: Persistência server-side no MongoDB Atlas, Scenario: Bloqueio de título duplicado e limites de arquivo/recado, Scenario: Conexão global e índices, Scenario: Leitura pública para coralistas sem rascunhos nem lixeira, Scenario: Lixeira sem TTL automático e limpeza oportunista/manual, Scenario: Naipes cadastráveis em choirs e vínculo em songs.assets, Scenario: Testes unitários e E2E isolados do Atlas
+
+### Community 153 - "Requirement: Persistência server-side no MongoDB Atlas"
+Cohesion: 0.29
+Nodes (6): 0. Preparação do ambiente de teste, 13. Verificações Técnicas do Arquivo no Aparelho (Etapa 0 / Estudo — `OFF-01`..`OFF-10`), 1. Acesso do regente (`REGENTE_PIN`, sessão `iron-session`), 2–12. Suítes Funcionais e Jornadas, Kit de Ensaio do Coral — Casos de uso para testes E2E (Etapa 1), Massa de dados padrão ("seed")
+
+### Community 154 - "lib.rs"
+Cohesion: 0.36
+Nodes (4): c_void, opus_wasm_encode(), opus_wasm_encoder_create(), opus_wasm_encoder_destroy()
+
+### Community 155 - "Telas"
+Cohesion: 0.29
+Nodes (6): Capabilities, Impact, Modified Capabilities, New Capabilities, What Changes, Why
+
+### Community 156 - "collect_c_files"
+Cohesion: 0.38
+Nodes (5): collect_c_files(), main(), Path, PathBuf, Vec
+
+### Community 157 - "Kit de Ensaio do Coral — Casos de uso para testes E2E (Etapa 1)"
+Cohesion: 0.29
+Nodes (6): ADDED Requirements, Requirement: Autenticação do Regente por PIN via iron-session, Scenario: Consulta e encerramento de sessão, Scenario: Login válido do regente, Scenario: PIN inválido e bloqueio por IP no MongoDB, Scenario: Proteção server-side de rotas de escrita
+
+### Community 158 - "proposal.md"
+Cohesion: 0.40
+Nodes (4): Context, Decisions, Goals / Non-Goals, Risks / Trade-offs
+
+### Community 159 - "Requirement: Autenticação do Regente por PIN via iron-session"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: Naipes cadastráveis e perfil do coral em Configurações, Scenario: CRUD de naipes e proteção contra exclusão com arquivos, Scenario: Saudação dinâmica com nome do regente e do coralista
+
+### Community 160 - "MongoRateLimitStore"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: Importação com revisão e conversão Opus via Rust WebAssembly, Scenario: Cópia do original e conversão assíncrona para Opus, Scenario: Reconhecimento por naipes cadastrados e revisão
+
+### Community 161 - "Etapa 1 — Requisitos funcionais"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: Navegação e Telas da Etapa 1 com nova identidade visual, Scenario: Estados padrão de toda tela de lista, Scenario: Menu superior e troca de modo por papel
+
+### Community 162 - "design.md"
+Cohesion: 0.40
+Nodes (4): ADDED Requirements, Requirement: Integração Google Drive via StorageProvider sem Playground, Scenario: Renovação de access_token em memória, Scenario: Troca de provedor via StorageProvider
+
+### Community 163 - "Requirement: Naipes cadastráveis e perfil do coral em Configurações"
+Cohesion: 0.40
+Nodes (4): Estados Obrigatórios e Acessibilidade, Inventário de Telas da Etapa 1, Navegação Global, UX Design — Kit de Ensaio v3 (Etapa 1 Completa)
+
+### Community 164 - "Requirement: Importação com revisão e conversão Opus via Rust WebAssembly"
+Cohesion: 0.50
+Nodes (3): ADDED Requirements, Requirement: Manutenção do Dropbox como opção configurável, Scenario: Provedor Dropbox preservado sem bloquear fluxo principal
+
+### Community 165 - "handleApiError"
+Cohesion: 0.17
+Nodes (9): bytes, InMemorySongs, tenor, PurgeSongUseCase, AttachFileResult, ISongFileRepository, NewSongFile, SongFileReplaceMode (+1 more)
+
+### Community 166 - "useI18n"
+Cohesion: 0.15
+Nodes (7): basePort, children, nextBin, playwrightBin, require, storageRoot, workers
+
+### Community 168 - "devDependencies"
+Cohesion: 0.40
+Nodes (3): ButtonProps, SIZE_CLASSES, VARIANT_CLASSES
+
+### Community 169 - "api-client.ts"
+Cohesion: 0.10
+Nodes (20): WelcomePage(), HomeScreen(), HomeSkeleton(), OnboardingRedirect(), useHomeData(), fetchJsonWithOfflineFallback(), fetchSongFileBlob(), getChoristerProfile() (+12 more)
+
+### Community 170 - "storage.container.ts"
+Cohesion: 0.12
+Nodes (16): ADDED Requirements, Requirement: Apresentações com múltiplas datas e período ativo opcional, Requirement: Documentação da suíte E2E paralela com Testcontainers, Requirement: Escolha de naipe pós-login (`C1`) e menu do avatar coralista (`C6`), Requirement: Identidade visual Estilo B e Dashboard 7C, Requirement: Músicas liberadas soltas (`R3b`) e músicas disponíveis, Requirement: Separação estrutural em shared, client e server (7F), Requirement: Áudio Opus sempre estéreo em 96 kbps (7G) (+8 more)
+
+### Community 171 - "IPresentationRepository"
+Cohesion: 0.50
+Nodes (3): ClientStorageProvider, resolveStorageSelection(), StorageSelectionState
+
+### Community 175 - "Choir"
+Cohesion: 0.22
+Nodes (9): 8. Modelo de dados (MongoDB), `choirs`, `driveConnections`, `importJobs`, `notices`, `presentations`, `rateLimits`, Regras de dados (+1 more)
+
+### Community 176 - "Use cases"
+Cohesion: 0.08
+Nodes (24): Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal (+16 more)
+
+### Community 177 - "ISongRepository"
+Cohesion: 0.25
+Nodes (8): Cores do texto (referência), Fontes do Coral Jardim Alvorada, Fredoka One (logo), Inter, Licenças, Peace Sans (não usada hoje), Pendências, Resumo
+
+### Community 178 - "GoogleDriveApiGateway"
+Cohesion: 0.29
+Nodes (7): 4.1 Logo e nome do app (0.1 e 0.2), 4.2 Perfil (0.3), 4.3 Itens navegáveis do menu (0.4), 4.4 Regra de "ativo agora", 4.5 Casos de borda e falhas (menu, perfil e Apresentações), 4.6 Celular, 4. Navegação (etapa 0: menu)
+
+### Community 182 - "useI18n"
+Cohesion: 0.13
+Nodes (29): PresentationDetailPage(), formatDdMm(), normalizePresStatus(), PresentationsContent(), PresFilter, SongDetailContent(), NewSongContent(), LibraryContent() (+21 more)
+
+### Community 183 - "ADDED Requirements"
+Cohesion: 0.09
+Nodes (21): ADDED Requirements, Requirement: Arquivos gravados no MongoDB, Requirement: Download autenticado, Requirement: Exclusão definitiva apaga os arquivos, Requirement: Importação de pasta local, Requirement: Provedores externos desativados, Requirement: Storage atrás de uma interface, Scenario: Exclusão concluída (+13 more)
+
+### Community 184 - "MongoSongRepository"
+Cohesion: 0.33
+Nodes (6): 12. Arquivos no aparelho (desenho para a Etapa 2, Estudo), Etapa 0 — prova técnica (antes de codar o download), Fluxo do download, Onde o .opus fica no celular, "Salvar no celular" (opcional, a decidir), Tamanho e pico de download (cerca de 40 coralistas)
+
+### Community 185 - "compilerOptions"
+Cohesion: 0.33
+Nodes (6): 14.1 Etapa 3 — Treino de afinação, 14.2 Etapa 4 — Autenticação definitiva e produção, 14.3 Etapa 5 — Modo desafio, 14.4 Transversal — Idiomas (EN e ES), 14.5 Fora do escopo por enquanto, 14. Etapas 3 a 6
+
+### Community 186 - "normalizeSearchText"
+Cohesion: 0.33
+Nodes (6): 18.1 Ordem de implementação, 18.2 Tokens de design, 18.3 Lista de remoção (do projeto atual), 18.4 Reaproveitar do projeto atual, 18.5 Variáveis de ambiente, 18. Pacote para a IDE
+
+### Community 187 - "http-repositories.spec.ts"
+Cohesion: 0.40
+Nodes (5): 9.1 Primeira troca para o modo coralista e naipe, 9.2 Navegação e conteúdo, 9.3 Download dos arquivos (ativos baixam sozinhos; o resto ao tocar; sem restrição de naipe), 9.4 Ausência de Supabase, 9. Modo coralista (regente logado, no modo coralista)
+
+### Community 188 - "handle"
+Cohesion: 0.40
+Nodes (5): 3.1. Lista de apresentações · R2 ✓, 3.2. Nova / editar apresentação (modal) · R3 ✎, 3.3. Músicas liberadas (soltas) · R3b ☐, 3.4. Montar apresentação — `/apresentacoes/[id]` · R4 ✓, 3. Apresentações [R] — `/apresentacoes`
+
+### Community 189 - "container.ts"
+Cohesion: 0.40
+Nodes (5): 4.1. Lista · R5 ✓, 4.2. Detalhe da música — `/biblioteca/[id]` · R6 ✓, 4.3. Adicionar música — `/biblioteca/nova` · R7 ✓, 4.4. Importar, 4. Biblioteca [R] — `/biblioteca`
+
+### Community 190 - "getDb"
+Cohesion: 0.40
+Nodes (5): 13.1 Telas a desenhar, 13.2 Requisitos funcionais, 13.3 Estados, erros e casos de borda (não só o caminho feliz), 13.4 Critérios de saída da Etapa 2, 13. Etapa 2 — Estudo
+
+### Community 192 - "Tasks"
+Cohesion: 0.11
+Nodes (18): 0. Branch, 1. Storage em arquitetura limpa, 2. Upload e download, 3. Importação de pasta local, 4. Exclusão definitiva, 5. Desativar Google Drive e Dropbox, 6. Segurança, 7. Testes (+10 more)
+
+### Community 193 - "route.spec.ts"
+Cohesion: 0.40
+Nodes (5): 6.1 Regente (desktop, usável no celular), 6.2 Coralista (celular primeiro), 6.3 Estados que toda tela de lista precisa ter, 6.4 Detalhes das telas principais, 6. Telas da Etapa 1
+
+### Community 194 - "IImportStaging"
+Cohesion: 0.50
+Nodes (4): 1. Visão, usuários e etapas, Dentro da Etapa 1, Fora da Etapa 1, Roadmap completo
+
+### Community 195 - "DropboxApiGateway"
+Cohesion: 0.50
+Nodes (4): 3. Acesso e papéis, Login de teste (e-mail + PIN do `.env`), Sessão que expira durante uma edição, Tela de login (tela cheia) — `/entrar`
+
+### Community 197 - "PRD — Kit de Ensaio do Coral"
+Cohesion: 0.67
+Nodes (3): 20. Decisões fechadas e em aberto, Em aberto, Fechadas
+
+### Community 199 - "Decisions"
+Cohesion: 0.12
+Nodes (16): Context, D10. Dashboard 7C, C1, C6 e Estilo B (PRD v7 seção 5), D11. E2E paralelo com Testcontainers, D12. Separação estrutural `client/`, `server/` e `shared/` (7F), D1. Interface nova por chave opaca, D2. Camadas, D3. Vínculo atômico no servidor, D4. Substituição mantém o anterior inativo (+8 more)
+
+### Community 200 - "ADDED Requirements"
+Cohesion: 0.13
+Nodes (14): ADDED Requirements, REMOVED Requirements, Requirement: Alternância de modo na sessão e bloqueio `403` no modo coralista, Requirement: Apresentação em preparação invisível ao coralista, Requirement: Bloqueio por IP (`Fly-Client-IP` com fallback fixo do servidor), Requirement: Entrada Direta no App e Alternância de Papel por Variável de Ambiente, Requirement: Login obrigatório com E-mail e PIN (`REGENTE_EMAIL` e `REGENTE_PIN`), Scenario: Credenciais erradas com mensagem única (+6 more)
+
+### Community 201 - "ADDED Requirements"
+Cohesion: 0.14
+Nodes (13): ADDED Requirements, Requirement: Baixar sem restrição de naipe, Requirement: Coralista autenticado acessa os arquivos de músicas ativas e disponíveis, Requirement: Download automático do que está ativo, Requirement: Tocar enquanto baixa, Scenario: Apresentação ativa, Scenario: Música ativa com sessão no modo coralista, Scenario: Música não ativa ou substituída no modo coralista (+5 more)
+
+### Community 205 - "Auditoria: código atual × PRD v4 × design novo (Etapa 1)"
+Cohesion: 0.17
+Nodes (11): 1. Crítico, 2. Alto (funcional), 3. Design system, 4. Telas, uma a uma, 5. Restos a remover (PRD §18.3), 6. Contradições entre design e PRD, 7. Ordem proposta (cada item = uma change OpenSpec, um PR), 8. O que esta auditoria não cobre (+3 more)
+
+### Community 206 - "⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO"
+Cohesion: 0.18
+Nodes (11): Comandos, Convenções, Decisão vigente (2026-12-17), Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO (+3 more)
+
+### Community 207 - "proposal.md"
+Cohesion: 0.29
+Nodes (6): Capabilities, Impact, Modified Capabilities, New Capabilities, What Changes, Why
+
+### Community 215 - "concept.md"
+Cohesion: 0.22
+Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
+
+### Community 216 - "Telas"
+Cohesion: 0.20
+Nodes (9): `/apresentacoes` e Modal (R3 / R3b), `/bem-vindo` (C1) e Menu do Avatar (C6), `/configuracoes`, `/entrar` (R16 / C0), Fluxo de Navegação, `/` Início (7C — Regente e Coralista), Regras Visuais (PRD v7 Seção 5), Telas Ajustadas / Novas (+1 more)
+
+### Community 221 - "route.ts"
+Cohesion: 0.24
+Nodes (6): ListChoristerSongsUseCase, fileStore, presentationRepository, purgeSongUseCase, songRepository, IStorageUsage
+
+### Community 230 - "MODIFIED Requirements"
+Cohesion: 0.50
+Nodes (3): MODIFIED Requirements, Requirement: População de Dados via Fluxo Real E2E, Scenario: E2E cria apresentação e música e valida no Repertório
+
+### Community 231 - "REMOVED Requirements"
+Cohesion: 0.50
+Nodes (3): REMOVED Requirements, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira)
+
+### Community 232 - "REMOVED Requirements"
+Cohesion: 0.50
+Nodes (3): REMOVED Requirements, Requirement: Configurador de Provedores de Storage, Requirement: Integração Dropbox API v2 e Sync via Web Worker + Rust WASM (`worker/`)
+
+### Community 233 - "REMOVED Requirements"
+Cohesion: 0.50
+Nodes (3): REMOVED Requirements, Requirement: Pastas Humanas por Música (Padrão) ou Apresentação (Opcional), Requirement: Provedor Google Drive via Service Account
+
+## Knowledge Gaps
+- **762 isolated node(s):** `pdfBytes`, `voices`, `StoredFile`, `StoredSongFile`, `pdfBytes` (+757 more)
+  These have ≤1 connection - possible missing edges or undocumented components.
+- **43 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+
+## Suggested Questions
+_Questions this graph is uniquely positioned to answer:_
+
+- **Why does `Song` connect `Song` to `PRD — Kit de Ensaio do Coral`, `Kit de Ensaio do Coral — IPB`, `Telas`, `settings-and-tabs.spec.ts`, `idbPut`, `MongoSongRepository`, `scripts`, `handleApiError`, `useI18n`, `api-client.ts`, `presentation-sync.client.ts`, `delete`, `RepertoireScreen.tsx`, `useI18n`, `ListStorageProvidersUseCase`, `ux-design.md`, `google-drive.spec.ts`, `route.ts`, `ux-design.md`, `manage-upload-ux.spec.ts`, `container.ts`, `choir.ts`, `Presentation`?**
+  _High betweenness centrality (0.066) - this node is a cross-community bridge._
+- **Why does `matchesFilter()` connect `RepertoireScreen.tsx` to `getDb`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **Why does `v()` connect `getDb` to `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA`, `RepertoireScreen.tsx`?**
+  _High betweenness centrality (0.048) - this node is a cross-community bridge._
+- **What connects `pdfBytes`, `voices`, `StoredFile` to the rest of the system?**
+  _764 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
+  _Cohesion score 0.08599290780141844 - nodes in this community are weakly interconnected._
+- **Should `Kit de Ensaio do Coral — IPB` be split into smaller, more focused modules?**
+  _Cohesion score 0.08633879781420765 - nodes in this community are weakly interconnected._
+- **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
+  _Cohesion score 0.07661290322580645 - nodes in this community are weakly interconnected._

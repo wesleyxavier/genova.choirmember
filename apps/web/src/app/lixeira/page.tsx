@@ -2,23 +2,24 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { RotateCcw, Trash2 } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import type { Song } from "@/domain/entities/choir";
-import { useI18n } from "@/i18n/use-i18n";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import type { Song } from "@/shared/domain/entities/choir";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   fetchSongs,
   purgeTrashApi,
   restoreSongApi,
-} from "@/presentation/lib/api-client";
-import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
+} from "@/client/presentation/lib/api-client";
+import { openConfirmDialog } from "@/client/presentation/components/molecules/ConfirmDialog";
+import { FeedbackBanner } from "@/client/presentation/components/molecules/FeedbackBanner";
 import {
   CollectionEmptyState,
   ListErrorState,
   ListSkeleton,
-} from "@/presentation/components/molecules/ListStateView";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 function TrashContent() {
   const { t } = useI18n();
@@ -37,9 +38,10 @@ function TrashContent() {
     setError(null);
     try {
       if (runOpportunisticPurge) {
-        const purged = await purgeTrashApi({ purgeExpired: true }).catch(() => ({
-          purgedCount: 0,
-        }));
+        const purged = await purgeTrashApi({ purgeExpired: true }).catch(() => {
+          setFeedback({ type: "error", message: t.trash.purgeError });
+          return { purgedCount: 0 };
+        });
         if (purged.purgedCount > 0) {
           setFeedback({
             type: "success",
@@ -57,7 +59,7 @@ function TrashContent() {
     } finally {
       setLoading(false);
     }
-  }, [t.states.errorDescription, t.trash.purgedFeedback]);
+  }, [t.states.errorDescription, t.trash.purgedFeedback, t.trash.purgeError]);
 
   useEffect(() => {
     void loadTrash(true);
@@ -86,7 +88,14 @@ function TrashContent() {
   }
 
   async function handleDeletePermanently(song: Song) {
-    if (!window.confirm(t.trash.confirmDeletePermanently)) return;
+    const confirmed = await openConfirmDialog({
+      title: t.trash.deletePermanently,
+      message: t.trash.confirmDeletePermanently,
+      confirmLabel: t.trash.deletePermanently,
+      cancelLabel: t.common.cancel,
+      tone: "danger",
+    });
+    if (!confirmed) return;
     setBusy(true);
     try {
       await purgeTrashApi({ ids: [song.id] });
@@ -95,7 +104,7 @@ function TrashContent() {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
       } else {
-        setFeedback({ type: "error", message: t.manage.feedbackError });
+        setFeedback({ type: "error", message: t.trash.purgeError });
       }
     } finally {
       setBusy(false);
@@ -104,7 +113,14 @@ function TrashContent() {
 
   async function handleEmptyNow() {
     if (songs.length === 0) return;
-    if (!window.confirm(t.trash.confirmEmptyNow)) return;
+    const confirmed = await openConfirmDialog({
+      title: t.trash.emptyNow,
+      message: t.trash.confirmEmptyNow,
+      confirmLabel: t.trash.emptyNow,
+      cancelLabel: t.common.cancel,
+      tone: "danger",
+    });
+    if (!confirmed) return;
     setBusy(true);
     try {
       await purgeTrashApi({ ids: songs.map((s) => s.id) });
@@ -113,7 +129,7 @@ function TrashContent() {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
       } else {
-        setFeedback({ type: "error", message: t.manage.feedbackError });
+        setFeedback({ type: "error", message: t.trash.purgeError });
       }
     } finally {
       setBusy(false);
@@ -122,7 +138,7 @@ function TrashContent() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="trash" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="trash" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-4xl px-4 sm:px-6 py-6 space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-3">

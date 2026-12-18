@@ -1,6 +1,6 @@
 import type { Collection } from "mongodb";
-import type { Choir, ChoirVoice } from "@/domain/entities/choir";
-import type { IChoirRepository } from "@/domain/interfaces/ichoir.repository";
+import type { Choir, ChoirVoice } from "@/shared/domain/entities/choir";
+import type { IChoirRepository } from "@/shared/domain/interfaces/ichoir.repository";
 import { getMongoCollection } from "./mongodb.client";
 import { RepositoryConflictError } from "./repository.errors";
 

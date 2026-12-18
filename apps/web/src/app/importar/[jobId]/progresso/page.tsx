@@ -3,20 +3,14 @@
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { CheckCircle2, RefreshCw, XCircle } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import type { AudioLabel } from "@/domain/constants/choir.constants";
-import type { SongFile } from "@/domain/entities/song-file";
-import { useI18n } from "@/i18n/use-i18n";
-import {
-  type ImportJobRecord,
-  UnauthorizedSessionError,
-  getImportJobById,
-  saveImportJob,
-  saveSongApi,
-} from "@/presentation/lib/api-client";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+import { RefreshCw } from "lucide-react";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import { useI18n } from "@/client/i18n/use-i18n";
+import { type ImportJobRecord, getImportJobById } from "@/client/presentation/lib/api-client";
+import { runImportJob } from "@/client/presentation/lib/import-job.client";
+import { ImportSongProgressList } from "@/client/presentation/components/molecules/ImportSongProgressList";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 function ImportProgressContent() {
   const { jobId } = useParams<{ jobId: string }>();
@@ -24,98 +18,19 @@ function ImportProgressContent() {
   const [role, toggleRole] = useUserRole();
   const [job, setJob] = useState<ImportJobRecord | null>(null);
   const [running, setRunning] = useState(false);
+  const [missingFiles, setMissingFiles] = useState(false);
   const startedJobIdRef = useRef<string | null>(null);
 
   const runImport = useCallback(async (initial: ImportJobRecord) => {
     setRunning(true);
-    let current: ImportJobRecord = {
-      ...initial,
-      status: "running",
-      errors: [],
-    };
-    setJob(current);
-
-    for (const songDraft of current.songs) {
-      if (!songDraft.included) continue;
-      const pendingTracks = songDraft.tracks.filter(
-        (tr) => tr.included && tr.status !== "done"
-      );
-      if (pendingTracks.length === 0 && songDraft.targetSongId) continue;
-
-      try {
-        const files: SongFile[] = songDraft.tracks
-          .filter((tr) => tr.included)
-          .map((tr) => ({
-            id: tr.id,
-            songId: songDraft.targetSongId || "",
-            type: tr.type,
-            label: (tr.type === "pdf" ? "PDF" : tr.label) as "PDF" | AudioLabel,
-            fileName: tr.fileName,
-            storageKey: tr.storageKey || tr.fileName,
-            mimeType: tr.type === "pdf" ? "application/pdf" : "audio/ogg",
-            sizeBytes: tr.sizeBytes,
-            active: true,
-            uploadedAt: new Date().toISOString(),
-            source: {
-              provider: current.source,
-              path: tr.storageKey,
-            },
-          }));
-
-        await saveSongApi({
-          id: songDraft.targetSongId,
-          title: songDraft.title,
-          published: true,
-          status: "ativa",
-          files,
-        });
-
-        current = {
-          ...current,
-          updatedAt: new Date().toISOString(),
-          songs: current.songs.map((s) =>
-            s.id === songDraft.id
-              ? {
-                  ...s,
-                  tracks: s.tracks.map((tr) => ({ ...tr, status: "done" })),
-                }
-              : s
-          ),
-        };
-      } catch (err) {
-        const msg =
-          err instanceof UnauthorizedSessionError
-            ? t.authPin.sessionExpiredWarning
-            : `${songDraft.title}: ${t.manage.feedbackError}`;
-        current = {
-          ...current,
-          updatedAt: new Date().toISOString(),
-          errors: [...current.errors, msg],
-          songs: current.songs.map((s) =>
-            s.id === songDraft.id
-              ? {
-                  ...s,
-                  tracks: s.tracks.map((tr) =>
-                    tr.status === "done" ? tr : { ...tr, status: "error" }
-                  ),
-                }
-              : s
-          ),
-        };
-      }
-      saveImportJob(current);
-      setJob(current);
+    setMissingFiles(false);
+    try {
+      const result = await runImportJob(initial, setJob);
+      setMissingFiles(result.missingFiles);
+    } finally {
+      setRunning(false);
     }
-
-    const finalJob: ImportJobRecord = {
-      ...current,
-      status: current.errors.length > 0 ? "partial_error" : "completed",
-      updatedAt: new Date().toISOString(),
-    };
-    saveImportJob(finalJob);
-    setJob(finalJob);
-    setRunning(false);
-  }, [t.authPin.sessionExpiredWarning, t.manage.feedbackError]);
+  }, []);
 
   useEffect(() => {
     const loaded = getImportJobById(jobId);
@@ -133,7 +48,7 @@ function ImportProgressContent() {
   if (!job) {
     return (
       <div className="min-h-screen bg-[#F6F7F6]">
-        <ScreenHeader active="import" role={role} onToggleRole={toggleRole} />
+        <AppHeader active="import" role={role} onToggleRole={toggleRole} />
         <main className="mx-auto max-w-3xl px-4 py-8">
           <div className="coral-card p-6 text-center space-y-3">
             <p className="font-bold text-[#111827]">{t.states.notFoundTitle}</p>
@@ -146,34 +61,32 @@ function ImportProgressContent() {
     );
   }
 
-  const totalTracks = job.songs
+  const tracks = job.songs
     .filter((s) => s.included)
-    .reduce((sum, s) => sum + s.tracks.filter((tr) => tr.included).length, 0);
-  const doneTracks = job.songs
-    .filter((s) => s.included)
-    .reduce(
-      (sum, s) =>
-        sum + s.tracks.filter((tr) => tr.included && tr.status === "done").length,
-      0
-    );
-  const pct = totalTracks > 0 ? Math.round((doneTracks / totalTracks) * 100) : 100;
+    .flatMap((s) => s.tracks.filter((tr) => tr.included));
+  const doneTracks = tracks.filter((tr) => tr.status === "done").length;
+  const pct = tracks.length > 0 ? Math.round((doneTracks / tracks.length) * 100) : 100;
+  const title =
+    job.status === "completed"
+      ? t.importFlow.completedTitle
+      : job.status === "partial_error" && !running
+        ? t.importFlow.partialErrorTitle
+        : t.importFlow.progressTitle;
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="import" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="import" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-3xl px-4 sm:px-6 py-6 space-y-5">
         <div className="coral-card p-6 space-y-4">
-          <h1 className="text-xl font-bold text-[#111827]">
-            {job.status === "completed"
-              ? t.importFlow.completedTitle
-              : t.importFlow.progressTitle}
+          <h1 data-testid="import-progress-title" className="text-xl font-bold text-[#111827]">
+            {title}
           </h1>
 
           <p className="text-xs font-semibold text-[#4B5563]">
             {t.importFlow.filesProcessed
               .replace("{done}", String(doneTracks))
-              .replace("{total}", String(totalTracks))}
+              .replace("{total}", String(tracks.length))}
           </p>
 
           <div className="h-2.5 rounded-full bg-[#EEF0EF] overflow-hidden">
@@ -183,11 +96,15 @@ function ImportProgressContent() {
             />
           </div>
 
-          {job.errors.length > 0 && (
-            <div className="rounded-xl border border-[#B71C1C]/30 bg-[#FDECEA] p-3 text-xs text-[#B71C1C] space-y-1">
-              {job.errors.map((err, idx) => (
-                <p key={idx}>{err}</p>
-              ))}
+          {missingFiles && (
+            <div
+              role="alert"
+              className="rounded-xl border border-[#B71C1C]/30 bg-[#FDECEA] p-3 text-xs text-[#B71C1C] space-y-2"
+            >
+              <p>{t.importFlow.missingFiles}</p>
+              <Link href="/importar" className="inline-flex min-h-[44px] items-center font-bold underline">
+                {t.importFlow.pickAgain}
+              </Link>
             </div>
           )}
 
@@ -195,11 +112,12 @@ function ImportProgressContent() {
             {job.status === "partial_error" && !running && (
               <button
                 type="button"
+                data-testid="import-retry"
                 onClick={() => void runImport(job)}
                 className="coral-btn-primary inline-flex items-center gap-1.5 px-4 py-2 text-sm"
               >
                 <RefreshCw className="w-4 h-4" aria-hidden="true" />
-                <span>{t.importFlow.resumeImport}</span>
+                <span>{t.importFlow.retry}</span>
               </button>
             )}
 
@@ -218,29 +136,7 @@ function ImportProgressContent() {
           </div>
         </div>
 
-        <ul className="coral-card divide-y divide-[#E5E7E6]">
-          {job.songs
-            .filter((s) => s.included)
-            .map((song) => {
-              const hasErr = song.tracks.some((tr) => tr.status === "error");
-              const allDone = song.tracks.every((tr) => tr.status === "done");
-              return (
-                <li
-                  key={song.id}
-                  className="px-4 py-3 flex items-center justify-between gap-2 text-sm"
-                >
-                  <span className="font-semibold text-[#111827]">{song.title}</span>
-                  {allDone ? (
-                    <CheckCircle2 className="w-4 h-4 text-[#1F6B4A]" aria-hidden="true" />
-                  ) : hasErr ? (
-                    <XCircle className="w-4 h-4 text-[#B71C1C]" aria-hidden="true" />
-                  ) : (
-                    <span className="text-xs text-[#4B5563]">...</span>
-                  )}
-                </li>
-              );
-            })}
-        </ul>
+        <ImportSongProgressList songs={job.songs} />
       </main>
     </div>
   );

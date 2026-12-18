@@ -10,41 +10,49 @@ import {
   Edit2,
   Plus,
   RotateCcw,
-  X,
 } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import type { PresentationStatus } from "@/domain/constants/choir.constants";
-import type { Presentation } from "@/domain/entities/choir";
-import { useI18n } from "@/i18n/use-i18n";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import type { Presentation, Song } from "@/shared/domain/entities/choir";
+import { listPresentationDates } from "@/shared/domain/services/home.service";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   fetchPresentations,
+  fetchSongs,
   savePresentationApi,
-} from "@/presentation/lib/api-client";
-import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
+  saveSongApi,
+} from "@/client/presentation/lib/api-client";
+import { localToday } from "@/client/presentation/lib/home-format";
+import { FeedbackBanner } from "@/client/presentation/components/molecules/FeedbackBanner";
 import {
   CollectionEmptyState,
   ListErrorState,
   ListSkeleton,
-} from "@/presentation/components/molecules/ListStateView";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { PresentationFormModal } from "@/client/presentation/components/organisms/PresentationFormModal";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 type PresFilter = "all" | "preparacao" | "publicada" | "realizada" | "arquivada";
 
 function normalizePresStatus(p: Presentation): PresFilter {
   if (p.status === "arquivada") return "arquivada";
   if (p.status === "realizada" || p.status === "past") return "realizada";
-  if (p.status === "publicada" || p.status === "current" || p.published) {
-    return "publicada";
-  }
-  return "preparacao";
+  if (p.status === "preparacao" || p.published === false) return "preparacao";
+  return "publicada";
+}
+
+function formatDdMm(isoDate: string): string {
+  const [, month, day] = isoDate.split("-");
+  return day && month ? `${day}/${month}` : isoDate;
 }
 
 function PresentationsContent() {
   const { t } = useI18n();
+  const today = localToday();
   const [role, toggleRole] = useUserRole();
   const [presentations, setPresentations] = useState<Presentation[]>([]);
+  const [songs, setSongs] = useState<Song[]>([]);
   const [filter, setFilter] = useState<PresFilter>("all");
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -55,17 +63,21 @@ function PresentationsContent() {
 
   const [modalOpen, setModalOpen] = useState(false);
   const [editing, setEditing] = useState<Presentation | null>(null);
-  const [formName, setFormName] = useState("");
-  const [formDriveUrl, setFormDriveUrl] = useState("");
-  const [formStatus, setFormStatus] = useState<PresentationStatus>("preparacao");
-  const [saving, setSaving] = useState(false);
+  const [selectedLooseSongId, setSelectedLooseSongId] = useState("");
+  const [looseFrom, setLooseFrom] = useState("");
+  const [looseUntil, setLooseUntil] = useState("");
+  const [releasingLoose, setReleasingLoose] = useState(false);
 
   const loadData = useCallback(async () => {
     setLoading(true);
     setError(null);
     try {
-      const res = await fetchPresentations();
-      setPresentations(res.presentations);
+      const [presRes, songsRes] = await Promise.all([
+        fetchPresentations(),
+        fetchSongs().catch(() => ({ songs: [] as Song[], fromCache: false })),
+      ]);
+      setPresentations(presRes.presentations);
+      setSongs(songsRes.songs.filter((s) => !s.deleteAt));
     } catch {
       setError(t.states.errorDescription);
     } finally {
@@ -82,49 +94,51 @@ function PresentationsContent() {
     return presentations.filter((p) => normalizePresStatus(p) === filter);
   }, [presentations, filter]);
 
+  const linkedSongIds = useMemo(() => {
+    const ids = new Set<string>();
+    const activePresIds = new Set(presentations.map((p) => p.id));
+    for (const p of presentations) {
+      for (const ref of p.songs ?? []) ids.add(ref.songId);
+    }
+    for (const s of songs) {
+      if (s.presentationId && activePresIds.has(s.presentationId)) {
+        ids.add(s.id);
+      }
+    }
+    return ids;
+  }, [presentations, songs]);
+
+  const looseActiveSongs = useMemo(
+    () =>
+      songs.filter(
+        (s) =>
+          !linkedSongIds.has(s.id) &&
+          s.status === "ativa" &&
+          s.published !== false
+      ),
+    [songs, linkedSongIds]
+  );
+
+  const looseCandidates = useMemo(
+    () =>
+      songs.filter(
+        (s) =>
+          !linkedSongIds.has(s.id) &&
+          (s.status !== "ativa" || s.published === false)
+      ),
+    [songs, linkedSongIds]
+  );
+
   function openNewModal() {
+    setFeedback(null);
     setEditing(null);
-    setFormName("");
-    setFormDriveUrl("");
-    setFormStatus("preparacao");
     setModalOpen(true);
   }
 
   function openEditModal(p: Presentation) {
-    setEditing(p);
-    setFormName(p.name);
-    setFormDriveUrl(p.driveUrl ?? "");
-    setFormStatus(p.status);
-    setModalOpen(true);
-  }
-
-  async function handleSaveModal(e: React.FormEvent) {
-    e.preventDefault();
-    if (!formName.trim()) return;
-    setSaving(true);
     setFeedback(null);
-    try {
-      await savePresentationApi({
-        id: editing?.id,
-        name: formName.trim(),
-        driveUrl: formDriveUrl.trim() || null,
-        status: formStatus,
-        published: formStatus === "publicada" || formStatus === "current",
-        order: editing?.order ?? presentations.length + 1,
-        songs: editing?.songs ?? [],
-      });
-      setModalOpen(false);
-      await loadData();
-      setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved });
-    } catch (err) {
-      if (err instanceof UnauthorizedSessionError) {
-        setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
-      } else {
-        setFeedback({ type: "error", message: t.manage.feedbackError });
-      }
-    } finally {
-      setSaving(false);
-    }
+    setEditing(p);
+    setModalOpen(true);
   }
 
   async function handleDuplicate(p: Presentation) {
@@ -136,6 +150,7 @@ function PresentationsContent() {
         driveUrl: p.driveUrl,
         order: presentations.length + 1,
         songs: p.songs ?? [],
+        dates: listPresentationDates(p),
       });
       await loadData();
     } catch (err) {
@@ -154,7 +169,7 @@ function PresentationsContent() {
         id: p.id,
         name: p.name,
         status: isArchived ? "preparacao" : "arquivada",
-        published: isArchived ? false : false,
+        published: false,
       });
       await loadData();
     } catch (err) {
@@ -166,9 +181,66 @@ function PresentationsContent() {
     }
   }
 
+  async function handleReleaseLooseSong(e: React.FormEvent) {
+    e.preventDefault();
+    const target = songs.find((s) => s.id === selectedLooseSongId);
+    if (!target) return;
+    if (looseFrom && looseUntil && looseUntil < looseFrom) {
+      setFeedback({ type: "error", message: t.presentations.invalidPeriodError });
+      return;
+    }
+    setReleasingLoose(true);
+    try {
+      await saveSongApi({
+        id: target.id,
+        title: target.title,
+        presentationId: "",
+        status: "ativa",
+        published: true,
+        activeFrom: looseFrom || null,
+        activeUntil: looseUntil || null,
+      });
+      setSelectedLooseSongId("");
+      setLooseFrom("");
+      setLooseUntil("");
+      await loadData();
+      setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
+    } catch {
+      setFeedback({ type: "error", message: t.manage.feedbackError });
+    } finally {
+      setReleasingLoose(false);
+    }
+  }
+
+  async function handleDeactivateLooseSong(song: Song) {
+    try {
+      await saveSongApi({
+        id: song.id,
+        title: song.title,
+        status: "disponivel",
+        published: true,
+        activeFrom: null,
+        activeUntil: null,
+      });
+      await loadData();
+      setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
+    } catch {
+      setFeedback({ type: "error", message: t.manage.feedbackError });
+    }
+  }
+
   function statusBadge(p: Presentation) {
     const st = normalizePresStatus(p);
     if (st === "publicada") {
+      if (p.activeFrom && today < p.activeFrom) {
+        return {
+          label: t.presentations.scheduledFor.replace("{date}", formatDdMm(p.activeFrom)),
+          cls: "bg-[#EEF0EF] text-[#4B5563]",
+        };
+      }
+      if (p.activeUntil && today > p.activeUntil) {
+        return { label: t.presentations.statusEnded, cls: "bg-[#EEF0EF] text-[#4B5563]" };
+      }
       return { label: t.presentations.statusPublished, cls: "bg-[#EAF4EE] text-[#1F6B4A]" };
     }
     if (st === "realizada") {
@@ -177,12 +249,12 @@ function PresentationsContent() {
     if (st === "arquivada") {
       return { label: t.presentations.statusArchived, cls: "bg-[#EEF0EF] text-[#4B5563]" };
     }
-    return { label: t.presentations.statusPrep, cls: "bg-[#FEF3C7] text-[#92400E]" };
+    return { label: t.presentations.statusPrep, cls: "bg-[#EEF0EF] text-[#4B5563]" };
   }
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="presentations" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="presentations" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-6xl px-4 sm:px-6 py-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -280,7 +352,12 @@ function PresentationsContent() {
                         </p>
                       </div>
                       <p className="text-xs text-[#4B5563] mt-1">
-                        {t.presentations.songsCount.replace("{count}", String(songCount))}
+                        {[
+                          listPresentationDates(pres).map(formatDdMm).join(", "),
+                          t.presentations.songsCount.replace("{count}", String(songCount)),
+                        ]
+                          .filter(Boolean)
+                          .join(" · ")}
                       </p>
                     </Link>
 
@@ -336,109 +413,126 @@ function PresentationsContent() {
             })}
           </ul>
         )}
+
+        {!loading && !error && (
+          <section
+            data-testid="loose-songs-section"
+            className="coral-card p-5 space-y-4"
+          >
+            <div>
+              <h2 className="text-base font-bold text-[#111827]">
+                {t.presentations.looseSongsTitle}
+              </h2>
+              <p className="text-xs text-[#4B5563] mt-0.5">
+                {t.presentations.looseSongsSubtitle}
+              </p>
+            </div>
+
+            {looseCandidates.length > 0 && (
+              <form
+                onSubmit={handleReleaseLooseSong}
+                className="flex flex-wrap items-end gap-2.5"
+              >
+                <div className="flex-1 min-w-[200px] space-y-1">
+                  <label htmlFor="loose-song-select" className="text-xs font-bold text-[#4B5563]">
+                    {t.library.title}
+                  </label>
+                  <select
+                    id="loose-song-select"
+                    value={selectedLooseSongId}
+                    onChange={(e) => setSelectedLooseSongId(e.target.value)}
+                    className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3 text-sm text-[#111827]"
+                  >
+                    <option value="">--</option>
+                    {looseCandidates.map((song) => (
+                      <option key={song.id} value={song.id}>
+                        {song.title}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+                <div className="space-y-1">
+                  <label htmlFor="loose-from" className="text-[11px] font-semibold text-[#5F6672]">
+                    {t.presentations.activeFromLabel}
+                  </label>
+                  <input
+                    id="loose-from"
+                    type="date"
+                    value={looseFrom}
+                    onChange={(e) => setLooseFrom(e.target.value)}
+                    className="min-h-[44px] rounded-xl border border-[#E5E7E6] bg-white px-3 text-sm text-[#111827]"
+                  />
+                </div>
+                <div className="space-y-1">
+                  <label htmlFor="loose-until" className="text-[11px] font-semibold text-[#5F6672]">
+                    {t.presentations.activeUntilLabel}
+                  </label>
+                  <input
+                    id="loose-until"
+                    type="date"
+                    value={looseUntil}
+                    onChange={(e) => setLooseUntil(e.target.value)}
+                    className="min-h-[44px] rounded-xl border border-[#E5E7E6] bg-white px-3 text-sm text-[#111827]"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  disabled={!selectedLooseSongId || releasingLoose}
+                  data-testid="release-loose-song-btn"
+                  className="coral-btn-primary px-4 py-2 text-xs disabled:opacity-40"
+                >
+                  {t.presentations.releaseSong}
+                </button>
+              </form>
+            )}
+
+            {looseActiveSongs.length > 0 && (
+              <ul className="divide-y divide-[#E5E7E6]" data-testid="loose-songs-list">
+                {looseActiveSongs.map((song) => {
+                  const periodLabel =
+                    song.activeFrom || song.activeUntil
+                      ? `${song.activeFrom ? formatDdMm(song.activeFrom) : "…"} → ${song.activeUntil ? formatDdMm(song.activeUntil) : "…"}`
+                      : t.presentations.statusActiveNow;
+                  return (
+                    <li
+                      key={song.id}
+                      className="py-2.5 flex flex-wrap items-center justify-between gap-2"
+                    >
+                      <div className="min-w-0">
+                        <p className="text-sm font-semibold text-[#111827] truncate">
+                          {song.title}
+                        </p>
+                        <p className="text-xs text-[#4B5563]">{periodLabel}</p>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => void handleDeactivateLooseSong(song)}
+                        className="coral-pill-btn px-3 py-1.5 text-xs text-[#9B2C2C]"
+                      >
+                        {t.presentations.removeActive}
+                      </button>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </section>
+        )}
       </main>
 
       {modalOpen && (
-        <div
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="pres-modal-title"
-          className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4"
-        >
-          <div className="w-full max-w-md rounded-2xl border border-[#E5E7E6] bg-white shadow-xl overflow-hidden">
-            <div className="flex items-center justify-between border-b border-[#E5E7E6] px-5 py-4">
-              <h2 id="pres-modal-title" className="text-lg font-bold text-[#111827]">
-                {editing
-                  ? t.presentations.editPresentation
-                  : t.presentations.newPresentation}
-              </h2>
-              <button
-                type="button"
-                aria-label={t.common.close}
-                onClick={() => setModalOpen(false)}
-                className="min-h-[44px] min-w-[44px] inline-flex items-center justify-center rounded-lg hover:bg-[#EEF0EF]"
-              >
-                <X className="w-5 h-5" aria-hidden="true" />
-              </button>
-            </div>
-
-            <form onSubmit={handleSaveModal} className="p-5 space-y-4">
-              <div className="space-y-1">
-                <label
-                  htmlFor="pres-name-input"
-                  className="text-xs font-bold text-[#4B5563]"
-                >
-                  {t.presentations.nameLabel}
-                </label>
-                <input
-                  id="pres-name-input"
-                  type="text"
-                  required
-                  value={formName}
-                  onChange={(e) => setFormName(e.target.value)}
-                  placeholder={t.presentations.namePlaceholder}
-                  className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
-                />
-              </div>
-
-              <div className="space-y-1">
-                <label
-                  htmlFor="pres-drive-input"
-                  className="text-xs font-bold text-[#4B5563]"
-                >
-                  {t.presentations.driveUrlLabel}
-                </label>
-                <input
-                  id="pres-drive-input"
-                  type="url"
-                  value={formDriveUrl}
-                  onChange={(e) => setFormDriveUrl(e.target.value)}
-                  placeholder={t.presentations.driveUrlPlaceholder}
-                  className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
-                />
-              </div>
-
-              <div className="space-y-1">
-                <label
-                  htmlFor="pres-status-select"
-                  className="text-xs font-bold text-[#4B5563]"
-                >
-                  {t.manage.presentationStatus}
-                </label>
-                <select
-                  id="pres-status-select"
-                  value={formStatus}
-                  onChange={(e) =>
-                    setFormStatus(e.target.value as PresentationStatus)
-                  }
-                  className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
-                >
-                  <option value="preparacao">{t.presentations.statusPrep}</option>
-                  <option value="publicada">{t.presentations.statusPublished}</option>
-                  <option value="realizada">{t.presentations.statusDone}</option>
-                  <option value="arquivada">{t.presentations.statusArchived}</option>
-                </select>
-              </div>
-
-              <div className="flex justify-end gap-2 pt-2">
-                <button
-                  type="button"
-                  onClick={() => setModalOpen(false)}
-                  className="coral-pill-btn px-4 py-2 text-sm"
-                >
-                  {t.common.cancel}
-                </button>
-                <button
-                  type="submit"
-                  disabled={saving}
-                  className="coral-btn-primary px-5 py-2 text-sm"
-                >
-                  {t.common.save}
-                </button>
-              </div>
-            </form>
-          </div>
-        </div>
+        <PresentationFormModal
+          editing={editing}
+          nextOrder={presentations.length + 1}
+          onClose={() => setModalOpen(false)}
+          onSaved={() => {
+            setModalOpen(false);
+            void loadData().then(() =>
+              setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved })
+            );
+          }}
+          onError={(message) => setFeedback({ type: "error", message })}
+        />
       )}
     </div>
   );

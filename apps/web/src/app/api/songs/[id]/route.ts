@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
-import { requireConductorSession } from "@/lib/auth/regente";
+import { requireConductorSession } from "@/server/auth/regente";
 import { MongoSongRepository } from "@/server/infrastructure/db/mongodb-song.repository";
 import { handleApiError } from "@/server/presentation/http/api-error";
 

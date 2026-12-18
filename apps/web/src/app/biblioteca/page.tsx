@@ -3,22 +3,23 @@
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ChevronRight, Plus, Search, Upload } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import type { Presentation, Song } from "@/domain/entities/choir";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import type { Presentation, Song } from "@/shared/domain/entities/choir";
 import {
   computeSongStatus,
+  getPresentationsForSong,
   normalizeSearchText,
-} from "@/domain/services/song.service";
-import { useI18n } from "@/i18n/use-i18n";
-import { fetchPresentations, fetchSongs } from "@/presentation/lib/api-client";
+} from "@/shared/domain/services/song.service";
+import { useI18n } from "@/client/i18n/use-i18n";
+import { fetchPresentations, fetchSongs } from "@/client/presentation/lib/api-client";
 import {
   CollectionEmptyState,
   ListErrorState,
   ListSkeleton,
   SearchEmptyState,
-} from "@/presentation/components/molecules/ListStateView";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 type LibraryFilter = "all" | "ready" | "pending" | "draft";
 
@@ -52,11 +53,6 @@ function LibraryContent() {
   useEffect(() => {
     void loadData();
   }, [loadData]);
-
-  const presMap = useMemo(
-    () => new Map(presentations.map((p) => [p.id, p.name])),
-    [presentations]
-  );
 
   const filterCounts = useMemo(() => {
     let ready = 0;
@@ -110,7 +106,7 @@ function LibraryContent() {
   }
 
   function songMaterialChips(song: Song) {
-    const active = song.files.filter((f) => f.active);
+    const active = (song.files ?? []).filter((f) => f.active);
     const hasPdf = active.some((f) => f.type === "pdf");
     const hasS = active.some((f) => f.type === "audio" && f.label === "Soprano");
     const hasC = active.some((f) => f.type === "audio" && f.label === "Alto");
@@ -127,7 +123,7 @@ function LibraryContent() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="library" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="library" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-[1200px] px-4 sm:px-6 py-8 flex flex-col gap-5">
         <div className="flex flex-wrap items-end justify-between gap-4">
@@ -151,7 +147,7 @@ function LibraryContent() {
               className="inline-flex items-center justify-center gap-2 min-h-[44px] px-[18px] rounded-[10px] border border-[#2F7D5B] bg-[#2F7D5B] text-white text-[14px] font-semibold hover:bg-[#256649] transition-colors"
             >
               <Upload className="w-4 h-4" aria-hidden="true" />
-              <span>{t.library.importDrive}</span>
+              <span>{t.library.importFolder}</span>
             </Link>
           </div>
         </div>
@@ -283,7 +279,12 @@ function LibraryContent() {
                         </div>
                       </td>
                       <td className="py-3.5 px-3 border-b border-[#F3F4F3] text-[#374151]">
-                        {presMap.get(song.presentationId) || "—"}
+                        {(() => {
+                          const linked = getPresentationsForSong(song, presentations);
+                          return linked.length > 0
+                            ? linked.map((p) => p.name).join(", ")
+                            : "—";
+                        })()}
                       </td>
                       <td className="py-3.5 px-3 border-b border-[#F3F4F3]">
                         <span

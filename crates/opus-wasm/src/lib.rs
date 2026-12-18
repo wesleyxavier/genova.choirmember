@@ -17,6 +17,7 @@ extern "C" {
         data: *mut u8,
         max_data_bytes: i32,
     ) -> i32;
+    fn opus_wasm_set_bitrate_c(st: *mut c_void, bitrate_bps: i32) -> i32;
     fn opus_encoder_destroy(st: *mut c_void);
     fn opus_get_version_string() -> *const u8;
 }
@@ -77,6 +78,15 @@ pub extern "C" fn opus_wasm_encode(
         return -1;
     }
     unsafe { opus_encode(encoder, pcm_ptr, frame_size, out_ptr, max_out_bytes) }
+}
+
+/// Configures target bitrate in bits per second via libopus `OPUS_SET_BITRATE`.
+#[no_mangle]
+pub extern "C" fn opus_wasm_set_bitrate(encoder: *mut c_void, bitrate_bps: i32) -> i32 {
+    if encoder.is_null() || bitrate_bps <= 0 {
+        return -1;
+    }
+    unsafe { opus_wasm_set_bitrate_c(encoder, bitrate_bps) }
 }
 
 /// Destroys a libopus encoder instance.

@@ -1,5 +1,5 @@
 import type { Collection } from "mongodb";
-import type { RateLimitEntry, RateLimitStore } from "@/lib/auth/regente";
+import type { RateLimitEntry, RateLimitStore } from "@/server/auth/regente";
 import { getMongoCollection } from "./mongodb.client";
 
 const DEFAULT_ATTEMPT_TTL_MS = 60 * 1000;

@@ -1,6 +1,6 @@
 import { randomUUID } from "node:crypto";
 import type { Collection } from "mongodb";
-import type { ImportJob } from "@/domain/entities/choir";
+import type { ImportJob } from "@/shared/domain/entities/choir";
 import { getMongoCollection } from "./mongodb.client";
 
 function toImportJob(doc: ImportJob & { _id?: unknown }): ImportJob {

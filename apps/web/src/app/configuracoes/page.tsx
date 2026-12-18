@@ -1,5 +1,5 @@
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { SettingsScreen } from "@/presentation/components/organisms/SettingsScreen";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { SettingsScreen } from "@/client/presentation/components/organisms/SettingsScreen";
 
 export default function SettingsPage() {
   return (

@@ -1,8 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import {
-  isConductorAuthenticated,
   requireConductorSession,
-} from "@/lib/auth/regente";
+  requireSession,
+} from "@/server/auth/regente";
 import { DEFAULT_CHOIR_ID } from "@/server/infrastructure/db/mongodb-choir.repository";
 import { MongoNoticeRepository } from "@/server/infrastructure/db/mongodb-notice.repository";
 import { handleApiError } from "@/server/presentation/http/api-error";
@@ -10,10 +10,14 @@ import { handleApiError } from "@/server/presentation/http/api-error";
 const noticeRepository = new MongoNoticeRepository();
 
 export async function GET(request: NextRequest) {
+  const auth = await requireSession(request);
+  if (!auth.ok) return auth.response;
+
   try {
     const choirId =
       request.nextUrl.searchParams.get("choirId")?.trim() || DEFAULT_CHOIR_ID;
-    const isConductor = await isConductorAuthenticated(request);
+    const isConductor =
+      auth.session.role === "conductor" && auth.session.mode === "conductor";
 
     const notices = await noticeRepository.listByChoir(choirId, {
       onlyActive: !isConductor,

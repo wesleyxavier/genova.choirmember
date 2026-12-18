@@ -4,15 +4,15 @@ import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { ArrowLeft, Play } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import { useI18n } from "@/i18n/use-i18n";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   type ImportJobRecord,
   getImportJobById,
   saveImportJob,
-} from "@/presentation/lib/api-client";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/lib/api-client";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 function ImportReviewContent() {
   const { jobId } = useParams<{ jobId: string }>();
@@ -28,7 +28,7 @@ function ImportReviewContent() {
   if (!job) {
     return (
       <div className="min-h-screen bg-[#F6F7F6]">
-        <ScreenHeader active="import" role={role} onToggleRole={toggleRole} />
+        <AppHeader active="import" role={role} onToggleRole={toggleRole} />
         <main className="mx-auto max-w-3xl px-4 py-8">
           <div className="coral-card p-6 text-center space-y-3">
             <p className="font-bold text-[#111827]">{t.states.notFoundTitle}</p>
@@ -80,7 +80,7 @@ function ImportReviewContent() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="import" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="import" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-4xl px-4 sm:px-6 py-6 space-y-5">
         <div className="flex flex-wrap items-center justify-between gap-3">

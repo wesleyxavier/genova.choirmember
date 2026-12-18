@@ -11,17 +11,21 @@ import {
   Upload,
   Volume2,
 } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
 import {
   type AudioLabel,
   MAX_AUDIO_BYTES,
   MAX_NOTE_LENGTH,
   MAX_PDF_BYTES,
-} from "@/domain/constants/choir.constants";
-import type { ChoirVoice, Presentation, Song } from "@/domain/entities/choir";
-import type { SongFile } from "@/domain/entities/song-file";
-import { formatFileSize, normalizeSearchText } from "@/domain/services/song.service";
-import { useI18n } from "@/i18n/use-i18n";
+} from "@/shared/domain/constants/choir.constants";
+import type { ChoirVoice, Presentation, Song } from "@/shared/domain/entities/choir";
+import {
+  formatFileSize,
+  getPresentationsForSong,
+  normalizeSearchText,
+} from "@/shared/domain/services/song.service";
+import { isSupportedSongUploadFile } from "@/shared/domain/services/storage-path.service";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   fetchChoir,
@@ -29,15 +33,18 @@ import {
   fetchSongs,
   saveSongApi,
   softDeleteSongApi,
-} from "@/presentation/lib/api-client";
-import { convertAudioToOpusInBrowser } from "@/presentation/lib/audio-opus.client";
-import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
+  uploadSongFileApi,
+} from "@/client/presentation/lib/api-client";
+import { SongFileActions } from "@/client/presentation/components/molecules/SongFileActions";
+import { convertAudioToOpusInBrowser } from "@/client/presentation/lib/audio-opus.client";
+import { openConfirmDialog } from "@/client/presentation/components/molecules/ConfirmDialog";
+import { FeedbackBanner } from "@/client/presentation/components/molecules/FeedbackBanner";
 import {
   ListErrorState,
   ListSkeleton,
-} from "@/presentation/components/molecules/ListStateView";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 function SongDetailContent() {
   const { id } = useParams<{ id: string }>();
@@ -51,7 +58,6 @@ function SongDetailContent() {
   const [voices, setVoices] = useState<ChoirVoice[]>([]);
 
   const [title, setTitle] = useState("");
-  const [presentationId, setPresentationId] = useState("");
   const [note, setNote] = useState("");
   const [published, setPublished] = useState(true);
 
@@ -59,7 +65,7 @@ function SongDetailContent() {
   const [error, setError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [uploadingLabel, setUploadingLabel] = useState<string | null>(null);
-  const [previewUrls, setPreviewUrls] = useState<Record<string, string>>({});
+  const [uploadError, setUploadError] = useState<{ label: string; message: string } | null>(null);
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
@@ -85,7 +91,6 @@ function SongDetailContent() {
       if (found) {
         setSong(found);
         setTitle(found.title);
-        setPresentationId(found.presentationId);
         setNote(found.note ?? "");
         setPublished(found.published);
       } else {
@@ -104,11 +109,7 @@ function SongDetailContent() {
 
   const linkedPresentations = useMemo(() => {
     if (!song) return [];
-    return presentations.filter(
-      (p) =>
-        p.id === song.presentationId ||
-        (p.songs ?? []).some((ref) => ref.songId === song.id)
-    );
+    return getPresentationsForSong(song, presentations);
   }, [presentations, song]);
 
   async function handleSaveMeta(e: React.FormEvent) {
@@ -133,11 +134,10 @@ function SongDetailContent() {
       const updated = await saveSongApi({
         id: song.id,
         title: trimmed,
-        presentationId,
+        presentationId: "",
         note: note.trim() || null,
         published,
         status: published ? "ativa" : "rascunho",
-        files: song.files,
       });
       setSong(updated);
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
@@ -152,24 +152,10 @@ function SongDetailContent() {
     }
   }
 
-  async function uploadBlobToStorage(
-    path: string,
-    blob: Blob,
-    fileName: string
-  ): Promise<string> {
-    const formData = new FormData();
-    formData.append("path", path);
-    formData.append("file", blob, fileName);
-
-    const res = await fetch("/api/storage/google-drive/upload", {
-      method: "POST",
-      body: formData,
-    });
-    if (res.ok) {
-      const data = (await res.json()) as { storageKey?: string };
-      return data.storageKey || path;
-    }
-    return path;
+  function uploadFailureMessage(err: unknown): string {
+    return err instanceof UnauthorizedSessionError
+      ? t.authPin.sessionExpiredWarning
+      : t.library.uploadError;
   }
 
   async function handlePdfUpload(file: File | undefined) {
@@ -180,47 +166,20 @@ function SongDetailContent() {
     }
 
     setUploadingLabel("PDF");
+    setUploadError(null);
     setFeedback(null);
     try {
-      const storageKey = await uploadBlobToStorage(
-        `songs/${song.id}/${file.name}`,
-        file,
-        file.name
-      );
-      const prevPdf = song.files.find((f) => f.type === "pdf" && f.active);
-      const nextVersion = (prevPdf?.version ?? 0) + 1;
-      const otherFiles = song.files.map((f) =>
-        f.type === "pdf" ? { ...f, active: false } : f
-      );
-      const newFile: SongFile = {
-        id: `file-${Date.now()}`,
+      const updated = await uploadSongFileApi({
         songId: song.id,
+        content: file,
+        fileName: file.name,
         type: "pdf",
         label: "PDF",
-        fileName: file.name,
-        storageKey,
-        mimeType: "application/pdf",
-        sizeBytes: file.size,
-        active: true,
-        uploadedAt: new Date().toISOString(),
-        version: nextVersion,
-      };
-      const updated = await saveSongApi({
-        id: song.id,
-        title: song.title,
-        presentationId: song.presentationId,
-        note: song.note,
-        published: song.published,
-        files: [...otherFiles, newFile],
       });
       setSong(updated);
       setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
     } catch (err) {
-      if (err instanceof UnauthorizedSessionError) {
-        setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
-      } else {
-        setFeedback({ type: "error", message: t.manage.feedbackError });
-      }
+      setUploadError({ label: "PDF", message: uploadFailureMessage(err) });
     } finally {
       setUploadingLabel(null);
     }
@@ -238,52 +197,18 @@ function SongDetailContent() {
     }
 
     setUploadingLabel(label);
+    setUploadError(null);
     setFeedback(null);
     try {
       const converted = await convertAudioToOpusInBrowser(file, label);
-      const url = URL.createObjectURL(converted.blob);
-      setPreviewUrls((prev) => ({ ...prev, [label]: url }));
-
-      const storageKey = await uploadBlobToStorage(
-        `songs/${song.id}/${converted.fileName}`,
-        converted.blob,
-        converted.fileName
-      );
-
-      const prevTrack = song.files.find(
-        (f) => f.type === "audio" && f.label === label && f.active
-      );
-      const nextVersion = (prevTrack?.version ?? 0) + 1;
-      const otherFiles = song.files.map((f) =>
-        f.type === "audio" && f.label === label ? { ...f, active: false } : f
-      );
-
-      const newFile: SongFile = {
-        id: `file-${Date.now()}`,
+      const updated = await uploadSongFileApi({
+        durationSec: converted.durationSec,
         songId: song.id,
+        content: new Blob([converted.blob], { type: converted.mimeType }),
+        fileName: converted.fileName,
         type: "audio",
         label,
         voiceId,
-        fileName: converted.fileName,
-        storageKey,
-        mimeType: converted.mimeType,
-        sizeBytes: converted.blob.size,
-        active: true,
-        uploadedAt: new Date().toISOString(),
-        version: nextVersion,
-        conversion: {
-          status: converted.converted ? "done" : "pending",
-          updatedAt: new Date().toISOString(),
-        },
-      };
-
-      const updated = await saveSongApi({
-        id: song.id,
-        title: song.title,
-        presentationId: song.presentationId,
-        note: song.note,
-        published: song.published,
-        files: [...otherFiles, newFile],
       });
       setSong(updated);
       setFeedback({
@@ -293,11 +218,63 @@ function SongDetailContent() {
           : t.manage.feedbackFileUploaded,
       });
     } catch (err) {
-      if (err instanceof UnauthorizedSessionError) {
-        setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
+      setUploadError({ label, message: uploadFailureMessage(err) });
+    } finally {
+      setUploadingLabel(null);
+    }
+  }
+
+  async function handleOtherUpload(file: File | undefined) {
+    if (!file || !song) return;
+    if (!isSupportedSongUploadFile(file)) {
+      setUploadError({ label: "Other", message: t.library.invalidFileTypeError });
+      return;
+    }
+    const isPdf =
+      file.name.trim().toLowerCase().endsWith(".pdf") ||
+      file.type === "application/pdf";
+    const maxBytes = isPdf ? MAX_PDF_BYTES : MAX_AUDIO_BYTES;
+    if (file.size > maxBytes) {
+      setUploadError({ label: "Other", message: t.library.fileTooLargeError });
+      return;
+    }
+
+    setUploadingLabel("Other");
+    setUploadError(null);
+    setFeedback(null);
+    try {
+      if (isPdf) {
+        const updated = await uploadSongFileApi({
+          songId: song.id,
+          content: file,
+          fileName: file.name,
+          type: "pdf",
+          label: "Other",
+          replace: "same-name",
+        });
+        setSong(updated);
+        setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
       } else {
-        setFeedback({ type: "error", message: t.manage.feedbackError });
+        const converted = await convertAudioToOpusInBrowser(file, "Other");
+        const updated = await uploadSongFileApi({
+          durationSec: converted.durationSec,
+          songId: song.id,
+          content: new Blob([converted.blob], { type: converted.mimeType }),
+          fileName: converted.fileName,
+          type: "audio",
+          label: "Other",
+          replace: "same-name",
+        });
+        setSong(updated);
+        setFeedback({
+          type: "success",
+          message: converted.converted
+            ? t.library.conversionDone
+            : t.manage.feedbackFileUploaded,
+        });
       }
+    } catch (err) {
+      setUploadError({ label: "Other", message: uploadFailureMessage(err) });
     } finally {
       setUploadingLabel(null);
     }
@@ -305,7 +282,14 @@ function SongDetailContent() {
 
   async function handleMoveToTrash() {
     if (!song) return;
-    if (!window.confirm(t.library.confirmTrash)) return;
+    const confirmed = await openConfirmDialog({
+      title: t.library.moveToTrash,
+      message: t.library.confirmTrash,
+      confirmLabel: t.library.moveToTrash,
+      cancelLabel: t.common.cancel,
+      tone: "danger",
+    });
+    if (!confirmed) return;
     try {
       await softDeleteSongApi(song.id);
       router.push("/biblioteca");
@@ -318,7 +302,11 @@ function SongDetailContent() {
     }
   }
 
-  const activePdf = song?.files.find((f) => f.active && f.type === "pdf");
+  const songFiles = song?.files ?? [];
+  const activePdfs = songFiles.filter(
+    (f) => f.active && f.type === "pdf" && f.label !== "Other"
+  );
+  const activeOthers = songFiles.filter((f) => f.active && f.label === "Other");
 
   const voiceRows: { label: AudioLabel; display: string; voiceId?: string }[] =
     [
@@ -340,7 +328,7 @@ function SongDetailContent() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="library" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="library" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-4xl px-4 sm:px-6 py-6 space-y-6">
         <div className="flex flex-wrap items-center justify-between gap-3">
@@ -396,43 +384,20 @@ function SongDetailContent() {
             <form onSubmit={handleSaveMeta} className="coral-card p-5 space-y-4">
               <h1 className="text-xl font-bold text-[#111827]">{song.title}</h1>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <div className="space-y-1">
-                  <label
-                    htmlFor="edit-song-title"
-                    className="text-xs font-bold text-[#4B5563]"
-                  >
-                    {t.manage.songTitle}
-                  </label>
-                  <input
-                    id="edit-song-title"
-                    type="text"
-                    value={title}
-                    onChange={(e) => setTitle(e.target.value)}
-                    className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <label
-                    htmlFor="edit-song-pres"
-                    className="text-xs font-bold text-[#4B5563]"
-                  >
-                    {t.manage.songPresentation}
-                  </label>
-                  <select
-                    id="edit-song-pres"
-                    value={presentationId}
-                    onChange={(e) => setPresentationId(e.target.value)}
-                    className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
-                  >
-                    <option value="">{t.home.noPresentation}</option>
-                    {presentations.map((p) => (
-                      <option key={p.id} value={p.id}>
-                        {p.name}
-                      </option>
-                    ))}
-                  </select>
-                </div>
+              <div className="space-y-1">
+                <label
+                  htmlFor="edit-song-title"
+                  className="text-xs font-bold text-[#4B5563]"
+                >
+                  {t.manage.songTitle}
+                </label>
+                <input
+                  id="edit-song-title"
+                  type="text"
+                  value={title}
+                  onChange={(e) => setTitle(e.target.value)}
+                  className="min-h-[44px] w-full rounded-xl border border-[#E5E7E6] bg-white px-3.5 py-2 text-sm text-[#111827]"
+                />
               </div>
 
               <div className="space-y-1">
@@ -496,7 +461,7 @@ function SongDetailContent() {
                   <span>
                     {uploadingLabel === "PDF"
                       ? t.common.loading
-                      : activePdf
+                      : activePdfs.length > 0
                         ? t.manage.replaceFile
                         : t.manage.uploadPdf}
                   </span>
@@ -508,11 +473,23 @@ function SongDetailContent() {
                   />
                 </label>
               </div>
-              {activePdf ? (
-                <p className="text-xs text-[#4B5563]">
-                  {activePdf.fileName} · {formatFileSize(activePdf.sizeBytes)}
-                  {activePdf.version ? ` · v${activePdf.version}` : ""}
+              {uploadError?.label === "PDF" && (
+                <p role="alert" data-testid="song-upload-error" className="text-xs font-semibold text-[#B71C1C]">
+                  {uploadError.message}
                 </p>
+              )}
+              {activePdfs.length > 0 ? (
+                <ul className="space-y-2">
+                  {activePdfs.map((pdf) => (
+                    <li key={pdf.id} data-testid="song-pdf-row" className="space-y-1.5">
+                      <p className="text-xs text-[#4B5563]">
+                        {pdf.fileName} · {formatFileSize(pdf.sizeBytes)}
+                        {pdf.version ? ` · v${pdf.version}` : ""}
+                      </p>
+                      <SongFileActions file={pdf} />
+                    </li>
+                  ))}
+                </ul>
               ) : (
                 <p className="text-xs text-[#4B5563]">{t.manage.noPdfUploaded}</p>
               )}
@@ -530,7 +507,6 @@ function SongDetailContent() {
                       f.type === "audio" &&
                       (f.label === row.label || f.voiceId === row.voiceId)
                   );
-                  const preview = previewUrls[row.label];
                   return (
                     <li
                       key={row.display}
@@ -546,8 +522,11 @@ function SongDetailContent() {
                             ? `${file.fileName} · ${formatFileSize(file.sizeBytes)}${file.version ? ` · v${file.version}` : ""}`
                             : t.manage.notUploaded}
                         </p>
-                        {preview && (
-                          <audio controls src={preview} className="mt-2 h-8 max-w-xs" />
+                        {file && <SongFileActions file={file} />}
+                        {uploadError?.label === row.label && (
+                          <p role="alert" data-testid="song-upload-error" className="mt-1.5 text-xs font-semibold text-[#B71C1C]">
+                            {uploadError.message}
+                          </p>
                         )}
                       </div>
 
@@ -586,7 +565,6 @@ function SongDetailContent() {
                   const file = song.files.find(
                     (f) => f.active && f.type === "audio" && f.label === row.label
                   );
-                  const preview = previewUrls[row.label];
                   return (
                     <li
                       key={row.label}
@@ -601,8 +579,11 @@ function SongDetailContent() {
                             ? `${file.fileName} · ${formatFileSize(file.sizeBytes)}${file.version ? ` · v${file.version}` : ""}`
                             : t.manage.notUploaded}
                         </p>
-                        {preview && (
-                          <audio controls src={preview} className="mt-2 h-8 max-w-xs" />
+                        {file && <SongFileActions file={file} />}
+                        {uploadError?.label === row.label && (
+                          <p role="alert" data-testid="song-upload-error" className="mt-1.5 text-xs font-semibold text-[#B71C1C]">
+                            {uploadError.message}
+                          </p>
                         )}
                       </div>
 
@@ -628,6 +609,49 @@ function SongDetailContent() {
                   );
                 })}
               </ul>
+            </section>
+
+            <section className="coral-card p-5 space-y-3" data-testid="song-other-section">
+              <div className="flex items-center justify-between gap-3">
+                <h2 className="text-base font-bold text-[#111827]">
+                  {t.library.otherSectionTitle}
+                </h2>
+                <label className="coral-pill-btn inline-flex items-center gap-1.5 px-4 py-2 text-xs cursor-pointer">
+                  <Upload className="w-3.5 h-3.5 text-[#1F6B4A]" aria-hidden="true" />
+                  <span>
+                    {uploadingLabel === "Other"
+                      ? t.library.convertingOpus
+                      : t.library.uploadOtherAction}
+                  </span>
+                  <input
+                    type="file"
+                    data-testid="song-other-input"
+                    accept=".pdf,.mp3,.m4a,.wav,.flac,.ogg,application/pdf,audio/*"
+                    className="hidden"
+                    onChange={(e) => void handleOtherUpload(e.target.files?.[0])}
+                  />
+                </label>
+              </div>
+              {uploadError?.label === "Other" && (
+                <p role="alert" data-testid="song-upload-error" className="text-xs font-semibold text-[#B71C1C]">
+                  {uploadError.message}
+                </p>
+              )}
+              {activeOthers.length > 0 ? (
+                <ul className="space-y-2">
+                  {activeOthers.map((other) => (
+                    <li key={other.id} data-testid="song-other-row" className="space-y-1.5">
+                      <p className="text-xs text-[#4B5563]">
+                        {other.fileName} · {other.type.toUpperCase()} · {formatFileSize(other.sizeBytes)}
+                        {other.version ? ` · v${other.version}` : ""}
+                      </p>
+                      <SongFileActions file={other} />
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p className="text-xs text-[#4B5563]">{t.manage.notUploaded}</p>
+              )}
             </section>
 
             <section className="coral-card p-5 space-y-2">

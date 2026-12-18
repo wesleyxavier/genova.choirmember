@@ -42,7 +42,7 @@
                       "docker":  {
                                      "status":  "criado",
                                      "servicos":  [
-                                                      "supabase-local-db"
+                                                      "mongo"
                                                   ]
                                  },
                       "agents_md":  {

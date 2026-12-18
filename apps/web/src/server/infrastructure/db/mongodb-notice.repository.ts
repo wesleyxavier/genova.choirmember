@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import type { Collection, Filter } from "mongodb";
-import { MAX_NOTE_LENGTH } from "@/domain/constants/choir.constants";
-import type { Notice } from "@/domain/entities/choir";
+import { MAX_NOTE_LENGTH } from "@/shared/domain/constants/choir.constants";
+import type { Notice } from "@/shared/domain/entities/choir";
 import { getMongoCollection } from "./mongodb.client";
 import { RepositoryValidationError } from "./repository.errors";
 

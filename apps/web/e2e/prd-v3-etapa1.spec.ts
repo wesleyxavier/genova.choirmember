@@ -1,8 +1,12 @@
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
 import { expect, test, type Page } from "@playwright/test";
 import { MongoClient } from "mongodb";
 
 const MONGODB_URI =
   process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/choirmember_e2e";
+const REGENTE_EMAIL = process.env.REGENTE_EMAIL ?? "regente@teste.local";
 const REGENTE_PIN = process.env.REGENTE_PIN ?? "123456";
 const CHOIR_ID = "default";
 const SCREENSHOT_DIR = "test-results/screenshots";
@@ -19,6 +23,8 @@ async function resetAndSeedDb(options?: { regenteName?: string }) {
     "importJobs",
     "driveConnections",
     "rateLimits",
+    "fs.files",
+    "fs.chunks",
   ];
   await Promise.all(
     collections.map((name) => db.collection(name).deleteMany({}))
@@ -297,11 +303,27 @@ async function resetAndSeedDb(options?: { regenteName?: string }) {
 
 async function loginAsConductorViaGate(page: Page, targetPath = "/biblioteca") {
   await page.goto(targetPath);
-  const gate = page.getByTestId("conductor-pin-gate");
-  await expect(gate).toBeVisible();
-  await page.getByTestId("pin-input").fill(REGENTE_PIN);
-  await page.getByTestId("pin-submit").click();
-  await expect(gate).toBeHidden();
+  if (new URL(page.url()).pathname === "/entrar") {
+    await page.getByTestId("login-email").fill(REGENTE_EMAIL);
+    await page.getByTestId("pin-input").fill(REGENTE_PIN);
+    await page.getByTestId("pin-submit").click();
+    await page.waitForURL((url) => url.pathname !== "/entrar", { timeout: 30_000 });
+  }
+  if (new URL(page.url()).pathname !== targetPath) {
+    await page.goto(targetPath);
+  }
+}
+
+async function loginAsChoristerSession(page: Page, targetPath = "/") {
+  const login = await page.request.post("/api/auth/login", {
+    data: { email: REGENTE_EMAIL, pin: REGENTE_PIN },
+  });
+  expect(login.ok()).toBe(true);
+  const mode = await page.request.post("/api/auth/mode", {
+    data: { mode: "chorister" },
+  });
+  expect(mode.ok()).toBe(true);
+  await page.goto(targetPath);
 }
 
 test.beforeAll(async () => {
@@ -317,26 +339,26 @@ test.beforeEach(async () => {
   await resetAndSeedDb();
 });
 
-test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
-  test("ACC-01/08/09/13/14/15: PIN login, visibility toggle, Enter submit, persistence & logout", async ({
+test.describe("1. Auth Login & API Security (ACC-* & API-*)", () => {
+  test("ACC-01/08/09/13/14/15: Email+PIN login, visibility toggle, Enter submit, persistence & logout", async ({
     page,
   }) => {
-    // ACC-13: Direct URL without session renders full-screen ConductorGate
+    // ACC-13: Direct URL without session redirects to /entrar
     await page.goto("/biblioteca");
-    const gate = page.getByTestId("conductor-pin-gate");
-    await expect(gate).toBeVisible();
-    await expect(
-      page.getByRole("heading", { name: "Entrar no modo regente" })
-    ).toBeVisible();
+    await expect(page).toHaveURL(/\/entrar/);
+    await expect(page.getByRole("heading", { name: "Entrar" })).toBeVisible();
 
-    // ACC-14: Initial state has focus on PIN, Mostrar, Entrar, Sou coralista
+    const emailInput = page.getByTestId("login-email");
     const pinInput = page.getByTestId("pin-input");
-    await expect(pinInput).toBeFocused();
+    await expect(emailInput).toBeFocused();
     await expect(page.getByTestId("pin-toggle-visibility")).toContainText("Mostrar");
     await expect(page.getByTestId("pin-submit")).toContainText("Entrar");
-    await expect(page.getByRole("link", { name: "Sou coralista" })).toBeVisible();
 
-    // ACC-03: Empty PIN validation on client without server call
+    // Client validation without server round-trip
+    await page.getByTestId("pin-submit").click();
+    await expect(page.getByText("Informe o e-mail para continuar.")).toBeVisible();
+
+    await emailInput.fill(REGENTE_EMAIL);
     await page.getByTestId("pin-submit").click();
     await expect(page.getByText("Informe o PIN para continuar.")).toBeVisible();
 
@@ -348,7 +370,7 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
     await expect(page.getByTestId("pin-toggle-visibility")).toContainText("Ocultar");
 
     await pinInput.press("Enter");
-    await expect(gate).toBeHidden();
+    await expect(page).toHaveURL(/\/biblioteca$/);
     await expect(
       page.getByRole("heading", { name: "Biblioteca de Músicas" })
     ).toBeVisible();
@@ -362,22 +384,24 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
 
     // ACC-08: Session persists across reload
     await page.reload();
-    await expect(page.getByTestId("conductor-pin-gate")).toHaveCount(0);
+    await expect(page).toHaveURL(/\/biblioteca$/);
     await expect(
       page.getByRole("heading", { name: "Biblioteca de Músicas" })
     ).toBeVisible();
 
-    // ACC-09: Logout clears cookie and blocks protected routes
+    // ACC-09: Sign out clears cookie and blocks protected routes
     await page.getByTestId("avatar-menu-button").click();
-    await page.getByTestId("role-toggle").click();
+    await page.getByTestId("logout-button").click();
+    await expect(page).toHaveURL(/\/entrar/);
     await page.goto("/configuracoes");
-    await expect(page.getByTestId("conductor-pin-gate")).toBeVisible();
+    await expect(page).toHaveURL(/\/entrar/);
   });
 
   test("ACC-02/04: Wrong PIN decrements attempts and blocks after 5 failures (429)", async ({
     page,
   }) => {
-    await page.goto("/biblioteca");
+    await page.goto("/entrar");
+    await page.getByTestId("login-email").fill(REGENTE_EMAIL);
     const pinInput = page.getByTestId("pin-input");
     const submitBtn = page.getByTestId("pin-submit");
 
@@ -387,11 +411,11 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
       const remaining = 5 - attempt;
       if (remaining === 1) {
         await expect(
-          page.getByText("PIN incorreto. Resta 1 tentativa.")
+          page.getByText("E-mail ou PIN incorretos. Resta 1 tentativa.")
         ).toBeVisible();
       } else {
         await expect(
-          page.getByText(`PIN incorreto. Restam ${remaining} tentativas.`)
+          page.getByText(`E-mail ou PIN incorretos. Restam ${remaining} tentativas.`)
         ).toBeVisible();
       }
     }
@@ -404,11 +428,12 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
     await expect(submitBtn).toBeDisabled();
   });
 
-  test("ACC-11 & API-01/02: Tampered cookie, 401 on mutating routes, and chorister read filtering", async ({
+  test("ACC-11 & API-01/02: Tampered cookie, 401/403 on routes, and chorister read filtering", async ({
+    playwright,
     request,
     baseURL,
   }) => {
-    // API-01: All mutating endpoints reject unauthenticated requests with 401
+    // API-01: All endpoints reject unauthenticated requests with 401
     const mutatingCalls: Array<{
       method: "POST" | "DELETE" | "PATCH";
       url: string;
@@ -425,11 +450,6 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
       { method: "POST", url: "/api/presentations", data: { name: "Hack" } },
       { method: "POST", url: "/api/notices", data: { text: "Hack" } },
       { method: "POST", url: "/api/trash/purge", data: { purgeExpired: true } },
-      {
-        method: "POST",
-        url: "/api/import/google-drive",
-        data: { folderId: "abc" },
-      },
     ];
 
     for (const call of mutatingCalls) {
@@ -439,22 +459,33 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
       });
       expect(res.status(), `${call.method} ${call.url} should be 401`).toBe(401);
     }
+    expect((await request.get(`${baseURL}/api/presentations`)).status()).toBe(401);
+    expect((await request.get(`${baseURL}/api/songs`)).status()).toBe(401);
 
-    // Upload route without cookie -> 401
+    // File routes without cookie -> 401
     const uploadRes = await request.post(
-      `${baseURL}/api/storage/google-drive/upload`,
+      `${baseURL}/api/songs/song-hino-novo/files`,
       {
         multipart: {
-          path: "test/file.txt",
+          type: "pdf",
+          label: "PDF",
           file: {
-            name: "file.txt",
-            mimeType: "text/plain",
-            buffer: Buffer.from("hello"),
+            name: "file.pdf",
+            mimeType: "application/pdf",
+            buffer: Buffer.from("%PDF hello"),
           },
         },
       }
     );
     expect(uploadRes.status()).toBe(401);
+    const readRes = await request.get(`${baseURL}/api/files/0123456789abcdef01234567`);
+    expect(readRes.status()).toBe(401);
+
+    // Google Drive and Dropbox routes are disabled
+    for (const url of ["/api/import/google-drive", "/api/storage/google-drive/upload", "/api/storage/dropbox/upload"]) {
+      const res = await request.post(`${baseURL}${url}`, { data: {} });
+      expect(res.status(), `POST ${url} should be 404`).toBe(404);
+    }
 
     // ACC-11: Tampered session cookie -> 401 (never 500)
     const tamperedRes = await request.post(`${baseURL}/api/songs`, {
@@ -463,38 +494,51 @@ test.describe("1. Auth PIN & API Security (ACC-* & API-*)", () => {
     });
     expect(tamperedRes.status()).toBe(401);
 
-    // API-02: Chorister GETs filter out unpublished presentations & draft songs
-    const presRes = await request.get(`${baseURL}/api/presentations`);
-    expect(presRes.status()).toBe(200);
-    const presJson = (await presRes.json()) as {
-      presentations: Array<{ name: string; published: boolean }>;
-    };
-    expect(presJson.presentations.map((p) => p.name)).toEqual([
-      "Culto de Domingo",
-    ]);
+    // API-02: Authenticated chorister-mode GETs filter unpublished & draft and get 403 on writes
+    const choristerApi = await playwright.request.newContext({ baseURL });
+    try {
+      expect(
+        (await choristerApi.post("/api/auth/login", { data: { email: REGENTE_EMAIL, pin: REGENTE_PIN } })).ok()
+      ).toBe(true);
+      expect((await choristerApi.post("/api/auth/mode", { data: { mode: "chorister" } })).ok()).toBe(true);
+      expect(
+        (await choristerApi.post("/api/songs", { data: { title: "Chorister write" } })).status()
+      ).toBe(403);
 
-    const songsRes = await request.get(`${baseURL}/api/songs`);
-    expect(songsRes.status()).toBe(200);
-    const songsJson = (await songsRes.json()) as {
-      songs: Array<{ title: string }>;
-    };
-    expect(songsJson.songs.map((s) => s.title)).not.toContain(
-      "Rascunho Secreto"
-    );
+      const presRes = await choristerApi.get("/api/presentations");
+      expect(presRes.status()).toBe(200);
+      const presJson = (await presRes.json()) as {
+        presentations: Array<{ name: string; published: boolean }>;
+      };
+      expect(presJson.presentations.map((p) => p.name)).toEqual([
+        "Culto de Domingo",
+      ]);
+
+      const songsRes = await choristerApi.get("/api/songs");
+      expect(songsRes.status()).toBe(200);
+      const songsJson = (await songsRes.json()) as {
+        songs: Array<{ title: string }>;
+      };
+      expect(songsJson.songs.map((s) => s.title)).not.toContain(
+        "Rascunho Secreto"
+      );
+    } finally {
+      await choristerApi.dispose();
+    }
   });
 });
 
 test.describe("2. Chorister & Conductor Dashboards (COR-* & REG-*)", () => {
-  test("COR-01..12: /bem-vindo onboarding saves voice & name locally and personalizes /", async ({
+  test("COR-01..12: /bem-vindo onboarding saves voice locally (no name input) and personalizes /", async ({
     page,
   }) => {
-    await page.goto("/bem-vindo");
-    await page.getByTestId("welcome-name-input").fill("Maria");
+    await loginAsChoristerSession(page, "/bem-vindo");
+    await expect(page.getByTestId("welcome-name-input")).toHaveCount(0);
     await page.getByTestId("voice-option-s").click();
     await page.getByTestId("welcome-submit").click();
 
     await expect(page).toHaveURL("/");
-    await expect(page.getByTestId("chorister-greeting")).toContainText("Maria");
+    await expect(page.getByTestId("chorister-greeting")).toContainText("Carlos");
     await expect(page.getByText("Meu naipe: Soprano")).toBeVisible();
     await expect(page.getByText("Culto de Domingo")).toBeVisible();
     // Unpublished presentation is hidden from chorister
@@ -515,7 +559,7 @@ test.describe("2. Chorister & Conductor Dashboards (COR-* & REG-*)", () => {
     await page.goto("/");
 
     await expect(page.getByTestId("conductor-greeting")).toContainText("Carlos");
-    await expect(page.getByText("2 de 3 com material completo")).toBeVisible();
+    await expect(page.getByText("1 de 3 com material completo")).toBeVisible();
     await expect(page.getByText("Falta material")).toBeVisible();
     await expect(page.getByText("Castelo Forte").first()).toBeVisible();
 
@@ -527,15 +571,13 @@ test.describe("2. Chorister & Conductor Dashboards (COR-* & REG-*)", () => {
 });
 
 test.describe("3. Library, Presentations & Notices (LIB-*, APR-*, REC-*, EST-10)", () => {
-  test("LIB-03/05/13: Create song, block duplicate title, and enforce 10 MB limit", async ({
+  test("LIB-03/05/06/12/13: Add song with files on /biblioteca/nova, block duplicates & invalid/oversized files", async ({
     page,
   }) => {
     await loginAsConductorViaGate(page, "/biblioteca/nova");
-    await expect(
-      page.locator("#song-presentation-select option", {
-        hasText: "Culto de Domingo",
-      })
-    ).toHaveCount(1);
+
+    // Song creation stays standalone in library (no Presentation selector)
+    await expect(page.locator("#song-presentation-select")).toHaveCount(0);
 
     // LIB-05: Duplicate title (case/accent insensitive) is blocked
     await page.getByTestId("new-song-title").fill("grandioso es tu");
@@ -544,18 +586,10 @@ test.describe("3. Library, Presentations & Notices (LIB-*, APR-*, REC-*, EST-10)
       page.getByText("Já existe uma música com este título na biblioteca.")
     ).toBeVisible();
 
-    // LIB-03: Valid new song redirects to detail page
-    await page.getByTestId("new-song-title").fill("Alegria do Senhor");
-    await page.getByTestId("new-song-submit").click();
-    await expect(page).toHaveURL(/\/biblioteca\/.+/);
-    await expect(
-      page.getByRole("heading", { name: "Alegria do Senhor" })
-    ).toBeVisible();
-
-    // LIB-13: File > 10 MB is rejected client-side
+    // LIB-13: File > 10 MB is rejected client-side directly on /biblioteca/nova
     const over10Mb = Buffer.alloc(10 * 1024 * 1024 + 1024, 0x25);
-    const pdfInput = page.locator('input[type="file"][accept="application/pdf,.pdf"]');
-    await pdfInput.setInputFiles({
+    const fileInput = page.getByTestId("new-song-file-input");
+    await fileInput.setInputFiles({
       name: "giant.pdf",
       mimeType: "application/pdf",
       buffer: over10Mb,
@@ -563,6 +597,55 @@ test.describe("3. Library, Presentations & Notices (LIB-*, APR-*, REC-*, EST-10)
     await expect(
       page.getByText("O arquivo excede o limite de 10 MB.")
     ).toBeVisible();
+
+    // LIB-12: Invalid file type is rejected client-side
+    await fileInput.setInputFiles({
+      name: "payload.exe",
+      mimeType: "application/octet-stream",
+      buffer: Buffer.from("MZ"),
+    });
+    await expect(
+      page.getByText("Formato inválido. Envie PDF ou áudio MP3, M4A, WAV, FLAC ou OGG.")
+    ).toBeVisible();
+
+    // LIB-03/06: Add PDF + plural recognized audio + unrecognized audio, select Outros, save & redirect
+    await fileInput.setInputFiles([
+      {
+        name: "partitura.pdf",
+        mimeType: "application/pdf",
+        buffer: Buffer.from("%PDF-1.4\n%test\n"),
+      },
+      {
+        name: "Alegria - SOPRANOS.mp3",
+        mimeType: "audio/mpeg",
+        buffer: Buffer.from("ID3soprano-audio"),
+      },
+      {
+        name: "gravacao-final.mp3",
+        mimeType: "audio/mpeg",
+        buffer: Buffer.from("ID3test-audio"),
+      },
+    ]);
+    await expect(page.getByTestId("new-song-staged-file")).toHaveCount(3);
+    await expect(page.getByText("Reconhecido", { exact: true })).toHaveCount(2);
+    await expect(page.getByText("Não reconhecido", { exact: true })).toHaveCount(1);
+    await expect(
+      page.getByRole("combobox", { name: "Alegria - SOPRANOS.mp3" })
+    ).not.toHaveValue("");
+
+    await page
+      .getByRole("combobox", { name: "gravacao-final.mp3" })
+      .selectOption("label:Other");
+
+    await page.getByTestId("new-song-title").fill("Alegria do Senhor");
+    await page.getByTestId("new-song-submit").click();
+    await expect(page).toHaveURL(/\/biblioteca\/(?!nova)[^/]+$/);
+    await expect(
+      page.getByRole("heading", { name: "Alegria do Senhor" })
+    ).toBeVisible();
+    await expect(page.getByTestId("song-pdf-row")).toHaveCount(1);
+    await expect(page.getByTestId("song-other-row")).toHaveCount(1);
+    await expect(page.locator("#edit-song-pres")).toHaveCount(0);
   });
 
   test("REC-01..05 & EST-10: Notices CRUD, 200-char counter, and XSS safety", async ({
@@ -630,10 +713,11 @@ test.describe("3. Library, Presentations & Notices (LIB-*, APR-*, REC-*, EST-10)
     await page.getByRole("button", { name: "Publicar mesmo assim" }).click();
     await expect(page.getByRole("button", { name: "Despublicar" })).toBeVisible();
 
-    // APR-18: Move "Hino Novo" (index 1) to trash, verify placeholder in position 1, restore & verify order
+    // APR-18: Move "Hino Novo" (index 1) to trash using in-app modal (never native confirm), verify placeholder & restore
     await page.goto("/biblioteca/song-hino-novo");
-    page.once("dialog", (dialog) => dialog.accept());
     await page.getByTestId("song-move-to-trash").click();
+    await expect(page.getByTestId("confirm-dialog")).toBeVisible();
+    await page.getByTestId("confirm-dialog-confirm").click();
     await expect(page).toHaveURL("/biblioteca");
 
     await page.goto("/apresentacoes/pres-culto");
@@ -741,71 +825,49 @@ test.describe("4. Settings & Trash (CFG-* & TRA-*)", () => {
     await expect(page.getByText("Música Expirada")).toHaveCount(0);
     await expect(page.getByText("Música Recente Lixeira")).toBeVisible();
 
-    // Manual empty now
-    page.once("dialog", (dialog) => dialog.accept());
+    // Manual empty now via in-app confirm modal
     await page.getByTestId("trash-empty-now").click();
+    await expect(page.getByTestId("confirm-dialog")).toBeVisible();
+    await page.getByTestId("confirm-dialog-confirm").click();
     await expect(page.getByText("A lixeira está vazia")).toBeVisible();
   });
 });
 
-test.describe("5. Folder Import & Drive Browser (IMP-*)", () => {
-  test("IMP-01..09: Mocked Drive folder browse, review job creation, and progress", async ({
+test.describe("5. Folder Import (IMP-*)", () => {
+  test("IMP-01..09: Local folder pick, review job creation, and progress", async ({
     page,
   }) => {
-    await loginAsConductorViaGate(page, "/biblioteca");
+    test.setTimeout(120_000);
+    const baseDir = fs.mkdtempSync(path.join(os.tmpdir(), "choir-imp-"));
+    const folder = path.join(baseDir, "Acervo");
+    fs.mkdirSync(path.join(folder, "01 - Santo Espírito"), { recursive: true });
+    fs.mkdirSync(path.join(folder, "Apresentações", "Ignorada"), { recursive: true });
+    fs.writeFileSync(
+      path.join(folder, "01 - Santo Espírito", "01 - Santo Espírito - Soprano.mp3"),
+      "soprano"
+    );
+    fs.writeFileSync(
+      path.join(folder, "Apresentações", "Ignorada", "Ignorada - Tenor.mp3"),
+      "tenor"
+    );
 
-    await page.route("**/api/storage/list*", async (route) => {
-      const url = new URL(route.request().url());
-      const path = url.searchParams.get("path") ?? "";
-      if (path === "01 - Santo Espírito") {
-        await route.fulfill({
-          status: 200,
-          contentType: "application/json",
-          body: JSON.stringify({
-            entries: [
-              { name: "01 - Santo Espírito - Soprano.mp3", isFolder: false },
-              { name: "01 - Santo Espírito - Partitura.pdf", isFolder: false },
-            ],
-          }),
-        });
-        return;
-      }
-      await route.fulfill({
-        status: 200,
-        contentType: "application/json",
-        body: JSON.stringify({
-          entries: [
-            { name: "01 - Santo Espírito", isFolder: true },
-            { name: "Apresentações", isFolder: true },
-          ],
-        }),
-      });
-    });
+    try {
+      await loginAsConductorViaGate(page, "/importar");
+      await page.locator('input[type="file"][webkitdirectory]').setInputFiles(folder);
+      await expect(page).toHaveURL(/\/importar\/job-/, { timeout: 30_000 });
+      await expect(page.getByText(/Revisar músicas detectadas/)).toBeVisible();
+      // Numeric prefix stripped, and the "Apresentações" subfolder is ignored
+      const titles = page.locator('main input:not([type="checkbox"])');
+      await expect(titles).toHaveCount(1);
+      await expect(titles).toHaveValue("Santo Espírito");
 
-    await page.goto("/importar/drive?provider=google-drive");
-    await expect(page.getByText("01 - Santo Espírito")).toBeVisible();
-    // Subpasta Apresentações is ignored
-    await expect(
-      page.locator("main").getByText("Apresentações", { exact: true })
-    ).toHaveCount(0);
-
-    // Open song folder and select it
-    await page.getByRole("button", { name: /01 - Santo Espírito/ }).click();
-    await expect(
-      page.getByText("01 - Santo Espírito - Soprano.mp3")
-    ).toBeVisible();
-
-    await page.getByRole("button", { name: "Selecionar pasta atual" }).click();
-    await expect(page).toHaveURL(/\/importar\/job-/);
-    await expect(page.getByText(/Revisar músicas detectadas/)).toBeVisible();
-    // Numeric prefix stripped
-    await expect(
-      page.locator('main input:not([type="checkbox"])').first()
-    ).toHaveValue("Santo Espírito");
-
-    await page.getByRole("button", { name: "Iniciar importação" }).click();
-    await expect(page).toHaveURL(/\/importar\/job-.*\/progresso/);
-    await expect(page.getByText("Importação concluída")).toBeVisible();
+      await page.getByRole("button", { name: "Iniciar importação" }).click();
+      await expect(page).toHaveURL(/\/importar\/job-.*\/progresso/);
+      await expect(page.getByText("Importação concluída")).toBeVisible({ timeout: 60_000 });
+      expect(await mongoClient.db().collection("fs.files").countDocuments()).toBe(1);
+    } finally {
+      fs.rmSync(baseDir, { recursive: true, force: true });
+    }
   });
 });
 
@@ -813,6 +875,13 @@ test.describe("6. Visual, Responsiveness & End-to-End Journeys (VIS-* & J-01..07
   test("VIS-01..06: Responsive 360/390/1280px with zero horizontal overflow and touch targets >= 44px", async ({
     page,
   }) => {
+    await page.addInitScript(() => {
+      localStorage.setItem(
+        "choirmember_chorister_profile_v1",
+        JSON.stringify({ voiceId: "v-s", voiceName: "Soprano", onboarded: true })
+      );
+    });
+    await loginAsChoristerSession(page, "/");
     for (const width of [360, 390, 1280]) {
       await page.setViewportSize({ width, height: 844 });
       await page.goto("/");
@@ -854,15 +923,27 @@ test.describe("6. Visual, Responsiveness & End-to-End Journeys (VIS-* & J-01..07
   test("J-01..J-05: Conductor adds song & publishes, chorister sees update", async ({
     page,
   }) => {
-    // Conductor logs in, creates a new song, and adds it to Culto de Domingo
+    // Conductor logs in, creates a new song with a PDF, and saves as active
     await loginAsConductorViaGate(page, "/biblioteca/nova");
     await page.getByTestId("new-song-title").fill("Jornada E2E");
+    await page.getByTestId("new-song-file-input").setInputFiles({
+      name: "jornada.pdf",
+      mimeType: "application/pdf",
+      buffer: Buffer.from("%PDF-1.4\n%test\n"),
+    });
     await page.getByTestId("new-song-submit").click();
-    await expect(page).toHaveURL(/\/biblioteca\/.+/);
+    await expect(page).toHaveURL(/\/biblioteca\/(?!nova)[^/]+$/);
+    await expect(
+      page.getByRole("heading", { name: "Jornada E2E" })
+    ).toBeVisible();
 
-    // Logout to chorister mode and verify chorister sees Culto de Domingo & Jornada E2E in repertoire
+    // Switch to chorister mode (no PIN) -> first time goes to /bem-vindo (C1), pick voice, then repertoire
     await page.getByTestId("avatar-menu-button").click();
     await page.getByTestId("role-toggle").click();
+    await expect(page).toHaveURL(/\/bem-vindo$/);
+    await page.getByTestId("voice-option-s").click();
+    await page.getByTestId("welcome-submit").click();
+    await expect(page).toHaveURL("/");
 
     await page.goto("/repertorio");
     await expect(page.getByText("Jornada E2E")).toBeVisible();
