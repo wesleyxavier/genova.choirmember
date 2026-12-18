@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
-import type { ChoirVoice } from "@/domain/entities/choir";
-import { requireConductorSession } from "@/lib/auth/regente";
+import type { ChoirVoice } from "@/shared/domain/entities/choir";
+import { requireConductorSession, requireSession } from "@/server/auth/regente";
 import {
   DEFAULT_CHOIR_ID,
   MongoChoirRepository,
@@ -10,6 +10,9 @@ import { handleApiError } from "@/server/presentation/http/api-error";
 const choirRepository = new MongoChoirRepository();
 
 export async function GET(request: NextRequest) {
+  const auth = await requireSession(request);
+  if (!auth.ok) return auth.response;
+
   try {
     const choirId =
       request.nextUrl.searchParams.get("choirId")?.trim() || DEFAULT_CHOIR_ID;

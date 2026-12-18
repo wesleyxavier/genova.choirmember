@@ -7,7 +7,7 @@ import type {
   Notice,
   Presentation,
   Song,
-} from "@/domain/entities/choir";
+} from "@/shared/domain/entities/choir";
 import { ensureMongoIndexes, resetMongoClientCacheForTests } from "./mongodb.client";
 import { MongoRateLimitStore, type RateLimitDocument } from "./mongodb-rate-limit.store";
 import {

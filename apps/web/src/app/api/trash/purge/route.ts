@@ -1,21 +1,11 @@
 import { NextRequest, NextResponse } from "next/server";
-import type { Song } from "@/domain/entities/choir";
-import { requireConductorSession } from "@/lib/auth/regente";
-import { getActiveStorageGateway } from "@/server/di/storage.container";
+import type { Song } from "@/shared/domain/entities/choir";
+import { requireConductorSession } from "@/server/auth/regente";
+import { purgeSongUseCase } from "@/server/di/files.container";
 import { MongoSongRepository } from "@/server/infrastructure/db/mongodb-song.repository";
 import { handleApiError } from "@/server/presentation/http/api-error";
 
 const songRepository = new MongoSongRepository();
-
-function collectStorageKeys(song: Song): string[] {
-  const keys = new Set<string>();
-  for (const file of song.files ?? []) {
-    if (file.storageKey) keys.add(file.storageKey);
-    if (file.original?.storageKey) keys.add(file.original.storageKey);
-    if (file.opus?.storageKey) keys.add(file.opus.storageKey);
-  }
-  return Array.from(keys);
-}
 
 export async function POST(request: NextRequest) {
   const authError = await requireConductorSession(request);
@@ -62,18 +52,9 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const storageGateway = getActiveStorageGateway();
     const purgedIds: string[] = [];
-
-    // Delete storage files FIRST, then delete the MongoDB document
     for (const song of targets) {
-      const keys = collectStorageKeys(song);
-      if (storageGateway.delete) {
-        for (const key of keys) {
-          await storageGateway.delete(key);
-        }
-      }
-      await songRepository.deletePermanently(song.id);
+      await purgeSongUseCase.execute(song.id);
       purgedIds.push(song.id);
     }
 

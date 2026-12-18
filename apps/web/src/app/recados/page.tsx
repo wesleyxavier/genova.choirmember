@@ -1,27 +1,30 @@
 "use client";
 
 import { useCallback, useEffect, useState } from "react";
+import { useRouter } from "next/navigation";
 import { Edit2, Megaphone, Plus, Trash2 } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import { MAX_NOTE_LENGTH } from "@/domain/constants/choir.constants";
-import type { Notice } from "@/domain/entities/choir";
-import { useI18n } from "@/i18n/use-i18n";
+import { setHasUnsavedChanges, useAuthSession } from "@/client/application/hooks/use-user-role";
+import { MAX_NOTE_LENGTH } from "@/shared/domain/constants/choir.constants";
+import type { Notice } from "@/shared/domain/entities/choir";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   fetchNotices,
   saveNoticeApi,
-} from "@/presentation/lib/api-client";
-import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
+} from "@/client/presentation/lib/api-client";
+import { openConfirmDialog } from "@/client/presentation/components/molecules/ConfirmDialog";
+import { FeedbackBanner } from "@/client/presentation/components/molecules/FeedbackBanner";
 import {
   CollectionEmptyState,
   ListErrorState,
   ListSkeleton,
-} from "@/presentation/components/molecules/ListStateView";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 export default function NoticesPage() {
   const { t } = useI18n();
-  const [role, toggleRole] = useUserRole();
+  const router = useRouter();
+  const { mode: role, toggleRole, verified, authenticated } = useAuthSession();
   const [notices, setNotices] = useState<Notice[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -49,8 +52,17 @@ export default function NoticesPage() {
   }, [t.states.errorDescription]);
 
   useEffect(() => {
+    if (!verified) return;
+    if (!authenticated && navigator.onLine) {
+      router.replace("/entrar?next=%2Frecados");
+      return;
+    }
     void loadNotices();
-  }, [loadNotices, role]);
+  }, [verified, authenticated, router, loadNotices, role]);
+
+  useEffect(() => {
+    return setHasUnsavedChanges(Boolean(text.trim() || editingId));
+  }, [text, editingId]);
 
   function startEdit(notice: Notice) {
     setEditingId(notice.id);
@@ -100,7 +112,13 @@ export default function NoticesPage() {
   }
 
   async function handleDeactivate(notice: Notice) {
-    if (!window.confirm(t.notices.confirmDelete)) return;
+    const confirmed = await openConfirmDialog({
+      message: t.notices.confirmDelete,
+      confirmLabel: t.common.delete,
+      cancelLabel: t.common.cancel,
+      tone: "danger",
+    });
+    if (!confirmed) return;
     try {
       await saveNoticeApi({
         id: notice.id,
@@ -123,7 +141,7 @@ export default function NoticesPage() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="notices" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="notices" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-4xl px-4 sm:px-6 py-6 space-y-6">
         <div>

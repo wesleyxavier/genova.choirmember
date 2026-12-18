@@ -14,10 +14,10 @@
   --ink-primary: #111827;
   --ink-secondary: #4B5563;
   --divider-stone: #E5E7E6;
-  --error: #b71c1c;
+  --error: #9B2C2C;
   --error-bg: #fdecea;
-  --warning: #92400e;
-  --warning-bg: #fef3c7;
+  --warning: #4B5563;
+  --warning-bg: #EEF0EF;
 }
 
 * {

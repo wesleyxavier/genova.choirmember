@@ -72,6 +72,7 @@ fn main() {
     for file in &c_files {
         build.file(file);
     }
+    build.file("src/opus_ctl.c");
 
     build.compile("opus");
 

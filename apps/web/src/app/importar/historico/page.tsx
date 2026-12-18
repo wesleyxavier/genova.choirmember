@@ -3,15 +3,15 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { ArrowLeft, ChevronRight, History } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import { useI18n } from "@/i18n/use-i18n";
+import { useUserRole } from "@/client/application/hooks/use-user-role";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   type ImportJobRecord,
   listImportJobs,
-} from "@/presentation/lib/api-client";
-import { CollectionEmptyState } from "@/presentation/components/molecules/ListStateView";
-import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/lib/api-client";
+import { CollectionEmptyState } from "@/client/presentation/components/molecules/ListStateView";
+import { ConductorGate } from "@/client/presentation/components/organisms/ConductorGate";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 function ImportHistoryContent() {
   const { t } = useI18n();
@@ -24,7 +24,7 @@ function ImportHistoryContent() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader active="import" role={role} onToggleRole={toggleRole} />
+      <AppHeader active="import" role={role} onToggleRole={toggleRole} />
 
       <main className="mx-auto max-w-4xl px-4 sm:px-6 py-6 space-y-5">
         <Link

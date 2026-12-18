@@ -5,7 +5,7 @@ import {
   getSessionSecret,
   REGENTE_SESSION_COOKIE_NAME,
   type RegenteSessionData,
-} from "@/lib/auth/regente";
+} from "@/server/auth/regente";
 
 export async function POST(request: Request) {
   const response = NextResponse.json({ authenticated: false }, { status: 200 });

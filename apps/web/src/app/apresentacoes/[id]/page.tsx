@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useParams } from "next/navigation";
+import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import {
   AlertTriangle,
@@ -17,29 +17,36 @@ import {
   Trash2,
   X,
 } from "lucide-react";
-import { useUserRole } from "@/application/hooks/use-user-role";
-import type { PresentationStatus } from "@/domain/constants/choir.constants";
-import type { Presentation, PresentationSongRef, Song } from "@/domain/entities/choir";
-import { computeSongStatus, normalizeSearchText } from "@/domain/services/song.service";
-import { useI18n } from "@/i18n/use-i18n";
+import { useAuthSession } from "@/client/application/hooks/use-user-role";
+import type { PresentationStatus } from "@/shared/domain/constants/choir.constants";
+import type { Presentation, PresentationSongRef, Song } from "@/shared/domain/entities/choir";
+import { computeSongStatus, normalizeSearchText } from "@/shared/domain/services/song.service";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   fetchPresentations,
   fetchSongs,
   savePresentationApi,
-} from "@/presentation/lib/api-client";
-import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
+} from "@/client/presentation/lib/api-client";
+import { FeedbackBanner } from "@/client/presentation/components/molecules/FeedbackBanner";
 import {
   ListErrorState,
   ListSkeleton,
-} from "@/presentation/components/molecules/ListStateView";
-import { SongViewerModal } from "@/presentation/components/molecules/SongViewerModal";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/components/molecules/ListStateView";
+import { SongViewerModal } from "@/client/presentation/components/molecules/SongViewerModal";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 export default function PresentationDetailPage() {
   const { id } = useParams<{ id: string }>();
+  const router = useRouter();
   const { t } = useI18n();
-  const [role, toggleRole] = useUserRole();
+  const { mode: role, toggleRole, verified, authenticated } = useAuthSession();
+
+  useEffect(() => {
+    if (verified && !authenticated && navigator.onLine) {
+      router.replace(`/entrar?next=${encodeURIComponent(`/apresentacoes/${id}`)}`);
+    }
+  }, [verified, authenticated, id, router]);
 
   const [presentation, setPresentation] = useState<Presentation | null>(null);
   const [allSongs, setAllSongs] = useState<Song[]>([]);
@@ -179,13 +186,14 @@ export default function PresentationDetailPage() {
   }
 
   const isPublished =
-    presentation?.status === "publicada" ||
-    presentation?.status === "current" ||
-    presentation?.published === true;
+    presentation != null &&
+    presentation.published !== false &&
+    presentation.status !== "preparacao" &&
+    presentation.status !== "arquivada";
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] pb-12">
-      <ScreenHeader
+      <AppHeader
         active={role === "conductor" ? "presentations" : "repertoire"}
         role={role}
         onToggleRole={toggleRole}
@@ -234,7 +242,9 @@ export default function PresentationDetailPage() {
         {!loading && !error && !presentation && (
           <div className="coral-card p-8 text-center space-y-3">
             <h1 className="text-lg font-bold text-[#111827]">
-              {t.states.notFoundTitle}
+              {role === "chorister"
+                ? t.presentations.unavailableTitle
+                : t.states.notFoundTitle}
             </h1>
             <p className="text-sm text-[#4B5563]">{t.states.notFoundDescription}</p>
             <Link
@@ -292,10 +302,10 @@ export default function PresentationDetailPage() {
                       ) : (
                         <>
                           <AlertTriangle
-                            className="w-4 h-4 text-[#92400E]"
+                            className="w-4 h-4 text-[#4B5563]"
                             aria-hidden="true"
                           />
-                          <span className="text-[#92400E]">
+                          <span className="text-[#4B5563]">
                             {t.presentations.checklistPending.replace(
                               "{count}",
                               String(pendingInPresentation.length)
@@ -518,7 +528,7 @@ export default function PresentationDetailPage() {
         </div>
       )}
 
-      <SongViewerModal song={viewingSong} onClose={() => setViewingSong(null)} />
+      <SongViewerModal song={viewingSong} role={role} onClose={() => setViewingSong(null)} />
     </div>
   );
 }

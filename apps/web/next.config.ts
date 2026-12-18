@@ -9,6 +9,8 @@ const withSerwist = withSerwistInit({
 
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  // E2E builds into its own directory, so a running `next dev` cannot overwrite it.
+  distDir: process.env.NEXT_DIST_DIR || ".next",
 };
 
 export default withSerwist(nextConfig);

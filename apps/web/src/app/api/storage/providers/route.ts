@@ -1,7 +1,9 @@
-import { NextResponse } from "next/server";
-import { storageProvidersController } from "@/server/di/storage.container";
+import { disabledRoute } from "@/server/presentation/http/disabled-route";
 
-export async function GET() {
-  const result = storageProvidersController.handle();
-  return NextResponse.json(result.body, { status: result.status });
-}
+export {
+  disabledRoute as GET,
+  disabledRoute as POST,
+  disabledRoute as PUT,
+  disabledRoute as PATCH,
+  disabledRoute as DELETE,
+};

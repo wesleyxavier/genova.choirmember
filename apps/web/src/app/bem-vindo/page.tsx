@@ -3,30 +3,40 @@
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Check } from "lucide-react";
-import type { ChoirVoice } from "@/domain/entities/choir";
-import { useI18n } from "@/i18n/use-i18n";
+import type { ChoirVoice } from "@/shared/domain/entities/choir";
+import { useI18n } from "@/client/i18n/use-i18n";
 import {
   fetchChoir,
   getChoristerProfile,
   saveChoristerProfile,
-} from "@/presentation/lib/api-client";
-import { ScreenHeader } from "@/presentation/components/organisms/ScreenHeader";
+} from "@/client/presentation/lib/api-client";
+import { AppHeader } from "@/client/presentation/components/organisms/AppHeader";
 
 export default function WelcomePage() {
   const { t } = useI18n();
   const router = useRouter();
-  const [name, setName] = useState("");
   const [selectedVoiceId, setSelectedVoiceId] = useState<string>("unknown");
   const [voices, setVoices] = useState<ChoirVoice[]>([]);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     const existing = getChoristerProfile();
-    if (existing.name) setName(existing.name);
     if (existing.voiceId) setSelectedVoiceId(existing.voiceId);
     else if (existing.unknownVoice) setSelectedVoiceId("unknown");
 
     let active = true;
+    fetch("/api/auth/session", { cache: "no-store" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((session: { authenticated?: boolean } | null) => {
+        if (!active) return;
+        if (session && !session.authenticated && navigator.onLine) {
+          router.replace("/entrar?next=%2Fbem-vindo");
+        }
+      })
+      .catch(() => {
+        // Offline: keep cached data.
+      });
+
     fetchChoir()
       .then(({ choir }) => {
         if (!active) return;
@@ -57,7 +67,6 @@ export default function WelcomePage() {
     e.preventDefault();
     const chosenVoice = voices.find((v) => v.id === selectedVoiceId);
     saveChoristerProfile({
-      name: name.trim() || undefined,
       voiceId: chosenVoice?.id,
       voiceName: chosenVoice?.name,
       unknownVoice: selectedVoiceId === "unknown",
@@ -68,7 +77,7 @@ export default function WelcomePage() {
 
   return (
     <div className="min-h-screen bg-[#F6F7F6] flex flex-col">
-      <ScreenHeader active="home" />
+      <AppHeader active="home" showNavigation={false} />
 
       <main className="mx-auto w-full max-w-[440px] flex-1 px-4 py-6 flex flex-col gap-4">
         <div className="flex flex-col gap-1.5 mt-2">
@@ -81,25 +90,6 @@ export default function WelcomePage() {
         </div>
 
         <form onSubmit={handleSave} className="flex-1 flex flex-col gap-4">
-          <label
-            htmlFor="chorister-name-input"
-            className="flex flex-col gap-1.5"
-          >
-            <span className="text-[13px] font-semibold text-[#111827]">
-              {t.welcome.nameLabel}
-            </span>
-            <input
-              id="chorister-name-input"
-              type="text"
-              maxLength={60}
-              value={name}
-              onChange={(e) => setName(e.target.value)}
-              placeholder={t.welcome.namePlaceholder}
-              data-testid="welcome-name-input"
-              className="min-h-[44px] w-full rounded-[10px] border border-[#D1D5DB] bg-white px-3.5 text-sm text-[#111827] placeholder:text-[#9CA3AF] focus:outline-none focus:border-2 focus:border-[#2F7D5B]"
-            />
-            <span className="text-xs text-[#5F6672]">Fica só neste aparelho</span>
-          </label>
 
           <div>
             <p className="mb-2.5 text-[13px] font-semibold text-[#111827]">

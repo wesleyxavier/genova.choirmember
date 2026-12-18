@@ -1,59 +1,52 @@
 import { expect, test } from "@playwright/test";
+import type { Db, MongoClient } from "mongodb";
+import { connectTestDb, loginAsConductor, resetTestDb } from "./support/app";
+
+let client: MongoClient;
+let db: Db;
+
+test.beforeAll(async () => {
+  ({ client, db } = await connectTestDb());
+});
+
+test.afterAll(async () => {
+  await client?.close();
+});
+
+test.beforeEach(async () => {
+  await resetTestDb(db);
+});
+
 
 test.describe("Consistent Header, Global Settings & Manage Tabs", () => {
   test("keeps fixed choir identity in header and shows Settings nav for conductor across all screens", async ({
     page,
   }) => {
-    await page.route("**/api/storage/providers", async (route) => {
-      await route.fulfill({
-        status: 200,
-        contentType: "application/json",
-        body: JSON.stringify({
-          providers: [
-            { id: "dropbox", name: "Dropbox", configured: true },
-            { id: "google-drive", name: "Google Drive", configured: false },
-          ],
-        }),
-      });
-    });
-
+    await loginAsConductor(page);
     for (const routePath of ["/", "/repertorio", "/gerenciar", "/configuracoes"]) {
       await page.goto(routePath);
       const header = page.locator("header");
       await expect(header.getByText("Coral Jardim Alvorada")).toBeVisible();
-      await expect(header.getByText("Painel do Regente")).toBeVisible();
-      await expect(header.getByText("Bem-vindo, Maestro!")).toBeVisible();
-      await expect(header.getByRole("link", { name: "Configurações" })).toBeVisible();
+      await page.getByTestId("avatar-menu-button").click();
+      await expect(
+        page.getByTestId("avatar-menu-dropdown").getByRole("menuitem", { name: "Configurações" })
+      ).toBeVisible();
     }
   });
 
-  test("configures global storage provider on /configuracoes and uses it across /gerenciar tabs", async ({
+  test("has no Google Drive or Dropbox option in Settings, Import or Manage tabs", async ({
     page,
   }) => {
-    await page.route("**/api/storage/providers", async (route) => {
-      await route.fulfill({
-        status: 200,
-        contentType: "application/json",
-        body: JSON.stringify({
-          providers: [
-            { id: "dropbox", name: "Dropbox", configured: true },
-            { id: "google-drive", name: "Google Drive", configured: true },
-          ],
-        }),
-      });
-    });
+    await loginAsConductor(page);
 
     await page.goto("/configuracoes");
     await expect(page.getByRole("heading", { name: "Configurações" })).toBeVisible();
+    await expect(page.locator("main")).not.toContainText(/Google Drive|Dropbox/);
+    await expect(page.getByLabel("Provedor de armazenamento")).toHaveCount(0);
 
-    const dropboxCard = page.getByTestId("provider-card-dropbox");
-    const driveCard = page.getByTestId("provider-card-google-drive");
-    await expect(dropboxCard.getByText("Configurado")).toBeVisible();
-    await expect(driveCard.getByText("Configurado")).toBeVisible();
-
-    await driveCard.getByRole("button", { name: "Usar este provedor" }).click();
-    await expect(driveCard.getByText("Ativo")).toBeVisible();
-    await expect(page.getByText("Provedor de armazenamento atualizado.")).toBeVisible();
+    await page.goto("/importar");
+    await expect(page.locator("main h1")).toBeVisible();
+    await expect(page.locator("main")).not.toContainText(/Google Drive|Dropbox/);
 
     await page.goto("/gerenciar");
     await expect(page.getByRole("heading", { name: "Gerenciar Coral" })).toBeVisible();
@@ -71,7 +64,7 @@ test.describe("Consistent Header, Global Settings & Manage Tabs", () => {
 
     await tabPresentations.click();
     await expect(tabPresentations).toHaveAttribute("aria-selected", "true");
-    await expect(page.getByText(/Armazenamento global ativo:\s*Google Drive/)).toBeVisible();
+    await expect(page.locator("main")).not.toContainText(/Google Drive|Dropbox/);
     await expect(page.getByLabel("Provedor de armazenamento")).toHaveCount(0);
 
     await page.getByRole("button", { name: "+ Puxar / Nova música" }).click();

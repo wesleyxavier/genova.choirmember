@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { I18nProvider } from "@/i18n/context";
+import { I18nProvider } from "@/client/i18n/context";
+import { ConfirmDialogHost } from "@/client/presentation/components/molecules/ConfirmDialog";
+import { ChoristerOfflineSync } from "@/client/presentation/components/organisms/ChoristerOfflineSync";
 import "./globals.css";
 
 const inter = localFont({
@@ -37,7 +39,11 @@ export default function RootLayout({
   return (
     <html lang="pt-BR" className={`${inter.variable} ${fredoka.variable}`}>
       <body className={`${inter.className} antialiased min-h-screen bg-[#F6F7F6] text-[#111827] overflow-x-hidden`}>
-        <I18nProvider>{children}</I18nProvider>
+        <I18nProvider>
+          {children}
+          <ConfirmDialogHost />
+        </I18nProvider>
+        <ChoristerOfflineSync />
       </body>
     </html>
   );

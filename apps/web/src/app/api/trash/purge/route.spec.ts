@@ -4,30 +4,40 @@ import { NextRequest } from "next/server";
 import {
   buildRegenteSessionOptions,
   REGENTE_SESSION_COOKIE_NAME,
-} from "@/lib/auth/regente";
+} from "@/server/auth/regente";
 
 const TEST_SECRET = "test-session-secret-with-at-least-32-characters";
 
 const {
   mockDeleteStorage,
+  mockFindById,
   mockFindByIds,
   mockListExpiredTrash,
   mockDeletePermanently,
 } = vi.hoisted(() => ({
   mockDeleteStorage: vi.fn(),
+  mockFindById: vi.fn(),
   mockFindByIds: vi.fn(),
   mockListExpiredTrash: vi.fn(),
   mockDeletePermanently: vi.fn(),
 }));
 
-vi.mock("@/server/di/storage.container", () => ({
-  getActiveStorageGateway: () => ({
-    providerId: "local",
-    providerName: "Local Disk",
-    isConfigured: () => true,
-    delete: mockDeleteStorage,
-  }),
-}));
+// Real PurgeSongUseCase over a mocked file store and repository.
+vi.mock("@/server/di/files.container", async () => {
+  const { PurgeSongUseCase } = await import(
+    "@/server/application/use-cases/files/purge-song.usecase"
+  );
+  return {
+    purgeSongUseCase: new PurgeSongUseCase(
+      { put: vi.fn(), get: vi.fn(), open: vi.fn(), delete: mockDeleteStorage },
+      {
+        attachFile: vi.fn(),
+        findById: mockFindById,
+        deletePermanently: mockDeletePermanently,
+      }
+    ),
+  };
+});
 
 vi.mock("@/server/infrastructure/db/mongodb-song.repository", () => ({
   MongoSongRepository: vi.fn().mockImplementation(() => ({
@@ -80,20 +90,22 @@ describe("POST /api/trash/purge", () => {
       order.push(`mongo:${id}`);
     });
 
-    mockFindByIds.mockResolvedValue([
-      {
-        id: "song-1",
-        choirId: "default",
-        deleteAt: "2026-01-01T00:00:00.000Z",
-        files: [
-          {
-            id: "f1",
-            storageKey: "/songs/s1.pdf",
-            opus: { storageKey: "/songs/s1.opus" },
-          },
-        ],
-      },
-    ]);
+    const song = {
+      id: "song-1",
+      choirId: "default",
+      deleteAt: "2026-01-01T00:00:00.000Z",
+      files: [
+        {
+          id: "f1",
+          active: true,
+          storageKey: "/songs/s1.pdf",
+          opus: { storageKey: "/songs/s1.opus" },
+        },
+        { id: "f0", active: false, storageKey: "/songs/s0.pdf" },
+      ],
+    };
+    mockFindByIds.mockResolvedValue([song]);
+    mockFindById.mockResolvedValue(song);
 
     const req = await makeAuthedRequest({ ids: ["song-1"] });
     const res = await POST(req);
@@ -104,19 +116,20 @@ describe("POST /api/trash/purge", () => {
     expect(order).toEqual([
       "storage:/songs/s1.pdf",
       "storage:/songs/s1.opus",
+      "storage:/songs/s0.pdf",
       "mongo:song-1",
     ]);
   });
 
   it("does not delete MongoDB document if storage deletion fails", async () => {
-    mockListExpiredTrash.mockResolvedValue([
-      {
-        id: "song-2",
-        choirId: "default",
-        deleteAt: "2026-01-01T00:00:00.000Z",
-        files: [{ id: "f2", storageKey: "/songs/s2.pdf" }],
-      },
-    ]);
+    const song = {
+      id: "song-2",
+      choirId: "default",
+      deleteAt: "2026-01-01T00:00:00.000Z",
+      files: [{ id: "f2", storageKey: "/songs/s2.pdf" }],
+    };
+    mockListExpiredTrash.mockResolvedValue([song]);
+    mockFindById.mockResolvedValue(song);
     mockDeleteStorage.mockRejectedValue(new Error("Storage unavailable"));
 
     const req = await makeAuthedRequest({ purgeExpired: true });

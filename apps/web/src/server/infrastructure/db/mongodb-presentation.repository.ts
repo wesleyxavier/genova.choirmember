@@ -1,13 +1,26 @@
 import { randomUUID } from "node:crypto";
 import type { Collection, Filter } from "mongodb";
-import type { Presentation, Song } from "@/domain/entities/choir";
-import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
+import type { Presentation, Song } from "@/shared/domain/entities/choir";
+import type { IPresentationRepository } from "@/shared/domain/interfaces/ipresentation.repository";
+import {
+  isPresentationActive,
+  isSongReadableByChoristers,
+} from "@/server/domain/services/chorister-access.service";
 import { getMongoCollection } from "./mongodb.client";
 import { RepositoryValidationError } from "./repository.errors";
 
 function toPresentation(doc: Presentation & { _id?: unknown }): Presentation {
   const { _id: _omitId, ...rest } = doc;
-  return rest;
+  const rawDates = Array.isArray(rest.dates) && rest.dates.length > 0
+    ? [...new Set(rest.dates)].sort()
+    : rest.date
+      ? [rest.date]
+      : [];
+  return {
+    ...rest,
+    dates: rawDates,
+    date: rest.date ?? rawDates[0] ?? null,
+  };
 }
 
 export class MongoPresentationRepository implements IPresentationRepository {
@@ -31,31 +44,31 @@ export class MongoPresentationRepository implements IPresentationRepository {
 
     if (options.onlyPublished) {
       filter.published = { $ne: false };
+      filter.status = { $ne: "preparacao" };
     }
 
     const docs = await col.find(filter).sort({ order: 1 }).toArray();
-    const presentations = docs.map(toPresentation);
+    const mapped = docs.map(toPresentation);
 
     if (!options.onlyPublished) {
-      return presentations;
+      return mapped;
     }
 
-    // For choristers: filter out songs that are in trash (deleteAt != null) or draft (status: 'rascunho')
+    const presentations = mapped.filter((pres) => isPresentationActive(pres));
+
+    // For choristers: keep only songs that are readable (not draft/archived/trashed).
     const songsCol = await this.songCollectionProvider();
-    const activeSongs = await songsCol
-      .find({
-        choirId,
-        status: { $ne: "rascunho" },
-        published: { $ne: false },
-        $or: [{ deleteAt: null }, { deleteAt: { $exists: false } }],
-      })
-      .toArray();
-    const activeSongIds = new Set(activeSongs.map((s) => s.id));
+    const allSongs = await songsCol.find({ choirId }).toArray();
+    const visibleSongIds = new Set(
+      allSongs
+        .filter((s) => isSongReadableByChoristers(s, presentations))
+        .map((s) => s.id)
+    );
 
     return presentations.map((pres) => ({
       ...pres,
       songs: pres.songs
-        ? pres.songs.filter((ref) => activeSongIds.has(ref.songId))
+        ? pres.songs.filter((ref) => visibleSongIds.has(ref.songId))
         : undefined,
     }));
   }

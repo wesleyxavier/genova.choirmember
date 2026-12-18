@@ -6,7 +6,7 @@ import {
   randomUUID,
 } from "node:crypto";
 import type { Collection } from "mongodb";
-import type { DriveConnection } from "@/domain/entities/choir";
+import type { DriveConnection } from "@/shared/domain/entities/choir";
 import { getMongoCollection } from "./mongodb.client";
 
 const AES_ALGORITHM = "aes-256-gcm";
