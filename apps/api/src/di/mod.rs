@@ -1,6 +1,7 @@
 //! Composition root: builds the services and the shared `AppState`.
 
 pub mod data;
+pub mod files;
 
 use std::sync::Arc;
 

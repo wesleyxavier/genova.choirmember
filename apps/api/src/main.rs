@@ -2,9 +2,11 @@ use std::net::SocketAddr;
 
 use api::config::Config;
 use api::di::data::DataServices;
+use api::di::files::FilesModule;
 use api::di::AppState;
 use api::infrastructure::mongo;
 use api::presentation::catalog_routes::catalog_routes;
+use api::presentation::handlers::files as file_routes;
 use api::presentation::router::build_router_with;
 use axum::Router;
 
@@ -40,7 +42,8 @@ async fn main() {
 
     // One `.merge(...)` block per route module (catalog, files, ...).
     let catalog = catalog_routes(&state, DataServices::with_mongo(&db));
-    let app = build_router_with(state, Router::new().merge(catalog));
+    let files = file_routes::routes(&state, FilesModule::with_mongo(&db));
+    let app = build_router_with(state, Router::new().merge(catalog).merge(files));
     let address = SocketAddr::from(([0, 0, 0, 0], port));
     let listener = tokio::net::TcpListener::bind(address).await.expect("bind port");
     tracing::info!(%address, "api listening");

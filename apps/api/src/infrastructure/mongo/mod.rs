@@ -2,6 +2,7 @@
 
 mod catalog_support;
 mod choir_repository;
+mod gridfs_file_store;
 mod idempotency_store;
 mod notice_repository;
 mod presentation_repository;
@@ -9,6 +10,7 @@ mod rate_limit_store;
 mod session_repository;
 mod song_repository;
 mod stored_files;
+mod song_file_catalog;
 
 use mongodb::bson::DateTime as BsonDateTime;
 use mongodb::{Client, Database};
@@ -17,6 +19,7 @@ use time::OffsetDateTime;
 use crate::application::error::RepositoryError;
 
 pub use choir_repository::MongoChoirRepository;
+pub use gridfs_file_store::GridFsFileStore;
 pub use idempotency_store::MongoIdempotencyStore;
 pub use notice_repository::MongoNoticeRepository;
 pub use presentation_repository::MongoPresentationRepository;
@@ -24,6 +27,7 @@ pub use rate_limit_store::MongoRateLimitStore;
 pub use session_repository::MongoSessionRepository;
 pub use song_repository::MongoSongRepository;
 pub use stored_files::MongoStoredFiles;
+pub use song_file_catalog::MongoSongFileCatalog;
 
 pub const SESSIONS_COLLECTION: &str = "sessions";
 pub const RATE_LIMITS_COLLECTION: &str = "auth_rate_limits";

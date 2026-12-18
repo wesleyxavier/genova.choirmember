@@ -5,4 +5,5 @@ pub mod notices;
 pub mod presentations;
 pub mod songs;
 pub mod storage;
+pub mod files;
 pub mod system;
