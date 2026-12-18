@@ -1,8 +1,10 @@
 //! MongoDB implementations of the ports.
 
+mod gridfs_file_store;
 mod idempotency_store;
 mod rate_limit_store;
 mod session_repository;
+mod song_file_catalog;
 
 use mongodb::bson::DateTime as BsonDateTime;
 use mongodb::{Client, Database};
@@ -10,9 +12,11 @@ use time::OffsetDateTime;
 
 use crate::application::error::RepositoryError;
 
+pub use gridfs_file_store::GridFsFileStore;
 pub use idempotency_store::MongoIdempotencyStore;
 pub use rate_limit_store::MongoRateLimitStore;
 pub use session_repository::MongoSessionRepository;
+pub use song_file_catalog::MongoSongFileCatalog;
 
 pub const SESSIONS_COLLECTION: &str = "sessions";
 pub const RATE_LIMITS_COLLECTION: &str = "auth_rate_limits";

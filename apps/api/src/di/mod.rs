@@ -1,5 +1,7 @@
 //! Composition root: builds the services and the shared `AppState`.
 
+pub mod files;
+
 use std::sync::Arc;
 
 use mongodb::Database;

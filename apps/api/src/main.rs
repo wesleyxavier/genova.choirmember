@@ -1,9 +1,11 @@
 use std::net::SocketAddr;
 
 use api::config::Config;
+use api::di::files::FilesModule;
 use api::di::AppState;
 use api::infrastructure::mongo;
-use api::presentation::router::build_router;
+use api::presentation::handlers::files as file_routes;
+use api::presentation::router::build_router_with;
 
 #[tokio::main]
 async fn main() {
@@ -35,7 +37,10 @@ async fn main() {
         }
     };
 
-    let app = build_router(state);
+    let app = build_router_with(
+        state.clone(),
+        axum::Router::new().merge(file_routes::routes(&state, FilesModule::with_mongo(&db))),
+    );
     let address = SocketAddr::from(([0, 0, 0, 0], port));
     let listener = tokio::net::TcpListener::bind(address).await.expect("bind port");
     tracing::info!(%address, "api listening");
