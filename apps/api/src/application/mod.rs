@@ -1,6 +1,7 @@
 //! Use cases and the traits (ports) they depend on.
 
 pub mod auth_service;
+pub mod catalog;
 pub mod clock;
 pub mod credentials;
 pub mod error;

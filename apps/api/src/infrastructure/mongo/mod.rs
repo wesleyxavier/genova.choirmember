@@ -1,8 +1,14 @@
 //! MongoDB implementations of the ports.
 
+mod catalog_support;
+mod choir_repository;
 mod idempotency_store;
+mod notice_repository;
+mod presentation_repository;
 mod rate_limit_store;
 mod session_repository;
+mod song_repository;
+mod stored_files;
 
 use mongodb::bson::DateTime as BsonDateTime;
 use mongodb::{Client, Database};
@@ -10,9 +16,14 @@ use time::OffsetDateTime;
 
 use crate::application::error::RepositoryError;
 
+pub use choir_repository::MongoChoirRepository;
 pub use idempotency_store::MongoIdempotencyStore;
+pub use notice_repository::MongoNoticeRepository;
+pub use presentation_repository::MongoPresentationRepository;
 pub use rate_limit_store::MongoRateLimitStore;
 pub use session_repository::MongoSessionRepository;
+pub use song_repository::MongoSongRepository;
+pub use stored_files::MongoStoredFiles;
 
 pub const SESSIONS_COLLECTION: &str = "sessions";
 pub const RATE_LIMITS_COLLECTION: &str = "auth_rate_limits";
@@ -33,6 +44,7 @@ pub async fn ensure_indexes(db: &Database) -> Result<(), RepositoryError> {
     session_repository::ensure_indexes(db).await?;
     rate_limit_store::ensure_indexes(db).await?;
     idempotency_store::ensure_indexes(db).await?;
+    catalog_support::ensure_indexes(db).await?;
     Ok(())
 }
 
