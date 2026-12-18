@@ -29,3 +29,6 @@ e2e-screenshots/
 docs/prints/
 docs/funcionalidades/
 .next-e2e/
+
+# Rust
+target/

@@ -1,16 +1,16 @@
-# Graph Report - fix-seguranca-e-upload-com-fallback  (2026-12-18)
+# Graph Report - migrate-nextjs-to-vite-rust-axum-api  (2026-12-18)
 
 ## Corpus Check
-- 373 files · ~158,290 words
+- 416 files · ~171,017 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2348 nodes · 4752 edges · 206 communities (166 shown, 40 thin omitted)
-- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 24 edges (avg confidence: 0.65)
+- 2985 nodes · 6040 edges · 245 communities (204 shown, 41 thin omitted)
+- Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 72 edges (avg confidence: 0.75)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `1475afc2`
+- Built from commit: `da18a5f6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -53,7 +53,6 @@
 - Design — Etapa 1: Hub de Repertório (`genova.choirmember`)
 - scripts
 - container.ts
-- useI18n
 - getDb
 - IStorageGateway
 - google-drive-api.gateway.ts
@@ -207,68 +206,103 @@
 - ADDED Requirements
 - ADDED Requirements
 - REMOVED Requirements
+- Config
 - Auditoria: código atual × PRD v4 × design novo (Etapa 1)
 - ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO
+- extractors.rs
+- MongoSessionRepository
+- InMemorySessionRepository
+- AppState
+- server_functional.rs
+- mongo_integration.rs
+- ApiError
+- idempotency_functional.rs
+- credentials.rs
+- RepositoryError
+- auth.rs
+- SessionService
+- IdempotencyScope
+- idempotency_store.rs
+- cookies.rs
+- auth_service.rs
+- Clock
+- RateLimiter
+- FakeClock
+- spa_service
+- mongodb-drive-connection.repository.ts
+- sw.ts
+- HmacSessionIdHasher
+- security_headers
+- system.rs
+- pwa_after
+- middleware.ts
+- .with_mongo
+- all
+- Mongo
+- parse_time
 
 ## God Nodes (most connected - your core abstractions)
 1. `Song` - 105 edges
 2. `useI18n()` - 95 edges
 3. `Presentation` - 73 edges
-4. `Choir` - 34 edges
-5. `ISongRepository` - 33 edges
-6. `GoogleDriveApiGateway` - 27 edges
-7. `IPresentationRepository` - 27 edges
-8. `useUserRole()` - 26 edges
-9. `IStorageGateway` - 26 edges
-10. `MongoSongRepository` - 26 edges
+4. `AppState` - 37 edges
+5. `Response` - 37 edges
+6. `Choir` - 34 edges
+7. `ISongRepository` - 33 edges
+8. `ApiError` - 28 edges
+9. `GoogleDriveApiGateway` - 27 edges
+10. `IPresentationRepository` - 27 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `runImportJob()` --indirect_call--> `file()`  [INFERRED]
-  apps/web/src/client/presentation/lib/import-job.client.ts → apps/web/src/shared/domain/services/home.service.spec.ts
-- `NewSongContent()` --indirect_call--> `v()`  [INFERRED]
-  apps/web/src/app/biblioteca/nova/page.tsx → apps/web/public/sw.js
-- `resolveFileSelectionValue()` --indirect_call--> `v()`  [INFERRED]
-  apps/web/src/app/biblioteca/nova/page.tsx → apps/web/public/sw.js
-- `matchesFilter()` --indirect_call--> `v()`  [INFERRED]
-  apps/web/src/server/infrastructure/db/mongodb-repositories.spec.ts → apps/web/public/sw.js
-- `classifySongUploadFile()` --indirect_call--> `v()`  [INFERRED]
-  apps/web/src/shared/domain/services/storage-path.service.ts → apps/web/public/sw.js
+- `idempotency()` --calls--> `is_valid_key()`  [INFERRED]
+  apps/api/src/presentation/middleware/idempotency.rs → apps/api/src/domain/idempotency.rs
+- `main()` --calls--> `build_router()`  [INFERRED]
+  apps/api/src/main.rs → apps/api/src/presentation/router.rs
+- `login()` --calls--> `normalize_device_id()`  [INFERRED]
+  apps/api/src/presentation/handlers/auth.rs → apps/api/src/domain/session.rs
+- `web()` --calls--> `session()`  [INFERRED]
+  apps/api/src/domain/session.rs → apps/api/src/presentation/handlers/auth.rs
+- `pwa()` --calls--> `session()`  [INFERRED]
+  apps/api/src/domain/session.rs → apps/api/src/presentation/handlers/auth.rs
 
 ## Import Cycles
-- None detected.
+- 1-file cycle: `apps/api/src/di/mod.rs -> apps/api/src/di/mod.rs`
+- 2-file cycle: `apps/api/src/application/session_service.rs -> apps/api/src/di/mod.rs -> apps/api/src/application/session_service.rs`
+- 3-file cycle: `apps/api/src/presentation/error.rs -> apps/api/tests/common/mod.rs -> apps/api/src/presentation/extractors.rs -> apps/api/src/presentation/error.rs`
+- 3-file cycle: `apps/api/src/application/auth_service.rs -> apps/api/src/application/session_service.rs -> apps/api/src/di/mod.rs -> apps/api/src/application/auth_service.rs`
 
-## Communities (206 total, 40 thin omitted)
+## Communities (245 total, 41 thin omitted)
 
 ### Community 0 - "PRD — Kit de Ensaio do Coral"
-Cohesion: 0.06
-Nodes (66): StagedSongFile, ImportFolderInput, UploadedPdfRef, UploadFileInput, UploadFileUseCase, DragPayload, FolderHierarchyOrganizerModalProps, ClassifiedUploadFile (+58 more)
+Cohesion: 0.13
+Nodes (29): DragPayload, FolderHierarchyOrganizerModal(), FolderHierarchyOrganizerModalProps, AUDIO_LABELS, ALL_VOICE_TOKENS, AUDIO_EXTENSIONS, buildStandardizedTrackFileName(), createId() (+21 more)
 
 ### Community 1 - "design-system.md"
 Cohesion: 0.17
 Nodes (12): Como rodar localmente, Convenções, Estrutura do repositório, Identidade visual, Kit de Ensaio do Coral — IPB, O que o app faz, Pacote de treino (etapa 2), Pré-requisitos (+4 more)
 
 ### Community 2 - "Kit de Ensaio do Coral — IPB"
-Cohesion: 0.13
-Nodes (31): MaterialChip(), HomeChoristerNewsList(), HomeChoristerNextCard(), HomeChoristerNoticeCard(), HomeConductorAside(), HomeNextPresentationCard(), HomeChoristerView(), HomeConductorView() (+23 more)
+Cohesion: 0.12
+Nodes (31): setHasUnsavedChanges(), MaterialChip(), HomeConductorAside(), HomeNextPresentationCard(), HomeConductorView(), initialDatesFor(), PresentationFormModal(), PresentationFormModalProps (+23 more)
 
 ### Community 3 - "Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA"
-Cohesion: 0.08
-Nodes (10): createHandlerBoundToUrl(), deleteEntry(), getEndEntryFromIndex(), getFirstEntryByQueueName(), getLastEntryByQueueName(), getPrecacheKeyForUrl(), matchPrecache(), popEntry() (+2 more)
+Cohesion: 0.07
+Nodes (21): addEntry(), createHandlerBoundToUrl(), deleteEntry(), getAllEntriesByQueueName(), getDb(), getEndEntryFromIndex(), getEntryCountByQueueName(), getFirstEntryByQueueName() (+13 more)
 
 ### Community 4 - "Telas"
 Cohesion: 0.08
 Nodes (24): Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal, Fluxo Principal (+16 more)
 
 ### Community 5 - "Etapa 1 — Requisitos funcionais"
-Cohesion: 0.21
-Nodes (20): c(), cacheMatch(), cachePut(), _ensureResponseSafeToCache(), fetch(), fetchAndCachePut(), findMatchingRoute(), getCacheKey() (+12 more)
+Cohesion: 0.17
+Nodes (24): c(), cacheMatch(), cachePut(), _ensureResponseSafeToCache(), fetch(), fetchAndCachePut(), findMatchingRoute(), getCacheKey() (+16 more)
 
 ### Community 6 - "Métricas, riscos e questões em aberto"
 Cohesion: 0.06
 Nodes (34): dependencies, iron-session, lucide-react, mongodb, next, pdfjs-dist, react, react-dom (+26 more)
 
 ### Community 7 - "choir.constants.ts"
-Cohesion: 0.08
+Cohesion: 0.09
 Nodes (6): DeleteSongPermanentlyUseCase, CompositeFileStorage, DropboxFileStorage, GoogleDriveFileStorage, MemoryFileStorage, IFileStorage
 
 ### Community 9 - "ADDED Requirements"
@@ -276,8 +310,8 @@ Cohesion: 0.10
 Nodes (19): compilerOptions, allowJs, esModuleInterop, incremental, isolatedModules, jsx, lib, module (+11 more)
 
 ### Community 10 - "idbPut"
-Cohesion: 0.10
-Nodes (13): songRepository, setup(), FileAudience, GetSongFileUseCase, SongFileAccessSources, fileStore, presentationRepository, purgeSongUseCase (+5 more)
+Cohesion: 0.13
+Nodes (31): v(), NewSongContent(), resolveFileSelectionValue(), StagedSongFile, voiceAudioLabel(), UploadFileInput, ClassifiedUploadFile, SongDropZone() (+23 more)
 
 ### Community 11 - "compilerOptions"
 Cohesion: 0.12
@@ -288,38 +322,38 @@ Cohesion: 0.12
 Nodes (15): Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend E2E, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Cenários de Teste — Frontend Unit, Fluxo Principal, Fluxo Principal (+7 more)
 
 ### Community 13 - "constructor"
-Cohesion: 0.20
-Nodes (12): addToPrecacheList(), constructor(), delete(), deleteCacheAndMetadata(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), h(), handleActivate() (+4 more)
+Cohesion: 0.25
+Nodes (9): _addSyncListener(), addToPrecacheList(), constructor(), getIntegrityForPrecacheKey(), getUrlsToPrecacheKeys(), _match(), registerCapture(), registerRoute() (+1 more)
 
 ### Community 14 - "clone"
-Cohesion: 0.24
-Nodes (10): _addRequest(), clone(), fromRequest(), popRequest(), pushRequest(), _removeRequest(), replayRequests(), shiftRequest() (+2 more)
+Cohesion: 0.38
+Nodes (7): _addRequest(), clone(), fromRequest(), pushRequest(), replayRequests(), toObject(), unshiftRequest()
 
 ### Community 15 - "scripts"
 Cohesion: 0.17
 Nodes (11): 0. Branch, 1.1 Commit Group 1, 1. Limpeza Legacy & Camada `domain/` + Interfaces DIP, 2.1 Commit Group 2, 2. Camadas `application/`, `infrastructure/` (`IndexedDB`) e `di/`, 3.1 Commit Group 3, 3. Telas `presentation/` + `app/` Fiéis aos Prints ("Alvorada Arcade"), 4.1 Commit Group 4 (+3 more)
 
 ### Community 16 - "cachedResponseWillBeUsed"
-Cohesion: 0.22
-Nodes (11): _addSyncListener(), cacheDidUpdate(), cachedResponseWillBeUsed(), expireEntries(), _getCacheExpiration(), _getDateHeaderTimestamp(), handleCache(), _isResponseDateFresh() (+3 more)
+Cohesion: 0.24
+Nodes (10): cacheDidUpdate(), cachedResponseWillBeUsed(), delete(), deleteCacheAndMetadata(), expireEntries(), _getCacheExpiration(), h(), handleActivate() (+2 more)
 
 ### Community 17 - "layout.tsx"
-Cohesion: 0.14
-Nodes (25): handleOpusWorkerMessage(), OpusWorkerRequest, OpusWorkerResponse, buildOggPage(), buildOpusHead(), buildOpusTags(), computeOggCrc32(), concatUint8Arrays() (+17 more)
+Cohesion: 0.12
+Nodes (28): handleOpusWorkerMessage(), OpusWorkerRequest, OpusWorkerResponse, buildOggPage(), buildOpusHead(), buildOpusTags(), computeOggCrc32(), concatUint8Arrays() (+20 more)
 
 ### Community 18 - "_awaitComplete"
-Cohesion: 0.40
-Nodes (6): _awaitComplete(), destroy(), doneWaiting(), _getResponse(), handleAll(), runCallbacks()
+Cohesion: 0.50
+Nodes (4): _awaitComplete(), destroy(), doneWaiting(), handleAll()
 
 ### Community 19 - "index.ts"
-Cohesion: 0.08
-Nodes (42): POST(), POST(), POST(), GET(), makeAuthedRequest(), {
+Cohesion: 0.10
+Nodes (33): POST(), POST(), POST(), GET(), makeAuthedRequest(), {
   mockDeleteStorage,
   mockFindById,
   mockFindByIds,
   mockListExpiredTrash,
   mockDeletePermanently,
-}, CONDUCTOR_ONLY_PREFIXES, config (+34 more)
+}, checkRateLimit(), CredentialsVerificationResult (+25 more)
 
 ### Community 21 - "sw.ts"
 Cohesion: 0.09
@@ -330,8 +364,8 @@ Cohesion: 0.20
 Nodes (9): painel-do-regente Specification, Purpose, Requirement: Cadastro, Upload de PDF/Áudios no IndexedDB e Preview Inline, Requirement: Exclusão Permanente de Música (Sem Lixeira), Requirement: Layout Mestre-Detalhe de Gerenciar Repertório, Requirements, Scenario: Criar ou editar apresentação (`atual` / `passado` + link Drive), Scenario: Regente exclui música permanentemente (+1 more)
 
 ### Community 26 - "etapa1.spec.ts"
-Cohesion: 0.14
-Nodes (14): ImportHistoryContent(), ImportHubContent(), TrashContent(), setConductorAuthenticated(), setSessionAuthenticated(), useUserRole(), CollectionEmptyState(), AppHeader() (+6 more)
+Cohesion: 0.09
+Nodes (25): ImportHistoryContent(), ImportReviewContent(), ImportProgressContent(), ImportHubContent(), broadcastSession(), cachedSession, clearClientSession(), ClientSessionState (+17 more)
 
 ### Community 29 - "concept.md"
 Cohesion: 0.22
@@ -350,8 +384,8 @@ Cohesion: 0.22
 Nodes (8): Purpose, repertorio-e-estudo Specification, Requirement: Repertório por Apresentações (`atual` vs `passado`), Link Drive e Busca sem Acento, Requirement: Tela Inicial (`Início`) Fiel ao Design em Modo Regente e Coralista, Requirements, Scenario: Apresentação passada exibe link do Google Drive, Scenario: Busca sem acento entre apresentações, Scenario: Clique em item de "Precisa de atenção" no Início do Regente
 
 ### Community 33 - "scripts"
-Cohesion: 0.07
-Nodes (32): fredoka, inter, metadata, viewport, choirCaching, respondFromSavedFile(), serwist, WorkerGlobalScope (+24 more)
+Cohesion: 0.11
+Nodes (22): fredoka, inter, metadata, viewport, DICTIONARIES, I18nContext, I18nContextValue, I18nProvider() (+14 more)
 
 ### Community 34 - "ADDED Requirements"
 Cohesion: 0.25
@@ -373,13 +407,9 @@ Nodes (3): Arquitetura Geral (Clean Architecture + Inversão de Dependência), D
 Cohesion: 0.20
 Nodes (9): dependencies, pnpm, name, private, scripts, build, dev, test (+1 more)
 
-### Community 40 - "useI18n"
-Cohesion: 0.15
-Nodes (8): SavePresentationUseCase, HttpPresentationRepository, IndexedDbPresentationRepository, RepertoireFiltersProps, ManageData, PresentationFormModalProps, Presentation, IPresentationRepository
-
 ### Community 41 - "getDb"
-Cohesion: 0.18
-Nodes (13): addEntry(), get(), getAllEntriesByQueueName(), getDb(), getEntryCountByQueueName(), getFirstEntryId(), _getId(), getTimestamp() (+5 more)
+Cohesion: 0.33
+Nodes (6): get(), _getDateHeaderTimestamp(), _isResponseDateFresh(), _upgradeDb(), _upgradeDbAndDeleteOldDbs(), x()
 
 ### Community 42 - "IStorageGateway"
 Cohesion: 0.09
@@ -390,12 +420,12 @@ Cohesion: 0.20
 Nodes (9): folder-import-and-themes Specification, Purpose, Requirement: Edição, Drag & Drop Interno e Trava de Hierarquia no Modal, Requirement: Organizar Músicas em Temas/Apresentações Após Importação, Requirement: Seleção de Pasta e Conversão para o Padrão (Tema ou Avulso), Requirements, Scenario: Alerta quando música avulsa não tem letra nem partitura, Scenario: Editar, criar pasta e arrastar faixa no modal (+1 more)
 
 ### Community 44 - "presentation-sync.client.ts"
-Cohesion: 0.15
-Nodes (17): FolderHierarchyOrganizerModal(), ManageAccordion(), ManageAccordionProps, ManagePresentationForm(), ManagePresentationFormProps, ManageTab, uploadQueuedFile(), ManageSongForm() (+9 more)
+Cohesion: 0.33
+Nodes (7): PresentationDetailPage(), ManageAccordion(), ManageAccordionProps, ManagePresentationForm(), ManagePresentationFormProps, computeSongStatus(), SongStatus
 
 ### Community 47 - "delete"
-Cohesion: 0.14
-Nodes (7): LinkSongsToPresentationUseCase, HttpSongRepository, IndexedDbSongRepository, SongCardProps, ListChoristerSongsUseCase, Song, ISongRepository
+Cohesion: 0.08
+Nodes (20): LinkSongsToPresentationInput, LinkSongsToPresentationUseCase, SaveSongUseCase, ListRepertoireUseCase, choirRepository, linkSongsToPresentationUseCase, listRepertoireUseCase, loadHomeUseCase (+12 more)
 
 ### Community 48 - "concept.md"
 Cohesion: 0.22
@@ -410,8 +440,8 @@ Cohesion: 0.22
 Nodes (8): Arquitetura Macro, Fora de Escopo, Funcionalidades por Área, Jornadas de Usuário, Mapa Funcional, Riscos Iniciais, Viabilidade, Visão
 
 ### Community 52 - "RepertoireScreen.tsx"
-Cohesion: 0.11
-Nodes (24): ChoirDocument, DEFAULT_CHOIR_VOICES, SongAssetRefDoc, ensureMongoIndexes(), getMongoClient(), getMongoCollection(), getMongoDb(), globalForMongo (+16 more)
+Cohesion: 0.10
+Nodes (21): RateLimitEntry, ChoirDocument, DEFAULT_CHOIR_VOICES, SongAssetRefDoc, ensureMongoIndexes(), getMongoClient(), getMongoCollection(), getMongoDb() (+13 more)
 
 ### Community 53 - "ADDED Requirements"
 Cohesion: 0.22
@@ -482,8 +512,8 @@ Cohesion: 0.25
 Nodes (7): manage-upload-ux Specification, Purpose, Requirement: Drag & Drop, Múltiplos PDFs e Lista Dinâmica de Arquivos Enviados, Requirement: Seletor e Modal Explorador de Pastas (Dropbox / Google Drive), Requirements, Scenario: Arrastar múltiplos PDFs e áudios na música, Scenario: Regente navega, cria ou deixa pasta padrão snake_case
 
 ### Community 74 - "ListStorageProvidersUseCase"
-Cohesion: 0.12
-Nodes (13): ListRepertoireUseCase, RepertoireDataDto, GroupedSongEntries, inferMimeType(), parseEntryPath(), StorageEntryDto, StorageProviderDto, SyncRepertoireFromStorageUseCase (+5 more)
+Cohesion: 0.10
+Nodes (16): HomeDataDto, LoadHomeUseCase, ImportFolderResult, RepertoireDataDto, GroupedSongEntries, inferMimeType(), parseEntryPath(), StorageEntryDto (+8 more)
 
 ### Community 75 - "use-cases.md"
 Cohesion: 0.29
@@ -494,8 +524,8 @@ Cohesion: 0.33
 Nodes (5): ADDED Requirements, Requirement: Fidelidade Visual Completa ao Design "Alvorada Arcade", Scenario: Início Regente e Coralista com layout Alvorada Arcade, Scenario: Repertório e Gerenciar com layout Alvorada Arcade, Spec — Restauração Fiel do Design "Alvorada Arcade"
 
 ### Community 79 - "ux-design.md"
-Cohesion: 0.12
-Nodes (16): LoginPage(), useI18n(), BrandLogo(), FileStatus(), SearchEmptyState(), LOCALE_OPTIONS, MenuLanguageSwitch(), OfflineBanner() (+8 more)
+Cohesion: 0.15
+Nodes (20): formatDdMm(), normalizePresStatus(), PresentationsContent(), PresFilter, SongDetailContent(), LibraryContent(), TrashContent(), RepertoireScreen() (+12 more)
 
 ### Community 81 - "use-cases.md"
 Cohesion: 0.40
@@ -514,8 +544,8 @@ Cohesion: 0.50
 Nodes (3): Proposal — Restaurar Design Completo "Alvorada Arcade", What Changes, Why
 
 ### Community 86 - "google-drive.spec.ts"
-Cohesion: 0.15
-Nodes (17): InitialsAvatar(), buildNavItems(), NavItem, NavTab, DesktopNav(), MenuModeSwitch(), MenuModeSwitchProps, MobileNavTabs() (+9 more)
+Cohesion: 0.08
+Nodes (26): LoginPage(), BrandLogo(), InitialsAvatar(), buildNavItems(), NavItem, NavTab, DesktopNav(), LOCALE_OPTIONS (+18 more)
 
 ### Community 87 - "tasks.md"
 Cohesion: 0.50
@@ -538,8 +568,8 @@ Cohesion: 0.50
 Nodes (3): Proposal — Drag & Drop, Seletor de Pastas e Upload Direto no Gerenciar, What Changes, Why
 
 ### Community 99 - "ux-design.md"
-Cohesion: 0.26
-Nodes (8): IndexedDbChoirRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbFileStorage
+Cohesion: 0.17
+Nodes (9): IndexedDbChoirRepository, idbDelete(), idbGet(), idbGetAll(), idbPut(), openChoirDb(), STORES, IndexedDbSongRepository (+1 more)
 
 ### Community 102 - "IndexedDbFileStorage"
 Cohesion: 0.33
@@ -550,16 +580,16 @@ Cohesion: 0.50
 Nodes (3): Proposal — Ações e Sincronização na Tela de Repertório, What Changes, Why
 
 ### Community 109 - "repertoire-actions.spec.ts"
-Cohesion: 0.29
-Nodes (6): GET(), noticeRepository, POST(), MongoNoticeRepository, toNotice(), Notice
+Cohesion: 0.36
+Nodes (4): POST(), MongoNoticeRepository, toNotice(), Notice
 
 ### Community 113 - "manage-upload-ux.spec.ts"
-Cohesion: 0.15
-Nodes (11): listPresentations(), containsSong(), isPresentationActive(), isPresentationScheduled(), isSongActiveForChoristers(), isSongReadableByChoristers(), isSongVisibleBase(), isWithinActivePeriod() (+3 more)
+Cohesion: 0.10
+Nodes (14): SavePresentationUseCase, HttpPresentationRepository, IndexedDbPresentationRepository, containsSong(), isPresentationActive(), isPresentationScheduled(), isSongActiveForChoristers(), isSongReadableByChoristers() (+6 more)
 
 ### Community 114 - "container.ts"
-Cohesion: 0.14
-Nodes (13): HomeDataDto, LoadHomeUseCase, createSongPdfFile(), doesPdfMatchSong(), ImportFolderResult, ImportFolderUseCase, normalizeName(), stripPdfExtension() (+5 more)
+Cohesion: 0.10
+Nodes (25): createSongPdfFile(), doesPdfMatchSong(), ImportFolderInput, ImportFolderUseCase, normalizeName(), stripPdfExtension(), UploadedPdfRef, UploadFileUseCase (+17 more)
 
 ### Community 115 - "use-storage-providers.ts"
 Cohesion: 0.22
@@ -574,12 +604,12 @@ Cohesion: 0.40
 Nodes (4): 0. Branch, 1. Parser para o Padrão Único & Use Case, 2. Botão Selecionar Pasta + Modal Interativo (Drag & Drop Interno) + Temas + Alerta, 3. Testes, Arquivamento & PR
 
 ### Community 119 - "Song"
-Cohesion: 0.13
-Nodes (10): GET(), parseOptionalDate(), POST(), songRepository, POST(), listChoristerSongsUseCase, MongoSongRepository, normalizeSongTitle() (+2 more)
+Cohesion: 0.12
+Nodes (15): GET(), parseOptionalDate(), POST(), songRepository, POST(), songRepository, LinkSongsToPresentationResult, ListChoristerSongsUseCase (+7 more)
 
 ### Community 120 - "RepertoireScreen.tsx"
-Cohesion: 0.17
-Nodes (16): NoticesPage(), broadcastSession(), cachedSession, clearClientSession(), ClientSessionState, hasUnsavedChanges(), setHasUnsavedChanges(), useAuthSession() (+8 more)
+Cohesion: 0.13
+Nodes (19): upload_body_limit(), probe_routes(), Response, Arc, HeaderMap, Method, OffsetDateTime, Option (+11 more)
 
 ### Community 121 - "import-folder-and-themes.spec.ts"
 Cohesion: 0.09
@@ -606,12 +636,12 @@ Cohesion: 0.09
 Nodes (22): 0. Login — `/entrar` (tela cheia; toda rota sem sessão cai aqui) · R16 ✎ / C0 ✎, 10. Escolha de naipe no modo coralista [C] — `/bem-vindo` · C1 ✎, 11. Etapas futuras (fora do menu hoje), 12. Estados que valem em todas as listas (tela "Estados" ✓), 1.1. Logo e nome do app [R+C] ✓, 1.2. Itens de navegação, 1.3. Perfil (menu do avatar, à direita), 1. Menu superior (todas as telas) (+14 more)
 
 ### Community 127 - "Presentation"
-Cohesion: 0.18
-Nodes (10): choirRepository, linkSongsToPresentationUseCase, listRepertoireUseCase, loadHomeUseCase, noticeRepository, presentationRepository, savePresentationUseCase, saveSongUseCase (+2 more)
+Cohesion: 0.10
+Nodes (23): block_expires_after_one_minute(), failure_after_expired_block_restarts_the_count(), fifth_failure_blocks_for_60_seconds(), now(), RateLimitEntry, RateLimitStatus, OffsetDateTime, Option (+15 more)
 
 ### Community 128 - "container.ts"
-Cohesion: 0.13
-Nodes (24): ImportReviewContent(), ImportProgressContent(), ImportUpload, RunImportJobResult, ImportSongProgressList(), fetchJsonWithOfflineFallback(), getImportJobById(), listImportJobs() (+16 more)
+Cohesion: 0.11
+Nodes (22): ImportUpload, RunImportJobResult, FileStatus(), ImportSongProgressList(), SongFileActions(), fetchJsonWithOfflineFallback(), fetchSongFileBlob(), mutateJson() (+14 more)
 
 ### Community 129 - "Requirements"
 Cohesion: 0.20
@@ -626,8 +656,8 @@ Cohesion: 0.40
 Nodes (4): 0. Branch, 1. Menu Consistente & Configurações Globais (`/configuracoes`), 2. Abas Claras em `/gerenciar` + i18n, 3. Testes, Arquivamento & PR
 
 ### Community 132 - "SongViewerModal.tsx"
-Cohesion: 0.11
-Nodes (9): RunImportJobDeps, RunImportJobUseCase, createHarness(), IndexedDbImportStaging, keyOf(), openDb(), StagedFile, withStore() (+1 more)
+Cohesion: 0.12
+Nodes (8): RunImportJobDeps, RunImportJobUseCase, IndexedDbImportStaging, keyOf(), openDb(), StagedFile, withStore(), IImportStaging
 
 ### Community 133 - "Proposal — Menu Consistente, Configurações Globais de Storage e Abas em Gerenciar"
 Cohesion: 0.50
@@ -642,8 +672,8 @@ Cohesion: 0.17
 Nodes (11): ArquivoMusica, Coral, LoopAB, Musica, Naipe, NAIPES, PapelMembro, Pasta (+3 more)
 
 ### Community 137 - "mongodb-repositories.spec.ts"
-Cohesion: 0.20
-Nodes (7): LinkSongsToPresentationInput, LinkSongsToPresentationResult, SaveSongUseCase, PresentationStatus, SavePresentationDto, SaveSongDto, ValidationError
+Cohesion: 0.11
+Nodes (16): at(), expiry_for(), normalize_device_id(), pwa(), pwa_ignores_the_15_minute_rule(), pwa_renews_with_4_days_left(), Renewal, Duration (+8 more)
 
 ### Community 138 - "route.ts"
 Cohesion: 0.12
@@ -651,7 +681,7 @@ Nodes (16): Context, D10. Dashboard 7C, C1, C6 e Estilo B (PRD v7 seção 5), D1
 
 ### Community 139 - "MongoSongRepository"
 Cohesion: 0.15
-Nodes (21): choirRepository, GET(), POST(), GET(), GET(), optionalField(), parseDatesField(), POST() (+13 more)
+Nodes (23): choirRepository, GET(), POST(), GET(), GET(), noticeRepository, GET(), optionalField() (+15 more)
 
 ### Community 140 - "mongodb-drive-connection.repository.ts"
 Cohesion: 0.33
@@ -662,11 +692,11 @@ Cohesion: 0.12
 Nodes (16): ADDED Requirements, Requirement: Apresentações com múltiplas datas e período ativo opcional, Requirement: Documentação da suíte E2E paralela com Testcontainers, Requirement: Escolha de naipe pós-login (`C1`) e menu do avatar coralista (`C6`), Requirement: Identidade visual Estilo B e Dashboard 7C, Requirement: Músicas liberadas soltas (`R3b`) e músicas disponíveis, Requirement: Separação estrutural em shared, client e server (7F), Requirement: Áudio Opus sempre estéreo em 96 kbps (7G) (+8 more)
 
 ### Community 143 - "page.tsx"
-Cohesion: 0.29
-Nodes (11): markSongOpened(), read(), registerHomeVisit(), write(), EMPTY_NEWS_STATE, latestAudioAt(), listNews(), markOpened() (+3 more)
+Cohesion: 0.32
+Nodes (10): markSongOpened(), read(), registerHomeVisit(), write(), EMPTY_NEWS_STATE, latestAudioAt(), listNews(), markOpened() (+2 more)
 
 ### Community 144 - "route.ts"
-Cohesion: 0.13
+Cohesion: 0.12
 Nodes (12): keyContext, { mockAttach, mockGet }, sessionCookie(), songContext, InvalidSongFileError, SongFileAccessDeniedError, SongNotFoundError, StoredFileNotFoundError (+4 more)
 
 ### Community 146 - "Notice"
@@ -742,8 +772,8 @@ Cohesion: 0.50
 Nodes (3): ADDED Requirements, Requirement: Manutenção do Dropbox como opção configurável, Scenario: Provedor Dropbox preservado sem bloquear fluxo principal
 
 ### Community 165 - "handleApiError"
-Cohesion: 0.09
-Nodes (19): makeSong(), songWithFiles(), AttachSongFileInput, AttachSongFileUseCase, resolveDuration(), resolveMimeType(), resolveReplaceMode(), resolveType() (+11 more)
+Cohesion: 0.05
+Nodes (32): createHarness(), makeSong(), songWithFiles(), AttachSongFileInput, AttachSongFileUseCase, resolveDuration(), resolveMimeType(), resolveReplaceMode() (+24 more)
 
 ### Community 166 - "useI18n"
 Cohesion: 0.15
@@ -758,8 +788,8 @@ Cohesion: 0.40
 Nodes (3): ButtonProps, SIZE_CLASSES, VARIANT_CLASSES
 
 ### Community 169 - "api-client.ts"
-Cohesion: 0.19
-Nodes (9): WelcomePage(), HomeScreen(), HomeSkeleton(), OnboardingRedirect(), HomeState, useHomeData(), fetchStorageUsage(), getChoristerProfile() (+1 more)
+Cohesion: 0.14
+Nodes (22): WelcomePage(), NoticesPage(), useI18n(), HomeChoristerNewsList(), HomeChoristerNextCard(), HomeChoristerNoticeCard(), HomeChoristerView(), HomeScreen() (+14 more)
 
 ### Community 170 - "storage.container.ts"
 Cohesion: 0.20
@@ -786,8 +816,8 @@ Cohesion: 0.29
 Nodes (7): 4.1 Logo e nome do app (0.1 e 0.2), 4.2 Perfil (0.3), 4.3 Itens navegáveis do menu (0.4), 4.4 Regra de "ativo agora", 4.5 Casos de borda e falhas (menu, perfil e Apresentações), 4.6 Celular, 4. Navegação (etapa 0: menu)
 
 ### Community 182 - "useI18n"
-Cohesion: 0.13
-Nodes (27): PresentationDetailPage(), formatDdMm(), normalizePresStatus(), PresentationsContent(), PresFilter, SongDetailContent(), NewSongContent(), resolveFileSelectionValue() (+19 more)
+Cohesion: 0.17
+Nodes (16): LibraryFilter, FeedbackBanner(), FeedbackBannerProps, CollectionEmptyState(), ListErrorState(), ListSkeleton(), SearchEmptyState(), RepertoireFilters() (+8 more)
 
 ### Community 183 - "ADDED Requirements"
 Cohesion: 0.29
@@ -853,6 +883,10 @@ Nodes (3): 20. Decisões fechadas e em aberto, Em aberto, Fechadas
 Cohesion: 0.50
 Nodes (3): REMOVED Requirements, Requirement: Pastas Humanas por Música (Padrão) ou Apresentação (Opcional), Requirement: Provedor Google Drive via Service Account
 
+### Community 204 - "Config"
+Cohesion: 0.13
+Nodes (20): accounts_need_email_and_pin(), cfg(), Config, ConfigError, cors_is_empty_by_default(), cors_list_is_parsed_and_normalized(), debug_does_not_leak_secrets(), https_app_url_enables_secure() (+12 more)
+
 ### Community 205 - "Auditoria: código atual × PRD v4 × design novo (Etapa 1)"
 Cohesion: 0.17
 Nodes (11): 1. Crítico, 2. Alto (funcional), 3. Design system, 4. Telas, uma a uma, 5. Restos a remover (PRD §18.3), 6. Contradições entre design e PRD, 7. Ordem proposta (cada item = uma change OpenSpec, um PR), 8. O que esta auditoria não cobre (+3 more)
@@ -861,25 +895,145 @@ Nodes (11): 1. Crítico, 2. Alto (funcional), 3. Design system, 4. Telas, uma a 
 Cohesion: 0.18
 Nodes (11): Comandos, Convenções, Decisão vigente (2026-12-17), Delegation Rule (For Parent Agent), Fluxo de especificação, Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA, Propósito, ⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO (+3 more)
 
+### Community 207 - "extractors.rs"
+Cohesion: 0.12
+Nodes (19): Body, ClientIp, has_forbidden_key(), JsonBody<T>, parse_json_body(), RequireConductor, Request, Result (+11 more)
+
+### Community 208 - "MongoSessionRepository"
+Cohesion: 0.14
+Nodes (18): ensure_indexes(), MongoSessionRepository, BsonDateTime, Collection, Database, Error, From, OffsetDateTime (+10 more)
+
+### Community 209 - "InMemorySessionRepository"
+Cohesion: 0.19
+Nodes (14): IdempotencyRecord, InMemoryRateLimitStore, InMemorySessionRepository, Mutex, OffsetDateTime, Option, RateLimitStore, RepoResult (+6 more)
+
+### Community 210 - "AppState"
+Cohesion: 0.14
+Nodes (22): AppState, finish(), idempotency(), idempotent(), replay(), Next, Request, State (+14 more)
+
+### Community 211 - "server_functional.rs"
+Cohesion: 0.09
+Nodes (8): uc01_cookie_is_secure_when_app_url_is_https(), uc01_session_cap_revokes_the_least_recent_session(), config_with(), config_json_follows_the_environment(), cors_allows_exact_listed_origin_with_credentials(), cors_never_answers_wildcard(), hsts_only_with_https_app_url(), origin_guard_accepts_allowlisted_origin()
+
+### Community 212 - "mongo_integration.rs"
+Cohesion: 0.21
+Nodes (24): start_time(), app_on(), chorister_session_cannot_change_data(), concurrent_failures_never_lose_a_count(), Env, expired_key_is_replaced_even_before_the_ttl_monitor_runs(), indexes_unique_email_device_and_ttl_exist(), login_stores_one_session_without_the_cookie_in_clear() (+16 more)
+
+### Community 213 - "ApiError"
+Cohesion: 0.18
+Nodes (12): AuthError, From, ApiError, From, HeaderName, Self, StatusCode, String (+4 more)
+
+### Community 214 - "idempotency_functional.rs"
+Cohesion: 0.12
+Nodes (18): LogBuffer, Arc, Mutex, Result, Vec, uc11_concurrent_duplicates_run_the_handler_once(), uc11_delete_twice_ends_in_the_same_state_without_500(), uc11_expired_key_runs_the_handler_again() (+10 more)
+
+### Community 215 - "credentials.rs"
+Cohesion: 0.15
+Nodes (15): Account, chorister_credentials_give_chorister_role(), conductor_credentials_give_conductor_role(), CredentialStore, digest(), equal_ct(), Debug, Formatter (+7 more)
+
+### Community 216 - "RepositoryError"
+Cohesion: 0.16
+Nodes (16): RepositoryError, Self, String, Self, connect(), ensure_indexes(), from_bson(), is_duplicate_key() (+8 more)
+
+### Community 217 - "auth.rs"
+Cohesion: 0.20
+Nodes (21): AuthenticatedSession, JsonBody, get_mode(), login(), LoginRequest, logout(), ModeRequest, rfc3339() (+13 more)
+
+### Community 218 - "SessionService"
+Cohesion: 0.18
+Nodes (13): RateLimitStore, Send, Sync, SessionIdHasher, SessionRepository, NewSession, Arc, RepoResult (+5 more)
+
+### Community 219 - "IdempotencyScope"
+Cohesion: 0.17
+Nodes (10): RepoResult, String, BeginOutcome, IdempotencyScope, is_valid_key(), Option, String, Vec (+2 more)
+
+### Community 220 - "idempotency_store.rs"
+Cohesion: 0.17
+Nodes (15): ensure_indexes(), IdempotencyDocument, MongoIdempotencyStore, BsonDateTime, Collection, Database, Document, OffsetDateTime (+7 more)
+
+### Community 221 - "cookies.rs"
+Cohesion: 0.16
+Nodes (13): ClientMode, attributes(), expire_cookie(), read_cookie(), HeaderMap, Option, String, session_cookie() (+5 more)
+
+### Community 222 - "auth_service.rs"
+Cohesion: 0.21
+Nodes (11): AuthService, LoginError, LoginInput, LoginSuccess, Arc, From, Result, Self (+3 more)
+
+### Community 223 - "Clock"
+Cohesion: 0.25
+Nodes (11): Clock, Send, Sync, SystemClock, IdempotencyService, Arc, Self, IdempotencyStore (+3 more)
+
+### Community 224 - "RateLimiter"
+Cohesion: 0.27
+Nodes (7): RateLimiter, Arc, RateLimitStore, RepoResult, Self, String, RateLimitStatus
+
+### Community 225 - "FakeClock"
+Cohesion: 0.24
+Nodes (7): FakeClock, Arc, Duration, Mutex, OffsetDateTime, Self, truncate_to_millis()
+
+### Community 226 - "spa_service"
+Cohesion: 0.20
+Nodes (11): api_not_found_response(), is_asset_path(), Error, Path, Request, Send, spa_service(), Clone (+3 more)
+
+### Community 227 - "mongodb-drive-connection.repository.ts"
+Cohesion: 0.35
+Nodes (6): decryptRefreshToken(), encryptRefreshToken(), MongoDriveConnectionRepository, resolveEncryptionKey(), toDriveConnection(), DriveConnection
+
+### Community 228 - "sw.ts"
+Cohesion: 0.27
+Nodes (6): choirCaching, respondFromSavedFile(), serwist, WorkerGlobalScope, ByteRange, parseByteRange()
+
+### Community 229 - "HmacSessionIdHasher"
+Cohesion: 0.28
+Nodes (6): hash_depends_on_the_secret(), hash_differs_from_the_raw_id_and_is_stable(), HmacSessionIdHasher, Self, String, Vec
+
+### Community 230 - "security_headers"
+Cohesion: 0.31
+Nodes (8): content_security_policy(), HeaderName, Next, Request, State, String, security_headers(), set_if_absent()
+
+### Community 231 - "system.rs"
+Cohesion: 0.48
+Nodes (6): api_not_found(), health(), Json, State, Value, runtime_config()
+
+### Community 232 - "pwa_after"
+Cohesion: 0.29
+Nodes (7): pwa_after(), Option, String, uc04_does_not_renew_with_6_days_left(), uc04_expired_session_returns_401_and_is_not_renewed(), uc04_renews_with_4_days_left(), uc04_renews_with_exactly_5_days_left()
+
+### Community 233 - "middleware.ts"
+Cohesion: 0.48
+Nodes (6): CONDUCTOR_ONLY_PREFIXES, config, isConductorOnlyPath(), middleware(), redirectSameOrigin(), resolveSafeNextParam()
+
+### Community 234 - ".with_mongo"
+Cohesion: 0.50
+Nodes (3): Database, Result, Self
+
+### Community 235 - "all"
+Cohesion: 0.60
+Nodes (5): all(), collect(), Collection, Document, Vec
+
+### Community 237 - "parse_time"
+Cohesion: 0.67
+Nodes (3): parse_time(), OffsetDateTime, Value
+
 ## Knowledge Gaps
 - **754 isolated node(s):** `pdfBytes`, `voices`, `StoredFile`, `StoredSongFile`, `pdfBytes` (+749 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **40 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **41 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `Song` connect `delete` to `PRD — Kit de Ensaio do Coral`, `container.ts`, `Kit de Ensaio do Coral — IPB`, `mongodb-repositories.spec.ts`, `idbPut`, `page.tsx`, `etapa1.spec.ts`, `scripts`, `handleApiError`, `useI18n`, `api-client.ts`, `presentation-sync.client.ts`, `RepertoireScreen.tsx`, `useI18n`, `ListStorageProvidersUseCase`, `ux-design.md`, `google-drive.spec.ts`, `ux-design.md`, `manage-upload-ux.spec.ts`, `container.ts`, `Song`, `Presentation`?**
-  _High betweenness centrality (0.059) - this node is a cross-community bridge._
-- **Why does `v()` connect `getDb` to `PRD — Kit de Ensaio do Coral`, `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA`, `RepertoireScreen.tsx`, `useI18n`?**
-  _High betweenness centrality (0.048) - this node is a cross-community bridge._
-- **Why does `Presentation` connect `useI18n` to `PRD — Kit de Ensaio do Coral`, `container.ts`, `Kit de Ensaio do Coral — IPB`, `mongodb-repositories.spec.ts`, `idbPut`, `MongoSongRepository`, `scripts`, `handleApiError`, `api-client.ts`, `presentation-sync.client.ts`, `delete`, `RepertoireScreen.tsx`, `useI18n`, `ListStorageProvidersUseCase`, `ux-design.md`, `ux-design.md`, `manage-upload-ux.spec.ts`, `container.ts`, `choir.constants.ts`, `Presentation`?**
-  _High betweenness centrality (0.023) - this node is a cross-community bridge._
+- **Why does `AppState` connect `AppState` to `security_headers`, `system.rs`, `.with_mongo`, `Config`, `extractors.rs`, `RepertoireScreen.tsx`, `auth.rs`, `SessionService`, `cookies.rs`, `auth_service.rs`, `Clock`?**
+  _High betweenness centrality (0.105) - this node is a cross-community bridge._
+- **Why does `Response` connect `RepertoireScreen.tsx` to `spa_service`, `security_headers`, `system.rs`, `pwa_after`, `extractors.rs`, `AppState`, `ApiError`, `auth.rs`, `cookies.rs`?**
+  _High betweenness centrality (0.040) - this node is a cross-community bridge._
+- **Why does `v()` connect `idbPut` to `getDb`, `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA`, `RepertoireScreen.tsx`?**
+  _High betweenness centrality (0.031) - this node is a cross-community bridge._
 - **What connects `pdfBytes`, `voices`, `StoredFile` to the rest of the system?**
   _756 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `PRD — Kit de Ensaio do Coral` be split into smaller, more focused modules?**
-  _Cohesion score 0.057942057942057944 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13068181818181818 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB` be split into smaller, more focused modules?**
-  _Cohesion score 0.12659698025551683 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12317073170731707 - nodes in this community are weakly interconnected._
 - **Should `Kit de Ensaio do Coral — IPB — Instruções para Agentes de IA` be split into smaller, more focused modules?**
-  _Cohesion score 0.07661290322580645 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06755260243632337 - nodes in this community are weakly interconnected._

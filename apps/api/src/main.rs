@@ -1,0 +1,45 @@
+use std::net::SocketAddr;
+
+use api::config::Config;
+use api::di::AppState;
+use api::infrastructure::mongo;
+use api::presentation::router::build_router;
+
+#[tokio::main]
+async fn main() {
+    tracing_subscriber::fmt()
+        .with_env_filter(tracing_subscriber::EnvFilter::try_from_default_env().unwrap_or_else(|_| "info".into()))
+        .init();
+
+    let config = match Config::from_env() {
+        Ok(config) => config,
+        Err(err) => {
+            eprintln!("configuration error: {err}");
+            std::process::exit(1);
+        }
+    };
+
+    let port = config.port;
+    let db = match mongo::connect(&config.mongodb_uri).await {
+        Ok(db) => db,
+        Err(_) => {
+            eprintln!("could not connect to MongoDB (check MONGODB_URI)");
+            std::process::exit(1);
+        }
+    };
+    let state = match AppState::with_mongo(config, &db).await {
+        Ok(state) => state,
+        Err(_) => {
+            eprintln!("could not prepare MongoDB indexes");
+            std::process::exit(1);
+        }
+    };
+
+    let app = build_router(state);
+    let address = SocketAddr::from(([0, 0, 0, 0], port));
+    let listener = tokio::net::TcpListener::bind(address).await.expect("bind port");
+    tracing::info!(%address, "api listening");
+    axum::serve(listener, app.into_make_service_with_connect_info::<SocketAddr>())
+        .await
+        .expect("server error");
+}
