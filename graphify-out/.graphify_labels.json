@@ -203,6 +203,10 @@
   "201": "ADDED Requirements",
   "202": "REMOVED Requirements",
   "203": "opus_ctl.c",
+  "204": "Button.tsx",
   "205": "Auditoria: código atual × PRD v4 × design novo (Etapa 1)",
-  "206": "⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO"
+  "206": "⛔ REGRA ABSOLUTA DE TRIAGEM E DESENVOLVIMENTO",
+  "207": "Input.tsx",
+  "208": "vite-env.d.ts",
+  "209": "vite.config.ts"
 }
