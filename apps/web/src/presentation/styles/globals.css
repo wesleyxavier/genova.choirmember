@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+/* Local fonts (Inter and Fredoka One). The files live in src/assets/fonts. */
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/Inter-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Fredoka One";
+  src: url("../../assets/fonts/FredokaOne-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font-inter: "Inter";
+  --font-fredoka: "Fredoka One";
+  --bg-cream: #F6F7F6;
+  --bg-cream-alt: #EEF0EF;
+  --card-surface: #ffffff;
+  --card-border: #E5E7E6;
+  --card-accent: #2F7D5B;
+  --pill-inactive: #EEF0EF;
+  --forest-green: #1F6B4A;
+  --forest-green-mid: #2F7D5B;
+  --forest-green-dark: #14502F;
+  --forest-green-tint: #EAF4EE;
+  --ink-primary: #111827;
+  --ink-secondary: #4B5563;
+  --divider-stone: #E5E7E6;
+  --error: #9B2C2C;
+  --error-bg: #fdecea;
+  --warning: #4B5563;
+  --warning-bg: #EEF0EF;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-cream);
+  color: var(--ink-primary);
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+
+.font-display {
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+}
+
+.font-serif-hero {
+  font-family: "Inter", var(--font-inter), system-ui, -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+
+.font-mono-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+.coral-card {
+  background-color: var(--card-surface);
+  border: 1px solid #E5E7E6;
+  border-radius: 16px;
+}
+
+.coral-music-card {
+  background-color: var(--card-surface);
+  border: 1px solid #E5E7E6;
+  border-left: 4px solid var(--card-accent);
+  border-radius: 16px;
+}
+
+.coral-btn-primary {
+  background-color: #2F7D5B;
+  color: #ffffff;
+  border: 1px solid #2F7D5B;
+  border-radius: 10px;
+  min-height: 44px;
+  font-weight: 600;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.coral-btn-primary:hover:not(:disabled) {
+  background-color: #1F6B4A;
+  border-color: #1F6B4A;
+}
+
+.coral-btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.coral-pill-btn {
+  background-color: #FFFFFF;
+  color: #1F6B4A;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
+  min-height: 44px;
+  font-weight: 600;
+  transition: background-color 150ms ease;
+}
+
+.coral-pill-btn:hover:not(:disabled) {
+  background-color: var(--bg-cream-alt);
+}
