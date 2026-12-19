@@ -20,7 +20,7 @@ export default defineConfig({
       injectManifest: {
         injectionPoint: "self.__SW_MANIFEST",
         // The shell of the app. The Opus .wasm is only used by the conductor, so it stays out.
-        globPatterns: ["**/*.{html,js,css,svg,ttf,webmanifest}"],
+        globPatterns: ["**/*.{html,js,css,svg,ttf,otf,woff2,webmanifest}"],
         globIgnores: ["wasm/**"],
         maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       },
