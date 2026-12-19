@@ -27,15 +27,15 @@ async fn main() {
     let port = config.port;
     let db = match mongo::connect(&config.mongodb_uri).await {
         Ok(db) => db,
-        Err(_) => {
-            eprintln!("could not connect to MongoDB (check MONGODB_URI)");
+        Err(err) => {
+            eprintln!("could not connect to MongoDB: {err}");
             std::process::exit(1);
         }
     };
     let state = match AppState::with_mongo(config, &db).await {
         Ok(state) => state,
-        Err(_) => {
-            eprintln!("could not prepare MongoDB indexes");
+        Err(err) => {
+            eprintln!("could not prepare MongoDB indexes: {err}");
             std::process::exit(1);
         }
     };

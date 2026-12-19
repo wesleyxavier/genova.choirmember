@@ -32,3 +32,5 @@ docs/funcionalidades/
 
 # Rust
 target/
+.vercel
+.env*

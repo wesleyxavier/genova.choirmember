@@ -12,7 +12,10 @@ mod song_repository;
 mod stored_files;
 mod song_file_catalog;
 
+use std::time::Duration;
+
 use mongodb::bson::DateTime as BsonDateTime;
+use mongodb::options::ClientOptions;
 use mongodb::{Client, Database};
 use time::OffsetDateTime;
 
@@ -33,9 +36,13 @@ pub const SESSIONS_COLLECTION: &str = "sessions";
 pub const RATE_LIMITS_COLLECTION: &str = "auth_rate_limits";
 pub const IDEMPOTENCY_COLLECTION: &str = "idempotency_keys";
 const DEFAULT_DATABASE: &str = "choirmember";
+const MONGO_TIMEOUT: Duration = Duration::from_secs(5);
 
 pub async fn connect(uri: &str) -> Result<Database, RepositoryError> {
-    let client = Client::with_uri_str(uri).await.map_err(map_err)?;
+    let mut options = ClientOptions::parse(uri).await.map_err(map_err)?;
+    options.connect_timeout = Some(MONGO_TIMEOUT);
+    options.server_selection_timeout = Some(MONGO_TIMEOUT);
+    let client = Client::with_options(options).map_err(map_err)?;
     let name = client
         .default_database()
         .map(|db| db.name().to_string())
