@@ -24,4 +24,11 @@ worktrees/
 graphify-out/cache/
 playwright-report/
 test-results/
-supabase/.temp/
+e2e-screenshots/
+*.tsbuildinfo
+docs/prints/
+docs/funcionalidades/
+.next-e2e/
+
+# Rust
+target/

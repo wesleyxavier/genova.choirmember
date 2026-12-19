@@ -10,7 +10,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "agents",
-      "community": 7,
+      "community": 1,
       "norm_label": "agents.md"
     },
     {
@@ -100,7 +100,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "readme",
-      "community": 7,
+      "community": 1,
       "norm_label": "readme.md"
     },
     {
@@ -220,7 +220,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "docs_prd",
-      "community": 7,
+      "community": 1,
       "norm_label": "prd.md"
     },
     {
@@ -490,7 +490,7 @@
       "source_location": "L395",
       "_origin": "ast",
       "id": "docs_prd_m\u00e9tricas_riscos_e_quest\u00f5es_em_aberto",
-      "community": 6,
+      "community": 0,
       "norm_label": "metricas, riscos e questoes em aberto"
     },
     {
@@ -500,7 +500,7 @@
       "source_location": "L397",
       "_origin": "ast",
       "id": "docs_prd_m\u00e9tricas_de_sucesso",
-      "community": 6,
+      "community": 0,
       "norm_label": "metricas de sucesso"
     },
     {
@@ -510,7 +510,7 @@
       "source_location": "L403",
       "_origin": "ast",
       "id": "docs_prd_riscos",
-      "community": 6,
+      "community": 0,
       "norm_label": "riscos"
     },
     {
@@ -520,7 +520,7 @@
       "source_location": "L417",
       "_origin": "ast",
       "id": "docs_prd_quest\u00f5es_em_aberto",
-      "community": 6,
+      "community": 0,
       "norm_label": "questoes em aberto"
     },
     {
@@ -652,6 +652,566 @@
       "id": "docs_design_system_changelog",
       "community": 1,
       "norm_label": "changelog"
+    },
+    {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_design",
+      "community": 1,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design \u2014 Etapa 1: Hub de Repert\u00f3rio (`genova.choirmember`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_design_design_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "community": 1,
+      "norm_label": "design \u2014 etapa 1: hub de repertorio (`genova.choirmember`)"
+    },
+    {
+      "label": "Arquitetura Geral",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_design_arquitetura_geral",
+      "community": 1,
+      "norm_label": "arquitetura geral"
+    },
+    {
+      "label": "Decis\u00f5es T\u00e9cnicas",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_design_decis\u00f5es_t\u00e9cnicas",
+      "community": 1,
+      "norm_label": "decisoes tecnicas"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal",
+      "community": 10,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal \u2014 Etapa 1: Hub de Repert\u00f3rio (`genova.choirmember`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "community": 10,
+      "norm_label": "proposal \u2014 etapa 1: hub de repertorio (`genova.choirmember`)"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal_why",
+      "community": 10,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal_what_changes",
+      "community": 10,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Out of Scope (Etapas Futuras)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal_out_of_scope_etapas_futuras",
+      "community": 10,
+      "norm_label": "out of scope (etapas futuras)"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L28",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_proposal_impact",
+      "community": 10,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec",
+      "community": 8,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 Acesso e Seguran\u00e7a (Etapa 1)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_spec_acesso_e_seguran\u00e7a_etapa_1",
+      "community": 8,
+      "norm_label": "spec \u2014 acesso e seguranca (etapa 1)"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_added_requirements",
+      "community": 8,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Acesso do Coralista por Link e C\u00f3digo (RF01, RF02, RNF07)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_acesso_do_coralista_por_link_e_c\u00f3digo_rf01_rf02_rnf07",
+      "community": 8,
+      "norm_label": "requirement: acesso do coralista por link e codigo (rf01, rf02, rnf07)"
+    },
+    {
+      "label": "Scenario: Primeiro acesso com c\u00f3digo v\u00e1lido",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_primeiro_acesso_com_c\u00f3digo_v\u00e1lido",
+      "community": 8,
+      "norm_label": "scenario: primeiro acesso com codigo valido"
+    },
+    {
+      "label": "Scenario: C\u00f3digo inv\u00e1lido e bloqueio ap\u00f3s 5 tentativas",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_c\u00f3digo_inv\u00e1lido_e_bloqueio_ap\u00f3s_5_tentativas",
+      "community": 8,
+      "norm_label": "scenario: codigo invalido e bloqueio apos 5 tentativas"
+    },
+    {
+      "label": "Requirement: Troca de C\u00f3digo do Coral e Invalida\u00e7\u00e3o de Sess\u00f5es (RF04)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_troca_de_c\u00f3digo_do_coral_e_invalida\u00e7\u00e3o_de_sess\u00f5es_rf04",
+      "community": 8,
+      "norm_label": "requirement: troca de codigo do coral e invalidacao de sessoes (rf04)"
+    },
+    {
+      "label": "Scenario: Regente troca o c\u00f3digo de acesso",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_regente_troca_o_c\u00f3digo_de_acesso",
+      "community": 8,
+      "norm_label": "scenario: regente troca o codigo de acesso"
+    },
+    {
+      "label": "Requirement: Login do Regente com Google (RF03)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_login_do_regente_com_google_rf03",
+      "community": 8,
+      "norm_label": "requirement: login do regente com google (rf03)"
+    },
+    {
+      "label": "Scenario: Usu\u00e1rio sem permiss\u00e3o de regente tenta acessar o painel",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_usu\u00e1rio_sem_permiss\u00e3o_de_regente_tenta_acessar_o_painel",
+      "community": 8,
+      "norm_label": "scenario: usuario sem permissao de regente tenta acessar o painel"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec",
+      "community": 9,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 Painel do Regente (Etapa 1)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_spec_painel_do_regente_etapa_1",
+      "community": 9,
+      "norm_label": "spec \u2014 painel do regente (etapa 1)"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_added_requirements",
+      "community": 9,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Gest\u00e3o de Pastas (RF16)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_gest\u00e3o_de_pastas_rf16",
+      "community": 9,
+      "norm_label": "requirement: gestao de pastas (rf16)"
+    },
+    {
+      "label": "Scenario: Arquivar pasta",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_arquivar_pasta",
+      "community": 9,
+      "norm_label": "scenario: arquivar pasta"
+    },
+    {
+      "label": "Requirement: Cadastro, Substitui\u00e7\u00e3o de Arquivos e Link Permanente (RF17, RF18, RF19, RNF08, RNF13)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_cadastro_substitui\u00e7\u00e3o_de_arquivos_e_link_permanente_rf17_rf18_rf19_rnf08_rnf13",
+      "community": 9,
+      "norm_label": "requirement: cadastro, substituicao de arquivos e link permanente (rf17, rf18, rf19, rnf08, rnf13)"
+    },
+    {
+      "label": "Scenario: Substituir \u00e1udio sem quebrar link",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L15",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_substituir_\u00e1udio_sem_quebrar_link",
+      "community": 9,
+      "norm_label": "scenario: substituir audio sem quebrar link"
+    },
+    {
+      "label": "Scenario: Bloqueio por limite de espa\u00e7o do coral",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_bloqueio_por_limite_de_espa\u00e7o_do_coral",
+      "community": 9,
+      "norm_label": "scenario: bloqueio por limite de espaco do coral"
+    },
+    {
+      "label": "Requirement: Lixeira com Reten\u00e7\u00e3o de 30 Dias (RF37)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_lixeira_com_reten\u00e7\u00e3o_de_30_dias_rf37",
+      "community": 9,
+      "norm_label": "requirement: lixeira com retencao de 30 dias (rf37)"
+    },
+    {
+      "label": "Scenario: Remover e restaurar m\u00fasica na Lixeira",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_remover_e_restaurar_m\u00fasica_na_lixeira",
+      "community": 9,
+      "norm_label": "scenario: remover e restaurar musica na lixeira"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec",
+      "community": 7,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec \u2014 Repert\u00f3rio e Estudo da M\u00fasica (Etapa 1)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_spec_repert\u00f3rio_e_estudo_da_m\u00fasica_etapa_1",
+      "community": 7,
+      "norm_label": "spec \u2014 repertorio e estudo da musica (etapa 1)"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_added_requirements",
+      "community": 7,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Organiza\u00e7\u00e3o e Busca do Repert\u00f3rio (RF05, RF06, RF07, RF38)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_organiza\u00e7\u00e3o_e_busca_do_repert\u00f3rio_rf05_rf06_rf07_rf38",
+      "community": 7,
+      "norm_label": "requirement: organizacao e busca do repertorio (rf05, rf06, rf07, rf38)"
+    },
+    {
+      "label": "Scenario: Busca sem acento entre pastas",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L8",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_busca_sem_acento_entre_pastas",
+      "community": 7,
+      "norm_label": "scenario: busca sem acento entre pastas"
+    },
+    {
+      "label": "Scenario: Marcador Novo ou Atualizado",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_marcador_novo_ou_atualizado",
+      "community": 7,
+      "norm_label": "scenario: marcador novo ou atualizado"
+    },
+    {
+      "label": "Requirement: Estudo Integrado com PDF e \u00c1udio Fixo (RF08, RF09, RF10, RF11, RF12, RF13, RF14, RF15)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_estudo_integrado_com_pdf_e_\u00e1udio_fixo_rf08_rf09_rf10_rf11_rf12_rf13_rf14_rf15",
+      "community": 7,
+      "norm_label": "requirement: estudo integrado com pdf e audio fixo (rf08, rf09, rf10, rf11, rf12, rf13, rf14, rf15)"
+    },
+    {
+      "label": "Scenario: Troca de naipe mantendo posi\u00e7\u00e3o e reprodu\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_troca_de_naipe_mantendo_posi\u00e7\u00e3o_e_reprodu\u00e7\u00e3o",
+      "community": 7,
+      "norm_label": "scenario: troca de naipe mantendo posicao e reproducao"
+    },
+    {
+      "label": "Scenario: Loop A-B em tr\u00eas toques",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_loop_a_b_em_tr\u00eas_toques",
+      "community": 7,
+      "norm_label": "scenario: loop a-b em tres toques"
+    },
+    {
+      "label": "Scenario: Fallback de naipe ausente e m\u00fasica sem PDF",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_fallback_de_naipe_ausente_e_m\u00fasica_sem_pdf",
+      "community": 7,
+      "norm_label": "scenario: fallback de naipe ausente e musica sem pdf"
+    },
+    {
+      "label": "Requirement: Cache Offline e PWA (RNF02, RNF04)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_cache_offline_e_pwa_rnf02_rnf04",
+      "community": 7,
+      "norm_label": "requirement: cache offline e pwa (rnf02, rnf04)"
+    },
+    {
+      "label": "Scenario: Abertura sem internet de m\u00fasica j\u00e1 baixada/aberta",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_abertura_sem_internet_de_m\u00fasica_j\u00e1_baixada_aberta",
+      "community": 7,
+      "norm_label": "scenario: abertura sem internet de musica ja baixada/aberta"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "community": 6,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_0_branch",
+      "community": 6,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Backend Offline (Supabase + Docker)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L5",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_1_backend_offline_supabase_docker",
+      "community": 6,
+      "norm_label": "1. backend offline (supabase + docker)"
+    },
+    {
+      "label": "1.1 Commit Group 1",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_1_1_commit_group_1",
+      "community": 6,
+      "norm_label": "1.1 commit group 1"
+    },
+    {
+      "label": "2. Scaffold PWA + Design System (\"Alvorada Arcade\")",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_2_scaffold_pwa_design_system_alvorada_arcade",
+      "community": 6,
+      "norm_label": "2. scaffold pwa + design system (\"alvorada arcade\")"
+    },
+    {
+      "label": "2.1 Commit Group 2",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L21",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_2_1_commit_group_2",
+      "community": 6,
+      "norm_label": "2.1 commit group 2"
+    },
+    {
+      "label": "3. Telas do Coralista (Tela 0, Tela 1, Tela 2)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_3_telas_do_coralista_tela_0_tela_1_tela_2",
+      "community": 6,
+      "norm_label": "3. telas do coralista (tela 0, tela 1, tela 2)"
+    },
+    {
+      "label": "3.1 Commit Group 3",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L30",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_3_1_commit_group_3",
+      "community": 6,
+      "norm_label": "3.1 commit group 3"
+    },
+    {
+      "label": "4. Painel do Regente (Tela 3)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_4_painel_do_regente_tela_3",
+      "community": 6,
+      "norm_label": "4. painel do regente (tela 3)"
+    },
+    {
+      "label": "4.1 Commit Group 4",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L40",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_4_1_commit_group_4",
+      "community": 6,
+      "norm_label": "4.1 commit group 4"
+    },
+    {
+      "label": "5. Testes Unit\u00e1rios e E2E (>= 80% dos casos de uso)",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_5_testes_unit\u00e1rios_e_e2e_80_dos_casos_de_uso",
+      "community": 6,
+      "norm_label": "5. testes unitarios e e2e (>= 80% dos casos de uso)"
+    },
+    {
+      "label": "5.1 Commit Group 5",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L50",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_5_1_commit_group_5",
+      "community": 6,
+      "norm_label": "5.1 commit group 5"
+    },
+    {
+      "label": "6. Pre-PR Checklist",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L54",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_6_pre_pr_checklist",
+      "community": 6,
+      "norm_label": "6. pre-pr checklist"
+    },
+    {
+      "label": "7. Create PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L58",
+      "_origin": "ast",
+      "id": "openspec_changes_etapa_1_hub_repertorio_tasks_7_create_pr",
+      "community": 6,
+      "norm_label": "7. create pr"
     }
   ],
   "links": [
@@ -1306,6 +1866,26 @@
       "confidence_score": 1.0
     },
     {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_design",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "docs_design_system",
+      "confidence_score": 1.0
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "docs/design-system.md",
@@ -1313,6 +1893,506 @@
       "weight": 1.0,
       "source": "docs_design_system_colors",
       "target": "docs_design_system_regras_de_uso_das_cores",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_design",
+      "target": "openspec_changes_etapa_1_hub_repertorio_design_design_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_design_design_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_design_arquitetura_geral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/design.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_design_design_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_design_decis\u00f5es_t\u00e9cnicas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_proposal",
+      "target": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_proposal_out_of_scope_etapas_futuras",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_proposal_proposal_etapa_1_hub_de_repert\u00f3rio_genova_choirmember",
+      "target": "openspec_changes_etapa_1_hub_repertorio_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_spec_acesso_e_seguran\u00e7a_etapa_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_spec_acesso_e_seguran\u00e7a_etapa_1",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_acesso_do_coralista_por_link_e_c\u00f3digo_rf01_rf02_rnf07",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_login_do_regente_com_google_rf03",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_troca_de_c\u00f3digo_do_coral_e_invalida\u00e7\u00e3o_de_sess\u00f5es_rf04",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_acesso_do_coralista_por_link_e_c\u00f3digo_rf01_rf02_rnf07",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_c\u00f3digo_inv\u00e1lido_e_bloqueio_ap\u00f3s_5_tentativas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_acesso_do_coralista_por_link_e_c\u00f3digo_rf01_rf02_rnf07",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_primeiro_acesso_com_c\u00f3digo_v\u00e1lido",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_troca_de_c\u00f3digo_do_coral_e_invalida\u00e7\u00e3o_de_sess\u00f5es_rf04",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_regente_troca_o_c\u00f3digo_de_acesso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_requirement_login_do_regente_com_google_rf03",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_acesso_e_seguranca_spec_scenario_usu\u00e1rio_sem_permiss\u00e3o_de_regente_tenta_acessar_o_painel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_spec_painel_do_regente_etapa_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_spec_painel_do_regente_etapa_1",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_cadastro_substitui\u00e7\u00e3o_de_arquivos_e_link_permanente_rf17_rf18_rf19_rnf08_rnf13",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_gest\u00e3o_de_pastas_rf16",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_lixeira_com_reten\u00e7\u00e3o_de_30_dias_rf37",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_gest\u00e3o_de_pastas_rf16",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_arquivar_pasta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_cadastro_substitui\u00e7\u00e3o_de_arquivos_e_link_permanente_rf17_rf18_rf19_rnf08_rnf13",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_bloqueio_por_limite_de_espa\u00e7o_do_coral",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_cadastro_substitui\u00e7\u00e3o_de_arquivos_e_link_permanente_rf17_rf18_rf19_rnf08_rnf13",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_substituir_\u00e1udio_sem_quebrar_link",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_requirement_lixeira_com_reten\u00e7\u00e3o_de_30_dias_rf37",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_painel_do_regente_spec_scenario_remover_e_restaurar_m\u00fasica_na_lixeira",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_spec_repert\u00f3rio_e_estudo_da_m\u00fasica_etapa_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_spec_repert\u00f3rio_e_estudo_da_m\u00fasica_etapa_1",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_cache_offline_e_pwa_rnf02_rnf04",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_estudo_integrado_com_pdf_e_\u00e1udio_fixo_rf08_rf09_rf10_rf11_rf12_rf13_rf14_rf15",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_added_requirements",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_organiza\u00e7\u00e3o_e_busca_do_repert\u00f3rio_rf05_rf06_rf07_rf38",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_organiza\u00e7\u00e3o_e_busca_do_repert\u00f3rio_rf05_rf06_rf07_rf38",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_busca_sem_acento_entre_pastas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_organiza\u00e7\u00e3o_e_busca_do_repert\u00f3rio_rf05_rf06_rf07_rf38",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_marcador_novo_ou_atualizado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_estudo_integrado_com_pdf_e_\u00e1udio_fixo_rf08_rf09_rf10_rf11_rf12_rf13_rf14_rf15",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_fallback_de_naipe_ausente_e_m\u00fasica_sem_pdf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_estudo_integrado_com_pdf_e_\u00e1udio_fixo_rf08_rf09_rf10_rf11_rf12_rf13_rf14_rf15",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_loop_a_b_em_tr\u00eas_toques",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_estudo_integrado_com_pdf_e_\u00e1udio_fixo_rf08_rf09_rf10_rf11_rf12_rf13_rf14_rf15",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_troca_de_naipe_mantendo_posi\u00e7\u00e3o_e_reprodu\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_requirement_cache_offline_e_pwa_rnf02_rnf04",
+      "target": "openspec_changes_etapa_1_hub_repertorio_specs_repertorio_e_estudo_spec_scenario_abertura_sem_internet_de_m\u00fasica_j\u00e1_baixada_aberta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_1_backend_offline_supabase_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_2_scaffold_pwa_design_system_alvorada_arcade",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_3_telas_do_coralista_tela_0_tela_1_tela_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_4_painel_do_regente_tela_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_5_testes_unit\u00e1rios_e_e2e_80_dos_casos_de_uso",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_6_pre_pr_checklist",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L58",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_7_create_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks_1_backend_offline_supabase_docker",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_1_1_commit_group_1",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks_2_scaffold_pwa_design_system_alvorada_arcade",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_2_1_commit_group_2",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks_3_telas_do_coralista_tela_0_tela_1_tela_2",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_3_1_commit_group_3",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L40",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks_4_painel_do_regente_tela_3",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_4_1_commit_group_4",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/etapa-1-hub-repertorio/tasks.md",
+      "source_location": "L50",
+      "weight": 1.0,
+      "source": "openspec_changes_etapa_1_hub_repertorio_tasks_5_testes_unit\u00e1rios_e_e2e_80_dos_casos_de_uso",
+      "target": "openspec_changes_etapa_1_hub_repertorio_tasks_5_1_commit_group_5",
       "confidence_score": 1.0
     }
   ],

@@ -23,5 +23,40 @@
     "mtime": 1796705201.4357862,
     "ast_hash": "500a0a16229f8fd0848dc7cff85d21e9",
     "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/.openspec.yaml": {
+    "mtime": 1796705351.5962965,
+    "ast_hash": "8331061996dfdff34134b3f495b21dd1",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/design.md": {
+    "mtime": 1796705415.1119726,
+    "ast_hash": "20f850156033222b3c3e841dd31b145c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/proposal.md": {
+    "mtime": 1796705399.044403,
+    "ast_hash": "f12c24ddf42e848a14de1f5e4f85f666",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/specs/acesso-e-seguranca/spec.md": {
+    "mtime": 1796705415.0877306,
+    "ast_hash": "4f0775a8ec8d9d464d705d9bb81a5853",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/specs/painel-do-regente/spec.md": {
+    "mtime": 1796705415.103417,
+    "ast_hash": "55df1619c6b0127b65c546aeefaea8f6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/specs/repertorio-e-estudo/spec.md": {
+    "mtime": 1796705415.0950208,
+    "ast_hash": "b1d3cbb08972f5ee4850529ed0310968",
+    "semantic_hash": ""
+  },
+  "openspec/changes/etapa-1-hub-repertorio/tasks.md": {
+    "mtime": 1796705423.5269845,
+    "ast_hash": "cea9b3bed9fc8ec127d1c326f10e496e",
+    "semantic_hash": ""
   }
 }
