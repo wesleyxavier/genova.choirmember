@@ -7,8 +7,7 @@ export default defineConfig({
   test: {
     environment: "jsdom",
     include: ["src/**/*.test.ts", "src/**/*.test.tsx", "src/**/*.spec.ts", "src/**/*.spec.tsx"],
-    // Next.js backend kept only as reference until the Rust API replaces it.
-    exclude: ["node_modules", "dist", "e2e", "src/server/**", "src/app/**", "src/middleware.ts"],
+    exclude: ["node_modules", "dist", "e2e"],
   },
   resolve: {
     alias: {
