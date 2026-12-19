@@ -25,7 +25,7 @@
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1797659776.2631407,
+    "mtime": 1797659998.18935,
     "ast_hash": "151c508a18664fcdc3ced330effc492c",
     "semantic_hash": ""
   },
@@ -35,12 +35,12 @@
     "semantic_hash": ""
   },
   "apps/web/tsconfig.json": {
-    "mtime": 1797659756.2836783,
+    "mtime": 1797659998.1903555,
     "ast_hash": "6bea20472e13859c415bdeb4bee63bb1",
     "semantic_hash": ""
   },
   "apps/web/vitest.config.ts": {
-    "mtime": 1797659756.403255,
+    "mtime": 1797659998.1913552,
     "ast_hash": "7ebd10aa7f871fa0734c24231f133ae2",
     "semantic_hash": ""
   },
@@ -2229,72 +2229,72 @@
     "ast_hash": "ad7fefc0f27a893576ef9e9a4fec8d6d",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/.openspec.yaml": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/.openspec.yaml": {
     "mtime": 1797575365.5530713,
     "ast_hash": "4dd457d4d8c4c1a04de758c47b09a156",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/api-contract.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/api-contract.md": {
     "mtime": 1797593268.4430153,
     "ast_hash": "3746501905eeed403229a8d5a7f81931",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/concept.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/concept.md": {
     "mtime": 1797638194.6694794,
     "ast_hash": "5fb41d21ddfda7639934f9f6caffef66",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/design.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/design.md": {
     "mtime": 1797638194.7437854,
     "ast_hash": "6c5f35441e9959769a85dc46be1d3386",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/proposal.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/proposal.md": {
     "mtime": 1797638194.8172162,
     "ast_hash": "b656bdfac3fd871e247a0e57220ef69a",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/acesso-e-seguranca/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/acesso-e-seguranca/spec.md": {
     "mtime": 1797578356.70824,
     "ast_hash": "bf0bf415c54a3aa63099222ab4f3e5ad",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/api-axum-clean-architecture/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/api-axum-clean-architecture/spec.md": {
     "mtime": 1797577113.2311187,
     "ast_hash": "427296baa1cda52e119794661a2c66e1",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/api-security-and-idempotency/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/api-security-and-idempotency/spec.md": {
     "mtime": 1797578356.7022376,
     "ast_hash": "da7eacdc5678a7a5e9e2f78903561bd4",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/container-packaging/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/container-packaging/spec.md": {
     "mtime": 1797578356.7237659,
     "ast_hash": "746513c0466efb11d026fa7e98212e7a",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/session-lifecycle/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/session-lifecycle/spec.md": {
     "mtime": 1797578356.7182567,
     "ast_hash": "290485d38fef788afef0528c817dc415",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/specs/web-spa-pwa/spec.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/specs/web-spa-pwa/spec.md": {
     "mtime": 1797578779.5271983,
     "ast_hash": "e786a592e984bda14241c3219634af00",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/tasks.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/tasks.md": {
     "mtime": 1797653523.5951965,
     "ast_hash": "faa3802080b9fa75f6bf5ee1e78c6d56",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/use-cases.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/use-cases.md": {
     "mtime": 1797578779.5364816,
     "ast_hash": "48c9c15dad40c1dc98e4bfde192da3c9",
     "semantic_hash": ""
   },
-  "openspec/changes/migrate-nextjs-to-vite-rust-axum/ux-design.md": {
+  "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/ux-design.md": {
     "mtime": 1797578774.5793657,
     "ast_hash": "10f900599c2a21c77f999d4947b1dfeb",
     "semantic_hash": ""
