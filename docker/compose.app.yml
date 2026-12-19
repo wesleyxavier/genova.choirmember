@@ -1,0 +1,51 @@
+# Local stack: app (Axum + SPA) on http://localhost:3001 and its OWN MongoDB.
+# The MongoDB here is private to this stack (no published port, own volume).
+# It does not use any MongoDB already running on the host.
+# Values come from the shell or from --env-file (scripts/docker-up.ps1 passes it).
+name: coral-app
+
+services:
+  mongo:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  app:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      mongo:
+        condition: service_healthy
+    ports:
+      - "3001:8080"
+    environment:
+      PORT: "8080"
+      APP_URL: "http://localhost:3001"
+      MONGODB_URI: "mongodb://mongo:27017/choirmember"
+      SESSION_SECRET: "${SESSION_SECRET:?SESSION_SECRET ausente: passe -EnvFile ou defina a variavel}"
+      REGENTE_EMAIL: "${REGENTE_EMAIL:-regente@teste.local}"
+      REGENTE_PIN: "${REGENTE_PIN:-123456}"
+      CORALISTA_EMAIL: "${CORALISTA_EMAIL:-coralistaipb@gmail.com}"
+      CORALISTA_PIN: "${CORALISTA_PIN:-123456}"
+      DEFAULT_CORAL_SLUG: "${DEFAULT_CORAL_SLUG:-ipb-jardim-alvorada}"
+      CORS_ALLOWED_ORIGINS: "${CORS_ALLOWED_ORIGINS:-}"
+      MAX_SESSIONS_PER_ACCOUNT: "${MAX_SESSIONS_PER_ACCOUNT:-20}"
+
+# Fixed subnet: the Docker default address pools can be exhausted on a machine
+# with many networks ("all predefined address pools have been fully subnetted").
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: 10.250.0.0/24
+
+volumes:
+  mongo-data:

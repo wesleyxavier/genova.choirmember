@@ -278,7 +278,6 @@ export const ptBR: Translations = {
     invalidEmailError: "Informe um e-mail válido.",
     invalidCredentialsWithAttempts: "E-mail ou senha incorretos. Restam {count} tentativas.",
     invalidCredentialsOneAttempt: "E-mail ou senha incorretos. Resta 1 tentativa.",
-    loginFooter: "Este aparelho fica conectado por 7 dias ou até você sair pelo menu do perfil.",
     signOut: "Sair",
   },
   sessionLock: {

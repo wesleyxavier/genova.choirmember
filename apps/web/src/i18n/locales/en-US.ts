@@ -278,7 +278,6 @@ export const enUS: Translations = {
     invalidEmailError: "Enter a valid email address.",
     invalidCredentialsWithAttempts: "Incorrect email or password. {count} attempts remaining.",
     invalidCredentialsOneAttempt: "Incorrect email or password. 1 attempt remaining.",
-    loginFooter: "This device stays signed in for 7 days or until you sign out from the profile menu.",
     signOut: "Sign out",
   },
   sessionLock: {

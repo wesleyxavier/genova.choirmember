@@ -277,5 +277,9 @@
   "275": ".new",
   "276": "mod.rs",
   "277": "playwright.docker.config.ts",
-  "278": "docker-up.ps1"
+  "278": "docker-up.ps1",
+  "279": "http-repositories.spec.ts",
+  "280": "security_headers",
+  "281": "1. Visão, usuários e etapas",
+  "282": ".new"
 }

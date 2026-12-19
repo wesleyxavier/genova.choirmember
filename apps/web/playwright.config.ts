@@ -47,7 +47,7 @@ export default defineConfig({
     timeout: 120_000,
     env: {
       MONGODB_URI:
-        process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/choirmember_e2e",
+        process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27018/choirmember_e2e",
       REGENTE_EMAIL: process.env.REGENTE_EMAIL ?? "regente@teste.local",
       REGENTE_PIN: process.env.REGENTE_PIN ?? "123456",
       SESSION_SECRET:

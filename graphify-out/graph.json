@@ -3550,7 +3550,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "apps_api_src_di_mod_appstate_new",
-      "community": 120,
+      "community": 215,
       "norm_label": ".new()"
     },
     {
@@ -3560,7 +3560,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_di_mod_rs_self",
-      "community": 120,
+      "community": 215,
       "norm_label": "self"
     },
     {
@@ -3570,7 +3570,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "apps_api_src_di_mod_appstate_with_mongo",
-      "community": 120,
+      "community": 215,
       "norm_label": ".with_mongo()"
     },
     {
@@ -3580,7 +3580,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_di_mod_rs_database",
-      "community": 120,
+      "community": 215,
       "norm_label": "database"
     },
     {
@@ -3590,7 +3590,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_di_mod_rs_result",
-      "community": 120,
+      "community": 215,
       "norm_label": "result"
     },
     {
@@ -8980,7 +8980,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_mongo_song_file_catalog_mongosongfilecatalog_new",
-      "community": 230,
+      "community": 282,
       "norm_label": ".new()"
     },
     {
@@ -8990,7 +8990,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_mongo_song_file_catalog_rs_database",
-      "community": 230,
+      "community": 282,
       "norm_label": "database"
     },
     {
@@ -9000,7 +9000,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_infrastructure_mongo_song_file_catalog_rs_self",
-      "community": 230,
+      "community": 282,
       "norm_label": "self"
     },
     {
@@ -9960,7 +9960,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors",
-      "community": 214,
+      "community": 140,
       "norm_label": "extractors.rs"
     },
     {
@@ -9970,7 +9970,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_authenticatedsession",
-      "community": 214,
+      "community": 140,
       "norm_label": "authenticatedsession"
     },
     {
@@ -9980,7 +9980,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rs_session",
-      "community": 214,
+      "community": 140,
       "norm_label": "session"
     },
     {
@@ -10070,7 +10070,7 @@
       "source_location": "L49",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_has_forbidden_key",
-      "community": 214,
+      "community": 140,
       "norm_label": "has_forbidden_key()"
     },
     {
@@ -10080,7 +10080,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rs_value",
-      "community": 214,
+      "community": 140,
       "norm_label": "value"
     },
     {
@@ -10100,7 +10100,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rs_t",
-      "community": 214,
+      "community": 140,
       "norm_label": "t"
     },
     {
@@ -10150,7 +10150,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_parse_json_body",
-      "community": 214,
+      "community": 140,
       "norm_label": "parse_json_body()"
     },
     {
@@ -10160,7 +10160,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rs_apierror",
-      "community": 214,
+      "community": 140,
       "norm_label": "apierror"
     },
     {
@@ -10220,7 +10220,7 @@
       "source_location": "L118",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rejects_dollar_operator_in_value",
-      "community": 214,
+      "community": 140,
       "norm_label": "rejects_dollar_operator_in_value()"
     },
     {
@@ -10230,7 +10230,7 @@
       "source_location": "L124",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_rejects_dotted_keys_and_nested_arrays",
-      "community": 214,
+      "community": 140,
       "norm_label": "rejects_dotted_keys_and_nested_arrays()"
     },
     {
@@ -10240,7 +10240,7 @@
       "source_location": "L130",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_accepts_plain_documents",
-      "community": 214,
+      "community": 140,
       "norm_label": "accepts_plain_documents()"
     },
     {
@@ -10250,7 +10250,7 @@
       "source_location": "L135",
       "_origin": "ast",
       "id": "apps_api_src_presentation_extractors_typed_parse_distinguishes_invalid_json_from_invalid_shape",
-      "community": 214,
+      "community": 140,
       "norm_label": "typed_parse_distinguishes_invalid_json_from_invalid_shape()"
     },
     {
@@ -12270,7 +12270,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers",
-      "community": 215,
+      "community": 280,
       "norm_label": "security_headers.rs"
     },
     {
@@ -12280,7 +12280,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_content_security_policy",
-      "community": 215,
+      "community": 280,
       "norm_label": "content_security_policy()"
     },
     {
@@ -12290,7 +12290,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_rs_string",
-      "community": 215,
+      "community": 280,
       "norm_label": "string"
     },
     {
@@ -12300,7 +12300,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_set_if_absent",
-      "community": 215,
+      "community": 280,
       "norm_label": "set_if_absent()"
     },
     {
@@ -12310,7 +12310,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_rs_headername",
-      "community": 215,
+      "community": 280,
       "norm_label": "headername"
     },
     {
@@ -12320,7 +12320,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_security_headers",
-      "community": 215,
+      "community": 280,
       "norm_label": "security_headers()"
     },
     {
@@ -12330,7 +12330,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_rs_state",
-      "community": 215,
+      "community": 280,
       "norm_label": "state"
     },
     {
@@ -12340,7 +12340,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_rs_request",
-      "community": 215,
+      "community": 280,
       "norm_label": "request"
     },
     {
@@ -12350,7 +12350,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_src_presentation_middleware_security_headers_rs_next",
-      "community": 215,
+      "community": 280,
       "norm_label": "next"
     },
     {
@@ -15610,7 +15610,7 @@
       "source_location": "",
       "_origin": "ast",
       "id": "apps_api_tests_mongo_integration_rs_database",
-      "community": 234,
+      "community": 143,
       "norm_label": "database"
     },
     {
@@ -16487,7 +16487,7 @@
       "label": "resetAndSeedDb()",
       "file_type": "code",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L16",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "apps_web_e2e_prd_v3_etapa1_spec_resetandseeddb",
       "community": 172,
@@ -16497,7 +16497,7 @@
       "label": "loginAsConductorViaGate()",
       "file_type": "code",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L304",
+      "source_location": "L308",
       "_origin": "ast",
       "id": "apps_web_e2e_prd_v3_etapa1_spec_loginasconductorviagate",
       "community": 172,
@@ -16507,7 +16507,7 @@
       "label": "loginAsChoristerSession()",
       "file_type": "code",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L317",
+      "source_location": "L321",
       "_origin": "ast",
       "id": "apps_web_e2e_prd_v3_etapa1_spec_loginaschoristersession",
       "community": 172,
@@ -16567,7 +16567,7 @@
       "label": "APP_COLLECTIONS",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L13",
+      "source_location": "L17",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_app_collections",
       "community": 121,
@@ -16577,7 +16577,7 @@
       "label": "connectTestDb()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L25",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_connecttestdb",
       "community": 121,
@@ -16587,7 +16587,7 @@
       "label": "resetTestDb()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L36",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_resettestdb",
       "community": 121,
@@ -16597,7 +16597,7 @@
       "label": "loginAsConductor()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L58",
+      "source_location": "L65",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_loginasconductor",
       "community": 121,
@@ -16607,7 +16607,7 @@
       "label": "loginInChoristerMode()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L71",
+      "source_location": "L78",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_logininchoristermode",
       "community": 121,
@@ -16617,7 +16617,7 @@
       "label": "createSongViaUi()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L84",
+      "source_location": "L100",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_createsongviaui",
       "community": 121,
@@ -16627,7 +16627,7 @@
       "label": "warmUpRoutes()",
       "file_type": "code",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L108",
+      "source_location": "L124",
       "_origin": "ast",
       "id": "apps_web_e2e_support_app_warmuproutes",
       "community": 121,
@@ -18230,7 +18230,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase",
-      "community": 136,
+      "community": 16,
       "norm_label": "delete-song-permanently.usecase.ts"
     },
     {
@@ -18240,7 +18240,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase",
-      "community": 136,
+      "community": 16,
       "norm_label": "deletesongpermanentlyusecase"
     },
     {
@@ -18250,7 +18250,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_constructor",
-      "community": 136,
+      "community": 16,
       "norm_label": ".constructor()"
     },
     {
@@ -18260,7 +18260,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "apps_web_src_application_use_cases_manage_delete_song_permanently_usecase_deletesongpermanentlyusecase_execute",
-      "community": 136,
+      "community": 16,
       "norm_label": ".execute()"
     },
     {
@@ -19110,7 +19110,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_domain_dtos_manage_dto_savesongdto",
-      "community": 136,
+      "community": 23,
       "norm_label": "savesongdto"
     },
     {
@@ -19540,7 +19540,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "apps_web_src_domain_interfaces_ifile_storage_ifilestorage_delete",
-      "community": 136,
+      "community": 16,
       "norm_label": ".delete()"
     },
     {
@@ -21480,7 +21480,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository",
-      "community": 18,
+      "community": 279,
       "norm_label": "http-notice.repository.ts"
     },
     {
@@ -21490,7 +21490,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_notice",
-      "community": 18,
+      "community": 279,
       "norm_label": "notice"
     },
     {
@@ -21500,7 +21500,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_inoticerepository",
-      "community": 18,
+      "community": 279,
       "norm_label": "inoticerepository"
     },
     {
@@ -21510,7 +21510,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_inoticerepository_listbychoir",
-      "community": 18,
+      "community": 279,
       "norm_label": ".listbychoir()"
     },
     {
@@ -21520,7 +21520,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_inoticerepository_save",
-      "community": 18,
+      "community": 279,
       "norm_label": ".save()"
     },
     {
@@ -21530,7 +21530,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_inoticerepository_delete",
-      "community": 18,
+      "community": 279,
       "norm_label": ".delete()"
     },
     {
@@ -21540,7 +21540,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache",
-      "community": 18,
+      "community": 279,
       "norm_label": "localnoticecache"
     },
     {
@@ -21550,7 +21550,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache_readall",
-      "community": 18,
+      "community": 279,
       "norm_label": ".readall()"
     },
     {
@@ -21560,7 +21560,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache_writeall",
-      "community": 18,
+      "community": 279,
       "norm_label": ".writeall()"
     },
     {
@@ -21570,7 +21570,7 @@
       "source_location": "L47",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache_listbychoir",
-      "community": 18,
+      "community": 279,
       "norm_label": ".listbychoir()"
     },
     {
@@ -21580,7 +21580,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache_save",
-      "community": 18,
+      "community": 279,
       "norm_label": ".save()"
     },
     {
@@ -21590,7 +21590,7 @@
       "source_location": "L59",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_localnoticecache_delete",
-      "community": 18,
+      "community": 279,
       "norm_label": ".delete()"
     },
     {
@@ -21600,7 +21600,7 @@
       "source_location": "L65",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_httpnoticerepository",
-      "community": 18,
+      "community": 279,
       "norm_label": "httpnoticerepository"
     },
     {
@@ -21610,7 +21610,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_httpnoticerepository_constructor",
-      "community": 18,
+      "community": 279,
       "norm_label": ".constructor()"
     },
     {
@@ -21620,7 +21620,7 @@
       "source_location": "L71",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_httpnoticerepository_listbychoir",
-      "community": 18,
+      "community": 279,
       "norm_label": ".listbychoir()"
     },
     {
@@ -21630,7 +21630,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_httpnoticerepository_save",
-      "community": 18,
+      "community": 279,
       "norm_label": ".save()"
     },
     {
@@ -21640,7 +21640,7 @@
       "source_location": "L102",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_notice_repository_httpnoticerepository_delete",
-      "community": 18,
+      "community": 279,
       "norm_label": ".delete()"
     },
     {
@@ -21720,7 +21720,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_repositories_spec",
-      "community": 18,
+      "community": 279,
       "norm_label": "http-repositories.spec.ts"
     },
     {
@@ -21730,7 +21730,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "apps_web_src_infrastructure_db_http_repositories_spec_jsonresponse",
-      "community": 18,
+      "community": 279,
       "norm_label": "jsonresponse()"
     },
     {
@@ -31700,7 +31700,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "docs_prd_1_vis\u00e3o_usu\u00e1rios_e_etapas",
-      "community": 147,
+      "community": 281,
       "norm_label": "1. visao, usuarios e etapas"
     },
     {
@@ -31710,7 +31710,7 @@
       "source_location": "L76",
       "_origin": "ast",
       "id": "docs_prd_roadmap_completo",
-      "community": 147,
+      "community": 281,
       "norm_label": "roadmap completo"
     },
     {
@@ -31720,7 +31720,7 @@
       "source_location": "L88",
       "_origin": "ast",
       "id": "docs_prd_dentro_da_etapa_1",
-      "community": 147,
+      "community": 281,
       "norm_label": "dentro da etapa 1"
     },
     {
@@ -31730,7 +31730,7 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "docs_prd_fora_da_etapa_1",
-      "community": 147,
+      "community": 281,
       "norm_label": "fora da etapa 1"
     },
     {
@@ -80045,7 +80045,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L317",
+      "source_location": "L321",
       "weight": 1.0,
       "source": "apps_web_e2e_prd_v3_etapa1_spec",
       "target": "apps_web_e2e_prd_v3_etapa1_spec_loginaschoristersession",
@@ -80055,7 +80055,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L304",
+      "source_location": "L308",
       "weight": 1.0,
       "source": "apps_web_e2e_prd_v3_etapa1_spec",
       "target": "apps_web_e2e_prd_v3_etapa1_spec_loginasconductorviagate",
@@ -80065,7 +80065,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/prd-v3-etapa1.spec.ts",
-      "source_location": "L16",
+      "source_location": "L20",
       "weight": 1.0,
       "source": "apps_web_e2e_prd_v3_etapa1_spec",
       "target": "apps_web_e2e_prd_v3_etapa1_spec_resetandseeddb",
@@ -80295,7 +80295,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L13",
+      "source_location": "L17",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_app_collections",
@@ -80305,7 +80305,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L25",
+      "source_location": "L29",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_connecttestdb",
@@ -80315,7 +80315,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L84",
+      "source_location": "L100",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_createsongviaui",
@@ -80325,7 +80325,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L58",
+      "source_location": "L65",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_loginasconductor",
@@ -80335,7 +80335,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L71",
+      "source_location": "L78",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_logininchoristermode",
@@ -80345,7 +80345,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L36",
+      "source_location": "L43",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_resettestdb",
@@ -80355,7 +80355,7 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "apps/web/e2e/support/app.ts",
-      "source_location": "L108",
+      "source_location": "L124",
       "weight": 1.0,
       "source": "apps_web_e2e_support_app",
       "target": "apps_web_e2e_support_app_warmuproutes",
@@ -131261,5 +131261,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "fcc66d51b030cc6906678ddb7b2d4fe1e476052d"
+  "built_at_commit": "6ab35f8e8f81529ced0511a8fbe6937e6986c8fb"
 }

@@ -1,8 +1,12 @@
+import { randomUUID } from "node:crypto";
 import { expect, type Page } from "@playwright/test";
 import { MongoClient, type Db } from "mongodb";
 
+// The specs seed and reset this database directly. It is the Docker stack's own MongoDB
+// (docker/compose.e2e.yml, loopback 27018), never a MongoDB running on the host.
 export const MONGODB_URI =
-  process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/choirmember_e2e";
+  process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27018/choirmember_e2e";
+const BASE_ORIGIN = process.env.E2E_BASE_URL ?? "http://localhost:3001";
 export const REGENTE_EMAIL =
   process.env.REGENTE_EMAIL ?? "regente@teste.local";
 export const REGENTE_PIN = process.env.REGENTE_PIN ?? "123456";
@@ -23,6 +27,9 @@ const APP_COLLECTIONS = [
 ];
 
 export async function connectTestDb(): Promise<{ client: MongoClient; db: Db }> {
+  if (/:27017(\/|\?|$)/.test(MONGODB_URI)) {
+    throw new Error("Refusing to run e2e tests against port 27017 (host MongoDB)");
+  }
   const client = new MongoClient(MONGODB_URI);
   await client.connect();
   const db = client.db(process.env.MONGODB_DB_NAME || undefined);
@@ -69,12 +76,21 @@ export async function loginAsConductor(page: Page, targetPath = "/biblioteca"): 
 }
 
 export async function loginInChoristerMode(page: Page, targetPath = "/"): Promise<void> {
+  // The Axum API requires client_mode + device_id and a valid Origin on POST.
+  const headers = { Origin: BASE_ORIGIN };
   const loginRes = await page.request.post("/api/auth/login", {
-    data: { email: REGENTE_EMAIL, pin: REGENTE_PIN },
+    data: {
+      email: REGENTE_EMAIL,
+      pin: REGENTE_PIN,
+      client_mode: "web",
+      device_id: randomUUID(),
+    },
+    headers,
   });
   expect(loginRes.ok()).toBe(true);
   const modeRes = await page.request.post("/api/auth/mode", {
     data: { mode: "chorister" },
+    headers,
   });
   expect(modeRes.ok()).toBe(true);
   await page.goto(targetPath);

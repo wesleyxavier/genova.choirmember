@@ -278,7 +278,6 @@ export const esES: Translations = {
     invalidEmailError: "Ingresa un correo válido.",
     invalidCredentialsWithAttempts: "Correo o contraseña incorrectos. Quedan {count} intentos.",
     invalidCredentialsOneAttempt: "Correo o contraseña incorrectos. Queda 1 intento.",
-    loginFooter: "Este dispositivo permanece conectado por 7 días o hasta que salgas desde el menú de perfil.",
     signOut: "Salir",
   },
   sessionLock: {

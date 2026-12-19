@@ -278,7 +278,6 @@ export interface Translations {
     invalidEmailError: string;
     invalidCredentialsWithAttempts: string;
     invalidCredentialsOneAttempt: string;
-    loginFooter: string;
     signOut: string;
   };
   sessionLock: {

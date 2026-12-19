@@ -235,10 +235,6 @@ export default function LoginPage() {
             >
               {submitting ? t.authPin.submitting : t.authPin.submit}
             </button>
-
-            <p className="text-center text-xs leading-relaxed text-[#5F6672]">
-              {t.authPin.loginFooter}
-            </p>
           </form>
         </div>
       </main>

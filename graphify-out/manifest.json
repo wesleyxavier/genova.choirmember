@@ -35,8 +35,8 @@
     "semantic_hash": ""
   },
   "apps/web/playwright.config.ts": {
-    "mtime": 1797579048.6813865,
-    "ast_hash": "675855fd24c95394c9e218b4b4dd855b",
+    "mtime": 1797637977.0128987,
+    "ast_hash": "c75d97830bf944f469c1bd3ea075d40b",
     "semantic_hash": ""
   },
   "apps/web/tsconfig.json": {
@@ -665,8 +665,8 @@
     "semantic_hash": ""
   },
   "apps/web/e2e/prd-v3-etapa1.spec.ts": {
-    "mtime": 1797579048.6749406,
-    "ast_hash": "3a77ae4c893cd2d5423fe43df60642f5",
+    "mtime": 1797637973.8567388,
+    "ast_hash": "705710019c435c7357401b9e3090c8aa",
     "semantic_hash": ""
   },
   "apps/web/src/app/api/auth/logout/route.ts": {
@@ -915,8 +915,8 @@
     "semantic_hash": ""
   },
   "apps/web/e2e/support/app.ts": {
-    "mtime": 1797579048.677941,
-    "ast_hash": "855c4e80cff05df0f53e2bf3a68bd2fe",
+    "mtime": 1797637681.0154874,
+    "ast_hash": "87da4de18da51b2d79aaabe13f7c1696",
     "semantic_hash": ""
   },
   "apps/web/src/app/api/files/[key]/route.ts": {
@@ -1430,23 +1430,23 @@
     "semantic_hash": ""
   },
   "apps/web/src/i18n/locales/en-US.ts": {
-    "mtime": 1797621724.7836616,
-    "ast_hash": "5b3855f42d11a81f1c8ef1434c8641a6",
+    "mtime": 1797647440.7673776,
+    "ast_hash": "fb020eeeb6bf09afcbda5381cf9ea017",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/locales/es-ES.ts": {
-    "mtime": 1797621724.7841754,
-    "ast_hash": "e6c5f2d4f5f796e94f389f03cd1c612c",
+    "mtime": 1797647440.8146975,
+    "ast_hash": "2ce6b40fed7f52b507d397cf975b63ae",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/locales/pt-BR.ts": {
-    "mtime": 1797621724.784681,
-    "ast_hash": "60a9bdec3ee1b8d1fae31f71db6026a4",
+    "mtime": 1797647440.8583078,
+    "ast_hash": "3ef0b32f9a19c80bcc137c60f7e9222c",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/types.ts": {
-    "mtime": 1797621724.7851982,
-    "ast_hash": "bb7ee91b3dff5f4dfdb527839c9d4557",
+    "mtime": 1797647440.8959165,
+    "ast_hash": "7046f304215e6ca9764caace5b3da2ac",
     "semantic_hash": ""
   },
   "apps/web/src/i18n/use-i18n.ts": {
@@ -2070,8 +2070,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/pages/LoginPage.tsx": {
-    "mtime": 1797621724.8338742,
-    "ast_hash": "a65cd873b989be611d04882741fec5a8",
+    "mtime": 1797647440.711357,
+    "ast_hash": "246d8a28df971723ad8aef19c78b9d22",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/pages/ManagePage.tsx": {
@@ -2610,18 +2610,23 @@
     "semantic_hash": ""
   },
   "apps/web/playwright.docker.config.ts": {
-    "mtime": 1797626944.4106588,
-    "ast_hash": "3e1e68a630448a60e601a017e8d6da81",
+    "mtime": 1797637681.055519,
+    "ast_hash": "f628dba1a534f18777fa18ccfd812903",
     "semantic_hash": ""
   },
   "scripts/docker-up.ps1": {
-    "mtime": 1797625576.2543423,
-    "ast_hash": "fa307c9e8a82bae06232ec4db14232d8",
+    "mtime": 1797637685.5066526,
+    "ast_hash": "e6d8590b44125d02f894735881b7beaa",
     "semantic_hash": ""
   },
   "docker/compose.app.yml": {
     "mtime": 1797626089.5379262,
     "ast_hash": "2348f9bb1d8aa440ab9fefb42f1c4171",
+    "semantic_hash": ""
+  },
+  "docker/compose.e2e.yml": {
+    "mtime": 1797637680.9147272,
+    "ast_hash": "31d0dd0c10efb8adf7c18f5e29b5700a",
     "semantic_hash": ""
   }
 }

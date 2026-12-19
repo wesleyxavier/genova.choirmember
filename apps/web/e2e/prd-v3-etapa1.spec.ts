@@ -4,8 +4,12 @@ import path from "node:path";
 import { expect, test, type Page } from "@playwright/test";
 import { MongoClient } from "mongodb";
 
+// The stack's own MongoDB (docker/compose.e2e.yml), never the host's (27017) or the real DB.
 const MONGODB_URI =
-  process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27017/choirmember_e2e";
+  process.env.MONGODB_URI ?? "mongodb://127.0.0.1:27018/choirmember_e2e";
+if (/:27017(\/|\?|$)/.test(MONGODB_URI) || /\/choirmember(\?|$)/.test(MONGODB_URI)) {
+  throw new Error("Refusing to run e2e tests against the host MongoDB or the 'choirmember' database");
+}
 const REGENTE_EMAIL = process.env.REGENTE_EMAIL ?? "regente@teste.local";
 const REGENTE_PIN = process.env.REGENTE_PIN ?? "123456";
 const CHOIR_ID = "default";
