@@ -1,12 +1,12 @@
 {
   "AGENTS.md": {
-    "mtime": 1797579048.6664276,
-    "ast_hash": "cfcdc11931110fc766e7f88b8761ccc7",
+    "mtime": 1797652473.727117,
+    "ast_hash": "87bd277e6ac12f254fbc85e4e8d62fc7",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797579048.6674266,
-    "ast_hash": "b4657957093ff916782adf4c11cc10d7",
+    "mtime": 1797652454.2852278,
+    "ast_hash": "bf8c484ce6dc8ee3e5a97e74827a4238",
     "semantic_hash": ""
   },
   "docs/PRD.md": {
@@ -24,14 +24,9 @@
     "ast_hash": "ab210958ff095efc2230e8b8a2fc0a3d",
     "semantic_hash": ""
   },
-  "apps/web/next.config.ts": {
-    "mtime": 1797579048.6789417,
-    "ast_hash": "2a5c588424e6450d5f7dfb26748cec53",
-    "semantic_hash": ""
-  },
   "apps/web/package.json": {
-    "mtime": 1797621724.7558699,
-    "ast_hash": "99292720e8ac53102266baf5e932b77b",
+    "mtime": 1797652407.7428918,
+    "ast_hash": "5e6f85f22998babdd5b0557ca8b04373",
     "semantic_hash": ""
   },
   "apps/web/playwright.config.ts": {
@@ -40,13 +35,13 @@
     "semantic_hash": ""
   },
   "apps/web/tsconfig.json": {
-    "mtime": 1797621724.840562,
-    "ast_hash": "7066648e7a54529acb824c104a175543",
+    "mtime": 1797652407.8991632,
+    "ast_hash": "94040d844c255a8efe6e90a1a1c503ea",
     "semantic_hash": ""
   },
   "apps/web/vitest.config.ts": {
-    "mtime": 1797621724.8415668,
-    "ast_hash": "414980bacce5b1aec3eb19661ceb97d1",
+    "mtime": 1797652407.8231814,
+    "ast_hash": "c00968092d9d42f35000f08cdfb53162",
     "semantic_hash": ""
   },
   "package.json": {
@@ -132,91 +127,6 @@
   "openspec/specs/repertorio-e-estudo/spec.md": {
     "mtime": 1797579048.9642932,
     "ast_hash": "4e2b4f3cd88c1d9e81f661fbbf72155d",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/download/route.ts": {
-    "mtime": 1797579048.701032,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/dropbox/upload/route.ts": {
-    "mtime": 1797579048.701032,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/list/route.ts": {
-    "mtime": 1797579048.7030325,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/providers/route.ts": {
-    "mtime": 1797579048.704033,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/download-storage-file.usecase.ts": {
-    "mtime": 1797579048.7852898,
-    "ast_hash": "d8913c84f3dd9951da49113f44ccb654",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/list-storage-files.usecase.ts": {
-    "mtime": 1797579048.7852898,
-    "ast_hash": "d4b7a19a7b9be01f58063fcb4b275d67",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/list-storage-providers.usecase.ts": {
-    "mtime": 1797579048.7862897,
-    "ast_hash": "791d8877677cb1c050365212f412094e",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/storage-usecases.spec.ts": {
-    "mtime": 1797579048.7862897,
-    "ast_hash": "015c52ec8bbc5f184b17a6c62832c7b6",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/upload-storage-file.usecase.ts": {
-    "mtime": 1797579048.787291,
-    "ast_hash": "7250a9fc736fd804a22839ac9cf01d52",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/di/storage.container.ts": {
-    "mtime": 1797579048.7892897,
-    "ast_hash": "7a46cf712e2e90a3d59fe5b7f94469aa",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/entities/storage-provider.entity.ts": {
-    "mtime": 1797579048.790355,
-    "ast_hash": "c689f3e197032a566073ae63a40f0b23",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/interfaces/storage-gateway.interface.ts": {
-    "mtime": 1797579048.7933555,
-    "ast_hash": "9c7e592de8274f11aefefaa47f7f9d0a",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/dropbox-api.gateway.ts": {
-    "mtime": 1797579048.8018627,
-    "ast_hash": "ff0479ac14c31eba3bbd1f434f3b8508",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/controllers/storage/dropbox-upload.controller.ts": {
-    "mtime": 1797579048.8064446,
-    "ast_hash": "c066e04b10995df96dac29f8c9544732",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/controllers/storage/storage-download.controller.ts": {
-    "mtime": 1797579048.807446,
-    "ast_hash": "5965e0b541c362c81134650794dd090e",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/controllers/storage/storage-list.controller.ts": {
-    "mtime": 1797579048.807446,
-    "ast_hash": "53323b030fbfd9805e24ec700235be36",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/controllers/storage/storage-providers.controller.ts": {
-    "mtime": 1797579048.807446,
-    "ast_hash": "79c2ab517fc1b45103ca66e6bf319fdc",
     "semantic_hash": ""
   },
   "worker/src/lib.rs": {
@@ -359,21 +269,6 @@
     "ast_hash": "13375feda1ecdbab28ba5864266f9c0a",
     "semantic_hash": ""
   },
-  "apps/web/src/app/api/storage/google-drive/upload/route.ts": {
-    "mtime": 1797579048.7030325,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.spec.ts": {
-    "mtime": 1797579048.8018627,
-    "ast_hash": "72b163e939145887a4b46f63bd213e7a",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/google-drive-api.gateway.ts": {
-    "mtime": 1797579048.803924,
-    "ast_hash": "ca09c4fbfc973b6c7c6a83f02c942506",
-    "semantic_hash": ""
-  },
   "openspec/changes/archive/2026-12-15-integrar-google-drive/.openspec.yaml": {
     "mtime": 1797579048.9111714,
     "ast_hash": "b70351a977a964c09ef799cf47abdb3b",
@@ -474,16 +369,6 @@
     "ast_hash": "b81e199ca4848b39df3d1392c871e716",
     "semantic_hash": ""
   },
-  ".github/workflows/deploy-fly.yml": {
-    "mtime": 1797579048.664426,
-    "ast_hash": "a3922eeb10158f7e361be787535c014a",
-    "semantic_hash": ""
-  },
-  "docker-compose.yml": {
-    "mtime": 1797579048.8245733,
-    "ast_hash": "36e1154ef27aba9f033117d6d40518ca",
-    "semantic_hash": ""
-  },
   "openspec/changes/archive/2026-12-15-repertorio-acoes-e-sync/.openspec.yaml": {
     "mtime": 1797579048.923767,
     "ast_hash": "b70351a977a964c09ef799cf47abdb3b",
@@ -532,21 +417,6 @@
   "apps/web/e2e/manage-upload-ux.spec.ts": {
     "mtime": 1797579048.6749406,
     "ast_hash": "16d1ef122b7663c2239d97129586d450",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/folder/route.ts": {
-    "mtime": 1797579048.7020328,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/storage/create-storage-folder.usecase.ts": {
-    "mtime": 1797579048.7842891,
-    "ast_hash": "4de3498c2470c10c628606f9286289b6",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/controllers/storage/storage-create-folder.controller.ts": {
-    "mtime": 1797579048.8064446,
-    "ast_hash": "ab74ad0e87af1c6d002a92cf0d5d6de3",
     "semantic_hash": ""
   },
   "openspec/changes/archive/2026-12-16-gerenciar-upload-drag-drop-e-pastas/.openspec.yaml": {
@@ -669,136 +539,6 @@
     "ast_hash": "705710019c435c7357401b9e3090c8aa",
     "semantic_hash": ""
   },
-  "apps/web/src/app/api/auth/logout/route.ts": {
-    "mtime": 1797579048.6888912,
-    "ast_hash": "060e57c67a1c26d95b8c0e5d666f7b4c",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/choir/route.ts": {
-    "mtime": 1797579048.6898954,
-    "ast_hash": "8462ecc8079f5f7214dcdb87827ccf41",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/drive/callback/route.ts": {
-    "mtime": 1797579048.6918974,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/drive/connect/route.ts": {
-    "mtime": 1797579048.6918974,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/drive/connection/route.ts": {
-    "mtime": 1797579048.692897,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/import/google-drive/route.spec.ts": {
-    "mtime": 1797579048.6948986,
-    "ast_hash": "5bdf6dbcc8f7fbd804f878c45bff8d63",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/import/google-drive/route.ts": {
-    "mtime": 1797579048.6958952,
-    "ast_hash": "556c0dec8c4dcd3e2f483d540bb11e6f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/notices/route.ts": {
-    "mtime": 1797579048.6958952,
-    "ast_hash": "4d2b2e3c933f2aa046dbf877aa1cb1f3",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/presentations/route.ts": {
-    "mtime": 1797579048.6969008,
-    "ast_hash": "d0e67ae52e0c18d31c74f9313e546186",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/songs/[id]/route.ts": {
-    "mtime": 1797579048.6988964,
-    "ast_hash": "81daf4e49f56bb5d54bccb10c78cf873",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/songs/route.ts": {
-    "mtime": 1797579048.7000346,
-    "ast_hash": "06d9dd842f620c7de295f84627c4ab5d",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/trash/purge/route.spec.ts": {
-    "mtime": 1797579048.7050328,
-    "ast_hash": "4a5b7758ca5340ddd3ece6d536e01524",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/trash/purge/route.ts": {
-    "mtime": 1797579048.7050328,
-    "ast_hash": "65c28c1a147cb4ee78fb6167b138279d",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-choir.repository.ts": {
-    "mtime": 1797579048.7973545,
-    "ast_hash": "51f990c2a06e40eeda158120b2b65d7f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-drive-connection.repository.ts": {
-    "mtime": 1797579048.7973545,
-    "ast_hash": "1bcefc2f979d678cd7591ebbe8fcd001",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-import-job.repository.ts": {
-    "mtime": 1797579048.7988584,
-    "ast_hash": "75f6a53d5ce46a4cf82d70aa8a16f79c",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-notice.repository.ts": {
-    "mtime": 1797579048.7988584,
-    "ast_hash": "41e64cf852e107b1496eeff7a1a52219",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-presentation.repository.ts": {
-    "mtime": 1797579048.799864,
-    "ast_hash": "0108d95e4156b6f1a2a5dbad61e58172",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-rate-limit.store.ts": {
-    "mtime": 1797579048.799864,
-    "ast_hash": "56cbcdbbc04c1f28404e459fa01c6654",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-repositories.spec.ts": {
-    "mtime": 1797579048.8008628,
-    "ast_hash": "d0f67ef528906d12904409ef7ddfd131",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb-song.repository.ts": {
-    "mtime": 1797579048.8008628,
-    "ast_hash": "2d998da1c1fe4b7be54b6e0c706129f1",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/mongodb.client.ts": {
-    "mtime": 1797579048.8018627,
-    "ast_hash": "8895dc40302e399c825d63fa228ce40c",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/db/repository.errors.ts": {
-    "mtime": 1797579048.8018627,
-    "ast_hash": "22281de916ae02c31264d767153b8933",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/local-disk-storage.gateway.spec.ts": {
-    "mtime": 1797579048.8044412,
-    "ast_hash": "4f8b0f4d40dc2630e49538da0d86d7d5",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/local-disk-storage.gateway.ts": {
-    "mtime": 1797579048.8054457,
-    "ast_hash": "9cc0daa1ae9e34c9062955d66081b5dc",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/http/api-error.ts": {
-    "mtime": 1797579048.807446,
-    "ast_hash": "e92c28fc1006f5ce9389d044b81675c5",
-    "semantic_hash": ""
-  },
   "crates/opus-wasm/build.rs": {
     "mtime": 1797579048.8235736,
     "ast_hash": "30c0e558b115055995d0918e220e20ca",
@@ -919,101 +659,6 @@
     "ast_hash": "87da4de18da51b2d79aaabe13f7c1696",
     "semantic_hash": ""
   },
-  "apps/web/src/app/api/files/[key]/route.ts": {
-    "mtime": 1797579048.6938965,
-    "ast_hash": "a938e9161a70b20fa1e33fa61278e96a",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/files/files-routes.spec.ts": {
-    "mtime": 1797579048.6938965,
-    "ast_hash": "90cb7e13a5575c92762e7844e70cbbba",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/songs/[id]/files/route.ts": {
-    "mtime": 1797579048.6988964,
-    "ast_hash": "d1015b08afddd8e673bd5d0f84d7afbc",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/storage/usage/route.ts": {
-    "mtime": 1797579048.704033,
-    "ast_hash": "38bfe65ce950b8aa40ae537b2c1cf1ae",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/files/attach-song-file.usecase.ts": {
-    "mtime": 1797579048.7812903,
-    "ast_hash": "7994be74dd08510dbc349c4fcbbc7861",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/files/file-use-cases.spec.ts": {
-    "mtime": 1797579048.7822893,
-    "ast_hash": "734e2e39040b773b662f0f0b120ab65a",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/files/get-song-file.usecase.ts": {
-    "mtime": 1797579048.7832897,
-    "ast_hash": "e44070759545c7b49f0bb348084ce921",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/files/list-chorister-songs.usecase.ts": {
-    "mtime": 1797579048.7832897,
-    "ast_hash": "0f5f74960ef6420e01ff931c503acb5e",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/application/use-cases/files/purge-song.usecase.ts": {
-    "mtime": 1797579048.7832897,
-    "ast_hash": "717cb987135f7e306f36fa76bd62642b",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/di/files.container.ts": {
-    "mtime": 1797579048.7892897,
-    "ast_hash": "036384669c5a52935e9ad3764ac66327",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/errors/song-file.errors.ts": {
-    "mtime": 1797579048.7913563,
-    "ast_hash": "65bdc75058718e734f3aa41e53ae116b",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/interfaces/file-store.interface.ts": {
-    "mtime": 1797579048.7923563,
-    "ast_hash": "0e4671107a42bfe90e1c322d347b67a2",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/interfaces/song-file-repository.interface.ts": {
-    "mtime": 1797579048.7923563,
-    "ast_hash": "1e9d1d02b49a9a6670dd0fbcdb8157ba",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/interfaces/storage-usage.interface.ts": {
-    "mtime": 1797579048.7933555,
-    "ast_hash": "03765431fda6c094f2b518a7c4bd7857",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/services/chorister-access.service.spec.ts": {
-    "mtime": 1797579048.7943554,
-    "ast_hash": "49cb0d8970b5f948c975f9d0c672caf3",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/domain/services/chorister-access.service.ts": {
-    "mtime": 1797579048.7943554,
-    "ast_hash": "7b0bcbf32b1b1a5f1ff159e5a59e9ff3",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/gridfs-file.store.spec.ts": {
-    "mtime": 1797579048.8044412,
-    "ast_hash": "d7eb4ca4817cd5465555536f569336d7",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/infrastructure/storage/gridfs-file.store.ts": {
-    "mtime": 1797579048.8044412,
-    "ast_hash": "543904376d0b6b5a9a4540077811019f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/presentation/http/disabled-route.ts": {
-    "mtime": 1797579048.8089492,
-    "ast_hash": "968c53ce05242185fb4f09d4a2f5e07e",
-    "semantic_hash": ""
-  },
   "docs/auditoria-etapa-1-prd-v4.md": {
     "mtime": 1797579048.8265731,
     "ast_hash": "591fd7002d82a9e59e7f432b9ac91db9",
@@ -1029,31 +674,6 @@
     "ast_hash": "b18f7ae4692efddd11eae81ff52d48f4",
     "semantic_hash": ""
   },
-  "apps/web/src/app/api/auth/login/route.spec.ts": {
-    "mtime": 1797579048.687387,
-    "ast_hash": "dee6274c5162910afdb84243bedcac0f",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/auth/login/route.ts": {
-    "mtime": 1797579048.687387,
-    "ast_hash": "fddc9877aa97e8ff2060f6971de3f576",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/auth/mode/route.ts": {
-    "mtime": 1797579048.6888912,
-    "ast_hash": "2e900ba867f6579878f383f51865ec6b",
-    "semantic_hash": ""
-  },
-  "apps/web/src/app/api/auth/session/route.ts": {
-    "mtime": 1797579048.6898954,
-    "ast_hash": "77e74025526c44a8c012b6e1e48a3bd2",
-    "semantic_hash": ""
-  },
-  "apps/web/src/middleware.ts": {
-    "mtime": 1797579048.7802858,
-    "ast_hash": "9bd6ac08e82be0f0893eb9a27d3e3392",
-    "semantic_hash": ""
-  },
   "docs/casos-de-uso-e2e-etapa-1.md": {
     "mtime": 1797579048.8265731,
     "ast_hash": "0e38f37d45ac45f431c44b13c91240a7",
@@ -1067,21 +687,6 @@
   "docs/hierarquia-coral-jardim-alvorada.md": {
     "mtime": 1797579048.849229,
     "ast_hash": "f20316e46f94b20fc72fa9c41c1cadac",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/auth/regente.spec.ts": {
-    "mtime": 1797579048.787291,
-    "ast_hash": "629f7dfece48a5fa7b4677b352879a0d",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/auth/regente.ts": {
-    "mtime": 1797579048.7882905,
-    "ast_hash": "90b620e3232759a5846aaf11a76a29de",
-    "semantic_hash": ""
-  },
-  "apps/web/src/server/auth/session-edge.ts": {
-    "mtime": 1797579048.7882905,
-    "ast_hash": "b6592a3179bdefab2f8f54f8f915e62a",
     "semantic_hash": ""
   },
   "crates/opus-wasm/src/opus_ctl.c": {
@@ -2145,13 +1750,13 @@
     "semantic_hash": ""
   },
   "apps/web/vite.config.ts": {
-    "mtime": 1797621724.840562,
-    "ast_hash": "cd80b874a6829d346a7feda9fe0b64fd",
+    "mtime": 1797657447.2220566,
+    "ast_hash": "20317d2f5b2e9065ead8e9f6b546e0dc",
     "semantic_hash": ""
   },
   "apps/web/index.html": {
-    "mtime": 1797621724.7538173,
-    "ast_hash": "d533f51f719fc6f3075587c146d7400c",
+    "mtime": 1797658104.6037388,
+    "ast_hash": "8bd92f3d8f7121b5bf7dc27c4fe163e8",
     "semantic_hash": ""
   },
   "apps/web/src/assets/fonts/OFL-FredokaOne.txt": {
@@ -2627,6 +2232,11 @@
   "docker/compose.e2e.yml": {
     "mtime": 1797637680.9147272,
     "ast_hash": "31d0dd0c10efb8adf7c18f5e29b5700a",
+    "semantic_hash": ""
+  },
+  "apps/web/src/assets/fonts/FREE_FONT_LICENSE.txt": {
+    "mtime": 1797472888.0,
+    "ast_hash": "bec6f772ed2e38634da53c388c30437d",
     "semantic_hash": ""
   }
 }

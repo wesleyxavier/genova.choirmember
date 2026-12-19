@@ -12,11 +12,8 @@
     "test:e2e": "node e2e/support/run-e2e.mjs"
   },
   "dependencies": {
-    "@serwist/next": "^9.0.0",
-    "iron-session": "^9.1.1",
     "lucide-react": "^0.475.0",
     "mongodb": "^7.10.0",
-    "next": "^15.2.0",
     "pdfjs-dist": "^4.10.38",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",

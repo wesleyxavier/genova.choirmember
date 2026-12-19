@@ -18,5 +18,5 @@
     }
   },
   "include": ["src", "vite.config.ts", "vitest.config.ts"],
-  "exclude": ["node_modules", "dist", "e2e", "src/server", "src/app", "src/middleware.ts"]
+  "exclude": ["node_modules", "dist", "e2e"]
 }
