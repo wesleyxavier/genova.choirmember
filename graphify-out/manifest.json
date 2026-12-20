@@ -25,7 +25,7 @@
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1797730007.7276957,
+    "mtime": 1797734995.5468805,
     "ast_hash": "ec5cefd9fc7da4f14cf2d1a86647e95a",
     "semantic_hash": ""
   },
@@ -1895,7 +1895,7 @@
     "semantic_hash": ""
   },
   "apps/api/src/presentation/extractors.rs": {
-    "mtime": 1797730030.1660955,
+    "mtime": 1797734995.5458763,
     "ast_hash": "e0b574a0b4315bc43b76a991e2301746",
     "semantic_hash": ""
   },
@@ -2305,18 +2305,18 @@
     "semantic_hash": ""
   },
   "apps/api/api/axum.rs": {
-    "mtime": 1797730039.948036,
-    "ast_hash": "3b7eb1df4b28a3777d461970e4b7e898",
+    "mtime": 1797734995.5448759,
+    "ast_hash": "5a3ed1b4bee385def814c3e07ec15a2f",
     "semantic_hash": ""
   },
   "apps/api/vercel.json": {
-    "mtime": 1797729208.862802,
-    "ast_hash": "4a376efa4691f43ac1c83395c2b935a7",
+    "mtime": 1797734995.5458763,
+    "ast_hash": "cefbdfbfcda9bdaf183d7fd8075dfb27",
     "semantic_hash": ""
   },
   "apps/web/vercel.json": {
-    "mtime": 1797733942.013359,
-    "ast_hash": "37be3a12d4ba6058469f58789f925807",
+    "mtime": 1797734995.5468805,
+    "ast_hash": "dd39d2463c718a94fba75aa96a8e0664",
     "semantic_hash": ""
   },
   "migrar/00-PRD-migracao.md": {
@@ -2360,28 +2360,28 @@
     "semantic_hash": ""
   },
   "openspec/changes/deploy-vercel-two-projects-no-docker/.openspec.yaml": {
-    "mtime": 1797729144.3921664,
-    "ast_hash": "fc7d15df01aededfd730b83149b44006",
+    "mtime": 1797734995.5799932,
+    "ast_hash": "a211d9e4a2b5c8e05eb95860fb67c9d7",
     "semantic_hash": ""
   },
   "openspec/changes/deploy-vercel-two-projects-no-docker/design.md": {
-    "mtime": 1797729274.5087519,
-    "ast_hash": "7a28a6a4d58964aebdbfcbbcf9432e8b",
+    "mtime": 1797734995.5809932,
+    "ast_hash": "47649a7c7ccc79a350bb68e2733e48df",
     "semantic_hash": ""
   },
   "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md": {
-    "mtime": 1797729222.181794,
-    "ast_hash": "4ed0f58816cdeeb63086ba813d58a482",
+    "mtime": 1797734995.5809932,
+    "ast_hash": "11f00840880584c53100ca79161d575c",
     "semantic_hash": ""
   },
   "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md": {
-    "mtime": 1797729262.509559,
-    "ast_hash": "a237ad1d226d59a167e09d03285b8319",
+    "mtime": 1797734995.5829973,
+    "ast_hash": "324bfbd609beefd3833ee35941d26da8",
     "semantic_hash": ""
   },
   "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md": {
-    "mtime": 1797729316.6148322,
-    "ast_hash": "77cdab56322717871b753f4523a76c0f",
+    "mtime": 1797734995.5829973,
+    "ast_hash": "4ac93bfccab1065bfa17f07213514640",
     "semantic_hash": ""
   },
   "openspec/changes/direct-blob-upload-and-postgres-catalog/.openspec.yaml": {
