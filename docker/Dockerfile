@@ -17,7 +17,7 @@ RUN apt-get update \
 WORKDIR /build
 COPY Cargo.toml Cargo.lock ./
 COPY apps/api apps/api
-RUN cargo build --release -p api
+RUN cargo build --release -p api --bin api-local
 
 # 3) Runtime: one container serves /api/*, /config.json and the SPA
 FROM debian:bookworm-slim
@@ -25,7 +25,7 @@ RUN apt-get update \
     && apt-get install -y --no-install-recommends ca-certificates \
     && rm -rf /var/lib/apt/lists/* \
     && useradd --system --no-create-home --uid 10001 coral
-COPY --from=api /build/target/release/api /usr/local/bin/api
+COPY --from=api /build/target/release/api-local /usr/local/bin/api
 COPY --from=web /build/apps/web/dist /app/dist
 ENV PORT=8080 \
     STATIC_DIR=/app/dist

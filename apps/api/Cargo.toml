@@ -3,6 +3,7 @@ name = "api"
 version = "0.1.0"
 edition = "2021"
 publish = false
+default-run = "api"
 
 [lib]
 name = "api"
@@ -10,11 +11,11 @@ path = "src/lib.rs"
 
 [[bin]]
 name = "api"
-path = "src/main.rs"
+path = "api/axum.rs"
 
 [[bin]]
-name = "axum"
-path = "api/axum.rs"
+name = "api-local"
+path = "src/main.rs"
 
 [dependencies]
 async-trait = "0.1.92"

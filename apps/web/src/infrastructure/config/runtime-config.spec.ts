@@ -50,6 +50,30 @@ describe("loadRuntimeConfig", () => {
     expect(warn).toHaveBeenCalledOnce();
   });
 
+  it("falls back to the same origin and warns when the request times out", async () => {
+    vi.useFakeTimers();
+    try {
+      const warn = vi.fn();
+      const fetchFn = vi.fn((_url: string, init?: RequestInit) => {
+        return new Promise<Response>((_resolve, reject) => {
+          init?.signal?.addEventListener("abort", () => {
+            reject(init.signal?.reason ?? new Error("aborted"));
+          });
+        });
+      });
+
+      const pending = loadRuntimeConfig(fetchFn as unknown as typeof fetch, warn, 3000);
+      await vi.advanceTimersByTimeAsync(3000);
+      const config = await pending;
+
+      expect(config.apiBaseUrl).toBe("");
+      expect(warn).toHaveBeenCalledOnce();
+      expect(warn.mock.calls[0][0]).toContain("timeout");
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("keeps absolute URLs untouched", () => {
     expect(resolveApiUrl("https://other.example/x", "https://api.example")).toBe("https://other.example/x");
   });
