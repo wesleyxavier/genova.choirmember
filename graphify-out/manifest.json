@@ -25,8 +25,8 @@
     "semantic_hash": ""
   },
   "apps/web/package.json": {
-    "mtime": 1797659998.18935,
-    "ast_hash": "151c508a18664fcdc3ced330effc492c",
+    "mtime": 1797730007.7276957,
+    "ast_hash": "ec5cefd9fc7da4f14cf2d1a86647e95a",
     "semantic_hash": ""
   },
   "apps/web/playwright.config.ts": {
@@ -1895,8 +1895,8 @@
     "semantic_hash": ""
   },
   "apps/api/src/presentation/extractors.rs": {
-    "mtime": 1797659091.5360467,
-    "ast_hash": "b828d7f4c5eb626a7d825ad65c8ee915",
+    "mtime": 1797730030.1660955,
+    "ast_hash": "e0b574a0b4315bc43b76a991e2301746",
     "semantic_hash": ""
   },
   "apps/api/src/presentation/handlers/auth.rs": {
@@ -2297,6 +2297,156 @@
   "openspec/changes/archive/2026-12-19-migrate-nextjs-to-vite-rust-axum/ux-design.md": {
     "mtime": 1797578774.5793657,
     "ast_hash": "10f900599c2a21c77f999d4947b1dfeb",
+    "semantic_hash": ""
+  },
+  ".claude/settings.json": {
+    "mtime": 1797706237.6458633,
+    "ast_hash": "65235b00525e2aa66f56ba301fec77f8",
+    "semantic_hash": ""
+  },
+  "apps/api/api/axum.rs": {
+    "mtime": 1797730039.948036,
+    "ast_hash": "3b7eb1df4b28a3777d461970e4b7e898",
+    "semantic_hash": ""
+  },
+  "apps/api/vercel.json": {
+    "mtime": 1797729208.862802,
+    "ast_hash": "4a376efa4691f43ac1c83395c2b935a7",
+    "semantic_hash": ""
+  },
+  "apps/web/vercel.json": {
+    "mtime": 1797733942.013359,
+    "ast_hash": "37be3a12d4ba6058469f58789f925807",
+    "semantic_hash": ""
+  },
+  "migrar/00-PRD-migracao.md": {
+    "mtime": 1797729108.7134242,
+    "ast_hash": "c2799732b2733e38765083f256dfb6fb",
+    "semantic_hash": ""
+  },
+  "migrar/01-arquitetura-api.md": {
+    "mtime": 1797729108.7640119,
+    "ast_hash": "b3e4fee7369b3b2e16b26e18f65853f7",
+    "semantic_hash": ""
+  },
+  "migrar/02-arquitetura-web.md": {
+    "mtime": 1797729108.8149877,
+    "ast_hash": "61e57a441498e5c91d6a1c1e864ebf1c",
+    "semantic_hash": ""
+  },
+  "migrar/03-regras-vercel-e-seguranca.md": {
+    "mtime": 1797729108.8651664,
+    "ast_hash": "65537c107b52399c4229182bd2959313",
+    "semantic_hash": ""
+  },
+  "migrar/04-implementacao.md": {
+    "mtime": 1797730007.735035,
+    "ast_hash": "4331315f4f59aa72b2f1f00f6ac6356c",
+    "semantic_hash": ""
+  },
+  "migrar/05-deploy-docker-local.md": {
+    "mtime": 1797729108.9678848,
+    "ast_hash": "b15cd196480d40fad8a6036a2dc6e352",
+    "semantic_hash": ""
+  },
+  "migrar/06-deploy-producao-vercel.md": {
+    "mtime": 1797729109.0215137,
+    "ast_hash": "239a746e7d97f1135bd5d5b57fae1bb5",
+    "semantic_hash": ""
+  },
+  "migrar/07-validacao-e-revisao.md": {
+    "mtime": 1797729109.0804367,
+    "ast_hash": "75e52d885221fe8df5d0213549b43ba3",
+    "semantic_hash": ""
+  },
+  "openspec/changes/deploy-vercel-two-projects-no-docker/.openspec.yaml": {
+    "mtime": 1797729144.3921664,
+    "ast_hash": "fc7d15df01aededfd730b83149b44006",
+    "semantic_hash": ""
+  },
+  "openspec/changes/deploy-vercel-two-projects-no-docker/design.md": {
+    "mtime": 1797729274.5087519,
+    "ast_hash": "7a28a6a4d58964aebdbfcbbcf9432e8b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md": {
+    "mtime": 1797729222.181794,
+    "ast_hash": "4ed0f58816cdeeb63086ba813d58a482",
+    "semantic_hash": ""
+  },
+  "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md": {
+    "mtime": 1797729262.509559,
+    "ast_hash": "a237ad1d226d59a167e09d03285b8319",
+    "semantic_hash": ""
+  },
+  "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md": {
+    "mtime": 1797729316.6148322,
+    "ast_hash": "77cdab56322717871b753f4523a76c0f",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/.openspec.yaml": {
+    "mtime": 1797706244.6074696,
+    "ast_hash": "8f65ed0e9e02e8345a82564466b1fd5c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/concept.md": {
+    "mtime": 1797707509.70873,
+    "ast_hash": "2645f115add23df483066e0a645343c7",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/design.md": {
+    "mtime": 1797707543.316789,
+    "ast_hash": "4387450d3c2bbfd572e65ac8c64882b7",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/proposal.md": {
+    "mtime": 1797707509.7022195,
+    "ast_hash": "5c2e757e803b8c5532aac547b3516482",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/audio-m4a-encoding/spec.md": {
+    "mtime": 1797707509.7195795,
+    "ast_hash": "188dcc108be91b09c420dcd493ea7378",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-download/spec.md": {
+    "mtime": 1797707509.7211287,
+    "ast_hash": "afb0d77f94441b9b98e087ec6f542407",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-upload/spec.md": {
+    "mtime": 1797707509.722134,
+    "ast_hash": "821c900a090caa48b22ed809449cf5c8",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/local-blob-emulator/spec.md": {
+    "mtime": 1797707509.7231336,
+    "ast_hash": "a93bbad284f3d60cb1e72a864d9aa164",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/postgres-catalog/spec.md": {
+    "mtime": 1797707509.7281346,
+    "ast_hash": "a39a65bfbd4135dbb1582b121be24364",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/scheduled-maintenance/spec.md": {
+    "mtime": 1797707509.732644,
+    "ast_hash": "a716b4874f1783b070d3340d640bb338",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/tasks.md": {
+    "mtime": 1797707596.9537966,
+    "ast_hash": "33b558720ffc0868bc5b0346de6bd2cd",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/use-cases.md": {
+    "mtime": 1797707509.7142456,
+    "ast_hash": "679ca68b2103cfcd7554af407711646f",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/ux-design.md": {
+    "mtime": 1797707509.930281,
+    "ast_hash": "48bff19804a9ea4611e40ddda561ca27",
     "semantic_hash": ""
   }
 }
