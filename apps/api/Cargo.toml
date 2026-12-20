@@ -3,14 +3,14 @@ name = "api"
 version = "0.1.0"
 edition = "2021"
 publish = false
-default-run = "api"
+default-run = "api-local"
 
 [lib]
 name = "api"
 path = "src/lib.rs"
 
 [[bin]]
-name = "api"
+name = "axum"
 path = "api/axum.rs"
 
 [[bin]]
