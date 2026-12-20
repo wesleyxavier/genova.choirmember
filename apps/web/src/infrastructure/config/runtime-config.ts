@@ -9,6 +9,7 @@ export interface RuntimeConfig {
 }
 
 export const RUNTIME_CONFIG_PATH = "/config.json";
+export const RUNTIME_CONFIG_TIMEOUT_MS = 3000;
 export const DEFAULT_CORAL_SLUG = "ipb-jardim-alvorada";
 
 const SAME_ORIGIN_CONFIG: RuntimeConfig = { apiBaseUrl: "", defaultCoralSlug: DEFAULT_CORAL_SLUG };
@@ -47,10 +48,13 @@ export function resetRuntimeConfig(): void {
  */
 export async function loadRuntimeConfig(
   fetchFn: typeof fetch = (...args) => globalThis.fetch(...args),
-  warn: (message: string) => void = (message) => console.warn(message)
+  warn: (message: string) => void = (message) => console.warn(message),
+  timeoutMs: number = RUNTIME_CONFIG_TIMEOUT_MS
 ): Promise<RuntimeConfig> {
+  const controller = new AbortController();
+  const timeoutId = globalThis.setTimeout(() => controller.abort(new Error("timeout")), timeoutMs);
   try {
-    const response = await fetchFn(RUNTIME_CONFIG_PATH, { cache: "no-store" });
+    const response = await fetchFn(RUNTIME_CONFIG_PATH, { cache: "no-store", signal: controller.signal });
     if (!response.ok) {
       throw new Error(`HTTP ${response.status}`);
     }
@@ -59,6 +63,8 @@ export async function loadRuntimeConfig(
     const reason = error instanceof Error ? error.message : String(error);
     warn(`Could not load ${RUNTIME_CONFIG_PATH} (${reason}). Using the same origin for the API.`);
     resetRuntimeConfig();
+  } finally {
+    globalThis.clearTimeout(timeoutId);
   }
   return getRuntimeConfig();
 }
