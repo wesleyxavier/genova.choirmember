@@ -84,18 +84,30 @@ pub fn parse_json_body<T: DeserializeOwned>(bytes: &[u8]) -> Result<T, ApiError>
     serde_json::from_value(value).map_err(|_| ApiError::bad_request("Invalid request body"))
 }
 
-/// Peer IP of the socket. `X-Forwarded-For` is deliberately ignored: clients
-/// can spoof it. Without `ConnectInfo` (in-process tests) it is `unknown`.
+/// Client IP from Vercel's trusted `x-vercel-forwarded-for` header (first valid
+/// IP entry), falling back to the socket peer address and then `unknown`.
+/// Generic `X-Forwarded-For` is deliberately ignored: clients can spoof it.
 pub struct ClientIp(pub String);
 
 impl<S: Send + Sync> FromRequestParts<S> for ClientIp {
     type Rejection = std::convert::Infallible;
 
     async fn from_request_parts(parts: &mut Parts, _state: &S) -> Result<Self, Self::Rejection> {
-        let ip = parts
-            .extensions
-            .get::<axum::extract::ConnectInfo<std::net::SocketAddr>>()
-            .map(|c| c.0.ip().to_string())
+        let forwarded_ip = parts
+            .headers
+            .get("x-vercel-forwarded-for")
+            .and_then(|value| value.to_str().ok())
+            .and_then(|raw| raw.split(',').next())
+            .map(str::trim)
+            .and_then(|first| first.parse::<std::net::IpAddr>().ok())
+            .map(|ip| ip.to_string());
+        let ip = forwarded_ip
+            .or_else(|| {
+                parts
+                    .extensions
+                    .get::<axum::extract::ConnectInfo<std::net::SocketAddr>>()
+                    .map(|c| c.0.ip().to_string())
+            })
             .unwrap_or_else(|| "unknown".to_string());
         Ok(ClientIp(ip))
     }
