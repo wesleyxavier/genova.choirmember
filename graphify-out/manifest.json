@@ -1,12 +1,12 @@
 {
   "AGENTS.md": {
-    "mtime": 1797852566.9971912,
-    "ast_hash": "3dde64326db6f80f79e20b30e7553a60",
+    "mtime": 1797863648.7725918,
+    "ast_hash": "7efad41dc329e10a4fe277ede30202ca",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797852566.9992566,
-    "ast_hash": "f25e94a873c542317586715d43606135",
+    "mtime": 1797863648.7715914,
+    "ast_hash": "9fffbb08a05121305fca582166dc3907",
     "semantic_hash": ""
   },
   "docs/PRD.md": {
@@ -2490,8 +2490,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/tasks.md": {
-    "mtime": 1797863321.1362007,
-    "ast_hash": "46e2558667c9a6c07fa9134a92dcd9dc",
+    "mtime": 1797863726.353706,
+    "ast_hash": "bcc4eed3214d17cff147cb75892e93ae",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/use-cases.md": {
@@ -2742,6 +2742,11 @@
   "apps/web/src/presentation/lib/api-client-writes.spec.ts": {
     "mtime": 1797863035.8430078,
     "ast_hash": "162f5042b40694db23440697cfc8ebf4",
+    "semantic_hash": ""
+  },
+  "apps/web/e2e/swr-cache.spec.ts": {
+    "mtime": 1797863636.0409899,
+    "ast_hash": "0e5852638a7f28b6100865388b169945",
     "semantic_hash": ""
   }
 }
