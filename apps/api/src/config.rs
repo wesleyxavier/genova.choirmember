@@ -6,6 +6,7 @@ use crate::application::credentials::Account;
 use crate::domain::session::{Role, DEFAULT_MAX_SESSIONS_PER_ACCOUNT};
 
 pub const MIN_SESSION_SECRET_LEN: usize = 32;
+pub const DEFAULT_APPWRITE_VERIFY_TIMEOUT_SECS: u64 = 5;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CatalogStoreKind {
@@ -65,6 +66,26 @@ pub enum ConfigError {
     BlobEmulatorUrlMissing,
 }
 
+/// Optional Appwrite Auth configuration. `Debug` hides `keepalive_api_key`.
+#[derive(Clone, PartialEq, Eq)]
+pub struct AppwriteConfig {
+    pub endpoint: String,
+    pub project_id: String,
+    pub keepalive_api_key: Option<String>,
+    pub verify_timeout_secs: u64,
+}
+
+impl std::fmt::Debug for AppwriteConfig {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("AppwriteConfig")
+            .field("endpoint", &self.endpoint)
+            .field("project_id", &self.project_id)
+            .field("keepalive_configured", &self.keepalive_api_key.is_some())
+            .field("verify_timeout_secs", &self.verify_timeout_secs)
+            .finish()
+    }
+}
+
 /// Runtime configuration read from the environment. `Debug` hides secrets.
 #[derive(Clone)]
 pub struct Config {
@@ -77,6 +98,9 @@ pub struct Config {
     pub blob_store_id: Option<String>,
     pub blob_emulator_url: Option<String>,
     pub cron_secret: Option<String>,
+    pub appwrite: Option<AppwriteConfig>,
+    /// Bootstrap conductor email (`REGENTE_EMAIL`), independent of `REGENTE_PIN`.
+    pub regente_email: Option<String>,
     /// Public URL as configured (for example `https://coral.example`).
     pub app_url: String,
     /// `APP_URL` reduced to `scheme://host[:port]`.
@@ -96,6 +120,7 @@ impl std::fmt::Debug for Config {
             .field("port", &self.port)
             .field("catalog_store", &self.catalog_store)
             .field("file_store", &self.file_store)
+            .field("appwrite", &self.appwrite)
             .field("app_origin", &self.app_origin)
             .field("cors_allowed_origins", &self.cors_allowed_origins)
             .field("max_sessions_per_account", &self.max_sessions_per_account)
@@ -182,6 +207,32 @@ impl Config {
             .map(|raw| raw.split(',').filter_map(origin_of).collect::<Vec<_>>())
             .unwrap_or_default();
 
+        let verify_timeout_secs = match get("APPWRITE_VERIFY_TIMEOUT_SECS") {
+            Some(v) => v
+                .parse::<u64>()
+                .ok()
+                .filter(|n| *n > 0)
+                .ok_or(ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS"))?,
+            None => DEFAULT_APPWRITE_VERIFY_TIMEOUT_SECS,
+        };
+        let appwrite = match (get("APPWRITE_ENDPOINT"), get("APPWRITE_PROJECT_ID")) {
+            (Some(endpoint), Some(project_id)) => {
+                let endpoint = endpoint.trim_end_matches('/').to_string();
+                if endpoint.is_empty() {
+                    None
+                } else {
+                    Some(AppwriteConfig {
+                        endpoint,
+                        project_id,
+                        keepalive_api_key: get("APPWRITE_KEEPALIVE_API_KEY"),
+                        verify_timeout_secs,
+                    })
+                }
+            }
+            _ => None,
+        };
+
+        let regente_email = get("REGENTE_EMAIL").map(|e| e.to_lowercase());
         let mut accounts = Vec::new();
         if let (Some(email), Some(pin)) = (get("REGENTE_EMAIL"), lookup("REGENTE_PIN").filter(|p| !p.trim().is_empty())) {
             accounts.push(Account { email, pin, role: Role::Conductor });
@@ -200,6 +251,8 @@ impl Config {
             blob_store_id,
             blob_emulator_url,
             cron_secret: get("CRON_SECRET"),
+            appwrite,
+            regente_email,
             app_url,
             app_origin,
             cors_allowed_origins,
@@ -327,6 +380,9 @@ mod tests {
             ("REGENTE_PIN", "999888"),
             ("DATABASE_URL", "postgres://user:supersecret@host/db"),
             ("CRON_SECRET", "cron-super-secret"),
+            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1/"),
+            ("APPWRITE_PROJECT_ID", "proj-123"),
+            ("APPWRITE_KEEPALIVE_API_KEY", "appwrite-secret-key"),
         ])
         .unwrap();
         let text = format!("{c:?}");
@@ -334,5 +390,69 @@ mod tests {
         assert!(!text.contains("999888"));
         assert!(!text.contains("supersecret"));
         assert!(!text.contains("cron-super-secret"));
+        assert!(!text.contains("appwrite-secret-key"));
+    }
+
+    #[test]
+    fn appwrite_requires_both_endpoint_and_project_id() {
+        let none = cfg(&[("SESSION_SECRET", SECRET)]).unwrap();
+        assert!(none.appwrite.is_none());
+
+        let only_endpoint = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1"),
+        ])
+        .unwrap();
+        assert!(only_endpoint.appwrite.is_none());
+
+        let only_project = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("APPWRITE_PROJECT_ID", "proj-123"),
+        ])
+        .unwrap();
+        assert!(only_project.appwrite.is_none());
+
+        let both = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1///"),
+            ("APPWRITE_PROJECT_ID", "proj-123"),
+        ])
+        .unwrap();
+        let aw = both.appwrite.unwrap();
+        assert_eq!(aw.endpoint, "https://cloud.appwrite.io/v1");
+        assert_eq!(aw.project_id, "proj-123");
+        assert!(aw.keepalive_api_key.is_none());
+        assert_eq!(aw.verify_timeout_secs, 5);
+    }
+
+    #[test]
+    fn appwrite_timeout_must_be_positive_integer() {
+        assert_eq!(
+            cfg(&[("SESSION_SECRET", SECRET), ("APPWRITE_VERIFY_TIMEOUT_SECS", "0")]).unwrap_err(),
+            ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS")
+        );
+        assert_eq!(
+            cfg(&[("SESSION_SECRET", SECRET), ("APPWRITE_VERIFY_TIMEOUT_SECS", "abc")]).unwrap_err(),
+            ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS")
+        );
+        let ok = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1"),
+            ("APPWRITE_PROJECT_ID", "proj-123"),
+            ("APPWRITE_VERIFY_TIMEOUT_SECS", "8"),
+        ])
+        .unwrap();
+        assert_eq!(ok.appwrite.unwrap().verify_timeout_secs, 8);
+    }
+
+    #[test]
+    fn regente_email_is_parsed_without_pin() {
+        let c = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("REGENTE_EMAIL", " Regente@Example.COM "),
+        ])
+        .unwrap();
+        assert_eq!(c.regente_email.as_deref(), Some("regente@example.com"));
+        assert!(c.accounts.is_empty());
     }
 }

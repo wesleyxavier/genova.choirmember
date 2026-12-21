@@ -316,6 +316,7 @@
   "314": "UC-06: Cron rota A — gravar a última execução",
   "315": "UC-07: Cron rota B — desativar sessões expiradas e lixeira vencida",
   "316": "UC-08: Ambiente local com emulador do Blob",
+  "317": "ADDED Requirements",
   "318": ".with_mongo",
   "319": "3. Apresentações [R] — `/apresentacoes`",
   "320": "1. Visão, usuários e etapas",
@@ -337,5 +338,7 @@
   "336": "login.api.ts",
   "337": "3. Acesso e papéis",
   "338": "2. Início (dashboard)",
-  "339": "20. Decisões fechadas e em aberto"
+  "339": "20. Decisões fechadas e em aberto",
+  "340": "proposal.md",
+  "341": "InMemoryPresentationRepository"
 }

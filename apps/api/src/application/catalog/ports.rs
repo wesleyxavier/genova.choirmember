@@ -7,6 +7,8 @@ use crate::domain::catalog::choir::Choir;
 use crate::domain::catalog::notice::Notice;
 use crate::domain::catalog::presentation::Presentation;
 use crate::domain::catalog::song::Song;
+use crate::domain::member::Member;
+use crate::domain::session::Role;
 
 /// The business key of every collection is the `id` string field, never `_id`.
 #[async_trait]
@@ -67,4 +69,16 @@ pub trait StoredFiles: Send + Sync {
     async fn delete(&self, key: &str) -> RepoResult<()>;
     /// Sum of the stored file sizes, in bytes.
     async fn total_bytes(&self) -> RepoResult<u64>;
+}
+
+/// Allowlist persistence for individual social login members.
+#[async_trait]
+pub trait MemberRepository: Send + Sync {
+    async fn list_by_choir(&self, choir_id: &str) -> RepoResult<Vec<Member>>;
+    async fn find_by_email(&self, choir_id: &str, email: &str) -> RepoResult<Option<Member>>;
+    async fn find_by_id(&self, id: &str) -> RepoResult<Option<Member>>;
+    async fn create(&self, member: &Member) -> RepoResult<()>;
+    async fn update_role(&self, id: &str, role: Role, updated_at: &str) -> RepoResult<Option<Member>>;
+    async fn update_display_name(&self, id: &str, display_name: &str, updated_at: &str) -> RepoResult<()>;
+    async fn delete(&self, id: &str) -> RepoResult<bool>;
 }

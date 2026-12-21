@@ -1,8 +1,18 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { Eye, EyeOff, Lock, X } from "lucide-react";
+import {
+  DISABLED_SOCIAL_AUTH_CONFIG,
+  getRuntimeConfig,
+  getSocialAuthConfig,
+  loadRuntimeConfig,
+  type SocialAuthConfig,
+} from "@/infrastructure/config/runtime-config";
+import { startGoogleOAuth } from "@/infrastructure/auth/appwrite-social-auth";
 import { postLogin } from "@/infrastructure/session/login.api";
 import { useI18n } from "@/i18n/use-i18n";
+import { SocialAccessNotice } from "./SocialAccessNotice";
+import { SocialLoginButton } from "./SocialLoginButton";
 
 export interface PinModalProps {
   open: boolean;
@@ -22,6 +32,9 @@ export function PinModal({
   const { t } = useI18n();
   const emailRef = useRef<HTMLInputElement>(null);
 
+  const [socialAuth, setSocialAuth] = useState<SocialAuthConfig>(DISABLED_SOCIAL_AUTH_CONFIG);
+  const [socialLoading, setSocialLoading] = useState(false);
+  const [socialError, setSocialError] = useState<string | null>(null);
   const [email, setEmail] = useState("");
   const [pin, setPin] = useState("");
   const [showPin, setShowPin] = useState(false);
@@ -34,10 +47,27 @@ export function PinModal({
     setPin("");
     setShowPin(false);
     setError(null);
+    setSocialError(null);
+    setSocialLoading(false);
+    const current = getRuntimeConfig();
+    setSocialAuth(getSocialAuthConfig(current));
+    let active = true;
+    if (current.socialAuth === undefined) {
+      void loadRuntimeConfig()
+        .then((config) => {
+          if (active) setSocialAuth(getSocialAuthConfig(config));
+        })
+        .catch(() => {
+          if (active) setSocialAuth({ ...DISABLED_SOCIAL_AUTH_CONFIG });
+        });
+    }
     const timer = window.setTimeout(() => {
       emailRef.current?.focus();
     }, 0);
-    return () => window.clearTimeout(timer);
+    return () => {
+      active = false;
+      window.clearTimeout(timer);
+    };
   }, [open]);
 
   useEffect(() => {
@@ -51,6 +81,22 @@ export function PinModal({
   if (!open) return null;
 
   const isBlocked = blockedSeconds > 0;
+
+  function handleGoogleReauth() {
+    if (socialLoading || submitting) return;
+    setSocialError(null);
+    setSocialLoading(true);
+    try {
+      const nextPath =
+        typeof window !== "undefined"
+          ? `${window.location.pathname}${window.location.search}`
+          : "/";
+      startGoogleOAuth(socialAuth, nextPath);
+    } catch {
+      setSocialLoading(false);
+      setSocialError("oauth");
+    }
+  }
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -163,6 +209,25 @@ export function PinModal({
             >
               {t.authPin.sessionExpiredWarning}
             </p>
+          )}
+
+          {socialError && <SocialAccessNotice code={socialError} />}
+
+          {socialAuth.enabled && (
+            <div className="space-y-3">
+              <SocialLoginButton
+                loading={socialLoading}
+                disabled={submitting}
+                onClick={handleGoogleReauth}
+              />
+              <div className="relative flex items-center" aria-hidden="true">
+                <div className="w-full border-t border-[#E5E7E6]" />
+                <span className="shrink-0 bg-white px-3 text-xs font-medium text-[#5F6672]">
+                  {t.socialAuth.dividerOr}
+                </span>
+                <div className="w-full border-t border-[#E5E7E6]" />
+              </div>
+            </div>
           )}
 
           <div className="space-y-1.5">

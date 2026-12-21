@@ -4,10 +4,20 @@ import { Eye, EyeOff, Lock } from "lucide-react";
 import { useLocation } from "react-router";
 import { SESSION_EXPIRED_QUERY_PARAM } from "@/domain/constants/session.constants";
 import { resolveSafeNextPath } from "@/domain/services/route-access.service";
+import {
+  DISABLED_SOCIAL_AUTH_CONFIG,
+  getRuntimeConfig,
+  getSocialAuthConfig,
+  loadRuntimeConfig,
+  type SocialAuthConfig,
+} from "@/infrastructure/config/runtime-config";
+import { startGoogleOAuth } from "@/infrastructure/auth/appwrite-social-auth";
 import { postLogin } from "@/infrastructure/session/login.api";
 import { useI18n } from "@/i18n/use-i18n";
 import { BrandLogo } from "@/presentation/components/atoms/menu/BrandLogo";
 import { SessionExpiredNotice } from "@/presentation/components/molecules/SessionExpiredNotice";
+import { SocialAccessNotice } from "@/presentation/components/molecules/SocialAccessNotice";
+import { SocialLoginButton } from "@/presentation/components/molecules/SocialLoginButton";
 import { setSessionAuthenticated } from "@/presentation/hooks/use-user-role";
 import { useRouter } from "@/presentation/hooks/use-router";
 
@@ -19,13 +29,37 @@ export default function LoginPage() {
   const location = useLocation();
   const searchParams = new URLSearchParams(location.search);
   const sessionExpired = searchParams.get(SESSION_EXPIRED_QUERY_PARAM) === "1";
+  const socialError = searchParams.get("socialError");
+  const socialErrorEmail = searchParams.get("email");
   const emailRef = useRef<HTMLInputElement>(null);
+  const [socialAuth, setSocialAuth] = useState<SocialAuthConfig>(() => getSocialAuthConfig());
+  const [socialLoading, setSocialLoading] = useState(false);
+  const [localSocialError, setLocalSocialError] = useState<string | null>(null);
   const [email, setEmail] = useState("");
   const [pin, setPin] = useState("");
   const [showPin, setShowPin] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [blockedSeconds, setBlockedSeconds] = useState(0);
+
+  useEffect(() => {
+    const current = getRuntimeConfig();
+    if (current.socialAuth !== undefined) {
+      setSocialAuth(getSocialAuthConfig(current));
+      return;
+    }
+    let active = true;
+    void loadRuntimeConfig()
+      .then((config) => {
+        if (active) setSocialAuth(getSocialAuthConfig(config));
+      })
+      .catch(() => {
+        if (active) setSocialAuth({ ...DISABLED_SOCIAL_AUTH_CONFIG });
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -43,6 +77,19 @@ export default function LoginPage() {
   }, [blockedSeconds]);
 
   const isBlocked = blockedSeconds > 0;
+  const visibleSocialError = localSocialError ?? socialError;
+
+  function handleGoogleLogin() {
+    if (socialLoading || submitting) return;
+    setLocalSocialError(null);
+    setSocialLoading(true);
+    try {
+      startGoogleOAuth(socialAuth, searchParams.get("next"));
+    } catch {
+      setSocialLoading(false);
+      setLocalSocialError("oauth");
+    }
+  }
 
   async function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -131,6 +178,9 @@ export default function LoginPage() {
       >
         <div className="w-full max-w-[440px] rounded-[16px] border border-[#E5E7E6] bg-white p-6 shadow-sm space-y-5">
           {sessionExpired && <SessionExpiredNotice />}
+          {visibleSocialError && (
+            <SocialAccessNotice code={visibleSocialError} email={socialErrorEmail} />
+          )}
           <div className="flex items-center gap-3">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#EAF4EE] text-[#1F6B4A]">
               <Lock className="h-5 w-5" aria-hidden="true" />
@@ -142,6 +192,23 @@ export default function LoginPage() {
               <p className="text-xs text-[#5F6672]">{t.common.choirName}</p>
             </div>
           </div>
+
+          {socialAuth.enabled && (
+            <div className="space-y-4">
+              <SocialLoginButton
+                loading={socialLoading}
+                disabled={submitting}
+                onClick={handleGoogleLogin}
+              />
+              <div className="relative flex items-center" aria-hidden="true">
+                <div className="w-full border-t border-[#E5E7E6]" />
+                <span className="shrink-0 bg-white px-3 text-xs font-medium text-[#5F6672]">
+                  {t.socialAuth.dividerOr}
+                </span>
+                <div className="w-full border-t border-[#E5E7E6]" />
+              </div>
+            </div>
+          )}
 
           <form onSubmit={handleSubmit} noValidate className="space-y-4">
             <div className="space-y-1.5">

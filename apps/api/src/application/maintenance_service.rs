@@ -8,16 +8,43 @@ use std::sync::Arc;
 
 use async_trait::async_trait;
 use serde::Serialize;
-use time::Duration;
+use time::format_description::well_known::Rfc3339;
+use time::{Duration, OffsetDateTime};
 
 use super::catalog::ports::SongRepository;
 use super::clock::Clock;
 use super::error::RepoResult;
 use super::file_service::iso_millis;
 use super::file_store::{FileStore, SongFileCatalog, PENDING_UPLOAD_MAX_AGE_SECONDS};
-use super::ports::SessionRepository;
+use super::ports::{SessionRepository, SocialAuthKeepalive};
 
 pub const DEFAULT_JOB_NAME: &str = "maintenance";
+pub const APPWRITE_KEEPALIVE_JOB_NAME: &str = "appwrite_keepalive";
+pub const KEEPALIVE_INTERVAL: Duration = Duration::hours(96);
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+#[serde(rename_all = "lowercase")]
+pub enum AppwritePingStatus {
+    Ok,
+    Skipped,
+    Error,
+}
+
+impl AppwritePingStatus {
+    pub fn as_str(self) -> &'static str {
+        match self {
+            AppwritePingStatus::Ok => "ok",
+            AppwritePingStatus::Skipped => "skipped",
+            AppwritePingStatus::Error => "error",
+        }
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct HeartbeatReport {
+    pub last_run_at: String,
+    pub appwrite_ping: AppwritePingStatus,
+}
 
 #[async_trait]
 pub trait CronRunRepository: Send + Sync {
@@ -49,6 +76,7 @@ pub struct MaintenanceService {
     file_catalog: Arc<dyn SongFileCatalog>,
     store: Arc<dyn FileStore>,
     clock: Arc<dyn Clock>,
+    keepalive: Option<Arc<dyn SocialAuthKeepalive>>,
 }
 
 impl MaintenanceService {
@@ -60,14 +88,61 @@ impl MaintenanceService {
         store: Arc<dyn FileStore>,
         clock: Arc<dyn Clock>,
     ) -> Self {
-        Self { cron_runs, sessions, songs, file_catalog, store, clock }
+        Self { cron_runs, sessions, songs, file_catalog, store, clock, keepalive: None }
     }
 
-    /// Route A: records `last_run_at` in UTC ISO-8601 format and returns it.
-    pub async fn heartbeat(&self) -> RepoResult<String> {
-        let now_iso = iso_millis(self.clock.now());
+    pub fn with_keepalive(mut self, keepalive: Option<Arc<dyn SocialAuthKeepalive>>) -> Self {
+        self.keepalive = keepalive;
+        self
+    }
+
+    /// Route A: records `last_run_at` in UTC ISO-8601 format and conditionally runs
+    /// the Appwrite keepalive ping when absent or >= 96 hours old.
+    pub async fn heartbeat(&self) -> RepoResult<HeartbeatReport> {
+        let now = self.clock.now();
+        let now_iso = iso_millis(now);
         self.cron_runs.record_run(DEFAULT_JOB_NAME, &now_iso).await?;
-        Ok(now_iso)
+
+        let appwrite_ping = match self.keepalive.as_ref() {
+            None => AppwritePingStatus::Skipped,
+            Some(client) => {
+                let last_ping = self
+                    .cron_runs
+                    .last_run(APPWRITE_KEEPALIVE_JOB_NAME)
+                    .await
+                    .ok()
+                    .flatten();
+                let is_due = match last_ping.as_deref() {
+                    None => true,
+                    Some(raw) => match OffsetDateTime::parse(raw, &Rfc3339) {
+                        Ok(parsed) => now - parsed >= KEEPALIVE_INTERVAL,
+                        Err(_) => true,
+                    },
+                };
+                if !is_due {
+                    AppwritePingStatus::Skipped
+                } else {
+                    match client.ping().await {
+                        Ok(()) => {
+                            if let Err(err) = self
+                                .cron_runs
+                                .record_run(APPWRITE_KEEPALIVE_JOB_NAME, &now_iso)
+                                .await
+                            {
+                                tracing::warn!(cause = %err, "failed to record appwrite_keepalive run");
+                            }
+                            AppwritePingStatus::Ok
+                        }
+                        Err(reason) => {
+                            tracing::warn!(reason = %reason, "appwrite keepalive ping failed");
+                            AppwritePingStatus::Error
+                        }
+                    }
+                }
+            }
+        };
+
+        Ok(HeartbeatReport { last_run_at: now_iso, appwrite_ping })
     }
 
     /// Route B: idempotent, fault-tolerant cleanup of expired sessions,
@@ -205,8 +280,92 @@ mod tests {
             Arc::new(FakeClock::new(now)),
         );
         let got = service.heartbeat().await.unwrap();
-        assert_eq!(got, "2026-12-20T06:00:00.000Z");
+        assert_eq!(got.last_run_at, "2026-12-20T06:00:00.000Z");
+        assert_eq!(got.appwrite_ping, AppwritePingStatus::Skipped);
         assert_eq!(cron_runs.last_run(DEFAULT_JOB_NAME).await.unwrap().as_deref(), Some("2026-12-20T06:00:00.000Z"));
+    }
+
+    struct FakeKeepalive {
+        result: Mutex<Result<(), String>>,
+        calls: Mutex<usize>,
+    }
+
+    impl FakeKeepalive {
+        fn new(result: Result<(), String>) -> Self {
+            Self { result: Mutex::new(result), calls: Mutex::new(0) }
+        }
+        fn call_count(&self) -> usize {
+            *self.calls.lock().unwrap()
+        }
+    }
+
+    #[async_trait]
+    impl SocialAuthKeepalive for FakeKeepalive {
+        async fn ping(&self) -> Result<(), String> {
+            *self.calls.lock().unwrap() += 1;
+            self.result.lock().unwrap().clone()
+        }
+    }
+
+    #[tokio::test]
+    async fn heartbeat_runs_keepalive_every_96_hours_and_skips_in_between() {
+        let now = datetime!(2026-12-20 06:00:00 UTC);
+        let cron_runs = Arc::new(InMemoryCronRuns::default());
+        let keepalive = Arc::new(FakeKeepalive::new(Ok(())));
+        let clock = FakeClock::new(now);
+
+        let service = MaintenanceService::new(
+            cron_runs.clone(),
+            Arc::new(InMemorySessionRepository::default()),
+            Arc::new(InMemorySongRepository::default()),
+            Arc::new(InMemorySongFileCatalog::default()),
+            Arc::new(InMemoryFileStore::default()),
+            Arc::new(clock.clone()),
+        )
+        .with_keepalive(Some(keepalive.clone()));
+
+        // First run: due immediately.
+        let r1 = service.heartbeat().await.unwrap();
+        assert_eq!(r1.appwrite_ping, AppwritePingStatus::Ok);
+        assert_eq!(keepalive.call_count(), 1);
+        assert_eq!(
+            cron_runs.last_run(APPWRITE_KEEPALIVE_JOB_NAME).await.unwrap().as_deref(),
+            Some("2026-12-20T06:00:00.000Z")
+        );
+
+        // 95 hours later: skipped.
+        clock.advance(Duration::hours(95));
+        let r2 = service.heartbeat().await.unwrap();
+        assert_eq!(r2.appwrite_ping, AppwritePingStatus::Skipped);
+        assert_eq!(keepalive.call_count(), 1);
+
+        // 1 more hour (96h total): due again.
+        clock.advance(Duration::hours(1));
+        let r3 = service.heartbeat().await.unwrap();
+        assert_eq!(r3.appwrite_ping, AppwritePingStatus::Ok);
+        assert_eq!(keepalive.call_count(), 2);
+    }
+
+    #[tokio::test]
+    async fn heartbeat_keepalive_error_does_not_update_timestamp() {
+        let now = datetime!(2026-12-20 06:00:00 UTC);
+        let cron_runs = Arc::new(InMemoryCronRuns::default());
+        let keepalive = Arc::new(FakeKeepalive::new(Err("status 500".into())));
+        let service = MaintenanceService::new(
+            cron_runs.clone(),
+            Arc::new(InMemorySessionRepository::default()),
+            Arc::new(InMemorySongRepository::default()),
+            Arc::new(InMemorySongFileCatalog::default()),
+            Arc::new(InMemoryFileStore::default()),
+            Arc::new(FakeClock::new(now)),
+        )
+        .with_keepalive(Some(keepalive.clone()));
+
+        let report = service.heartbeat().await.unwrap();
+        assert_eq!(report.appwrite_ping, AppwritePingStatus::Error);
+        assert_eq!(keepalive.call_count(), 1);
+        assert_eq!(cron_runs.last_run(DEFAULT_JOB_NAME).await.unwrap().as_deref(), Some("2026-12-20T06:00:00.000Z"));
+        assert!(cron_runs.last_run(APPWRITE_KEEPALIVE_JOB_NAME).await.unwrap().is_none());
     }
 
     #[tokio::test]

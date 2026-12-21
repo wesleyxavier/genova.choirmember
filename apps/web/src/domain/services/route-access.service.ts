@@ -5,6 +5,7 @@ export type RouteAccessDecision =
   | { kind: "redirect"; to: string };
 
 export const LOGIN_PATH = "/entrar";
+export const LOGIN_CALLBACK_PATH = "/entrar/callback";
 
 const CONDUCTOR_ONLY_PREFIXES = [
   "/biblioteca",
@@ -47,6 +48,10 @@ export function resolveRouteAccess(input: {
   session: SessionSnapshot;
 }): RouteAccessDecision {
   const { pathname, search, session } = input;
+
+  if (pathname === LOGIN_CALLBACK_PATH) {
+    return { kind: "allow" };
+  }
 
   if (pathname === LOGIN_PATH) {
     if (session.authenticated) {

@@ -14,6 +14,7 @@ use api::infrastructure::memory_catalog::{
     InMemoryChoirRepository, InMemoryFileStore, InMemoryNoticeRepository, InMemoryPresentationRepository,
     InMemorySongRepository,
 };
+use api::infrastructure::memory_members::InMemoryMemberRepository;
 use api::presentation::catalog_routes::catalog_routes;
 use api::presentation::router::build_router_with;
 use axum::body::Body;
@@ -30,6 +31,7 @@ pub struct Fakes {
     pub notices: Arc<InMemoryNoticeRepository>,
     pub presentations: Arc<InMemoryPresentationRepository>,
     pub songs: Arc<InMemorySongRepository>,
+    pub members: Arc<InMemoryMemberRepository>,
     pub files: Arc<InMemoryFileStore>,
 }
 
@@ -40,6 +42,7 @@ impl Fakes {
             notices: Arc::new(InMemoryNoticeRepository::default()),
             presentations: Arc::new(InMemoryPresentationRepository::default()),
             songs: Arc::new(InMemorySongRepository::default()),
+            members: Arc::new(InMemoryMemberRepository::default()),
             files: Arc::new(InMemoryFileStore::default()),
         }
     }
@@ -50,6 +53,7 @@ impl Fakes {
             notices: self.notices.clone(),
             presentations: self.presentations.clone(),
             songs: self.songs.clone(),
+            members: self.members.clone(),
             files: self.files.clone(),
             clock: Arc::new(clock.clone()),
             limits,
@@ -90,8 +94,9 @@ impl CatalogApp {
             idempotency: Arc::new(InMemoryIdempotencyStore::default()),
             clock: Arc::new(clock.clone()),
         };
+        let regente_email = config.regente_email.clone();
         let state = AppState::new(config, ports);
-        let catalog = catalog_routes(&state, DataServices::new(data));
+        let catalog = catalog_routes(&state, DataServices::new(data, regente_email));
         let router = build_router_with(state.clone(), Router::new().merge(catalog));
         Self { router, clock, fakes, state, _static_dir: static_dir }
     }

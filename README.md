@@ -85,6 +85,10 @@ pnpm --filter web dev      # http://localhost:3000
 | `APP_URL` | Prod + Local | URL pública do frontend (`https://...` habilita `Secure` e libera `origin_guard`) |
 | `REGENTE_EMAIL` / `REGENTE_PIN` | Prod + Local | Credenciais do regente |
 | `CORALISTA_EMAIL` / `CORALISTA_PIN` | Opcional | Credenciais do coralista |
+| `APPWRITE_ENDPOINT` | Opcional (Prod + Local) | Endpoint do projeto Appwrite (ex.: `https://<regiao>.cloud.appwrite.io/v1`) para login Google |
+| `APPWRITE_PROJECT_ID` | Opcional (Prod + Local) | Project ID do Appwrite (exposto em `GET /config.json` como `socialAuth`) |
+| `APPWRITE_KEEPALIVE_API_KEY` | Opcional (Prod) | API Key `users.read` para ping anti-pausa a cada `96h` no `POST /api/cron/heartbeat` |
+| `APPWRITE_VERIFY_TIMEOUT_SECS` | Opcional | Timeout de verificação JWT/keepalive no Appwrite (padrão `5` s) |
 
 Nunca commite `.env`, `.env.local`, `REGENTE_PIN`, `SESSION_SECRET`, `CRON_SECRET`, `BLOB_READ_WRITE_TOKEN` ou `DATABASE_URL`.
 
@@ -125,13 +129,13 @@ As telas leem primeiro do IndexedDB e revalidam na rede em segundo plano (stale-
 ## Regras do produto que afetam o código
 
 - **Link da música é permanente.** Trocar PDF ou áudio cria um novo registro em `arquivos`, mas a URL da música não muda.
-- **Login obrigatório e troca de modo.** O acesso exige sessão autenticada via `/entrar` (`POST /api/auth/login` com `REGENTE_EMAIL` e `REGENTE_PIN`). O rate limit usa `Fly-Client-IP` quando presente (com chave fixa de fallback; ignora `X-Forwarded-For`/`X-Real-IP`) e bloqueia por 1 minuto após 5 erros seguidos. O regente alterna entre modo Regente e modo Coralista sem redigitar PIN (`POST /api/auth/mode`); em modo Coralista, rotas de escrita retornam `403`.
+- **Login obrigatório e troca de modo.** O acesso exige sessão autenticada via `/entrar` (`POST /api/auth/login` com `REGENTE_EMAIL` e `REGENTE_PIN`) ou, quando configurado, login Google opcional via Appwrite (`/entrar/callback` → `POST /api/auth/social` com `coral_session`). A allowlist de e-mails é gerenciada pelo regente em `/gerenciar/membros` (`GET/POST/PATCH/DELETE /api/members*`, sem cache IndexedDB e com proteção do último regente). O rate limit usa `Fly-Client-IP` quando presente (com chave fixa de fallback; ignora `X-Forwarded-For`/`X-Real-IP`) e bloqueia por 1 minuto após 5 erros seguidos. O regente alterna entre modo Regente e modo Coralista sem redigitar PIN (`POST /api/auth/mode`); em modo Coralista, rotas de escrita retornam `403`.
 - **Múltiplas datas e músicas soltas.** Apresentações aceitam múltiplas datas em `dates[]` (mínimo 1) e período ativo opcional (`activeFrom`/`activeUntil`, horário de Brasília até 23:59:59, calculado na leitura sem cron). Músicas com `status: "ativa"` fora de apresentações entram no download automático; músicas `"disponivel"` aparecem em `Repertório > Todas as músicas` sob demanda.
 - **Arquivos privados (Vercel Blob direto).** Upload em 3 passos (`POST /api/songs/{id}/files/authorize` → `PUT` direto ao bucket → `POST /api/songs/{id}/files/confirm` com `Idempotency-Key`), download por URL assinada (`GET /api/files/{key}/url` com `Range` 206) e exclusão idempotente (`DELETE /api/songs/{id}/files/{fileId}`). Sem sessão retorna `401`; em modo coralista, arquivo bloqueado e chave inexistente respondem `401` igualmente.
 - **Músicas avulsas e vínculos N:N.** Músicas nascem sempre avulsas na Biblioteca e podem ser vinculadas a múltiplas apresentações via `presentation.songs[]`, mantendo acesso de todos os naipes, `Outros` e PDFs para o coralista.
 - **Áudio leve em AAC-LC `.m4a` estéreo.** O painel converte áudios no navegador (`crates/aac-wasm/` → `apps/web/public/wasm/aac_encoder.wasm`, `rusty_aac` `2.3.1`, 223 KB) para `.m4a` (`audio/mp4`) estéreo entre `32 kbps` e `96 kbps` (nunca mono). Limite único de **4,5 MB** (`4.718.592` bytes) para PDF e áudio. Barra de armazenamento informativa de 300 MB.
 - **Modais do sistema.** Confirmações usam `ConfirmDialogHost` (`openConfirmDialog`) no próprio app, sem `window.confirm`/`alert`/`prompt`.
-- **Lixeira e cron de manutenção.** Música removida fica 30 dias (`deleteAt`). O cron diário (`pg_cron` + `pg_net` às `03:00 BRT` / `0 6 * * *` UTC, script em `apps/api/supabase/pg_cron_schedule.sql`) chama `POST /api/cron/heartbeat` (`cron_runs`) e `POST /api/cron/cleanup` (sessões expiradas no MongoDB, lixeira vencida no PostgreSQL + objetos no Blob, e uploads pendentes órfãos > 24 h). Em dev local, use `scripts/run-cron-local.ps1`.
+- **Lixeira e cron de manutenção.** Música removida fica 30 dias (`deleteAt`). O cron diário (`pg_cron` + `pg_net` às `03:00 BRT` / `0 6 * * *` UTC, script em `apps/api/supabase/pg_cron_schedule.sql`) chama `POST /api/cron/heartbeat` (`cron_runs`, incluindo keepalive opcional `appwrite_keepalive` a cada `96h`) e `POST /api/cron/cleanup` (sessões expiradas no MongoDB, lixeira vencida no PostgreSQL + objetos no Blob, e uploads pendentes órfãos > 24 h). Em dev local, use `scripts/run-cron-local.ps1`.
 - **Microfone nunca sai do aparelho** (etapa 2). Pontuação do treino fica local; só o XP do Modo desafio (etapa 4) vai para a conta.
 
 ## Pacote de treino (etapa 2)

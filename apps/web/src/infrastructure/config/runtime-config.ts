@@ -2,10 +2,23 @@
  * Runtime configuration read from `GET /config.json` when the app starts.
  * The bundle never embeds the API URL, so changing the server `.env` is enough.
  */
+export interface SocialAuthConfig {
+  enabled: boolean;
+  endpoint: string | null;
+  projectId: string | null;
+}
+
+export const DISABLED_SOCIAL_AUTH_CONFIG: SocialAuthConfig = {
+  enabled: false,
+  endpoint: null,
+  projectId: null,
+};
+
 export interface RuntimeConfig {
   /** Base URL of the API. Empty means the same origin as the page. */
   apiBaseUrl: string;
   defaultCoralSlug: string;
+  socialAuth?: SocialAuthConfig;
 }
 
 export const RUNTIME_CONFIG_PATH = "/config.json";
@@ -21,13 +34,34 @@ export function normalizeApiBaseUrl(value: unknown): string {
   return value.trim().replace(/\/+$/, "");
 }
 
+function parseSocialAuthConfig(value: unknown): SocialAuthConfig {
+  if (!value || typeof value !== "object") {
+    return { ...DISABLED_SOCIAL_AUTH_CONFIG };
+  }
+  const raw = value as Record<string, unknown>;
+  const endpoint = typeof raw.endpoint === "string" && raw.endpoint.trim() ? raw.endpoint.trim() : null;
+  const projectId = typeof raw.projectId === "string" && raw.projectId.trim() ? raw.projectId.trim() : null;
+  const enabled = raw.enabled === true && endpoint !== null && projectId !== null;
+  return enabled
+    ? { enabled: true, endpoint, projectId }
+    : { enabled: false, endpoint: null, projectId: null };
+}
+
 function parseRuntimeConfig(payload: unknown): RuntimeConfig {
   const data = (payload && typeof payload === "object" ? payload : {}) as Record<string, unknown>;
   const slug = typeof data.defaultCoralSlug === "string" ? data.defaultCoralSlug.trim() : "";
-  return {
+  const config: RuntimeConfig = {
     apiBaseUrl: normalizeApiBaseUrl(data.apiBaseUrl),
     defaultCoralSlug: slug || DEFAULT_CORAL_SLUG,
   };
+  if (data.socialAuth !== undefined) {
+    config.socialAuth = parseSocialAuthConfig(data.socialAuth);
+  }
+  return config;
+}
+
+export function getSocialAuthConfig(config: RuntimeConfig = currentConfig): SocialAuthConfig {
+  return config.socialAuth ?? { ...DISABLED_SOCIAL_AUTH_CONFIG };
 }
 
 export function getRuntimeConfig(): RuntimeConfig {

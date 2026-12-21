@@ -56,3 +56,29 @@ pub trait IdempotencyStore: Send + Sync {
 pub trait SessionIdHasher: Send + Sync {
     fn hash(&self, session_id: &str) -> String;
 }
+
+/// Verified identity returned by an external social auth provider (e.g. Appwrite).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct SocialIdentity {
+    pub email: String,
+    pub email_verified: bool,
+    pub display_name: Option<String>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum SocialVerifyError {
+    InvalidJwt,
+    ProviderUnavailable,
+}
+
+#[async_trait]
+pub trait SocialAuthVerifier: Send + Sync {
+    async fn verify_jwt(&self, jwt: &str) -> Result<SocialIdentity, SocialVerifyError>;
+}
+
+/// Minimal authenticated read to keep a free-tier social auth provider active.
+#[async_trait]
+pub trait SocialAuthKeepalive: Send + Sync {
+    /// Error messages MUST be sanitized and never contain API keys or secrets.
+    async fn ping(&self) -> Result<(), String>;
+}

@@ -7,6 +7,7 @@ use serde_json::{json, Value};
 use time::format_description::well_known::Rfc3339;
 
 use crate::application::auth_service::{LoginError, LoginInput};
+use crate::application::social_auth_service::{SocialLoginError, SocialLoginInput};
 use crate::di::AppState;
 use crate::domain::session::{normalize_device_id, ClientMode, Role, Session};
 use crate::presentation::cookies::{expire_cookie, read_cookie, session_cookie, SESSION_COOKIE};
@@ -15,6 +16,15 @@ use crate::presentation::extractors::{AuthenticatedSession, ClientIp, JsonBody};
 
 const MAX_EMAIL_LENGTH: usize = 254;
 const MAX_PIN_LENGTH: usize = 256;
+const MAX_JWT_LENGTH: usize = 8192;
+
+#[derive(Debug, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct SocialLoginRequest {
+    jwt: String,
+    client_mode: String,
+    device_id: String,
+}
 
 #[derive(Debug, Deserialize)]
 #[serde(deny_unknown_fields)]
@@ -82,6 +92,70 @@ pub async fn login(
             "Credentials are not configured",
         )),
         Err(LoginError::Repository(e)) => Err(e.into()),
+    }
+}
+
+pub async fn social_login(
+    State(state): State<AppState>,
+    JsonBody(body): JsonBody<SocialLoginRequest>,
+) -> Result<Response, ApiError> {
+    let jwt = body.jwt.trim();
+    if jwt.is_empty() || jwt.len() > MAX_JWT_LENGTH {
+        return Err(ApiError::bad_request("jwt is required"));
+    }
+    let client_mode = ClientMode::parse(&body.client_mode)
+        .ok_or_else(|| ApiError::bad_request("client_mode must be 'web' or 'pwa_standalone'"))?;
+    let device_id = normalize_device_id(&body.device_id)
+        .ok_or_else(|| ApiError::bad_request("device_id must be a UUID v4"))?;
+
+    let Some(social_auth) = state.social_auth.as_ref() else {
+        return Err(ApiError::new(
+            StatusCode::SERVICE_UNAVAILABLE,
+            "Social login is not configured",
+        ));
+    };
+
+    let result = social_auth
+        .login_social(SocialLoginInput {
+            jwt: jwt.to_string(),
+            client_mode,
+            device_id,
+        })
+        .await;
+
+    match result {
+        Ok(success) => {
+            let cookie = session_cookie(&success.session_id, client_mode, state.config.is_https());
+            let mut response = (StatusCode::OK, Json(session_json(&success.session))).into_response();
+            response
+                .headers_mut()
+                .append(header::SET_COOKIE, cookie.parse().map_err(|e| ApiError::internal(&e))?);
+            Ok(response)
+        }
+        Err(SocialLoginError::InvalidJwt) => Err(ApiError::new(
+            StatusCode::UNAUTHORIZED,
+            "Invalid or expired social session",
+        )),
+        Err(SocialLoginError::ProviderUnavailable) => Err(ApiError::new(
+            StatusCode::BAD_GATEWAY,
+            "Social authentication provider unavailable",
+        )),
+        Err(SocialLoginError::EmailNotVerified) => Err(ApiError::with_body(
+            StatusCode::FORBIDDEN,
+            json!({
+                "code": "EMAIL_NOT_VERIFIED",
+                "error": "Email address is not verified by the provider",
+            }),
+        )),
+        Err(SocialLoginError::NotAllowed { email }) => Err(ApiError::with_body(
+            StatusCode::FORBIDDEN,
+            json!({
+                "code": "MEMBER_NOT_ALLOWED",
+                "email": email,
+                "error": format!("Acesso não liberado. Peça ao regente para convidar {email}"),
+            }),
+        )),
+        Err(SocialLoginError::Repository(e)) => Err(e.into()),
     }
 }
 

@@ -2,6 +2,8 @@ import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/re
 import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { I18nProvider } from "@/i18n/context";
+import { resetRuntimeConfig, setRuntimeConfig } from "@/infrastructure/config/runtime-config";
+import * as socialAuthModule from "@/infrastructure/auth/appwrite-social-auth";
 import { resetClientSessionForTests } from "@/presentation/hooks/use-user-role";
 import LoginPage from "./LoginPage";
 
@@ -38,7 +40,14 @@ function stubMatchMedia(standalone: boolean) {
 
 beforeEach(() => {
   resetClientSessionForTests();
+  resetRuntimeConfig();
+  setRuntimeConfig({
+    apiBaseUrl: "",
+    defaultCoralSlug: "ipb-jardim-alvorada",
+    socialAuth: { enabled: false, endpoint: null, projectId: null },
+  });
   window.localStorage.clear();
+  window.sessionStorage.clear();
   stubMatchMedia(false);
 });
 
@@ -150,5 +159,67 @@ describe("LoginPage (UC-01, UC-03, UC-04)", () => {
     fillAndSubmit();
 
     expect((await screen.findByTestId("where")).textContent).toBe("/");
+  });
+
+  it("hides the Google button when socialAuth is disabled", async () => {
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue(
+        new Response(
+          JSON.stringify({
+            apiBaseUrl: "",
+            socialAuth: { enabled: false, endpoint: null, projectId: null },
+          }),
+          { status: 200 }
+        )
+      )
+    );
+    renderLogin();
+
+    await waitFor(() => expect(screen.queryByTestId("google-login-button")).toBeNull());
+    expect(screen.getByTestId("login-email")).toBeTruthy();
+  });
+
+  it("shows the Google button when socialAuth is enabled and starts OAuth", async () => {
+    resetRuntimeConfig();
+    const startSpy = vi.spyOn(socialAuthModule, "startGoogleOAuth").mockImplementation(() => {});
+    vi.stubGlobal(
+      "fetch",
+      vi.fn().mockResolvedValue(
+        new Response(
+          JSON.stringify({
+            apiBaseUrl: "",
+            socialAuth: {
+              enabled: true,
+              endpoint: "https://cloud.appwrite.io/v1",
+              projectId: "proj-1",
+            },
+          }),
+          { status: 200 }
+        )
+      )
+    );
+    renderLogin("/entrar?next=%2Fgerenciar");
+
+    const button = await screen.findByTestId("google-login-button");
+    fireEvent.click(button);
+
+    expect(startSpy).toHaveBeenCalledWith(
+      {
+        enabled: true,
+        endpoint: "https://cloud.appwrite.io/v1",
+        projectId: "proj-1",
+      },
+      "/gerenciar"
+    );
+    startSpy.mockRestore();
+  });
+
+  it("renders SocialAccessNotice when socialError=MEMBER_NOT_ALLOWED is in query string", async () => {
+    vi.stubGlobal("fetch", vi.fn().mockResolvedValue(new Response(JSON.stringify({ apiBaseUrl: "" }))));
+    renderLogin("/entrar?socialError=MEMBER_NOT_ALLOWED&email=visitante%40gmail.com");
+
+    const notice = await screen.findByTestId("social-access-notice");
+    expect(notice.textContent).toContain("visitante@gmail.com");
   });
 });

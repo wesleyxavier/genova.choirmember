@@ -9,12 +9,14 @@ import ImportProgressPage from "@/presentation/pages/ImportProgressPage";
 import LibraryPage from "@/presentation/pages/LibraryPage";
 import LoginPage from "@/presentation/pages/LoginPage";
 import ManagePage from "@/presentation/pages/ManagePage";
+import MembersPage from "@/presentation/pages/MembersPage";
 import NewSongPage from "@/presentation/pages/NewSongPage";
 import NoticesPage from "@/presentation/pages/NoticesPage";
 import PresentationDetailPage from "@/presentation/pages/PresentationDetailPage";
 import PresentationsPage from "@/presentation/pages/PresentationsPage";
 import RepertoirePage from "@/presentation/pages/RepertoirePage";
 import SettingsPage from "@/presentation/pages/SettingsPage";
+import SocialCallbackPage from "@/presentation/pages/SocialCallbackPage";
 import SongDetailPage from "@/presentation/pages/SongDetailPage";
 import TrashPage from "@/presentation/pages/TrashPage";
 import WelcomePage from "@/presentation/pages/WelcomePage";
@@ -40,6 +42,7 @@ export function AppRoutes() {
       <Route element={<GuardedLayout />}>
         <Route path="/" element={<HomePage />} />
         <Route path="/entrar" element={<LoginPage />} />
+        <Route path="/entrar/callback" element={<SocialCallbackPage />} />
         <Route path="/bem-vindo" element={<WelcomePage />} />
         <Route path="/repertorio" element={<RepertoirePage />} />
         <Route path="/biblioteca" element={<LibraryPage />} />
@@ -48,6 +51,7 @@ export function AppRoutes() {
         <Route path="/apresentacoes" element={<PresentationsPage />} />
         <Route path="/apresentacoes/:id" element={<PresentationDetailPage />} />
         <Route path="/gerenciar" element={<ManagePage />} />
+        <Route path="/gerenciar/membros" element={<MembersPage />} />
         <Route path="/importar" element={<ImportPage />} />
         <Route path="/importar/historico" element={<ImportHistoryPage />} />
         <Route path="/importar/:jobId" element={<ImportJobPage />} />

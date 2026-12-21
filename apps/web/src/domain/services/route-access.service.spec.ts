@@ -66,6 +66,23 @@ describe("resolveRouteAccess", () => {
     });
   });
 
+  it("lets a visitor open /entrar/callback without redirecting", () => {
+    expect(
+      resolveRouteAccess({
+        pathname: "/entrar/callback",
+        search: "?userId=u1&secret=s1",
+        session: ANONYMOUS_SESSION,
+      })
+    ).toEqual({ kind: "allow" });
+    expect(
+      resolveRouteAccess({
+        pathname: "/entrar/callback",
+        search: "?userId=u1&secret=s1",
+        session: conductor,
+      })
+    ).toEqual({ kind: "allow" });
+  });
+
   it("sends an authenticated user from /entrar to the safe next route", () => {
     expect(
       resolveRouteAccess({ pathname: "/entrar", search: "?next=%2Fgerenciar", session: conductor })
