@@ -2,7 +2,6 @@
 
 mod catalog_support;
 mod choir_repository;
-mod gridfs_file_store;
 mod idempotency_store;
 mod notice_repository;
 mod presentation_repository;
@@ -22,7 +21,6 @@ use time::OffsetDateTime;
 use crate::application::error::RepositoryError;
 
 pub use choir_repository::MongoChoirRepository;
-pub use gridfs_file_store::GridFsFileStore;
 pub use idempotency_store::MongoIdempotencyStore;
 pub use notice_repository::MongoNoticeRepository;
 pub use presentation_repository::MongoPresentationRepository;

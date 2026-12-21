@@ -7,6 +7,42 @@ use crate::domain::session::{Role, DEFAULT_MAX_SESSIONS_PER_ACCOUNT};
 
 pub const MIN_SESSION_SECRET_LEN: usize = 32;
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum CatalogStoreKind {
+    Postgres,
+    Mongo,
+    Memory,
+}
+
+impl CatalogStoreKind {
+    pub fn parse(value: &str) -> Option<Self> {
+        match value.trim().to_ascii_lowercase().as_str() {
+            "postgres" | "postgresql" | "pg" => Some(Self::Postgres),
+            "mongo" | "mongodb" => Some(Self::Mongo),
+            "memory" | "mem" => Some(Self::Memory),
+            _ => None,
+        }
+    }
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum FileStoreKind {
+    Blob,
+    Local,
+    Memory,
+}
+
+impl FileStoreKind {
+    pub fn parse(value: &str) -> Option<Self> {
+        match value.trim().to_ascii_lowercase().as_str() {
+            "blob" | "vercel-blob" | "vercel" => Some(Self::Blob),
+            "local" | "emulator" => Some(Self::Local),
+            "memory" | "mem" => Some(Self::Memory),
+            _ => None,
+        }
+    }
+}
+
 #[derive(Debug, Error, PartialEq, Eq)]
 pub enum ConfigError {
     #[error("SESSION_SECRET is missing")]
@@ -17,6 +53,16 @@ pub enum ConfigError {
     InvalidNumber(&'static str),
     #[error("APP_URL is not a valid http(s) URL")]
     InvalidAppUrl,
+    #[error("CATALOG_STORE must be 'postgres', 'mongo' or 'memory'")]
+    InvalidCatalogStore,
+    #[error("DATABASE_URL is required when CATALOG_STORE=postgres")]
+    DatabaseUrlMissing,
+    #[error("FILE_STORE must be 'blob', 'local' or 'memory'")]
+    InvalidFileStore,
+    #[error("BLOB_READ_WRITE_TOKEN is required when FILE_STORE=blob")]
+    BlobTokenMissing,
+    #[error("BLOB_EMULATOR_URL is required when FILE_STORE=local")]
+    BlobEmulatorUrlMissing,
 }
 
 /// Runtime configuration read from the environment. `Debug` hides secrets.
@@ -24,6 +70,13 @@ pub enum ConfigError {
 pub struct Config {
     pub port: u16,
     pub mongodb_uri: String,
+    pub catalog_store: CatalogStoreKind,
+    pub database_url: Option<String>,
+    pub file_store: FileStoreKind,
+    pub blob_read_write_token: Option<String>,
+    pub blob_store_id: Option<String>,
+    pub blob_emulator_url: Option<String>,
+    pub cron_secret: Option<String>,
     /// Public URL as configured (for example `https://coral.example`).
     pub app_url: String,
     /// `APP_URL` reduced to `scheme://host[:port]`.
@@ -41,6 +94,8 @@ impl std::fmt::Debug for Config {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
         f.debug_struct("Config")
             .field("port", &self.port)
+            .field("catalog_store", &self.catalog_store)
+            .field("file_store", &self.file_store)
             .field("app_origin", &self.app_origin)
             .field("cors_allowed_origins", &self.cors_allowed_origins)
             .field("max_sessions_per_account", &self.max_sessions_per_account)
@@ -94,15 +149,37 @@ impl Config {
             None => DEFAULT_MAX_SESSIONS_PER_ACCOUNT,
         };
 
+        let database_url = get("DATABASE_URL");
+        let catalog_store = match get("CATALOG_STORE") {
+            Some(raw) => CatalogStoreKind::parse(&raw).ok_or(ConfigError::InvalidCatalogStore)?,
+            None if database_url.is_some() => CatalogStoreKind::Postgres,
+            None => CatalogStoreKind::Mongo,
+        };
+        if catalog_store == CatalogStoreKind::Postgres && database_url.is_none() {
+            return Err(ConfigError::DatabaseUrlMissing);
+        }
+
+        let blob_read_write_token = get("BLOB_READ_WRITE_TOKEN");
+        let blob_store_id = get("BLOB_STORE_ID");
+        let blob_emulator_url = get("BLOB_EMULATOR_URL");
+        let file_store = match get("FILE_STORE") {
+            Some(raw) => FileStoreKind::parse(&raw).ok_or(ConfigError::InvalidFileStore)?,
+            None if blob_emulator_url.is_some() => FileStoreKind::Local,
+            None if blob_read_write_token.is_some() => FileStoreKind::Blob,
+            None => FileStoreKind::Memory,
+        };
+        if file_store == FileStoreKind::Blob && blob_read_write_token.is_none() {
+            return Err(ConfigError::BlobTokenMissing);
+        }
+        if file_store == FileStoreKind::Local && blob_emulator_url.is_none() {
+            return Err(ConfigError::BlobEmulatorUrlMissing);
+        }
+
         let app_url = get("APP_URL").unwrap_or_else(|| format!("http://localhost:{port}"));
         let app_origin = origin_of(&app_url).ok_or(ConfigError::InvalidAppUrl)?;
 
         let cors_allowed_origins = get("CORS_ALLOWED_ORIGINS")
-            .map(|raw| {
-                raw.split(',')
-                    .filter_map(origin_of)
-                    .collect::<Vec<_>>()
-            })
+            .map(|raw| raw.split(',').filter_map(origin_of).collect::<Vec<_>>())
             .unwrap_or_default();
 
         let mut accounts = Vec::new();
@@ -116,6 +193,13 @@ impl Config {
         Ok(Self {
             port,
             mongodb_uri: get("MONGODB_URI").unwrap_or_else(|| "mongodb://127.0.0.1:27017/choirmember".into()),
+            catalog_store,
+            database_url,
+            file_store,
+            blob_read_write_token,
+            blob_store_id,
+            blob_emulator_url,
+            cron_secret: get("CRON_SECRET"),
             app_url,
             app_origin,
             cors_allowed_origins,
@@ -172,6 +256,24 @@ mod tests {
     }
 
     #[test]
+    fn rejects_postgres_without_database_url() {
+        let err = cfg(&[("SESSION_SECRET", SECRET), ("CATALOG_STORE", "postgres")]).unwrap_err();
+        assert_eq!(err, ConfigError::DatabaseUrlMissing);
+    }
+
+    #[test]
+    fn rejects_local_file_store_without_emulator_url() {
+        let err = cfg(&[("SESSION_SECRET", SECRET), ("FILE_STORE", "local")]).unwrap_err();
+        assert_eq!(err, ConfigError::BlobEmulatorUrlMissing);
+    }
+
+    #[test]
+    fn rejects_blob_file_store_without_token() {
+        let err = cfg(&[("SESSION_SECRET", SECRET), ("FILE_STORE", "blob")]).unwrap_err();
+        assert_eq!(err, ConfigError::BlobTokenMissing);
+    }
+
+    #[test]
     fn https_app_url_enables_secure() {
         let c = cfg(&[("SESSION_SECRET", SECRET), ("APP_URL", "https://coral.example/")]).unwrap();
         assert!(c.is_https());
@@ -219,8 +321,18 @@ mod tests {
 
     #[test]
     fn debug_does_not_leak_secrets() {
-        let c = cfg(&[("SESSION_SECRET", SECRET), ("REGENTE_EMAIL", "r@x.y"), ("REGENTE_PIN", "999888")]).unwrap();
+        let c = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("REGENTE_EMAIL", "r@x.y"),
+            ("REGENTE_PIN", "999888"),
+            ("DATABASE_URL", "postgres://user:supersecret@host/db"),
+            ("CRON_SECRET", "cron-super-secret"),
+        ])
+        .unwrap();
         let text = format!("{c:?}");
-        assert!(!text.contains(SECRET) && !text.contains("999888"));
+        assert!(!text.contains(SECRET));
+        assert!(!text.contains("999888"));
+        assert!(!text.contains("supersecret"));
+        assert!(!text.contains("cron-super-secret"));
     }
 }

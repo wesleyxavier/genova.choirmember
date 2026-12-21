@@ -437,6 +437,8 @@ export interface Translations {
     convertingOpus: string;
     conversionDone: string;
     conversionError: string;
+    audioTooLongError: string;
+    audioUnsupportedError: string;
     voiceTracks: string;
     fixedTracks: string;
     pdfSection: string;
@@ -449,6 +451,9 @@ export interface Translations {
     backToLibrary: string;
     openFile: string;
     downloadFile: string;
+    deleteFile: string;
+    confirmDeleteFile: string;
+    fileDeleted: string;
     fileUnavailable: string;
     fileLoadError: string;
     uploadError: string;

@@ -1,7 +1,10 @@
 
 import { OPEN_PIN_MODAL_EVENT } from "@/domain/constants/session.constants";
+import { SONG_FILES_CACHE } from "@/domain/constants/offline.constants";
+import { MAX_AUDIO_BYTES, MAX_PDF_BYTES, type PresentationStatus } from "@/domain/constants/choir.constants";
+import { FileLimitError } from "@/domain/errors/domain.error";
 import { apiFetch } from "@/infrastructure/http/api-fetch";
-import type { PresentationStatus } from "@/domain/constants/choir.constants";
+import { IDEMPOTENCY_HEADER, createIdempotencyKey } from "@/infrastructure/http/idempotency";
 import type {
   Choir,
   ChoirVoice,
@@ -258,19 +261,124 @@ export interface UploadSongFileInput {
   replace?: "slot" | "same-name";
 }
 
-export async function uploadSongFileApi(input: UploadSongFileInput): Promise<Song> {
-  const form = new FormData();
-  form.append("type", input.type);
-  form.append("label", input.label);
-  if (input.voiceId) form.append("voiceId", input.voiceId);
-  if (input.fileId) form.append("fileId", input.fileId);
-  if (input.durationSec) form.append("durationSec", String(input.durationSec));
-  if (input.replace) form.append("replace", input.replace);
-  form.append("file", input.content, input.fileName);
+export interface UploadAuthorizeResponse {
+  key: string;
+  uploadUrl: string;
+  uploadToken: string;
+  headers?: Record<string, string>;
+  expiresAt: string;
+}
 
-  const res = await apiFetch(`/api/songs/${encodeURIComponent(input.songId)}/files`, {
+export interface DownloadUrlResponse {
+  url: string;
+  expiresAt: string;
+}
+
+const downloadUrlCache = new Map<string, { url: string; expiresAtMs: number }>();
+
+/** Clears the cached signed download URLs (used on tests and renewal). */
+export function clearDownloadUrlCache(storageKey?: string): void {
+  if (storageKey) {
+    downloadUrlCache.delete(storageKey);
+  } else {
+    downloadUrlCache.clear();
+  }
+}
+
+async function authorizeUpload(input: UploadSongFileInput): Promise<UploadAuthorizeResponse> {
+  const mimeType =
+    input.type === "pdf"
+      ? "application/pdf"
+      : (input.content.type || "audio/mp4").split(";")[0].trim().toLowerCase();
+  const res = await apiFetch(
+    `/api/songs/${encodeURIComponent(input.songId)}/files/authorize`,
+    {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        type: input.type,
+        label: input.label,
+        voiceId: input.voiceId,
+        replace: input.replace,
+        durationSec: input.durationSec,
+        fileName: input.fileName,
+        mimeType,
+        sizeBytes: input.content.size,
+      }),
+    }
+  );
+  if (res.status === 401) {
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
+    }
+    throw new UnauthorizedSessionError();
+  }
+  const payload = (await res.json().catch(() => ({}))) as {
+    error?: string;
+  } & Partial<UploadAuthorizeResponse>;
+  if (!res.ok || !payload.key || !payload.uploadUrl) {
+    throw new Error(payload.error || `HTTP ${res.status}`);
+  }
+  return payload as UploadAuthorizeResponse;
+}
+
+/**
+ * Direct-to-Blob upload in 3 steps: authorize, PUT straight to bucket (renews once
+ * on 401/403 expiry) and confirm with `Idempotency-Key`.
+ */
+export async function uploadSongFileApi(
+  input: UploadSongFileInput,
+  fetchDirect: typeof fetch = globalThis.fetch
+): Promise<Song> {
+  const maxBytes = input.type === "pdf" ? MAX_PDF_BYTES : MAX_AUDIO_BYTES;
+  if (input.content.size > maxBytes) {
+    throw new FileLimitError("File must be at most 4.5 MB.");
+  }
+
+  let auth = await authorizeUpload(input);
+  let putRes = await fetchDirect(auth.uploadUrl, {
+    method: "PUT",
+    headers: auth.headers ?? { "content-type": input.content.type || "application/octet-stream" },
+    body: input.content,
+  });
+
+  // Renew expired upload credential once and retry PUT.
+  if (putRes.status === 401 || putRes.status === 403) {
+    auth = await authorizeUpload(input);
+    putRes = await fetchDirect(auth.uploadUrl, {
+      method: "PUT",
+      headers: auth.headers ?? { "content-type": input.content.type || "application/octet-stream" },
+      body: input.content,
+    });
+  }
+
+  if (!putRes.ok) {
+    const errText = await putRes.text().catch(() => "");
+    throw new Error(errText || `Upload failed with HTTP ${putRes.status}`);
+  }
+
+  const mimeType =
+    input.type === "pdf"
+      ? "application/pdf"
+      : (input.content.type || "audio/mp4").split(";")[0].trim().toLowerCase();
+  const confirmKey = createIdempotencyKey();
+  const res = await apiFetch(`/api/songs/${encodeURIComponent(input.songId)}/files/confirm`, {
     method: "POST",
-    body: form,
+    headers: {
+      "Content-Type": "application/json",
+      [IDEMPOTENCY_HEADER]: confirmKey,
+    },
+    body: JSON.stringify({
+      key: auth.key,
+      type: input.type,
+      label: input.label,
+      voiceId: input.voiceId,
+      fileId: input.fileId,
+      replace: input.replace,
+      durationSec: input.durationSec,
+      fileName: input.fileName,
+      mimeType,
+    }),
   });
 
   if (res.status === 401) {
@@ -280,6 +388,28 @@ export async function uploadSongFileApi(input: UploadSongFileInput): Promise<Son
     throw new UnauthorizedSessionError();
   }
 
+  const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
+  if (!res.ok || !payload.song) {
+    throw new Error(payload.error || `HTTP ${res.status}`);
+  }
+  return payload.song;
+}
+
+/** Deletes a single file from a song (object first, then catalog row). */
+export async function deleteSongFileApi(songId: string, fileId: string): Promise<Song> {
+  const res = await apiFetch(
+    `/api/songs/${encodeURIComponent(songId)}/files/${encodeURIComponent(fileId)}`,
+    {
+      method: "DELETE",
+      headers: { [IDEMPOTENCY_HEADER]: createIdempotencyKey() },
+    }
+  );
+  if (res.status === 401) {
+    if (typeof window !== "undefined") {
+      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
+    }
+    throw new UnauthorizedSessionError();
+  }
   const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
   if (!res.ok || !payload.song) {
     throw new Error(payload.error || `HTTP ${res.status}`);
@@ -299,6 +429,7 @@ export async function fetchStorageUsage(): Promise<number | null> {
   }
 }
 
+/** Synthetic local cache key (matched by the service worker for Range 206 offline playback). */
 export function songFileUrl(storageKey: string): string {
   return `/api/files/${encodeURIComponent(storageKey)}`;
 }
@@ -310,17 +441,63 @@ export class SongFileUnavailableError extends Error {
   }
 }
 
-/** A chorister gets 401 for a file that is not available: that must not open the PIN dialog. */
-export async function fetchSongFileBlob(
+/** Fetches a short-lived signed download URL from `GET /api/files/{key}/url`. */
+export async function fetchSongFileDownloadUrl(
   storageKey: string,
-  audience: "conductor" | "chorister" = "conductor"
-): Promise<Blob> {
-  const res = await apiFetch(songFileUrl(storageKey), { cache: "no-store" });
+  audience: "conductor" | "chorister" = "conductor",
+  forceRefresh = false
+): Promise<string> {
+  const now = Date.now();
+  if (!forceRefresh) {
+    const cached = downloadUrlCache.get(storageKey);
+    if (cached && cached.expiresAtMs - 5_000 > now) {
+      return cached.url;
+    }
+  }
+  const res = await apiFetch(`${songFileUrl(storageKey)}/url`, { cache: "no-store" });
   if (res.status === 401) {
     if (audience === "conductor" && typeof window !== "undefined") {
       window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
     }
     throw new UnauthorizedSessionError();
+  }
+  if (res.status === 404) throw new SongFileUnavailableError();
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const payload = (await res.json()) as DownloadUrlResponse;
+  if (!payload.url) throw new SongFileUnavailableError();
+  const parsedExpiry = Date.parse(payload.expiresAt);
+  downloadUrlCache.set(storageKey, {
+    url: payload.url,
+    expiresAtMs: Number.isFinite(parsedExpiry) ? parsedExpiry : now + 60_000,
+  });
+  return payload.url;
+}
+
+/**
+ * Checks offline Cache Storage first (zero API call when cached), otherwise
+ * requests a signed URL and downloads straight from the bucket (renews once on 401/403).
+ */
+export async function fetchSongFileBlob(
+  storageKey: string,
+  audience: "conductor" | "chorister" = "conductor",
+  fetchDirect: typeof fetch = globalThis.fetch
+): Promise<Blob> {
+  const cacheKey = songFileUrl(storageKey);
+  if (typeof window !== "undefined" && "caches" in window) {
+    try {
+      const cache = await caches.open(SONG_FILES_CACHE);
+      const cached = await cache.match(cacheKey, { ignoreVary: true });
+      if (cached) return cached.blob();
+    } catch {
+      // Fall through to network
+    }
+  }
+
+  let signedUrl = await fetchSongFileDownloadUrl(storageKey, audience, false);
+  let res = await fetchDirect(signedUrl, { cache: "no-store" });
+  if (res.status === 401 || res.status === 403) {
+    signedUrl = await fetchSongFileDownloadUrl(storageKey, audience, true);
+    res = await fetchDirect(signedUrl, { cache: "no-store" });
   }
   if (res.status === 404) throw new SongFileUnavailableError();
   if (!res.ok) throw new Error(`HTTP ${res.status}`);

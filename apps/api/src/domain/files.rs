@@ -3,18 +3,46 @@
 
 use serde_json::Value;
 
-/// PDF and audio share the same limit: 10 MiB.
-pub const MAX_FILE_BYTES: usize = 10 * 1024 * 1024;
+/// PDF and audio share the same limit: 4.5 MiB (4,718,592 bytes).
+pub const MAX_FILE_BYTES: usize = 9 * 512 * 1024;
 pub const MAX_LABEL_LENGTH: usize = 100;
 pub const MAX_FILE_NAME_CHARS: usize = 255;
+pub const MAX_STORAGE_KEY_LEN: usize = 512;
 pub const DEFAULT_MIME_TYPE: &str = "application/octet-stream";
 pub const PDF_MIME_TYPE: &str = "application/pdf";
+pub const AUDIO_MIME_TYPE: &str = "audio/mp4";
 
 // ---------------------------------------------------------------- keys
 
-/// A storage key is the GridFS `ObjectId` in lowercase hex (24 characters).
+/// A storage key is a safe relative object pathname (flat or slash-separated)
+/// using ASCII `[A-Za-z0-9._/-]`, with no empty, `.` or `..` segments and no
+/// leading/trailing slash.
 pub fn is_valid_storage_key(key: &str) -> bool {
-    key.len() == 24 && key.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f'))
+    if key.is_empty() || key.len() > MAX_STORAGE_KEY_LEN {
+        return false;
+    }
+    if key.starts_with('/') || key.ends_with('/') {
+        return false;
+    }
+    if !key.bytes().all(|b| b.is_ascii_alphanumeric() || b"._/-".contains(&b)) {
+        return false;
+    }
+    key.split('/').all(|seg| !seg.is_empty() && seg != "." && seg != "..")
+}
+
+/// Builds a flat, URL-safe Blob key so `/api/files/{key}/url` needs no slashes.
+pub fn build_storage_key(song_id: &str, kind: FileKind, object_id: &str) -> String {
+    let prefix: String = song_id
+        .chars()
+        .map(|c| if c.is_ascii_alphanumeric() || c == '-' || c == '_' { c } else { '-' })
+        .take(64)
+        .collect();
+    let prefix = if prefix.trim_matches('-').is_empty() { "song" } else { prefix.trim_matches('-') };
+    let ext = match kind {
+        FileKind::Pdf => "pdf",
+        FileKind::Audio => "m4a",
+    };
+    format!("{prefix}--{object_id}.{ext}")
 }
 
 // -------------------------------------------------------------- ranges
@@ -119,16 +147,12 @@ impl FileKind {
     }
 }
 
-/// Media type of an audio upload: `audio/*` or `video/*` (a WebM or MP4
-/// container is sent as `video/*` by some browsers), with safe characters only.
-/// The stored value is echoed as `Content-Type`, so nothing else is kept.
+/// Media type of an audio upload: only `audio/mp4` (AAC LC in `.m4a`).
+/// Opus and other legacy formats are rejected for new uploads.
 pub fn is_allowed_audio_mime(mime: &str) -> bool {
     let mut parts = mime.split(';');
     let essence = parts.next().unwrap_or("").trim();
-    let Some((top, sub)) = essence.split_once('/') else { return false };
-    let top_ok = top.eq_ignore_ascii_case("audio") || top.eq_ignore_ascii_case("video");
-    let token = |s: &str| !s.is_empty() && s.bytes().all(|b| b.is_ascii_alphanumeric() || b"_.+-".contains(&b));
-    if !top_ok || !token(sub) {
+    if !essence.eq_ignore_ascii_case(AUDIO_MIME_TYPE) {
         return false;
     }
     parts.all(|param| {
@@ -142,7 +166,7 @@ pub fn is_allowed_audio_mime(mime: &str) -> bool {
 /// when the declared type is not allowed.
 /// - PDF: `application/pdf` (an empty or `application/octet-stream` declaration is
 ///   accepted because some browsers send it) is always stored as `application/pdf`.
-/// - Audio: `audio/*` or `video/*`.
+/// - Audio: `audio/mp4` (`.m4a`) only.
 pub fn resolve_mime_type(kind: FileKind, declared: &str) -> Option<String> {
     let declared = declared.trim();
     match kind {
@@ -150,7 +174,7 @@ pub fn resolve_mime_type(kind: FileKind, declared: &str) -> Option<String> {
             let essence = declared.split(';').next().unwrap_or("").trim().to_ascii_lowercase();
             matches!(essence.as_str(), "" | PDF_MIME_TYPE | DEFAULT_MIME_TYPE).then(|| PDF_MIME_TYPE.to_string())
         }
-        FileKind::Audio => is_allowed_audio_mime(declared).then(|| declared.to_string()),
+        FileKind::Audio => is_allowed_audio_mime(declared).then(|| AUDIO_MIME_TYPE.to_string()),
     }
 }
 
@@ -359,12 +383,32 @@ mod tests {
     }
 
     #[test]
-    fn storage_key_must_be_24_lowercase_hex() {
+    fn max_file_bytes_is_four_and_a_half_mib() {
+        assert_eq!(MAX_FILE_BYTES, 4_718_592);
+    }
+
+    #[test]
+    fn storage_key_accepts_safe_blob_paths_and_rejects_malformed() {
         assert!(is_valid_storage_key("0123456789abcdef01234567"));
-        assert!(!is_valid_storage_key("abc"));
-        assert!(!is_valid_storage_key("0123456789ABCDEF01234567"));
-        assert!(!is_valid_storage_key("0123456789abcdef0123456g"));
-        assert!(!is_valid_storage_key("0123456789abcdef012345678"));
+        assert!(is_valid_storage_key("song-1--uuid.pdf"));
+        assert!(is_valid_storage_key("songs/s1/file_1.m4a"));
+        assert!(is_valid_storage_key("e2e-abc-123.pdf"));
+        assert!(!is_valid_storage_key(""));
+        assert!(!is_valid_storage_key("/leading.pdf"));
+        assert!(!is_valid_storage_key("trailing/"));
+        assert!(!is_valid_storage_key("../escape.pdf"));
+        assert!(!is_valid_storage_key("a/../b.pdf"));
+        assert!(!is_valid_storage_key("a//b.pdf"));
+        assert!(!is_valid_storage_key("bad\\slash.pdf"));
+        assert!(!is_valid_storage_key("space name.pdf"));
+        assert!(!is_valid_storage_key(&"a".repeat(MAX_STORAGE_KEY_LEN + 1)));
+    }
+
+    #[test]
+    fn build_storage_key_is_flat_and_uses_expected_extension() {
+        assert_eq!(build_storage_key("song/1", FileKind::Pdf, "abc"), "song-1--abc.pdf");
+        assert_eq!(build_storage_key("song_2", FileKind::Audio, "def"), "song_2--def.m4a");
+        assert_eq!(build_storage_key("", FileKind::Pdf, "xyz"), "song--xyz.pdf");
     }
 
     #[test]
@@ -404,10 +448,21 @@ mod tests {
 
     #[test]
     fn mime_allowlist_for_audio() {
-        for ok in ["audio/mpeg", "audio/ogg; codecs=opus", "audio/webm", "video/webm", "audio/x-m4a", "audio/mp4"] {
-            assert_eq!(resolve_mime_type(FileKind::Audio, ok).as_deref(), Some(ok), "{ok}");
-        }
-        for bad in ["", "text/html", "application/pdf", "audio/", "audio/mp3\r\nX: y", "image/png", "audio/<script>", "mpeg"] {
+        assert_eq!(resolve_mime_type(FileKind::Audio, "audio/mp4").as_deref(), Some("audio/mp4"));
+        assert_eq!(resolve_mime_type(FileKind::Audio, "Audio/MP4; codecs=mp4a.40.2").as_deref(), Some("audio/mp4"));
+        for bad in [
+            "",
+            "text/html",
+            "application/pdf",
+            "audio/ogg",
+            "audio/ogg; codecs=opus",
+            "audio/mpeg",
+            "audio/webm",
+            "video/webm",
+            "audio/x-m4a",
+            "audio/mp4\r\nX: y",
+            "image/png",
+        ] {
             assert_eq!(resolve_mime_type(FileKind::Audio, bad), None, "{bad:?}");
         }
     }

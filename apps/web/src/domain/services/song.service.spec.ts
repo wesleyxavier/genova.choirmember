@@ -92,8 +92,10 @@ describe("song.service", () => {
     ]);
   });
 
-  it("rejects PDF above 10 MB", () => {
+  it("rejects PDF and audio above 4.5 MB", () => {
+    expect(MAX_PDF_BYTES).toBe(4.5 * 1024 * 1024);
     expect(() => validateFileUpload("pdf", MAX_PDF_BYTES + 1)).toThrow(FileLimitError);
     expect(() => validateFileUpload("pdf", MAX_PDF_BYTES)).not.toThrow();
+    expect(() => validateFileUpload("audio", MAX_PDF_BYTES + 1)).toThrow(FileLimitError);
   });
 });

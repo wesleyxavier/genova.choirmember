@@ -1,11 +1,20 @@
 use std::net::SocketAddr;
+use std::sync::Arc;
 
-use api::config::Config;
+use api::application::clock::SystemClock;
+use api::application::maintenance_service::MaintenanceService;
+use api::config::{CatalogStoreKind, Config};
 use api::di::data::DataServices;
 use api::di::files::FilesModule;
 use api::di::AppState;
-use api::infrastructure::mongo;
+use api::infrastructure::memory_catalog::InMemorySongRepository;
+use api::infrastructure::memory_files::InMemorySongFileCatalog;
+use api::infrastructure::mongo::{self, MongoSessionRepository, MongoSongRepository};
+use api::infrastructure::postgres::{
+    self, PgCronRunRepository, PgSongFileCatalog, PgSongRepository,
+};
 use api::presentation::catalog_routes::catalog_routes;
+use api::presentation::handlers::cron::{self, CronModule};
 use api::presentation::handlers::files as file_routes;
 use api::presentation::router::build_router_with;
 use axum::Router;
@@ -24,6 +33,14 @@ async fn main() {
         }
     };
 
+    let file_store = match FilesModule::build_store(&config) {
+        Ok(store) => store,
+        Err(err) => {
+            eprintln!("file store configuration error: {err}");
+            std::process::exit(1);
+        }
+    };
+
     let port = config.port;
     let db = match mongo::connect(&config.mongodb_uri).await {
         Ok(db) => db,
@@ -32,7 +49,7 @@ async fn main() {
             std::process::exit(1);
         }
     };
-    let state = match AppState::with_mongo(config, &db).await {
+    let state = match AppState::with_mongo(config.clone(), &db).await {
         Ok(state) => state,
         Err(err) => {
             eprintln!("could not prepare MongoDB indexes: {err}");
@@ -40,10 +57,48 @@ async fn main() {
         }
     };
 
-    // One `.merge(...)` block per route module (catalog, files, ...).
-    let catalog = catalog_routes(&state, DataServices::with_mongo(&db));
-    let files = file_routes::routes(&state, FilesModule::with_mongo(&db));
-    let app = build_router_with(state, Router::new().merge(catalog).merge(files));
+    let mut extra = Router::new();
+    match config.catalog_store {
+        CatalogStoreKind::Postgres => {
+            let database_url = config.database_url.as_deref().expect("validated in Config::from_env");
+            let pool = match postgres::connect(database_url).await {
+                Ok(pool) => pool,
+                Err(err) => {
+                    eprintln!("could not connect to PostgreSQL: {err}");
+                    std::process::exit(1);
+                }
+            };
+            if let Err(err) = postgres::run_migrations(&pool).await {
+                eprintln!("could not run PostgreSQL migrations: {err}");
+                std::process::exit(1);
+            }
+            let catalog = catalog_routes(&state, DataServices::with_postgres(&pool, file_store.clone()));
+            let files = file_routes::routes(&state, FilesModule::with_postgres(file_store.clone(), &pool));
+            let cron_service = Arc::new(MaintenanceService::new(
+                Arc::new(PgCronRunRepository::new(pool.clone())),
+                Arc::new(MongoSessionRepository::new(&db)),
+                Arc::new(PgSongRepository::new(pool.clone())),
+                Arc::new(PgSongFileCatalog::new(pool)),
+                file_store,
+                Arc::new(SystemClock),
+            ));
+            extra = extra.merge(catalog).merge(files).merge(cron::routes(CronModule { service: cron_service }));
+        }
+        CatalogStoreKind::Mongo => {
+            let catalog = catalog_routes(&state, DataServices::with_mongo(&db));
+            let files = file_routes::routes(&state, FilesModule::with_mongo(file_store.clone(), &db));
+            extra = extra.merge(catalog).merge(files);
+            let _ = MongoSongRepository::new(&db);
+        }
+        CatalogStoreKind::Memory => {
+            let catalog = catalog_routes(&state, DataServices::in_memory());
+            let files = file_routes::routes(&state, FilesModule::in_memory(file_store));
+            extra = extra.merge(catalog).merge(files);
+            let _ = (InMemorySongRepository::default(), InMemorySongFileCatalog::default());
+        }
+    }
+
+    let app = build_router_with(state, extra);
     let address = SocketAddr::from(([0, 0, 0, 0], port));
     let listener = tokio::net::TcpListener::bind(address).await.expect("bind port");
     tracing::info!(%address, "api listening");

@@ -15,7 +15,7 @@ fn changes_state(method: &Method) -> bool {
 /// is absent) is not `APP_URL` or in `CORS_ALLOWED_ORIGINS`. This is the real
 /// CSRF control. CORS alone is not access control.
 pub async fn origin_guard(State(state): State<AppState>, request: Request, next: Next) -> Response {
-    if !changes_state(request.method()) {
+    if !changes_state(request.method()) || request.uri().path().starts_with("/api/cron/") {
         return next.run(request).await;
     }
     let headers = request.headers();

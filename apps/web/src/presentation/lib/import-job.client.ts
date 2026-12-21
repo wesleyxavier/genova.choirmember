@@ -16,7 +16,7 @@ import {
   saveSongApi,
   uploadSongFileApi,
 } from "./api-client";
-import { convertAudioToOpusInBrowser } from "./audio-opus.client";
+import { convertAudioToM4aInBrowser } from "./audio-m4a.client";
 
 const staging = new IndexedDbImportStaging();
 
@@ -77,7 +77,7 @@ export function runImportJob(
     uploadFile: async (input) => {
       await uploadSongFileApi(input);
     },
-    convertAudio: (file, label) => convertAudioToOpusInBrowser(file, label),
+    convertAudio: (file, label) => convertAudioToM4aInBrowser(file, label),
     onChange: (next) => {
       saveImportJob(next);
       onChange(next);

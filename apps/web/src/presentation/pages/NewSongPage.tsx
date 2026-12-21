@@ -28,7 +28,7 @@ import {
   saveSongApi,
   uploadSongFileApi,
 } from "@/presentation/lib/api-client";
-import { convertAudioToOpusInBrowser } from "@/presentation/lib/audio-opus.client";
+import { convertAudioToM4aInBrowser } from "@/presentation/lib/audio-m4a.client";
 import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
 import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
@@ -222,7 +222,7 @@ function NewSongContent() {
           });
         } else if (item.label && item.label !== "PDF") {
           setSavingStatus(t.library.convertingOpus);
-          const converted = await convertAudioToOpusInBrowser(item.file, item.label);
+          const converted = await convertAudioToM4aInBrowser(item.file, item.label);
           setSavingStatus(null);
           await uploadSongFileApi({
             durationSec: converted.durationSec,

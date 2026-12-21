@@ -6,7 +6,7 @@ export class DomainError extends Error {
 }
 
 export class FileLimitError extends DomainError {
-  constructor(message = "PDF must be at most 10 MB.") {
+  constructor(message = "File must be at most 4.5 MB.") {
     super(message);
     this.name = "FileLimitError";
   }
