@@ -185,6 +185,7 @@ describe("HttpNoticeRepository", () => {
     fetchFn.mockImplementation(async () => jsonResponse({ notices: [noticeFixture()] }));
     const results = await collect(new HttpNoticeRepository(deps).list());
     expect(results[0].data[0].text).toBe("Ensaio quinta");
+    expect(fetchFn).toHaveBeenCalledWith("/api/notices", { cache: "no-store" });
     expect(await getSnapshot("conductor:notices:")).toBeDefined();
   });
 
@@ -225,5 +226,26 @@ describe("HttpChoirRepository", () => {
     expect(choir.name).toBe("Novo");
     expect(fetchFn.mock.calls[0][0]).toBe("/api/choir");
     expect(fetchFn.mock.calls[0][1]?.method).toBe("POST");
+  });
+});
+
+describe("guard: HTTP cache (Q11)", () => {
+  it("every read repository calls fetch with cache: no-store", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async (input) => {
+      const url = String(input);
+      if (url.includes("songs")) return jsonResponse({ songs: [] });
+      if (url.includes("presentations")) return jsonResponse({ presentations: [] });
+      if (url.includes("notices")) return jsonResponse({ notices: [] });
+      return jsonResponse({ choir: choirFixture() });
+    });
+
+    await collect(new HttpSongRepository(deps).list());
+    await collect(new HttpPresentationRepository(deps).list());
+    await collect(new HttpNoticeRepository(deps).list());
+    await collect(new HttpChoirRepository(deps).get());
+
+    expect(fetchFn).toHaveBeenCalledTimes(4);
+    for (const call of fetchFn.mock.calls) expect(call[1]).toEqual({ cache: "no-store" });
   });
 });

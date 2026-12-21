@@ -139,36 +139,38 @@
 
 ## 4. Migração das telas (um grupo por commit)
 
+> **Feito (2026-12-21), grupos 4 a 7 juntos (o usuário pediu só a PR, sem pausas entre grupos):** hooks `useSwr` e `useCatalog` (leitura cache e depois rede, `loading` só no primeiro acesso, `mutate` para gravações), todas as telas migradas, `WelcomePage` e `import-job.client.ts` incluídos. Gravações: `api-client.ts` chama `publishCatalogChange` depois que a API confirma; o publicador (`infrastructure/cache/catalog-sync.ts`) atualiza os snapshots da visão regente sem renovar `savedAt` (Q22) e avisa as telas montadas, sem `GET`. **Interpretação minha da Q20, a confirmar na revisão:** em atualizações a gravação usa os campos que o regente enviou; em criação (id e valores padrão), lixeira (`deleteAt`) e arquivos (chave de armazenamento e tamanho) a API é a única fonte do dado e o app usa a entidade devolvida. `logout` e sessão expirada não limpam o cache (teste `session-cache-isolation.spec.ts`). O cache `choirmember_v3_cache_*` foi removido do `api-client.ts` e apagado no start (`removeLegacyCache`).
+
 > Em cada grupo: trocar `fetch*` e `setLoading` por um hook que consome o gerador; mostrar o skeleton só sem cache; manter busca, filtros e navegação funcionando durante a barra; escrever o teste de componente e o E2E do grupo. Depende das respostas de Q2, Q12 e Q14.
 
-- [ ] 4.1 **Início: `apps/web/src/presentation/hooks/use-home-data.ts` e `HomeScreen.tsx`**
+- [x] 4.1 **Início: `apps/web/src/presentation/hooks/use-home-data.ts` e `HomeScreen.tsx`**
   - **Contexto:** coral, apresentações, músicas, avisos. `fetchStorageUsage` continua direto. Tratar `registerHomeVisit` conforme Q14.
   - **Done:** teste do hook cobre cache e depois rede; Início abre com cache e barra.
 - [ ] 4.1.X **Commit + push do grupo 4.1** (com autorização).
 
-- [ ] 4.2 **Repertório: `RepertoireScreen.tsx`**
+- [x] 4.2 **Repertório: `RepertoireScreen.tsx`**
   - **Done:** idem 4.1.
 - [ ] 4.2.X **Commit + push do grupo 4.2** (com autorização).
 
-- [ ] 4.3 **Biblioteca e Nova música: `LibraryPage.tsx` e `NewSongPage.tsx`**
+- [x] 4.3 **Biblioteca e Nova música: `LibraryPage.tsx` e `NewSongPage.tsx`**
   - **Done:** idem 4.1; busca e filtros funcionam durante a barra.
 - [ ] 4.3.X **Commit + push do grupo 4.3** (com autorização).
 
-- [ ] 4.4 **Apresentações e Detalhe de apresentação: `PresentationsPage.tsx` e `PresentationDetailPage.tsx`**
+- [x] 4.4 **Apresentações e Detalhe de apresentação: `PresentationsPage.tsx` e `PresentationDetailPage.tsx`**
   - **Done:** idem 4.1.
 - [ ] 4.4.X **Commit + push do grupo 4.4** (com autorização).
 
-- [ ] 4.5 **Detalhe de música: `SongDetailPage.tsx`**
+- [x] 4.5 **Detalhe de música: `SongDetailPage.tsx`**
   - **Contexto:** item que sumiu do servidor mostra "não encontrado" (Q9).
   - **Done:** idem 4.1 e cenário UC-03 do detalhe.
 - [ ] 4.5.X **Commit + push do grupo 4.5** (com autorização).
 
-- [ ] 4.6 **Lixeira e Avisos: `TrashPage.tsx` e `NoticesPage.tsx`**
+- [x] 4.6 **Lixeira e Avisos: `TrashPage.tsx` e `NoticesPage.tsx`**
   - **Contexto:** lixeira usa `trashOnly`; avisos usam o repositório novo.
   - **Done:** idem 4.1.
 - [ ] 4.6.X **Commit + push do grupo 4.6** (com autorização).
 
-- [ ] 4.7 **Gerenciar, Configurações e Menu do perfil: `ManageScreen.tsx`, `SettingsScreen.tsx` e `ProfileMenu.tsx`**
+- [x] 4.7 **Gerenciar, Configurações e Menu do perfil: `ManageScreen.tsx`, `SettingsScreen.tsx` e `ProfileMenu.tsx`**
   - **Contexto:** Configurações lê músicas com `includeTrash`; o `ProfileMenu` lê o coral dentro do header.
   - **Done:** idem 4.1.
 - [ ] 4.7.X **Commit + push do grupo 4.7** (com autorização).
@@ -179,12 +181,12 @@
 
 > Q1 decidida: grava no cache o dado que o regente já tem, sem `GET` depois. Depende de Q17 e Q22.
 
-- [ ] 5.1 **Atualizar os snapshots depois de gravações confirmadas**
+- [x] 5.1 **Atualizar os snapshots depois de gravações confirmadas**
   - **O que mudar:** criar os use cases de gravação que chamam a API (`POST /api/songs`, `PATCH /api/songs/{id}` com `restore`, `DELETE /api/songs/{id}`, `POST /api/trash/purge`, `POST /api/presentations`, `DELETE /api/presentations?id=`, `POST /api/notices`, `POST /api/choir`) e, depois da confirmação da API, gravam no IndexedDB, nos snapshots afetados, o dado que o regente já tem no navegador (sem `GET` depois e sem usar o item devolvido); notificar as telas montadas.
   - **Contexto:** `design.md` Q1 e Q17; spec `swr-cached-reads` ("Gravações refletem na lista").
   - **Done:** testes Frontend Unit do UC-05 passam; falha, 401 e rede mantêm o snapshot antigo e o formulário.
 
-- [ ] 5.2 **Trocar as chamadas de gravação das telas e de `ThemeOrganizerSection` pelos use cases novos**
+- [x] 5.2 **Trocar as chamadas de gravação das telas e de `ThemeOrganizerSection` pelos use cases novos**
   - **Done:** `rtk grep "saveSongApi\|savePresentationApi\|softDeleteSongApi\|restoreSongApi" apps/web/src` não aponta mais para telas.
 
 - [ ] 5.X **Commit + push do grupo 5** (com autorização).
@@ -193,12 +195,12 @@
 
 ## 6. Sessão e visões
 
-- [ ] 6.1 **Garantir que logout e sessão expirada não apaguem o cache**
+- [x] 6.1 **Garantir que logout e sessão expirada não apaguem o cache**
   - **O que fazer:** não chamar limpeza nenhuma em `logout` (`use-user-role.ts`), `sessionExpired` nem `onLoggedOut` de `SessionLifecycle.tsx`. `clearAllSnapshots()` fica só como utilitário de teste e manutenção.
   - **Contexto:** `design.md` D8 (decisão do usuário); UC-06.
   - **Done:** testes Frontend Unit do UC-06 confirmam que os snapshots permanecem.
 
-- [ ] 6.2 **Garantir a visão na chave do snapshot**
+- [x] 6.2 **Garantir a visão na chave do snapshot**
   - **O que mudar:** o repositório lê o modo atual da sessão e monta a chave (`conductor` ou `chorister`) conforme Q10.
   - **Done:** teste: snapshot da visão regente não atende a visão coralista; revalidar uma visão não altera a outra.
 
@@ -208,16 +210,16 @@
 
 ## 7. Limpeza e migração do localStorage
 
-- [ ] 7.1 **Apagar as chaves `choirmember_v3_cache_*` no primeiro start**
+- [x] 7.1 **Apagar as chaves `choirmember_v3_cache_*` no primeiro start**
   - **O que criar:** função de limpeza única, chamada na inicialização do app, que remove só as chaves com esse prefixo e ignora erro de localStorage.
   - **Contexto:** `design.md` D6; UC-07.
   - **Done:** testes do UC-07 (só o prefixo é removido; erro é ignorado).
 
-- [ ] 7.2 **Remover o cache em localStorage de `apps/web/src/presentation/lib/api-client.ts`**
+- [x] 7.2 **Remover o cache em localStorage de `apps/web/src/presentation/lib/api-client.ts`**
   - **O que mudar:** remover `readCache`, `writeCache`, `CACHE_PREFIX`, `fetchJsonWithOfflineFallback`, `fetchChoir`, `fetchPresentations`, `fetchSongs`, `fetchNotices`; manter mutações, arquivos, importação e `fetchStorageUsage`.
   - **Done:** `rtk grep "choirmember_v3_cache_\|fetchSongs\|fetchPresentations\|fetchChoir\|fetchNotices" apps/web/src` só acha o código de limpeza do 7.1; `npm run typecheck` verde.
 
-- [ ] 7.3 **Remover o código morto dos repositórios `IndexedDb*` antigos, se decidido em Q6**
+- [x] 7.3 **Remover o código morto dos repositórios `IndexedDb*` antigos, se decidido em Q6**
   - **Done:** nenhum import dos repositórios removidos; testes verdes.
 
 - [ ] 7.X **Commit + push do grupo 7** (com autorização).
@@ -226,7 +228,7 @@
 
 ## 8. Testes
 
-- [ ] 8.1 **Rodar todos os testes unitários**
+- [x] 8.1 **Rodar todos os testes unitários**
   - **Comando:** `rtk npm run test` (em `apps/web/`) e `rtk npm run typecheck`
   - **Done:** saída verde, sem testes ignorados novos.
 
@@ -235,7 +237,7 @@
   - **Contexto:** `AGENTS.md`: E2E cobrindo no mínimo 80% dos casos de uso.
   - **Done:** `rtk npm run test:e2e` verde; tabela de cobertura dos 7 UCs anotada no PR.
 
-- [ ] 8.3 **Teste guarda do cache HTTP**
+- [x] 8.3 **Teste guarda do cache HTTP**
   - **O que criar:** teste que falha se um repositório de leitura chamar `fetch` sem `cache: "no-store"` e teste que confirma `NetworkOnly` em `/api/*` em `runtime-caching.spec.ts`.
   - **Done:** testes verdes.
 

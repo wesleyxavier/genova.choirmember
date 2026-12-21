@@ -4,7 +4,7 @@ import type { IChoirRepository } from "@/domain/interfaces/ichoir.repository";
 import type { INoticeRepository } from "@/domain/interfaces/inotice.repository";
 import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
 import type { ISongRepository, SongListOptions } from "@/domain/interfaces/isong.repository";
-import { type CombinedData, combineSwr, withFallback } from "@/application/swr/combine-swr";
+import { combineSwr, withFallback } from "@/application/swr/combine-swr";
 
 type ListName = "presentations" | "songs" | "notices";
 
@@ -16,19 +16,18 @@ export interface CatalogRequest {
   songs?: boolean | SongListOptions;
   notices?: boolean;
   /** Lists that may fail without failing the screen: they fall back to an empty list. */
-  optional?: ListName[];
+  optional?: readonly ListName[];
 }
 
-type Has<R, K extends keyof R> = R[K] extends false | undefined ? never : R[K] extends boolean | object ? K : never;
-
-export type CatalogResult<R extends CatalogRequest> = (Has<R, "choir"> extends never ? unknown : { choir: Choir }) &
-  (Has<R, "presentations"> extends never ? unknown : { presentations: Presentation[] }) &
-  (Has<R, "songs"> extends never ? unknown : { songs: Song[] }) &
-  (Has<R, "notices"> extends never ? unknown : { notices: Notice[] });
+/** The answer has one key for each key the request asks for. */
+export type CatalogResult<R extends CatalogRequest> = (R extends { choir: true } ? { choir: Choir } : unknown) &
+  (R extends { presentations: true } ? { presentations: Presentation[] } : unknown) &
+  (R extends { songs: true | SongListOptions } ? { songs: Song[] } : unknown) &
+  (R extends { notices: true } ? { notices: Notice[] } : unknown);
 
 /**
  * Reads the data of a screen: cache first, then the network. Every screen that used
- * `fetchChoir`, `fetchPresentations`, `fetchSongs` and `fetchNotices` goes through here.
+ * It replaces the old per-screen reads of the choir, presentations, songs and notices.
  */
 export class LoadCatalogUseCase {
   constructor(
@@ -38,7 +37,7 @@ export class LoadCatalogUseCase {
     private readonly noticeRepo: INoticeRepository
   ) {}
 
-  execute<R extends CatalogRequest>(request: R): SwrStream<CatalogResult<R>> {
+  execute<const R extends CatalogRequest>(request: R): SwrStream<CatalogResult<R>> {
     const optional = new Set<ListName>(request.optional ?? []);
     const streams: Record<string, SwrStream<unknown>> = {};
 
@@ -61,4 +60,3 @@ export class LoadCatalogUseCase {
   }
 }
 
-export type { CombinedData };

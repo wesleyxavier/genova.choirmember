@@ -1,6 +1,6 @@
 
 import Link from "@/presentation/components/atoms/AppLink";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import {
   Archive,
   Calendar,
@@ -10,14 +10,13 @@ import {
   Plus,
   RotateCcw,
 } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Presentation, Song } from "@/domain/entities/choir";
 import { listPresentationDates } from "@/domain/services/home.service";
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchPresentations,
-  fetchSongs,
   savePresentationApi,
   saveSongApi,
 } from "@/presentation/lib/api-client";
@@ -31,6 +30,8 @@ import {
 import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
 import { PresentationFormModal } from "@/presentation/components/organisms/PresentationFormModal";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
+
+const PRESENTATIONS_REQUEST = { presentations: true, songs: true, optional: ["songs"] } as const;
 
 type PresFilter = "all" | "preparacao" | "publicada" | "realizada" | "arquivada";
 
@@ -50,11 +51,18 @@ function PresentationsContent() {
   const { t } = useI18n();
   const today = localToday();
   const [role, toggleRole] = useUserRole();
-  const [presentations, setPresentations] = useState<Presentation[]>([]);
-  const [songs, setSongs] = useState<Song[]>([]);
+  const { state, reload } = useCatalog(PRESENTATIONS_REQUEST);
+  const presentations = useMemo<Presentation[]>(
+    () => (state.status === "ready" ? state.data.presentations : []),
+    [state]
+  );
+  const songs = useMemo<Song[]>(
+    () => (state.status === "ready" ? state.data.songs.filter((s) => !s.deleteAt) : []),
+    [state]
+  );
   const [filter, setFilter] = useState<PresFilter>("all");
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
@@ -66,27 +74,6 @@ function PresentationsContent() {
   const [looseFrom, setLooseFrom] = useState("");
   const [looseUntil, setLooseUntil] = useState("");
   const [releasingLoose, setReleasingLoose] = useState(false);
-
-  const loadData = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [presRes, songsRes] = await Promise.all([
-        fetchPresentations(),
-        fetchSongs().catch(() => ({ songs: [] as Song[], fromCache: false })),
-      ]);
-      setPresentations(presRes.presentations);
-      setSongs(songsRes.songs.filter((s) => !s.deleteAt));
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription]);
-
-  useEffect(() => {
-    void loadData();
-  }, [loadData]);
 
   const filtered = useMemo(() => {
     if (filter === "all") return presentations;
@@ -151,7 +138,6 @@ function PresentationsContent() {
         songs: p.songs ?? [],
         dates: listPresentationDates(p),
       });
-      await loadData();
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -170,7 +156,6 @@ function PresentationsContent() {
         status: isArchived ? "preparacao" : "arquivada",
         published: false,
       });
-      await loadData();
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -202,7 +187,6 @@ function PresentationsContent() {
       setSelectedLooseSongId("");
       setLooseFrom("");
       setLooseUntil("");
-      await loadData();
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
     } catch {
       setFeedback({ type: "error", message: t.manage.feedbackError });
@@ -221,7 +205,6 @@ function PresentationsContent() {
         activeFrom: null,
         activeUntil: null,
       });
-      await loadData();
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
     } catch {
       setFeedback({ type: "error", message: t.manage.feedbackError });
@@ -312,7 +295,7 @@ function PresentationsContent() {
         {loading && <ListSkeleton count={3} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadData()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && filtered.length === 0 && (
@@ -526,9 +509,7 @@ function PresentationsContent() {
           onClose={() => setModalOpen(false)}
           onSaved={() => {
             setModalOpen(false);
-            void loadData().then(() =>
-              setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved })
-            );
+            setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved });
           }}
           onError={(message) => setFeedback({ type: "error", message })}
         />

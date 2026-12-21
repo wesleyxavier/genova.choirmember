@@ -1,5 +1,5 @@
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "@/presentation/hooks/use-router";
 import { useAuthSession } from "@/presentation/hooks/use-user-role";
 import type { Presentation, Song } from "@/domain/entities/choir";
@@ -9,10 +9,7 @@ import {
   normalizeSearchText,
 } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
-import {
-  fetchPresentations,
-  fetchSongs,
-} from "@/presentation/lib/api-client";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import {
   CollectionEmptyState,
   ListErrorState,
@@ -25,54 +22,50 @@ import { SongViewerModal } from "../molecules/SongViewerModal";
 import { markSongOpened } from "@/presentation/lib/song-news.client";
 import { AppHeader } from "./AppHeader";
 
+const REPERTOIRE_REQUEST = { presentations: true, songs: true } as const;
+
 export function RepertoireScreen() {
   const { t } = useI18n();
   const router = useRouter();
   const { mode: role, toggleRole, verified, authenticated } = useAuthSession();
-  const [presentations, setPresentations] = useState<Presentation[]>([]);
-  const [songs, setSongs] = useState<Song[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const canLoad = verified && (authenticated || !navigator.onLine);
+  const { state, reload } = useCatalog(REPERTOIRE_REQUEST, canLoad);
   const [search, setSearch] = useState("");
   const [selectedPresentationId, setSelectedPresentationId] = useState<string>("all");
   const [seenSongs, setSeenSongs] = useState<Record<string, boolean>>({});
   const [viewingSong, setViewingSong] = useState<Song | null>(null);
+  const openedRequested = useRef(false);
 
-  const loadData = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [presRes, songsRes] = await Promise.all([
-        fetchPresentations(),
-        fetchSongs(),
-      ]);
-      const publishedPresentations = presRes.presentations.filter(
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
+  const data = state.status === "ready" ? state.data : null;
+  const presentations = useMemo<Presentation[]>(
+    () =>
+      (data?.presentations ?? []).filter(
         (p) => p.published !== false && p.status !== "arquivada" && p.status !== "preparacao"
-      );
-      const publishedSongs = songsRes.songs.filter((s) => s.published);
-      setPresentations(publishedPresentations);
-      setSongs(publishedSongs);
-      const requestedId = new URLSearchParams(window.location.search).get("musica");
-      const requested = publishedSongs.find((s) => s.id === requestedId);
-      if (requested) {
-        markSongOpened(requested.id);
-        setViewingSong(requested);
-      }
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription]);
+      ),
+    [data?.presentations]
+  );
+  const songs = useMemo<Song[]>(() => (data?.songs ?? []).filter((s) => s.published), [data?.songs]);
 
   useEffect(() => {
     if (!verified) return;
     if (!authenticated && navigator.onLine) {
       router.replace("/entrar?next=%2Frepertorio");
-      return;
     }
-    void loadData();
-  }, [verified, authenticated, router, loadData]);
+  }, [verified, authenticated, router]);
+
+  // The link `?musica=` opens the viewer once, on the first answer that has the song.
+  useEffect(() => {
+    if (openedRequested.current || !data) return;
+    const requestedId = new URLSearchParams(window.location.search).get("musica");
+    const requested = songs.find((s) => s.id === requestedId);
+    if (requested) {
+      openedRequested.current = true;
+      markSongOpened(requested.id);
+      setViewingSong(requested);
+    }
+  }, [data, songs]);
 
   const filteredSongs = useMemo(() => {
     const q = normalizeSearchText(search);
@@ -116,7 +109,7 @@ export function RepertoireScreen() {
         {loading && <ListSkeleton count={4} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadData()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && songs.length === 0 && (

@@ -1,12 +1,12 @@
 
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { RotateCcw, Trash2 } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Song } from "@/domain/entities/choir";
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchSongs,
   purgeTrashApi,
   restoreSongApi,
 } from "@/presentation/lib/api-client";
@@ -20,49 +20,37 @@ import {
 import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
 
+const TRASH_REQUEST = { songs: { trashOnly: true } } as const;
+
 function TrashContent() {
   const { t } = useI18n();
   const [role, toggleRole] = useUserRole();
-  const [songs, setSongs] = useState<Song[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const { state, reload } = useCatalog(TRASH_REQUEST);
+  const songs = useMemo<Song[]>(() => (state.status === "ready" ? state.data.songs : []), [state]);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
   const [busy, setBusy] = useState(false);
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
   } | null>(null);
 
-  const loadTrash = useCallback(async (runOpportunisticPurge = false) => {
-    setLoading(true);
-    setError(null);
-    try {
-      if (runOpportunisticPurge) {
-        const purged = await purgeTrashApi({ purgeExpired: true }).catch(() => {
-          setFeedback({ type: "error", message: t.trash.purgeError });
-          return { purgedCount: 0 };
-        });
+  // Opens with the cache. The expired songs are purged in parallel, once, and the purge removes them from the screen.
+  const purgedOnce = useRef(false);
+  useEffect(() => {
+    if (purgedOnce.current) return;
+    purgedOnce.current = true;
+    void purgeTrashApi({ purgeExpired: true })
+      .then((purged) => {
         if (purged.purgedCount > 0) {
           setFeedback({
             type: "success",
-            message: t.trash.purgedFeedback.replace(
-              "{count}",
-              String(purged.purgedCount)
-            ),
+            message: t.trash.purgedFeedback.replace("{count}", String(purged.purgedCount)),
           });
         }
-      }
-      const res = await fetchSongs({ trashOnly: true });
-      setSongs(res.songs);
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription, t.trash.purgedFeedback, t.trash.purgeError]);
-
-  useEffect(() => {
-    void loadTrash(true);
-  }, [loadTrash]);
+      })
+      .catch(() => setFeedback({ type: "error", message: t.trash.purgeError }));
+  }, [t.trash.purgedFeedback, t.trash.purgeError]);
 
   function getDaysRemaining(deleteAt?: string | null): number {
     if (!deleteAt) return 30;
@@ -74,7 +62,6 @@ function TrashContent() {
     setBusy(true);
     try {
       await restoreSongApi(song.id);
-      await loadTrash(false);
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -98,7 +85,6 @@ function TrashContent() {
     setBusy(true);
     try {
       await purgeTrashApi({ ids: [song.id] });
-      await loadTrash(false);
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -123,7 +109,6 @@ function TrashContent() {
     setBusy(true);
     try {
       await purgeTrashApi({ ids: songs.map((s) => s.id) });
-      await loadTrash(false);
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -174,7 +159,7 @@ function TrashContent() {
         {loading && <ListSkeleton count={3} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadTrash(false)} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && songs.length === 0 && (

@@ -1,5 +1,5 @@
 import type { SnapshotView } from "@/domain/entities/swr-result";
-import { STORES, idbClear, idbGet, idbPut, openChoirDb } from "./indexeddb-client";
+import { STORES, idbClear, idbGet, idbGetAll, idbPut, openChoirDb } from "./indexeddb-client";
 
 export type { SnapshotView } from "@/domain/entities/swr-result";
 
@@ -46,6 +46,51 @@ export async function touchSnapshot(key: string, now: number = Date.now()): Prom
 /** Zeroes the timestamp so the next read revalidates. The data stays for the screen. */
 export async function invalidateSnapshot(key: string): Promise<void> {
   await updateSavedAt(key, 0);
+}
+
+/** Every snapshot of the device (the list is small: one record per query). */
+export async function listSnapshots(): Promise<Snapshot[]> {
+  return idbGetAll<Snapshot>(STORES.SNAPSHOTS);
+}
+
+/** Splits `<view>:<resource>:<params>`. Returns null for a key of another shape. */
+export function parseSnapshotKey(
+  key: string
+): { view: SnapshotView; resource: string; params: Record<string, string> } | null {
+  const first = key.indexOf(":");
+  const second = key.indexOf(":", first + 1);
+  if (first < 0 || second < 0) return null;
+  const view = key.slice(0, first);
+  if (view !== "conductor" && view !== "chorister") return null;
+  const params: Record<string, string> = {};
+  for (const pair of key.slice(second + 1).split("&")) {
+    if (!pair) continue;
+    const [name, value = ""] = pair.split("=");
+    params[name] = value;
+  }
+  return { view, resource: key.slice(first + 1, second), params };
+}
+
+/**
+ * Replaces the data of a snapshot and keeps its `savedAt`. A local write does not renew the
+ * timestamp (Q22): the next revalidation corrects what the API calculates. Missing snapshots stay missing.
+ */
+export async function patchSnapshotData<T>(key: string, transform: (data: T) => T): Promise<void> {
+  const db = await openChoirDb();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(STORES.SNAPSHOTS, "readwrite");
+    const store = tx.objectStore(STORES.SNAPSHOTS);
+    const read = store.get(key);
+    read.onsuccess = () => {
+      const current = read.result as Snapshot<T> | undefined;
+      if (!current) return;
+      const next = transform(current.data);
+      if (next !== current.data) store.put({ ...current, data: next });
+    };
+    tx.oncomplete = () => resolve();
+    tx.onerror = () => reject(tx.error);
+    tx.onabort = () => reject(tx.error ?? new Error("Snapshot transaction aborted"));
+  });
 }
 
 export async function clearAllSnapshots(): Promise<void> {

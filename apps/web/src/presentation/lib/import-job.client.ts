@@ -1,4 +1,6 @@
 
+import { readLatest } from "@/application/swr/combine-swr";
+import { presentationRepository, songRepository } from "@/di/container";
 import {
   RunImportJobUseCase,
   type RunImportJobResult,
@@ -9,8 +11,6 @@ import type { StandardHierarchyTree } from "@/domain/services/folder-hierarchy-p
 import { normalizeSearchText } from "@/domain/services/song.service";
 import { IndexedDbImportStaging } from "@/infrastructure/db/indexeddb-import-staging";
 import {
-  fetchPresentations,
-  fetchSongs,
   saveImportJob,
   savePresentationApi,
   saveSongApi,
@@ -25,7 +25,7 @@ export async function createLocalImportJob(
   tree: StandardHierarchyTree,
   options: { status: ImportJobRecord["status"]; presentationName?: string }
 ): Promise<string> {
-  const { songs } = await fetchSongs();
+  const songs = await readLatest(songRepository.list());
   const { job, files } = buildImportJob(tree, {
     jobId: `job-${crypto.randomUUID()}`,
     now: new Date().toISOString(),
@@ -38,7 +38,7 @@ export async function createLocalImportJob(
 }
 
 async function resolvePresentationId(name: string): Promise<string> {
-  const { presentations } = await fetchPresentations();
+  const presentations = await readLatest(presentationRepository.list());
   const wanted = normalizeSearchText(name);
   const existing = presentations.find((p) => normalizeSearchText(p.name) === wanted);
   if (existing) return existing.id;
@@ -51,12 +51,12 @@ export function runImportJob(
 ): Promise<RunImportJobResult> {
   return new RunImportJobUseCase({
     staging,
-    listSongs: async () => (await fetchSongs()).songs,
+    listSongs: () => readLatest(songRepository.list()),
     createSong: (title) =>
       saveSongApi({ title, presentationId: "", published: true, status: "ativa" }),
     resolvePresentationId,
     linkSongsToPresentation: async (presentationId, songIds) => {
-      const { presentations } = await fetchPresentations();
+      const presentations = await readLatest(presentationRepository.list());
       const target = presentations.find((p) => p.id === presentationId);
       if (!target) return;
       const existingRefs = [...(target.songs ?? [])];

@@ -1,14 +1,13 @@
 
 import { ArrowDown, ArrowUp, KeyRound, Plus, Trash2, Volume2 } from "lucide-react";
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Choir, ChoirVoice, Song } from "@/domain/entities/choir";
 import type { Locale } from "@/i18n/types";
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchChoir,
-  fetchSongs,
   updateChoirProfile,
 } from "@/presentation/lib/api-client";
 import { FeedbackBanner } from "../molecules/FeedbackBanner";
@@ -26,62 +25,52 @@ const LOCALE_LABELS: Record<Locale, string> = {
 
 const FIXED_CATEGORIES = ["Todos", "Playback", "Partitura", "Letra", "Outros"];
 
+const SETTINGS_REQUEST = {
+  choir: true,
+  songs: { includeTrash: true },
+  optional: ["songs"],
+} as const;
+
 export function SettingsScreen() {
   const { t, locale, setLocale } = useI18n();
   const [role, toggleRole] = useUserRole();
-  const [choir, setChoir] = useState<Choir | null>(null);
-  const [songs, setSongs] = useState<Song[]>([]);
+  const { state, reload } = useCatalog(SETTINGS_REQUEST);
+  const choir: Choir | null = state.status === "ready" ? state.data.choir : null;
+  const songs = useMemo<Song[]>(() => (state.status === "ready" ? state.data.songs : []), [state]);
   const [choirName, setChoirName] = useState("");
   const [regenteName, setRegenteName] = useState("");
   const [voices, setVoices] = useState<ChoirVoice[]>([]);
   const [newVoiceName, setNewVoiceName] = useState("");
   const [newVoiceAbbr, setNewVoiceAbbr] = useState("");
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
   const [saving, setSaving] = useState(false);
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
   } | null>(null);
 
-  const loadAll = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [choirRes, songsRes] = await Promise.all([
-        fetchChoir(),
-        fetchSongs({ includeTrash: true }).catch(() => ({ songs: [] as Song[] })),
-      ]);
-      setChoir(choirRes.choir);
-      setChoirName(choirRes.choir.name);
-      setRegenteName(choirRes.choir.regenteName ?? "");
-      setVoices(
-        [...(choirRes.choir.voices ?? [])].sort((a, b) => a.order - b.order)
-      );
-      setSongs(songsRes.songs);
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription]);
-
+  // The form takes the choir once. Later answers never overwrite what the conductor typed.
+  const formFilled = useRef(false);
   useEffect(() => {
-    void loadAll();
-  }, [loadAll]);
+    if (!choir || formFilled.current) return;
+    formFilled.current = true;
+    setChoirName(choir.name);
+    setRegenteName(choir.regenteName ?? "");
+    setVoices([...(choir.voices ?? [])].sort((a, b) => a.order - b.order));
+  }, [choir]);
 
   async function saveChoirAndVoices(nextVoices: ChoirVoice[] = voices) {
     setSaving(true);
     setFeedback(null);
     try {
-      const updated = await updateChoirProfile({
+      await updateChoirProfile({
         choirId: choir?.id,
         name: choirName.trim() || choir?.name,
         regenteName: regenteName.trim(),
         voices: nextVoices,
       });
-      setChoir(updated);
-      setVoices([...(updated.voices ?? [])].sort((a, b) => a.order - b.order));
+      setVoices([...nextVoices].sort((a, b) => a.order - b.order));
       setFeedback({ type: "success", message: t.settingsV3.choirSaved });
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
@@ -181,7 +170,7 @@ export function SettingsScreen() {
         {loading && <ListSkeleton count={4} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadAll()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && (

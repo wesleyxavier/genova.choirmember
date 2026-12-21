@@ -32,6 +32,11 @@ function write(state: NewsState): void {
   }
 }
 
+/** Reads the saved news state without registering a visit (used while the screen shows the cache). */
+export function readNewsState(): NewsState {
+  return read();
+}
+
 export function registerHomeVisit(songs: Song[]): NewsState {
   const next = registerVisit(read(), songs, new Date().toISOString());
   write(next);
