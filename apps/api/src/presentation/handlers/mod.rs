@@ -1,6 +1,7 @@
 pub mod auth;
 pub mod catalog_common;
 pub mod choir;
+pub mod cron;
 pub mod notices;
 pub mod presentations;
 pub mod songs;

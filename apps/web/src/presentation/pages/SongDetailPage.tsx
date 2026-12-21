@@ -28,6 +28,7 @@ import { isSupportedSongUploadFile } from "@/domain/services/storage-path.servic
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
+  deleteSongFileApi,
   fetchChoir,
   fetchPresentations,
   fetchSongs,
@@ -36,7 +37,10 @@ import {
   uploadSongFileApi,
 } from "@/presentation/lib/api-client";
 import { SongFileActions } from "@/presentation/components/molecules/SongFileActions";
-import { convertAudioToOpusInBrowser } from "@/presentation/lib/audio-opus.client";
+import {
+  AudioEncodingError,
+  convertAudioToM4aInBrowser,
+} from "@/presentation/lib/audio-m4a.client";
 import { openConfirmDialog } from "@/presentation/components/molecules/ConfirmDialog";
 import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
 import {
@@ -153,9 +157,44 @@ function SongDetailContent() {
   }
 
   function uploadFailureMessage(err: unknown): string {
-    return err instanceof UnauthorizedSessionError
-      ? t.authPin.sessionExpiredWarning
-      : t.library.uploadError;
+    if (err instanceof UnauthorizedSessionError) {
+      return t.authPin.sessionExpiredWarning;
+    }
+    if (err instanceof AudioEncodingError) {
+      if (err.code === "too_long") {
+        const minutes = err.maxDurationSec ? Math.floor(err.maxDurationSec / 60) : 0;
+        return t.library.audioTooLongError.replace("{minutes}", String(minutes));
+      }
+      if (err.code === "unsupported") {
+        return t.library.audioUnsupportedError;
+      }
+      return t.library.conversionError;
+    }
+    return t.library.uploadError;
+  }
+
+  async function handleDeleteFile(fileId: string) {
+    if (!song) return;
+    const confirmed = await openConfirmDialog({
+      title: t.library.deleteFile,
+      message: t.library.confirmDeleteFile,
+      confirmLabel: t.library.deleteFile,
+      cancelLabel: t.common.cancel,
+      tone: "danger",
+    });
+    if (!confirmed) return;
+    setFeedback(null);
+    try {
+      const updated = await deleteSongFileApi(song.id, fileId);
+      setSong(updated);
+      setFeedback({ type: "success", message: t.library.fileDeleted });
+    } catch (err) {
+      if (err instanceof UnauthorizedSessionError) {
+        setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
+      } else {
+        setFeedback({ type: "error", message: t.manage.feedbackError });
+      }
+    }
   }
 
   async function handlePdfUpload(file: File | undefined) {
@@ -191,16 +230,12 @@ function SongDetailContent() {
     voiceId?: string
   ) {
     if (!file || !song) return;
-    if (file.size > MAX_AUDIO_BYTES) {
-      setFeedback({ type: "error", message: t.library.fileTooLargeError });
-      return;
-    }
 
     setUploadingLabel(label);
     setUploadError(null);
     setFeedback(null);
     try {
-      const converted = await convertAudioToOpusInBrowser(file, label);
+      const converted = await convertAudioToM4aInBrowser(file, label);
       const updated = await uploadSongFileApi({
         durationSec: converted.durationSec,
         songId: song.id,
@@ -233,8 +268,7 @@ function SongDetailContent() {
     const isPdf =
       file.name.trim().toLowerCase().endsWith(".pdf") ||
       file.type === "application/pdf";
-    const maxBytes = isPdf ? MAX_PDF_BYTES : MAX_AUDIO_BYTES;
-    if (file.size > maxBytes) {
+    if (isPdf && file.size > MAX_PDF_BYTES) {
       setUploadError({ label: "Other", message: t.library.fileTooLargeError });
       return;
     }
@@ -255,7 +289,7 @@ function SongDetailContent() {
         setSong(updated);
         setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
       } else {
-        const converted = await convertAudioToOpusInBrowser(file, "Other");
+        const converted = await convertAudioToM4aInBrowser(file, "Other");
         const updated = await uploadSongFileApi({
           durationSec: converted.durationSec,
           songId: song.id,
@@ -486,7 +520,7 @@ function SongDetailContent() {
                         {pdf.fileName} · {formatFileSize(pdf.sizeBytes)}
                         {pdf.version ? ` · v${pdf.version}` : ""}
                       </p>
-                      <SongFileActions file={pdf} />
+                      <SongFileActions file={pdf} onDelete={() => void handleDeleteFile(pdf.id)} />
                     </li>
                   ))}
                 </ul>
@@ -522,7 +556,7 @@ function SongDetailContent() {
                             ? `${file.fileName} · ${formatFileSize(file.sizeBytes)}${file.version ? ` · v${file.version}` : ""}`
                             : t.manage.notUploaded}
                         </p>
-                        {file && <SongFileActions file={file} />}
+                        {file && <SongFileActions file={file} onDelete={() => void handleDeleteFile(file.id)} />}
                         {uploadError?.label === row.label && (
                           <p role="alert" data-testid="song-upload-error" className="mt-1.5 text-xs font-semibold text-[#B71C1C]">
                             {uploadError.message}
@@ -579,7 +613,7 @@ function SongDetailContent() {
                             ? `${file.fileName} · ${formatFileSize(file.sizeBytes)}${file.version ? ` · v${file.version}` : ""}`
                             : t.manage.notUploaded}
                         </p>
-                        {file && <SongFileActions file={file} />}
+                        {file && <SongFileActions file={file} onDelete={() => void handleDeleteFile(file.id)} />}
                         {uploadError?.label === row.label && (
                           <p role="alert" data-testid="song-upload-error" className="mt-1.5 text-xs font-semibold text-[#B71C1C]">
                             {uploadError.message}
@@ -645,7 +679,7 @@ function SongDetailContent() {
                         {other.fileName} · {other.type.toUpperCase()} · {formatFileSize(other.sizeBytes)}
                         {other.version ? ` · v${other.version}` : ""}
                       </p>
-                      <SongFileActions file={other} />
+                      <SongFileActions file={other} onDelete={() => void handleDeleteFile(other.id)} />
                     </li>
                   ))}
                 </ul>

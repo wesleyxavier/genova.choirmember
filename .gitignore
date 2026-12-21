@@ -34,3 +34,5 @@ docs/funcionalidades/
 target/
 .vercel
 .env*
+!.env.example
+

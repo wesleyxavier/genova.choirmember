@@ -14,15 +14,8 @@ use super::middleware::security_headers::security_headers;
 use super::static_files::{api_not_found_response, spa_service};
 use crate::di::AppState;
 
-/// Default body limit for JSON routes. Upload routes override it with
-/// [`upload_body_limit`].
+/// Default body limit for JSON routes. File bytes go straight to Blob storage.
 pub const JSON_BODY_LIMIT: usize = 1024 * 1024;
-/// PDF limit is 10 MB. The extra room covers the multipart envelope.
-pub const UPLOAD_BODY_LIMIT: usize = 10 * 1024 * 1024 + 64 * 1024;
-
-pub fn upload_body_limit() -> DefaultBodyLimit {
-    DefaultBodyLimit::max(UPLOAD_BODY_LIMIT)
-}
 
 fn is_api_path(path: &str) -> bool {
     path == "/api" || path.starts_with("/api/")

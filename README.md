@@ -6,7 +6,7 @@ Feito para o coral da IPB do Jardim Alvorada, mas pensado para atender vários c
 
 > Documentação completa: [docs/PRD.md](docs/PRD.md) · Hierarquia: [docs/hierarquia-coral-jardim-alvorada.md](docs/hierarquia-coral-jardim-alvorada.md) · Casos de uso E2E: [docs/casos-de-uso-e2e-etapa-1.md](docs/casos-de-uso-e2e-etapa-1.md) · Fontes: [docs/fontes-coral.md](docs/fontes-coral.md) · Identidade visual: [docs/design-system.md](docs/design-system.md)
 
-> **Mudança arquivada (2026-12-18).** O app usa MongoDB, e os arquivos (PDF e áudio) são gravados no GridFS, atrás de uma interface de storage. Google Drive e Dropbox ficam desativados por agora. Histórico: [openspec/changes/archive/2026-12-18-fix-seguranca-e-upload-com-fallback/](openspec/changes/archive/2026-12-18-fix-seguranca-e-upload-com-fallback/proposal.md).
+> **Decisão vigente (2026-12-20).** Catálogo em **Supabase PostgreSQL** (`SQLx` + migrations em `apps/api/migrations/`); sessões, rate limit e idempotência no **MongoDB**; arquivos (PDF e áudio AAC `.m4a`, limite único de **4,5 MB**) enviados e baixados direto no **Vercel Blob** privado (`apps/blob-emulator/` em dev local); manutenção via `pg_cron` + `pg_net` (`POST /api/cron/heartbeat` e `POST /api/cron/cleanup`). Histórico e specs: [openspec/changes/direct-blob-upload-and-postgres-catalog/](openspec/changes/direct-blob-upload-and-postgres-catalog/design.md).
 
 ## O que o app faz
 
@@ -70,17 +70,23 @@ cp apps/web/.env.example apps/web/.env.local
 pnpm --filter web dev      # http://localhost:3000
 ```
 
-### Variáveis de ambiente (`apps/web/.env.local`)
+### Variáveis de ambiente (`apps/api` na Vercel e `apps/api/.env.local` local)
 
-| Variável | Para que serve |
-| --- | --- |
-| `MONGODB_URI` | Conexão com o MongoDB (banco e GridFS) |
-| `REGENTE_EMAIL` | E-mail de login da conta do regente (`POST /api/auth/login`) |
-| `REGENTE_PIN` | PIN da conta do regente |
-| `SESSION_SECRET` | Segredo do cookie `httpOnly` de sessão (`iron-session`), com 32 caracteres ou mais |
-| `NEXT_PUBLIC_APP_URL` | URL pública do app, usada nos links de coral e de música |
+| Variável | Onde | Para que serve |
+| --- | --- | --- |
+| `SESSION_SECRET` | Prod + Local | Segredo de sessão (`32+` caracteres) |
+| `MONGODB_URI` | Prod + Local | MongoDB (sessões, rate limit e idempotência) |
+| `CATALOG_STORE` | Prod + Local | `postgres` (padrão quando `DATABASE_URL` está definida), `mongo` ou `memory` |
+| `DATABASE_URL` | Prod + Local | Supabase **Session Pooler (porta `5432`)** ou Postgres local |
+| `FILE_STORE` | Prod + Local | `blob` (Vercel Blob privado), `local` (`apps/blob-emulator/`) ou `memory` |
+| `BLOB_READ_WRITE_TOKEN` | Prod | Token do store privado na Vercel (`store_...`) |
+| `BLOB_EMULATOR_URL` | Local | URL do `apps/blob-emulator/` (ex.: `http://localhost:4010`) |
+| `CRON_SECRET` | Prod + Vault + Local | Segredo Bearer de `POST /api/cron/heartbeat` e `POST /api/cron/cleanup` (`503` se ausente) |
+| `APP_URL` | Prod + Local | URL pública do frontend (`https://...` habilita `Secure` e libera `origin_guard`) |
+| `REGENTE_EMAIL` / `REGENTE_PIN` | Prod + Local | Credenciais do regente |
+| `CORALISTA_EMAIL` / `CORALISTA_PIN` | Opcional | Credenciais do coralista |
 
-Nunca commite `.env`, `.env.local`, `REGENTE_PIN`, `SESSION_SECRET` ou outra credencial.
+Nunca commite `.env`, `.env.local`, `REGENTE_PIN`, `SESSION_SECRET`, `CRON_SECRET`, `BLOB_READ_WRITE_TOKEN` ou `DATABASE_URL`.
 
 ## Testes automatizados (unitários + E2E paralelo com Testcontainers)
 
@@ -108,11 +114,11 @@ O runner [`apps/web/e2e/support/run-e2e.mjs`](apps/web/e2e/support/run-e2e.mjs) 
 - **Link da música é permanente.** Trocar PDF ou áudio cria um novo registro em `arquivos`, mas a URL da música não muda.
 - **Login obrigatório e troca de modo.** O acesso exige sessão autenticada via `/entrar` (`POST /api/auth/login` com `REGENTE_EMAIL` e `REGENTE_PIN`). O rate limit usa `Fly-Client-IP` quando presente (com chave fixa de fallback; ignora `X-Forwarded-For`/`X-Real-IP`) e bloqueia por 1 minuto após 5 erros seguidos. O regente alterna entre modo Regente e modo Coralista sem redigitar PIN (`POST /api/auth/mode`); em modo Coralista, rotas de escrita retornam `403`.
 - **Múltiplas datas e músicas soltas.** Apresentações aceitam múltiplas datas em `dates[]` (mínimo 1) e período ativo opcional (`activeFrom`/`activeUntil`, horário de Brasília até 23:59:59, calculado na leitura sem cron). Músicas com `status: "ativa"` fora de apresentações entram no download automático; músicas `"disponivel"` aparecem em `Repertório > Todas as músicas` sob demanda.
-- **Arquivos privados.** PDF e áudio ficam no GridFS e saem só pelo BFF (`GET /api/files/:key`). Sem sessão retorna `401`; em modo coralista, só arquivos ativos de músicas visíveis.
+- **Arquivos privados (Vercel Blob direto).** Upload em 3 passos (`POST /api/songs/{id}/files/authorize` → `PUT` direto ao bucket → `POST /api/songs/{id}/files/confirm` com `Idempotency-Key`), download por URL assinada (`GET /api/files/{key}/url` com `Range` 206) e exclusão idempotente (`DELETE /api/songs/{id}/files/{fileId}`). Sem sessão retorna `401`; em modo coralista, arquivo bloqueado e chave inexistente respondem `401` igualmente.
 - **Músicas avulsas e vínculos N:N.** Músicas nascem sempre avulsas na Biblioteca e podem ser vinculadas a múltiplas apresentações via `presentation.songs[]`, mantendo acesso de todos os naipes, `Outros` e PDFs para o coralista.
-- **Áudio leve em Opus estéreo.** O painel converte áudios no navegador (Rust/WASM `opus_encoder.wasm`) para Opus estéreo com máximo `96 kbps` (músicas abaixo de `96 kbps` mantêm o kbps original; nunca mono). PDF até 10 MB. Barra de armazenamento de 300 MB.
+- **Áudio leve em AAC-LC `.m4a` estéreo.** O painel converte áudios no navegador (`crates/aac-wasm/` → `apps/web/public/wasm/aac_encoder.wasm`, `rusty_aac` `2.3.1`, 223 KB) para `.m4a` (`audio/mp4`) estéreo entre `32 kbps` e `96 kbps` (nunca mono). Limite único de **4,5 MB** (`4.718.592` bytes) para PDF e áudio. Barra de armazenamento informativa de 300 MB.
 - **Modais do sistema.** Confirmações usam `ConfirmDialogHost` (`openConfirmDialog`) no próprio app, sem `window.confirm`/`alert`/`prompt`.
-- **Lixeira.** Música removida fica 30 dias, com a data de expiração em `deleteAt`. O registro e os arquivos vencidos são apagados quando o regente abre a Lixeira; não há job agendado.
+- **Lixeira e cron de manutenção.** Música removida fica 30 dias (`deleteAt`). O cron diário (`pg_cron` + `pg_net` às `03:00 BRT` / `0 6 * * *` UTC, script em `apps/api/supabase/pg_cron_schedule.sql`) chama `POST /api/cron/heartbeat` (`cron_runs`) e `POST /api/cron/cleanup` (sessões expiradas no MongoDB, lixeira vencida no PostgreSQL + objetos no Blob, e uploads pendentes órfãos > 24 h). Em dev local, use `scripts/run-cron-local.ps1`.
 - **Microfone nunca sai do aparelho** (etapa 2). Pontuação do treino fica local; só o XP do Modo desafio (etapa 4) vai para a conta.
 
 ## Pacote de treino (etapa 2)

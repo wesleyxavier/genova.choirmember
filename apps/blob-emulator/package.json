@@ -1,0 +1,17 @@
+{
+  "name": "blob-emulator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local Vercel Blob API v13 emulator for offline development and E2E testing.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test src/server.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

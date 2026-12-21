@@ -1,6 +1,7 @@
 // @vitest-environment node
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { SONG_FILES_CACHE } from "@/domain/constants/offline.constants";
+import { clearDownloadUrlCache } from "./api-client";
 import { syncChoristerFiles } from "./offline-files.client";
 
 class FakeCache {
@@ -45,6 +46,15 @@ function install(fetchImpl?: (url: string) => Promise<Response>) {
   requested = [];
   const defaultFetch = async (url: string) => {
     if (url.startsWith("/api/songs")) return new Response(JSON.stringify(songsPayload));
+    if (url.endsWith("/url")) {
+      const key = url.replace("/api/files/", "").replace("/url", "");
+      return new Response(
+        JSON.stringify({
+          url: `https://blob.local/blob/${key}?sig=ok`,
+          expiresAt: new Date(Date.now() + 300_000).toISOString(),
+        })
+      );
+    }
     return new Response(`bytes of ${url}`, { status: 200 });
   };
   vi.stubGlobal("window", { caches: {} });
@@ -61,32 +71,24 @@ function install(fetchImpl?: (url: string) => Promise<Response>) {
 
 beforeEach(() => {
   cache = new FakeCache();
+  clearDownloadUrlCache();
 });
 
 afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-describe("syncChoristerFiles (UC-08)", () => {
-  it("saves the active files of the songs in the Cache Storage", async () => {
+describe("syncChoristerFiles (direct Blob URLs)", () => {
+  it("requests signed URLs and saves complete files under synthetic /api/files/:key cache keys", async () => {
     install();
 
     const result = await syncChoristerFiles();
 
     expect(result.quotaExceeded).toBe(false);
     expect([...cache.entries.keys()].sort()).toEqual(["/api/files/aaa", "/api/files/bbb"]);
+    expect(requested).toContain("/api/files/aaa/url");
+    expect(requested).toContain("https://blob.local/blob/aaa?sig=ok");
     expect(SONG_FILES_CACHE).toBe("choir-song-files");
-  });
-
-  it("syncs only files: it never requests pages or presentations", async () => {
-    install();
-
-    await syncChoristerFiles();
-
-    const pageRequests = requested.filter(
-      (url) => !url.startsWith("/api/songs") && !url.startsWith("/api/files/")
-    );
-    expect(pageRequests).toEqual([]);
   });
 
   it("drops saved files of songs that are no longer active", async () => {
@@ -98,12 +100,19 @@ describe("syncChoristerFiles (UC-08)", () => {
     expect(cache.entries.has("/api/files/gone")).toBe(false);
   });
 
-  it("does not store a partial or failed answer", async () => {
-    install(async (url) =>
-      url.startsWith("/api/songs")
-        ? new Response(JSON.stringify(songsPayload))
-        : new Response("partial", { status: 206 })
-    );
+  it("does not store a partial (206) or failed answer", async () => {
+    install(async (url) => {
+      if (url.startsWith("/api/songs")) return new Response(JSON.stringify(songsPayload));
+      if (url.endsWith("/url")) {
+        return new Response(
+          JSON.stringify({
+            url: `https://blob.local/blob/x?sig=ok`,
+            expiresAt: new Date(Date.now() + 300_000).toISOString(),
+          })
+        );
+      }
+      return new Response("partial", { status: 206 });
+    });
 
     await syncChoristerFiles();
 

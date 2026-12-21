@@ -16,6 +16,40 @@ services:
       timeout: 5s
       retries: 12
 
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: choirmember
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d choirmember"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  blob-emulator:
+    build:
+      context: ../apps/blob-emulator
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    volumes:
+      - blob-data:/data
+    ports:
+      - "127.0.0.1:4010:4010"
+    environment:
+      PORT: "4010"
+      BLOB_DATA_DIR: "/data"
+      BLOB_PUBLIC_BASE_URL: "http://localhost:4010"
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4010/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
   app:
     build:
       context: ..
@@ -24,12 +58,21 @@ services:
     depends_on:
       mongo:
         condition: service_healthy
+      postgres:
+        condition: service_healthy
+      blob-emulator:
+        condition: service_healthy
     ports:
       - "3001:8080"
     environment:
       PORT: "8080"
       APP_URL: "http://localhost:3001"
       MONGODB_URI: "mongodb://mongo:27017/choirmember"
+      DATABASE_URL: "${DATABASE_URL:-postgres://postgres:postgres@postgres:5432/choirmember}"
+      CATALOG_STORE: "${CATALOG_STORE:-postgres}"
+      FILE_STORE: "${FILE_STORE:-local}"
+      BLOB_EMULATOR_URL: "${BLOB_EMULATOR_URL:-http://blob-emulator:4010}"
+      CRON_SECRET: "${CRON_SECRET:-local-dev-cron-secret}"
       SESSION_SECRET: "${SESSION_SECRET:?SESSION_SECRET ausente: passe -EnvFile ou defina a variavel}"
       REGENTE_EMAIL: "${REGENTE_EMAIL:-regente@teste.local}"
       REGENTE_PIN: "${REGENTE_PIN:-123456}"
@@ -49,3 +92,5 @@ networks:
 
 volumes:
   mongo-data:
+  postgres-data:
+  blob-data:
