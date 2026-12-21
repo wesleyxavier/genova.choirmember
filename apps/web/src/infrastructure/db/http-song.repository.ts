@@ -1,103 +1,34 @@
-import { apiFetch } from "../http/api-fetch";
 import type { Song } from "@/domain/entities/choir";
-import type { ISongRepository } from "@/domain/interfaces/isong.repository";
-import { IndexedDbSongRepository } from "./indexeddb-song.repository";
+import type { SwrStream } from "@/domain/entities/swr-result";
+import type { ISongRepository, SongListOptions, SongSaveInput } from "@/domain/interfaces/isong.repository";
+import { apiFetch } from "../http/api-fetch";
+import { type HttpCatalogDeps, arrayEnvelope, readCatalog, resolveView, sendJson } from "./http-catalog";
 
 export class HttpSongRepository implements ISongRepository {
-  constructor(
-    private readonly cache: ISongRepository = new IndexedDbSongRepository(),
-    private readonly fetchFn: typeof fetch = apiFetch
-  ) {}
+  private readonly deps: HttpCatalogDeps;
 
-  async listByChoir(choirId: string, onlyPublished = false): Promise<Song[]> {
-    try {
-      const params = new URLSearchParams({
-        choirId,
-        onlyPublished: String(onlyPublished),
-      });
-      const response = await this.fetchFn(`/api/songs?${params.toString()}`, {
-        method: "GET",
-      });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status} listing songs by choir`);
-      }
-      const songs = (await response.json()) as Song[];
-      await Promise.all(
-        songs.map((song) => this.cache.save(song).catch(() => undefined))
-      );
-      return songs;
-    } catch {
-      return this.cache.listByChoir(choirId, onlyPublished);
-    }
+  constructor(deps: HttpCatalogDeps) {
+    this.deps = { fetchFn: apiFetch, ...deps };
   }
 
-  async listByPresentation(
-    presentationId: string,
-    onlyPublished = false
-  ): Promise<Song[]> {
-    try {
-      const params = new URLSearchParams({
-        presentationId,
-        onlyPublished: String(onlyPublished),
-      });
-      const response = await this.fetchFn(`/api/songs?${params.toString()}`, {
-        method: "GET",
-      });
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status} listing songs by presentation`);
-      }
-      const songs = (await response.json()) as Song[];
-      await Promise.all(
-        songs.map((song) => this.cache.save(song).catch(() => undefined))
-      );
-      return songs;
-    } catch {
-      return this.cache.listByPresentation(presentationId, onlyPublished);
-    }
-  }
-
-  async findById(id: string): Promise<Song | null> {
-    try {
-      const response = await this.fetchFn(
-        `/api/songs?id=${encodeURIComponent(id)}`,
-        { method: "GET" }
-      );
-      if (response.status === 404) {
-        return null;
-      }
-      if (!response.ok) {
-        throw new Error(`HTTP ${response.status} fetching song`);
-      }
-      const song = (await response.json()) as Song | null;
-      if (song) {
-        await this.cache.save(song).catch(() => undefined);
-      }
-      return song;
-    } catch {
-      return this.cache.findById(id);
-    }
-  }
-
-  async save(song: Song): Promise<void> {
-    const response = await this.fetchFn("/api/songs", {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(song),
-    });
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status} saving song`);
-    }
-    await this.cache.save(song).catch(() => undefined);
-  }
-
-  async deletePermanently(id: string): Promise<void> {
-    const response = await this.fetchFn(
-      `/api/songs?id=${encodeURIComponent(id)}`,
-      { method: "DELETE" }
+  list(options: SongListOptions = {}): SwrStream<Song[]> {
+    return readCatalog(
+      this.deps,
+      resolveView(this.deps, options.audience),
+      "songs",
+      {
+        audience: options.audience,
+        includeTrash: options.includeTrash,
+        onlyActive: options.onlyActive,
+        trashOnly: options.trashOnly,
+      },
+      "/api/songs",
+      arrayEnvelope<Song>("songs")
     );
-    if (!response.ok) {
-      throw new Error(`HTTP ${response.status} deleting song`);
-    }
-    await this.cache.deletePermanently(id).catch(() => undefined);
+  }
+
+  async save(input: SongSaveInput): Promise<Song> {
+    const res = await sendJson<{ song: Song }>(this.deps, "/api/songs", "POST", input);
+    return res.song;
   }
 }

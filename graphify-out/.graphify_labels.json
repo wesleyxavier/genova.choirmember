@@ -336,5 +336,12 @@
   "334": "9. Modo coralista (regente logado, no modo coralista)",
   "335": "3. Acesso e papéis",
   "336": "2. Início (dashboard)",
-  "337": "20. Decisões fechadas e em aberto"
+  "337": "20. Decisões fechadas e em aberto",
+  "338": "snapshot-store.ts",
+  "339": "security_headers",
+  "340": "session-snapshot.storage.ts",
+  "341": "normalize_device_id",
+  "342": "dropbox-file.storage.ts",
+  "343": "google-drive-file.storage.ts",
+  "344": "all"
 }

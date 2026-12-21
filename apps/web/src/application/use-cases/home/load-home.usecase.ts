@@ -1,8 +1,10 @@
 import type { Choir, Presentation, Song } from "@/domain/entities/choir";
+import type { SwrStream } from "@/domain/entities/swr-result";
 import type { IChoirRepository } from "@/domain/interfaces/ichoir.repository";
 import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
 import type { ISongRepository } from "@/domain/interfaces/isong.repository";
 import { listPendingAttention, type PendingSong } from "@/domain/services/song.service";
+import { combineSwr, mapSwr } from "@/application/swr/combine-swr";
 
 export interface HomeDataDto {
   choir: Choir;
@@ -20,27 +22,20 @@ export class LoadHomeUseCase {
     private readonly songRepo: ISongRepository
   ) {}
 
-  async execute(choirSlug: string): Promise<HomeDataDto> {
-    const choir = await this.choirRepo.findBySlug(choirSlug);
-    if (!choir) {
-      throw new Error(`Choir not found: ${choirSlug}`);
-    }
-    const [presentations, allSongs] = await Promise.all([
-      this.presentationRepo.listByChoir(choir.id),
-      this.songRepo.listByChoir(choir.id, false),
-    ]);
-    const currentPresentation =
-      presentations.find((p) => p.status === "current") ?? presentations[0] ?? null;
-    const publishedSongs = allSongs.filter((s) => s.published);
-    const pendingSongs = listPendingAttention(allSongs);
-
-    return {
+  /** Cache first, then the network. The choir comes from the session. */
+  execute(): SwrStream<HomeDataDto> {
+    const combined = combineSwr({
+      choir: this.choirRepo.get(),
+      presentations: this.presentationRepo.list(),
+      songs: this.songRepo.list(),
+    });
+    return mapSwr(combined, ({ choir, presentations, songs }) => ({
       choir,
       presentations,
-      currentPresentation,
-      publishedSongs,
-      allSongs,
-      pendingSongs,
-    };
+      currentPresentation: presentations.find((p) => p.status === "current") ?? presentations[0] ?? null,
+      publishedSongs: songs.filter((s) => s.published),
+      allSongs: songs,
+      pendingSongs: listPendingAttention(songs),
+    }));
   }
 }

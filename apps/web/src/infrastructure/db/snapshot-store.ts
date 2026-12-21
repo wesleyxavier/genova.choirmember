@@ -1,6 +1,7 @@
+import type { SnapshotView } from "@/domain/entities/swr-result";
 import { STORES, idbClear, idbGet, idbPut, openChoirDb } from "./indexeddb-client";
 
-export type SnapshotView = "conductor" | "chorister";
+export type { SnapshotView } from "@/domain/entities/swr-result";
 
 export interface Snapshot<T = unknown> {
   key: string;

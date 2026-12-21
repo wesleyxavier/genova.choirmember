@@ -1,19 +1,10 @@
+import type { SwrResult } from "@/domain/entities/swr-result";
 import { isSnapshotStale } from "@/domain/constants/cache.constants";
 import { getSnapshot, replaceSnapshot, touchSnapshot } from "@/infrastructure/db/snapshot-store";
 import { raiseUnauthorized } from "@/infrastructure/http/unauthorized";
 import { refreshStatusStore } from "./refresh-status.store";
 
-export type SwrSource = "cache" | "network";
-
-export interface SwrResult<T> {
-  data: T;
-  source: SwrSource;
-  /**
-   * `source: "network"` only. `false` means the network answer equals the cache:
-   * `data` is then the cached value (same reference), so the screen does not change.
-   */
-  changed: boolean;
-}
+export type { SwrResult, SwrSource, SwrStream } from "@/domain/entities/swr-result";
 
 export interface ReadSwrOptions<T> {
   /** Validates and converts the parsed JSON body. Throw to reject the response. */

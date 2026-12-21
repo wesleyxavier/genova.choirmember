@@ -1105,8 +1105,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/indexeddb-client.ts": {
-    "mtime": 1797852567.169871,
-    "ast_hash": "5145edfc5b3f8e04b31a73afeb8bafc7",
+    "mtime": 1797855396.3938985,
+    "ast_hash": "b295da4b92de35255d1866767b89584c",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/indexeddb-import-staging.ts": {
@@ -1595,8 +1595,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/presentation/lib/api-client.ts": {
-    "mtime": 1797852567.2574265,
-    "ast_hash": "593d77381f2846ecdbe9a13d017685ce",
+    "mtime": 1797855411.9420516,
+    "ast_hash": "26350a57d756721eede60e4e68a671ad",
     "semantic_hash": ""
   },
   "apps/web/src/presentation/lib/audio-opus.client.spec.ts": {
@@ -2550,8 +2550,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/tasks.md": {
-    "mtime": 1797854352.4217093,
-    "ast_hash": "d2089e42bab9fd2ace08e1405ca7b711",
+    "mtime": 1797855510.6606555,
+    "ast_hash": "5240d48a1cfdb42ff8f8d4a63342889a",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/use-cases.md": {
@@ -2562,6 +2562,66 @@
   "openspec/changes/swr-indexeddb-cache/ux-design.md": {
     "mtime": 1797854352.4217093,
     "ast_hash": "df058d0375e00f84f805acf03ec1717f",
+    "semantic_hash": ""
+  },
+  "apps/web/src/domain/constants/cache.constants.spec.ts": {
+    "mtime": 1797855396.6323028,
+    "ast_hash": "0cb63b02b0ff09afae9364fbf3e19aa4",
+    "semantic_hash": ""
+  },
+  "apps/web/src/domain/constants/cache.constants.ts": {
+    "mtime": 1797855396.5597537,
+    "ast_hash": "1372875356969de989dfdd0d175b31a8",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/cache/refresh-status.store.spec.ts": {
+    "mtime": 1797855396.790286,
+    "ast_hash": "180aa5c51ac7692d4dfdc0cb53e2405e",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/cache/refresh-status.store.ts": {
+    "mtime": 1797855396.7099664,
+    "ast_hash": "76bf86c501a3c1c592353c0fe71e752d",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/cache/swr-reader.spec.ts": {
+    "mtime": 1797855470.4848742,
+    "ast_hash": "cb58246cd2e66c91b942365d6fe847c7",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/cache/swr-reader.ts": {
+    "mtime": 1797855427.0572484,
+    "ast_hash": "ba049fd0e56bb8d5f27ba1e85d0899cf",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/db/indexeddb-client.spec.ts": {
+    "mtime": 1797855491.4398148,
+    "ast_hash": "2ab694a10e3d7e4308c4b1ae8fe1d0d4",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/db/snapshot-store.spec.ts": {
+    "mtime": 1797855470.3953583,
+    "ast_hash": "89e860ea252cfbc71202e95b1d4eee64",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/db/snapshot-store.ts": {
+    "mtime": 1797855426.986427,
+    "ast_hash": "74eb6a597f3a5f5ae1d87b04df4dbecc",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/db/test-db.ts": {
+    "mtime": 1797855470.217069,
+    "ast_hash": "190379b94e57499c7f34bed235f6ece4",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/http/unauthorized.spec.ts": {
+    "mtime": 1797855396.942836,
+    "ast_hash": "a040f5dd81a1cb64ffe6f401bcba9905",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/http/unauthorized.ts": {
+    "mtime": 1797855411.941542,
+    "ast_hash": "50b98a114af08020da4f9cd60334123a",
     "semantic_hash": ""
   }
 }

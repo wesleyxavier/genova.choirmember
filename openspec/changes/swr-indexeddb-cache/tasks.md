@@ -68,22 +68,25 @@
 
 ## 2. Repositórios sobre o contrato real e use cases
 
-- [ ] 2.1 **Reformatar as interfaces em `apps/web/src/domain/interfaces/`**
+- [x] 2.1 **Reformatar as interfaces em `apps/web/src/domain/interfaces/`**
   - **O que mudar:** `ichoir.repository.ts`, `ipresentation.repository.ts`, `isong.repository.ts` e uma nova `inotice.repository.ts`: métodos de leitura devolvem `AsyncGenerator<SwrResult<T>>`; parâmetros refletem a API (`includeTrash`, `trashOnly`, `audience`).
   - **Contexto:** `design.md` D3 e D4; resolver Q15 antes.
+  - **Feito (2026-12-21, decisão do usuário: reformatar as interfaces atuais):** `IChoirRepository` (`get`, `update`), `IPresentationRepository` e `ISongRepository` (`list` com `SwrStream`, `save`, `delete`), `INoticeRepository` novo. `findById` e `listByChoir` saíram: a API infere o coral pela sessão e as telas leem a lista. `SwrResult`, `SwrStream` e `SnapshotView` ficam em `domain/entities/swr-result.ts`.
   - **Done:** `npm run typecheck` verde.
 
-- [ ] 2.2 **Reescrever `HttpSongRepository`, `HttpPresentationRepository`, `HttpChoirRepository` e criar `HttpNoticeRepository` em `apps/web/src/infrastructure/db/`**
+- [x] 2.2 **Reescrever `HttpSongRepository`, `HttpPresentationRepository`, `HttpChoirRepository` e criar `HttpNoticeRepository` em `apps/web/src/infrastructure/db/`**
   - **O que mudar:** leitura por `readSwr` com chave `buildSnapshotKey`; parse dos envelopes (`{ songs }`, `{ presentations }`, `{ notices }`, `{ choir }`); `GET` com `cache: "no-store"`; remover `PUT` e os parâmetros `?choirId=`, `?id=`, `?slug=`; chaves separadas para `songs`, `songs_trash` (`trashOnly`), `songs` com `includeTrash`, `presentations`, `notices` e `choir`.
   - **Contexto:** `design.md` D2 e D4.
+  - **Feito:** escritas também no contrato real (`POST` em `/api/songs`, `/api/presentations`, `/api/notices` e `/api/choir`; `DELETE ?id=`), sem cache (o cache pós-gravação é do grupo 5). A visão vem de `infrastructure/session/session-view.ts` (lê o snapshot de sessão). Apagados por ficarem sem uso: `IndexedDb{Song,Choir,Presentation}Repository` e `LocalNoticeCache`; os stores do IndexedDB continuam (Q6).
   - **Done:** testes com fixtures iguais às respostas reais (copiadas dos `json!` dos handlers) cobrem envelope, `no-store`, 401, erro e visões diferentes.
 
-- [ ] 2.3 **Criar os use cases de leitura em `apps/web/src/application/use-cases/`**
+- [x] 2.3 **Criar os use cases de leitura em `apps/web/src/application/use-cases/`**
   - **O que criar/mudar:** ajustar `LoadHomeUseCase` e `ListRepertoireUseCase` para repassar o gerador; criar use cases para Biblioteca, Apresentações e detalhes, Detalhe de música, Lixeira, Avisos, Gerenciar e Configurações (`includeTrash`).
   - **Contexto:** `design.md` D3 e D10.
+  - **Feito:** em vez de um use case por tela, `LoadCatalogUseCase.execute({ choir, presentations, songs, notices, optional })` entrega o que a tela pede (usa `combineSwr`); `LoadHomeUseCase` e `ListRepertoireUseCase` reescritos sobre `SwrStream`. Apagados por estarem sem uso nas telas: `SaveSong`, `SavePresentation`, `DeleteSongPermanently`, `UploadFile`, `ImportFolder` e `SyncRepertoireFromStorage` (e seus specs). `LinkSongsToPresentation` agora lê as listas e grava pelo `POST /api/songs`. Descoberta: `WelcomePage` e `import-job.client.ts` também chamam `fetch*` e entram na migração do grupo 4 ou 5.
   - **Done:** testes de use case com repositórios falsos.
 
-- [ ] 2.4 **Atualizar `apps/web/src/di/container.ts`**
+- [x] 2.4 **Atualizar `apps/web/src/di/container.ts`**
   - **O que mudar:** instanciar os repositórios novos e os use cases novos; manter `linkSongsToPresentationUseCase` funcionando.
   - **Done:** `npm run typecheck` e testes de `ThemeOrganizerSection` verdes.
 

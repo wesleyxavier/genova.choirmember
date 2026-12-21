@@ -1,154 +1,229 @@
-import { describe, expect, it, vi } from "vitest";
-import type { Choir, Presentation, Song } from "@/domain/entities/choir";
-import type { IChoirRepository } from "@/domain/interfaces/ichoir.repository";
-import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
-import type { ISongRepository } from "@/domain/interfaces/isong.repository";
+import "fake-indexeddb/auto";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { OPEN_PIN_MODAL_EVENT } from "@/domain/constants/session.constants";
+import type { SnapshotView } from "@/domain/entities/swr-result";
+import { UnauthorizedSessionError } from "@/infrastructure/http/unauthorized";
+import {
+  choirFixture,
+  collect,
+  jsonResponse,
+  noticeFixture,
+  presentationFixture,
+  songFixture,
+} from "@/test-support/swr-fixtures";
 import { HttpChoirRepository } from "./http-choir.repository";
-import { HttpNoticeRepository, type INoticeRepository, type Notice } from "./http-notice.repository";
+import { HttpNoticeRepository } from "./http-notice.repository";
 import { HttpPresentationRepository } from "./http-presentation.repository";
 import { HttpSongRepository } from "./http-song.repository";
+import { getSnapshot, replaceSnapshot } from "./snapshot-store";
+import { resetChoirDb } from "./test-db";
 
-function jsonResponse(data: unknown, status = 200): Response {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: { "Content-Type": "application/json" },
-  });
+// Bodies copied from the `json!` envelopes of the Rust handlers.
+const songsBody = { songs: [songFixture({ id: "A" }), songFixture({ id: "B" })] };
+
+function setup(view: SnapshotView = "conductor") {
+  const fetchFn = vi.fn<typeof fetch>();
+  const deps = { fetchFn, getView: () => view };
+  return { fetchFn, deps };
 }
 
-describe("HTTP repositories with IndexedDB/local cache fallback", () => {
-  it("HttpChoirRepository caches GET results and falls back to cache when offline", async () => {
-    const sampleChoir: Choir = {
-      id: "c1",
-      slug: "coral-alvorada",
-      name: "Coral Alvorada",
-      church: "IPB Jardim Alvorada",
-      conductorNote: "Ensaio quinta 19h30",
-    };
+afterEach(async () => {
+  await resetChoirDb();
+});
 
-    const cache: IChoirRepository = {
-      findBySlug: vi.fn().mockResolvedValue(sampleChoir),
-      save: vi.fn().mockResolvedValue(undefined),
-      updateConductorNote: vi.fn().mockResolvedValue(undefined),
-    };
+describe("HttpSongRepository.list", () => {
+  it("reads the { songs } envelope with cache: no-store and saves the snapshot", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse(songsBody));
 
-    const onlineFetch = vi.fn().mockResolvedValue(jsonResponse(sampleChoir));
-    const repo = new HttpChoirRepository(cache, onlineFetch);
+    const results = await collect(new HttpSongRepository(deps).list());
 
-    const found = await repo.findBySlug("coral-alvorada");
-    expect(found).toEqual(sampleChoir);
-    expect(onlineFetch).toHaveBeenCalledWith(
-      "/api/choir?slug=coral-alvorada",
-      { method: "GET" }
-    );
-    expect(cache.save).toHaveBeenCalledWith(sampleChoir);
-
-    const offlineFetch = vi.fn().mockRejectedValue(new Error("Network offline"));
-    const offlineRepo = new HttpChoirRepository(cache, offlineFetch);
-    const cached = await offlineRepo.findBySlug("coral-alvorada");
-    expect(cached).toEqual(sampleChoir);
-    expect(cache.findBySlug).toHaveBeenCalledWith("coral-alvorada");
-
-    const mutFetch = vi.fn().mockResolvedValue(jsonResponse({ ok: true }));
-    const mutRepo = new HttpChoirRepository(cache, mutFetch);
-    await mutRepo.updateConductorNote("c1", "Nova nota");
-    expect(cache.updateConductorNote).toHaveBeenCalledWith("c1", "Nova nota");
+    expect(results).toHaveLength(1);
+    expect(results[0].data.map((s) => s.id)).toEqual(["A", "B"]);
+    expect(fetchFn).toHaveBeenCalledTimes(1);
+    expect(fetchFn).toHaveBeenCalledWith("/api/songs", { cache: "no-store" });
+    expect((await getSnapshot("conductor:songs:"))?.data).toEqual(songsBody.songs);
   });
 
-  it("HttpSongRepository caches songs on GET and falls back to cache on network error", async () => {
-    const song: Song = {
-      id: "s1",
-      choirId: "c1",
-      presentationId: "p1",
-      title: "Castelo Forte",
-      note: null,
-      published: true,
-      createdAt: "2026-01-01T00:00:00Z",
-      updatedAt: "2026-01-02T00:00:00Z",
-      files: [],
-    };
+  it("sends trashOnly and includeTrash as query params and keeps separate snapshots", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ songs: [] }));
+    const repo = new HttpSongRepository(deps);
 
-    const cache: ISongRepository = {
-      listByChoir: vi.fn().mockResolvedValue([song]),
-      listByPresentation: vi.fn().mockResolvedValue([song]),
-      findById: vi.fn().mockResolvedValue(song),
-      save: vi.fn().mockResolvedValue(undefined),
-      deletePermanently: vi.fn().mockResolvedValue(undefined),
-    };
+    await collect(repo.list({ trashOnly: true }));
+    await collect(repo.list({ includeTrash: true }));
 
-    const onlineFetch = vi.fn().mockResolvedValue(jsonResponse([song]));
-    const repo = new HttpSongRepository(cache, onlineFetch);
-    const list = await repo.listByChoir("c1", true);
-    expect(list).toEqual([song]);
-    expect(cache.save).toHaveBeenCalledWith(song);
-
-    const offlineFetch = vi.fn().mockRejectedValue(new Error("Offline"));
-    const offlineRepo = new HttpSongRepository(cache, offlineFetch);
-    const fallbackList = await offlineRepo.listByPresentation("p1", true);
-    expect(fallbackList).toEqual([song]);
-    expect(cache.listByPresentation).toHaveBeenCalledWith("p1", true);
-
-    const delFetch = vi.fn().mockResolvedValue(jsonResponse({ ok: true }));
-    const delRepo = new HttpSongRepository(cache, delFetch);
-    await delRepo.deletePermanently("s1");
-    expect(cache.deletePermanently).toHaveBeenCalledWith("s1");
+    expect(fetchFn).toHaveBeenNthCalledWith(1, "/api/songs?trashOnly=true", { cache: "no-store" });
+    expect(fetchFn).toHaveBeenNthCalledWith(2, "/api/songs?includeTrash=true", { cache: "no-store" });
+    expect(await getSnapshot("conductor:songs:trashOnly=true")).toBeDefined();
+    expect(await getSnapshot("conductor:songs:includeTrash=true")).toBeDefined();
+    expect(await getSnapshot("conductor:songs:")).toBeUndefined();
   });
 
-  it("HttpPresentationRepository caches presentations on GET and falls back when offline", async () => {
-    const presentation: Presentation = {
-      id: "p1",
-      choirId: "c1",
-      name: "Páscoa 2026",
-      status: "publicada",
-      order: 1,
-      driveUrl: null,
-    };
-
-    const cache: IPresentationRepository = {
-      listByChoir: vi.fn().mockResolvedValue([presentation]),
-      findById: vi.fn().mockResolvedValue(presentation),
-      save: vi.fn().mockResolvedValue(undefined),
-      delete: vi.fn().mockResolvedValue(undefined),
-    };
-
-    const onlineFetch = vi.fn().mockResolvedValue(jsonResponse([presentation]));
-    const repo = new HttpPresentationRepository(cache, onlineFetch);
-    const result = await repo.listByChoir("c1");
-    expect(result).toEqual([presentation]);
-    expect(cache.save).toHaveBeenCalledWith(presentation);
-
-    const offlineFetch = vi.fn().mockRejectedValue(new Error("Offline"));
-    const offlineRepo = new HttpPresentationRepository(cache, offlineFetch);
-    const fallback = await offlineRepo.findById("p1");
-    expect(fallback).toEqual(presentation);
-    expect(cache.findById).toHaveBeenCalledWith("p1");
+  it("does not send false options and shares the plain snapshot key", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ songs: [] }));
+    await collect(new HttpSongRepository(deps).list({ includeTrash: false }));
+    expect(fetchFn).toHaveBeenCalledWith("/api/songs", { cache: "no-store" });
+    expect(await getSnapshot("conductor:songs:")).toBeDefined();
   });
 
-  it("HttpNoticeRepository caches notices on GET and falls back when offline", async () => {
-    const notice: Notice = {
-      id: "n1",
-      choirId: "c1",
-      title: "Ensaio Extra",
-      content: "Sábado às 16h",
-      createdAt: "2026-01-01T00:00:00Z",
-      updatedAt: "2026-01-01T00:00:00Z",
-    };
+  it("keeps a snapshot per view", async () => {
+    const conductor = setup("conductor");
+    conductor.fetchFn.mockImplementation(async () => jsonResponse({ songs: [songFixture({ id: "draft" })] }));
+    await collect(new HttpSongRepository(conductor.deps).list());
 
-    const cache: INoticeRepository = {
-      listByChoir: vi.fn().mockResolvedValue([notice]),
-      save: vi.fn().mockResolvedValue(undefined),
-      delete: vi.fn().mockResolvedValue(undefined),
-    };
+    const chorister = setup("chorister");
+    chorister.fetchFn.mockImplementation(async () => jsonResponse({ songs: [songFixture({ id: "pub" })] }));
+    const results = await collect(new HttpSongRepository(chorister.deps).list());
 
-    const onlineFetch = vi.fn().mockResolvedValue(jsonResponse([notice]));
-    const repo = new HttpNoticeRepository(cache, onlineFetch);
-    const list = await repo.listByChoir("c1");
-    expect(list).toEqual([notice]);
-    expect(cache.save).toHaveBeenCalledWith(notice);
+    // The chorister view never reads the conductor snapshot.
+    expect(results.map((r) => r.source)).toEqual(["network"]);
+    expect(results[0].data[0].id).toBe("pub");
+    expect((await getSnapshot<unknown[]>("conductor:songs:"))?.data).toHaveLength(1);
+    expect((await getSnapshot<{ id: string }[]>("chorister:songs:"))?.data[0].id).toBe("pub");
+  });
 
-    const offlineFetch = vi.fn().mockRejectedValue(new Error("Offline"));
-    const offlineRepo = new HttpNoticeRepository(cache, offlineFetch);
-    const fallback = await offlineRepo.listByChoir("c1");
-    expect(fallback).toEqual([notice]);
-    expect(cache.listByChoir).toHaveBeenCalledWith("c1");
+  it("uses the chorister view for audience=chorister even in a conductor session", async () => {
+    const { fetchFn, deps } = setup("conductor");
+    fetchFn.mockImplementation(async () => jsonResponse({ songs: [] }));
+    await collect(new HttpSongRepository(deps).list({ audience: "chorister", onlyActive: true }));
+    expect(fetchFn).toHaveBeenCalledWith("/api/songs?audience=chorister&onlyActive=true", { cache: "no-store" });
+    expect(await getSnapshot("chorister:songs:audience=chorister&onlyActive=true")).toBeDefined();
+  });
+
+  it("serves the cache first and revalidates a stale snapshot", async () => {
+    const { fetchFn, deps } = setup();
+    await replaceSnapshot("conductor:songs:", [songFixture({ id: "old" })], Date.now() - 60_000);
+    fetchFn.mockImplementation(async () => jsonResponse(songsBody));
+
+    const results = await collect(new HttpSongRepository(deps).list());
+    expect(results.map((r) => r.source)).toEqual(["cache", "network"]);
+    expect(results[1].data.map((s) => s.id)).toEqual(["A", "B"]);
+  });
+
+  it("rejects an array body (the old, wrong contract)", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse([songFixture()]));
+    await expect(collect(new HttpSongRepository(deps).list())).rejects.toThrow('"songs" must be a list');
+    expect(await getSnapshot("conductor:songs:")).toBeUndefined();
+  });
+
+  it("throws on HTTP 500 without cache", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ error: "boom" }, 500));
+    await expect(collect(new HttpSongRepository(deps).list())).rejects.toThrow("HTTP 500");
+  });
+
+  it("opens the PIN modal on 401", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({}, 401));
+    const listener = vi.fn();
+    window.addEventListener(OPEN_PIN_MODAL_EVENT, listener);
+    await expect(collect(new HttpSongRepository(deps).list())).rejects.toBeInstanceOf(UnauthorizedSessionError);
+    window.removeEventListener(OPEN_PIN_MODAL_EVENT, listener);
+    expect(listener).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe("HttpSongRepository.save", () => {
+  it("POSTs to /api/songs and returns the { song } of the envelope", async () => {
+    const { fetchFn, deps } = setup();
+    const saved = songFixture({ id: "new", title: "Novo" });
+    fetchFn.mockImplementation(async () => jsonResponse({ song: saved }, 201));
+
+    const result = await new HttpSongRepository(deps).save({ title: "Novo", presentationId: "p1" });
+
+    expect(result).toEqual(saved);
+    const [url, init] = fetchFn.mock.calls[0];
+    expect(url).toBe("/api/songs");
+    expect(init?.method).toBe("POST");
+    expect(JSON.parse(init?.body as string)).toEqual({ title: "Novo", presentationId: "p1" });
+  });
+
+  it("throws the API error message", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ error: "title is required" }, 400));
+    await expect(new HttpSongRepository(deps).save({ title: "" })).rejects.toThrow("title is required");
+  });
+
+  it("opens the PIN modal on 401", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({}, 401));
+    await expect(new HttpSongRepository(deps).save({ title: "x" })).rejects.toBeInstanceOf(UnauthorizedSessionError);
+  });
+});
+
+describe("HttpPresentationRepository", () => {
+  it("reads the { presentations } envelope", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ presentations: [presentationFixture()] }));
+    const results = await collect(new HttpPresentationRepository(deps).list());
+    expect(results[0].data[0].id).toBe("p1");
+    expect(fetchFn).toHaveBeenCalledWith("/api/presentations", { cache: "no-store" });
+    expect(await getSnapshot("conductor:presentations:")).toBeDefined();
+  });
+
+  it("POSTs to save and DELETEs by ?id= (no PUT)", async () => {
+    const { fetchFn, deps } = setup();
+    const repo = new HttpPresentationRepository(deps);
+    fetchFn.mockResolvedValueOnce(jsonResponse({ presentation: presentationFixture() }, 201));
+    await repo.save({ name: "Culto" });
+    expect(fetchFn.mock.calls[0][0]).toBe("/api/presentations");
+    expect(fetchFn.mock.calls[0][1]?.method).toBe("POST");
+
+    fetchFn.mockResolvedValueOnce(jsonResponse({ ok: true }));
+    await repo.delete("p 1");
+    expect(fetchFn.mock.calls[1][0]).toBe("/api/presentations?id=p%201");
+    expect(fetchFn.mock.calls[1][1]?.method).toBe("DELETE");
+  });
+});
+
+describe("HttpNoticeRepository", () => {
+  it("reads the { notices } envelope", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ notices: [noticeFixture()] }));
+    const results = await collect(new HttpNoticeRepository(deps).list());
+    expect(results[0].data[0].text).toBe("Ensaio quinta");
+    expect(await getSnapshot("conductor:notices:")).toBeDefined();
+  });
+
+  it("POSTs to save and DELETEs by ?id=", async () => {
+    const { fetchFn, deps } = setup();
+    const repo = new HttpNoticeRepository(deps);
+    fetchFn.mockResolvedValueOnce(jsonResponse({ notice: noticeFixture() }, 201));
+    expect((await repo.save({ text: "Ensaio quinta" })).id).toBe("n1");
+    expect(fetchFn.mock.calls[0][1]?.method).toBe("POST");
+
+    fetchFn.mockResolvedValueOnce(jsonResponse({ ok: true }));
+    await repo.delete("n1");
+    expect(fetchFn.mock.calls[1][0]).toBe("/api/notices?id=n1");
+    expect(fetchFn.mock.calls[1][1]?.method).toBe("DELETE");
+  });
+});
+
+describe("HttpChoirRepository", () => {
+  it("reads the { choir } envelope", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ choir: choirFixture() }));
+    const results = await collect(new HttpChoirRepository(deps).get());
+    expect(results[0].data.slug).toBe("default");
+    expect(fetchFn).toHaveBeenCalledWith("/api/choir", { cache: "no-store" });
+    expect(await getSnapshot("conductor:choir:")).toBeDefined();
+  });
+
+  it("rejects a bare choir body", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse(choirFixture()));
+    await expect(collect(new HttpChoirRepository(deps).get())).rejects.toThrow('"choir" must be an object');
+  });
+
+  it("POSTs the profile patch to /api/choir", async () => {
+    const { fetchFn, deps } = setup();
+    fetchFn.mockImplementation(async () => jsonResponse({ choir: choirFixture({ name: "Novo" }) }));
+    const choir = await new HttpChoirRepository(deps).update({ name: "Novo" });
+    expect(choir.name).toBe("Novo");
+    expect(fetchFn.mock.calls[0][0]).toBe("/api/choir");
+    expect(fetchFn.mock.calls[0][1]?.method).toBe("POST");
   });
 });
