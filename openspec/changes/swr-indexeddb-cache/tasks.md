@@ -11,7 +11,7 @@
   - **Contexto:** regra global de workflow: worktree com base em `develop`.
   - **Done:** `rtk git worktree list` mostra o worktree e a branch `feature/swr-indexeddb-cache`. Feito em 2026-12-21; a branch ainda não foi publicada (sem push).
 
-- [ ] 0.2 **Levar os artefatos da change para a branch**
+- [x] 0.2 **Levar os artefatos da change para a branch**
   - **O que fazer:** a pasta `openspec/changes/swr-indexeddb-cache/` está não rastreada em `develop`. Copiar para o worktree e commitar (com autorização) antes do código.
   - **Done:** `rtk git log --oneline -1` na branch mostra o commit dos artefatos.
 
@@ -29,34 +29,35 @@
 
 ## 1. Fundação: IndexedDB, snapshot e leitor SWR
 
-- [ ] 1.1 **Subir o banco para a versão 2 em `apps/web/src/infrastructure/db/indexeddb-client.ts`**
+- [x] 1.1 **Subir o banco para a versão 2 em `apps/web/src/infrastructure/db/indexeddb-client.ts`**
   - **O que mudar:** `DB_VERSION = 2`; em `onupgradeneeded`, criar o store `snapshots` (`keyPath: "key"`) sem alterar os stores existentes; adicionar `STORES.SNAPSHOTS`; tratar `onversionchange` (fechar a conexão e zerar `dbPromise`) e `onblocked` (rejeitar com erro que o leitor trata como "sem cache").
   - **Contexto:** `design.md` D1 e D7.
   - **Done:** teste Vitest com `fake-indexeddb` abre um banco v1 com dados, sobe para v2 e lê os dados antigos; banco novo cria todos os stores.
 
-- [ ] 1.2 **Criar o snapshot store em `apps/web/src/infrastructure/db/snapshot-store.ts`**
+- [x] 1.2 **Criar o snapshot store em `apps/web/src/infrastructure/db/snapshot-store.ts`**
   - **O que criar:** `getSnapshot(key)`, `replaceSnapshot(key, data)` (uma transação, grava `savedAt = Date.now()`), `touchSnapshot(key)` (só o timestamp), `invalidateSnapshot(key)` (zera `savedAt`), `clearAllSnapshots()`. Geração de chave `buildSnapshotKey(view, resource, params)` com parâmetros ordenados.
   - **Contexto:** `design.md` D1 e D2.
   - **Done:** testes cobrem troca atômica (falha no meio mantém o snapshot antigo), snapshots independentes por chave e `clearAllSnapshots`.
 
-- [ ] 1.3 **Criar a constante de TTL em `apps/web/src/domain/constants/cache.constants.ts`**
+- [x] 1.3 **Criar a constante de TTL em `apps/web/src/domain/constants/cache.constants.ts`**
   - **O que criar:** `SNAPSHOT_TTL_MS = 30_000` e a regra `isSnapshotStale(savedAt, now)` com `now - savedAt > 30_000`.
   - **Contexto:** `design.md` D9; spec `swr-cached-reads`.
   - **Done:** testes de borda: 10 s, 30 s exatos e 30,001 s.
 
-- [ ] 1.4 **Criar o store de status em `apps/web/src/infrastructure/cache/refresh-status.store.ts`**
+- [x] 1.4 **Criar o store de status em `apps/web/src/infrastructure/cache/refresh-status.store.ts`**
   - **O que criar:** contador de revalidações em andamento com `begin()`, `end()`, `subscribe()` e `getSnapshot()` para `useSyncExternalStore`.
   - **Contexto:** `design.md` D5.
   - **Done:** testes: `begin` e `end` pareados, `end` extra não deixa o contador negativo, assinantes são notificados.
 
-- [ ] 1.5 **Extrair o tratamento de 401 para `apps/web/src/infrastructure/http/unauthorized.ts`**
+- [x] 1.5 **Extrair o tratamento de 401 para `apps/web/src/infrastructure/http/unauthorized.ts`**
   - **O que mudar:** mover `UnauthorizedSessionError` e o disparo de `OPEN_PIN_MODAL_EVENT` de `api-client.ts` para um módulo compartilhado; `api-client.ts` reexporta `UnauthorizedSessionError` para não quebrar importações.
   - **Contexto:** `design.md` D4.
   - **Done:** testes existentes de `api-client` continuam verdes; novo teste do módulo.
 
-- [ ] 1.6 **Criar o leitor SWR em `apps/web/src/infrastructure/cache/swr-reader.ts`**
+- [x] 1.6 **Criar o leitor SWR em `apps/web/src/infrastructure/cache/swr-reader.ts`**
   - **O que criar:** `readSwr<T>(key, fetcher, options)` como `AsyncGenerator<SwrResult<T>>`: entrega o snapshot (`source: "cache"`); se não há snapshot ou ele está velho, chama o `fetcher` (com `cache: "no-store"`), valida o formato, substitui o snapshot e entrega `source: "network"`; falha de rede ou HTTP mantém o snapshot e não renova o timestamp; 401 dispara `OPEN_PIN_MODAL_EVENT` e mantém o snapshot; falha de gravação não bloqueia; `begin()` e `end()` do store de status em `try/finally`; chamadas iguais em voo viram uma (conforme Q8).
   - **Contexto:** `design.md` D3, D5 e D6; UC-01 a UC-04.
+  - **Feito:** assinatura `readSwr(key, fetcher, { parse, now? })`; cada resultado traz `source` e `changed` (resposta igual ao cache: `changed: false` e a mesma referência de `data`, para a tela não trocar e o alerta da task 3.7 ainda poder aparecer). Testes dos UC-01 a UC-04 passam com `fake-indexeddb`.
   - **Done:** testes unitários dos UC-01 a UC-04 (cenários Frontend Unit) passam com `fake-indexeddb`.
 
 - [ ] 1.X **Commit + push do grupo 1** (com autorização)

@@ -323,5 +323,13 @@
   "321": "song_repository.rs",
   "322": "FilesModule",
   "323": ".new",
-  "324": "ux-design.md"
+  "324": "ux-design.md",
+  "325": "extractors.rs",
+  "326": "concept.md",
+  "327": "postgres_catalog_integration.rs",
+  "328": "PgStoredFiles",
+  "329": "files_functional.rs",
+  "330": "Env",
+  "331": "proposal.md",
+  "332": "all"
 }

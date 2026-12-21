@@ -1,10 +1,10 @@
 
-import { OPEN_PIN_MODAL_EVENT } from "@/domain/constants/session.constants";
 import { SONG_FILES_CACHE } from "@/domain/constants/offline.constants";
 import { MAX_AUDIO_BYTES, MAX_PDF_BYTES, type PresentationStatus } from "@/domain/constants/choir.constants";
 import { FileLimitError } from "@/domain/errors/domain.error";
 import { apiFetch } from "@/infrastructure/http/api-fetch";
 import { IDEMPOTENCY_HEADER, createIdempotencyKey } from "@/infrastructure/http/idempotency";
+import { UnauthorizedSessionError, raiseUnauthorized, requestPinModal } from "@/infrastructure/http/unauthorized";
 import type {
   Choir,
   ChoirVoice,
@@ -15,12 +15,7 @@ import type {
   SongStatus,
 } from "@/domain/entities/choir";
 
-export class UnauthorizedSessionError extends Error {
-  constructor(message = "Session expired") {
-    super(message);
-    this.name = "UnauthorizedSessionError";
-  }
-}
+export { UnauthorizedSessionError };
 
 export const CHORISTER_PROFILE_KEY = "choirmember_chorister_profile_v1";
 export const IMPORT_JOBS_KEY = "choirmember_import_jobs_v1";
@@ -124,10 +119,7 @@ async function fetchJsonWithOfflineFallback<T>(
   try {
     const res = await apiFetch(url, { cache: "no-store" });
     if (res.status === 401) {
-      if (typeof window !== "undefined") {
-        window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-      }
-      throw new UnauthorizedSessionError();
+      throw raiseUnauthorized();
     }
     if (!res.ok) {
       throw new Error(`HTTP ${res.status}`);
@@ -152,10 +144,7 @@ async function mutateJson<T>(url: string, method: "POST" | "PATCH" | "DELETE", b
   });
 
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
 
   const payload = (await res.json().catch(() => ({}))) as { error?: string } & T;
@@ -308,10 +297,7 @@ async function authorizeUpload(input: UploadSongFileInput): Promise<UploadAuthor
     }
   );
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
   const payload = (await res.json().catch(() => ({}))) as {
     error?: string;
@@ -382,10 +368,7 @@ export async function uploadSongFileApi(
   });
 
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
 
   const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
@@ -405,10 +388,7 @@ export async function deleteSongFileApi(songId: string, fileId: string): Promise
     }
   );
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
   const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
   if (!res.ok || !payload.song) {
@@ -456,9 +436,7 @@ export async function fetchSongFileDownloadUrl(
   }
   const res = await apiFetch(`${songFileUrl(storageKey)}/url`, { cache: "no-store" });
   if (res.status === 401) {
-    if (audience === "conductor" && typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
+    if (audience === "conductor") requestPinModal();
     throw new UnauthorizedSessionError();
   }
   if (res.status === 404) throw new SongFileUnavailableError();
