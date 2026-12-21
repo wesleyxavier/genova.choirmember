@@ -5,6 +5,7 @@ import { getSnapshot, replaceSnapshot } from "@/infrastructure/db/snapshot-store
 import { resetChoirDb } from "@/infrastructure/db/test-db";
 import { UnauthorizedSessionError } from "@/infrastructure/http/unauthorized";
 import { refreshStatusStore } from "./refresh-status.store";
+import { screenUpdatedStore } from "./screen-updated.store";
 import { type SwrResult, readSwr } from "./swr-reader";
 
 interface Song {
@@ -34,6 +35,7 @@ async function collect<T>(gen: AsyncGenerator<SwrResult<T>>): Promise<SwrResult<
 
 beforeEach(() => {
   refreshStatusStore.reset();
+  screenUpdatedStore.reset();
 });
 
 afterEach(async () => {
@@ -262,5 +264,41 @@ describe("readSwr: IndexedDB problems", () => {
     const fetcher = vi.fn().mockResolvedValue(songsResponse(["A"]));
     const results = await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
     expect(results[0]).toMatchObject({ source: "network", data: [{ id: "A" }] });
+  });
+});
+
+describe("readSwr: screen updated event", () => {
+  it("notifies when the network answers a screen that showed the cache", async () => {
+    await replaceSnapshot(KEY, [{ id: "A" }], NOW - 31_000);
+    const fetcher = vi.fn().mockResolvedValue(songsResponse(["A", "B"]));
+    await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
+    expect(screenUpdatedStore.getSnapshot()).toBe(1);
+  });
+
+  it("notifies also when the answer equals the cache", async () => {
+    await replaceSnapshot(KEY, [{ id: "A" }], NOW - 31_000);
+    const fetcher = vi.fn().mockResolvedValue(songsResponse(["A"]));
+    await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
+    expect(screenUpdatedStore.getSnapshot()).toBe(1);
+  });
+
+  it("does not notify on the first access (no cache)", async () => {
+    const fetcher = vi.fn().mockResolvedValue(songsResponse(["A"]));
+    await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
+    expect(screenUpdatedStore.getSnapshot()).toBe(0);
+  });
+
+  it("does not notify when the cache is fresh (no request)", async () => {
+    await replaceSnapshot(KEY, [{ id: "A" }], NOW - 1_000);
+    const fetcher = vi.fn();
+    await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
+    expect(screenUpdatedStore.getSnapshot()).toBe(0);
+  });
+
+  it("does not notify when the request fails", async () => {
+    await replaceSnapshot(KEY, [{ id: "A" }], NOW - 31_000);
+    const fetcher = vi.fn().mockRejectedValue(new TypeError("offline"));
+    await collect(readSwr(KEY, fetcher, { parse, now: () => NOW }));
+    expect(screenUpdatedStore.getSnapshot()).toBe(0);
   });
 });

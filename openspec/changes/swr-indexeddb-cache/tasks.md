@@ -98,34 +98,37 @@
 
 ## 3. Indicador de atualização
 
-- [ ] 3.1 **Criar o hook `useRefreshStatus` em `apps/web/src/presentation/hooks/use-refresh-status.ts`**
+- [x] 3.1 **Criar o hook `useRefreshStatus` em `apps/web/src/presentation/hooks/use-refresh-status.ts`**
   - **O que criar:** `useSyncExternalStore` sobre `refresh-status.store.ts`.
   - **Done:** teste do hook.
 
-- [ ] 3.2 **Criar o átomo `RefreshBar` em `apps/web/src/presentation/components/atoms/RefreshBar.tsx`**
+- [x] 3.2 **Criar o átomo `RefreshBar` em `apps/web/src/presentation/components/atoms/RefreshBar.tsx`**
   - **O que criar:** barra de 3 px, `role="progressbar"`, nome por `t.states.refreshing`, cor `#2F7D5B`, animação indeterminada, `prefers-reduced-motion` com pulso de opacidade, posição absoluta na borda inferior do header (sem salto de layout).
   - **Contexto:** `ux-design.md`; spec `refresh-indicator`.
   - **Done:** testes: aparece com contador > 0, some com 0, nome acessível nos 3 idiomas.
 
-- [ ] 3.3 **Adicionar `states.refreshing` em `apps/web/src/i18n/types.ts` e nos 3 idiomas**
+- [x] 3.3 **Adicionar `states.refreshing` em `apps/web/src/i18n/types.ts` e nos 3 idiomas**
   - **O que mudar:** `types.ts`, `locales/pt-BR.ts` ("Atualizando…"), `locales/en-US.ts` ("Updating…"), `locales/es-ES.ts` ("Actualizando…").
   - **Done:** `i18n.spec.ts` verde (chaves iguais nos 3 idiomas).
 
-- [ ] 3.4 **Integrar a barra no `AppHeader` em `apps/web/src/presentation/components/organisms/AppHeader.tsx`**
+- [x] 3.4 **Integrar a barra no `AppHeader` em `apps/web/src/presentation/components/organisms/AppHeader.tsx`**
   - **O que mudar:** o `<header>` ganha `relative`; renderizar `<RefreshBar />` dentro dele.
+  - **Feito:** o `<header>` já é `sticky`, que ancora filhos absolutos; por isso não ganhou `relative` (as duas classes disputariam o mesmo `position`).
   - **Done:** teste confirma que a barra aparece abaixo do header e não altera a altura do header.
 
-- [ ] 3.5 **Criar o alerta `UpdatedAlert` em `apps/web/src/presentation/components/molecules/UpdatedAlert.tsx`**
+- [x] 3.5 **Criar o alerta `UpdatedAlert` em `apps/web/src/presentation/components/molecules/UpdatedAlert.tsx`**
   - **O que criar:** alerta não modal, `role="status"`, some depois de 3 s, texto `t.states.screenUpdated`; posição e visual conforme o `ux-design.md` (avaliar reaproveitar `FeedbackBanner`).
   - **Contexto:** `design.md` D12; spec `refresh-indicator` ("Alerta de tela atualizada").
+  - **Feito (decisão do usuário, 2026-12-21):** toast no canto inferior direito (borda inferior no mobile), visual verde do projeto igual ao `FeedbackBanner` de sucesso; montado dentro do `AppHeader`. Não reaproveitei o `FeedbackBanner` porque ele é um bloco no fluxo da página.
   - **Done:** testes: aparece, some em 3 s (timers falsos), não aparece sem evento, nome nos 3 idiomas.
 
-- [ ] 3.6 **Adicionar `states.screenUpdated` em `types.ts` e nos 3 idiomas**
+- [x] 3.6 **Adicionar `states.screenUpdated` em `types.ts` e nos 3 idiomas**
   - **O que mudar:** `pt-BR` ("Tela atualizada"), `en-US` ("Screen updated"), `es-ES` ("Pantalla actualizada").
   - **Done:** `i18n.spec.ts` verde.
 
-- [ ] 3.7 **Emitir o evento de tela atualizada no leitor SWR**
+- [x] 3.7 **Emitir o evento de tela atualizada no leitor SWR**
   - **O que mudar:** em `swr-reader.ts`, emitir o evento quando a resposta da rede atualiza o cache e a tela mostrava o cache; não emitir no primeiro acesso nem em falha.
+  - **Feito:** `screen-updated.store.ts` (contador + listeners). O evento sai quando havia cache e a rede respondeu, também quando a resposta é igual (Q19). Casos de teste: com cache, sem cache, cache fresco, falha.
   - **Done:** testes unitários dos três casos.
 
 - [ ] 3.X **Commit + push do grupo 3** (com autorização)

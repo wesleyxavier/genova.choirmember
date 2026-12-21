@@ -785,8 +785,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/application/use-cases/home/load-home.usecase.ts": {
-    "mtime": 1797852567.1027977,
-    "ast_hash": "3d38f3d0a31d3a9413fd19e1093a0302",
+    "mtime": 1797859633.3412137,
+    "ast_hash": "1a4e5f8c0bc1e51ba7284e32d4f5f8e9",
     "semantic_hash": ""
   },
   "apps/web/src/application/use-cases/import/run-import-job.usecase.spec.ts": {
@@ -799,59 +799,14 @@
     "ast_hash": "766400e3145d623540580dbb3a779c51",
     "semantic_hash": ""
   },
-  "apps/web/src/application/use-cases/manage/delete-song-permanently.usecase.ts": {
-    "mtime": 1797852567.106308,
-    "ast_hash": "6a2bf293b41cb62031e157bda3f28b84",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/import-folder.usecase.spec.ts": {
-    "mtime": 1797852567.1078124,
-    "ast_hash": "6a41920c4f58c3aa9ee56b265f8211f7",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/import-folder.usecase.ts": {
-    "mtime": 1797852567.1078124,
-    "ast_hash": "d1cff2e18285c7d1ab1bcc591ffdea7a",
-    "semantic_hash": ""
-  },
   "apps/web/src/application/use-cases/manage/link-songs-to-presentation.usecase.ts": {
-    "mtime": 1797852567.1088166,
-    "ast_hash": "78e55a0a982c2c6be720133869a883c2",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/manage.usecase.spec.ts": {
-    "mtime": 1797852567.1098166,
-    "ast_hash": "a2d9a4e017e4f97a7e9dbd57037828ac",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/save-presentation.usecase.ts": {
-    "mtime": 1797852567.1098166,
-    "ast_hash": "0fedc0d699137b4896046b4f6c8b6d16",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/save-song.usecase.ts": {
-    "mtime": 1797852567.1114888,
-    "ast_hash": "176dce160ca6855be3455da9423581d8",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/manage/upload-file.usecase.ts": {
-    "mtime": 1797852567.1120296,
-    "ast_hash": "37b3ec35de3da1ae469345fcc57728b7",
+    "mtime": 1797859633.4750707,
+    "ast_hash": "216874d00825dcf59fcb1b4f247a9538",
     "semantic_hash": ""
   },
   "apps/web/src/application/use-cases/repertoire/list-repertoire.usecase.ts": {
-    "mtime": 1797852567.1130342,
-    "ast_hash": "db72b66bef5cef1c0a194717e178c46c",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.spec.ts": {
-    "mtime": 1797852567.1140337,
-    "ast_hash": "7e5858f8fba08b56bb1d21310679c9cd",
-    "semantic_hash": ""
-  },
-  "apps/web/src/application/use-cases/repertoire/sync-repertoire-from-storage.usecase.ts": {
-    "mtime": 1797852567.1150343,
-    "ast_hash": "feb2b3846bde852d0574256f9ad4cf82",
+    "mtime": 1797859633.4097464,
+    "ast_hash": "81e47936d355daac86034ddd3b8bdca5",
     "semantic_hash": ""
   },
   "apps/web/src/architecture.spec.ts": {
@@ -860,8 +815,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/di/container.ts": {
-    "mtime": 1797852567.1289072,
-    "ast_hash": "c7ac4677485339619deb920b146edaaa",
+    "mtime": 1797859734.4725802,
+    "ast_hash": "c7e19b2f8986cd3b245fb936ed950fb3",
     "semantic_hash": ""
   },
   "apps/web/src/domain/constants/choir.constants.ts": {
@@ -910,8 +865,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/domain/interfaces/ichoir.repository.ts": {
-    "mtime": 1797852567.1374793,
-    "ast_hash": "3d7882713c27586b25b4ec4c27f236ca",
+    "mtime": 1797859572.577518,
+    "ast_hash": "4204cdf7ed7fae176473c9d8c4ac937a",
     "semantic_hash": ""
   },
   "apps/web/src/domain/interfaces/ifile.storage.ts": {
@@ -925,13 +880,13 @@
     "semantic_hash": ""
   },
   "apps/web/src/domain/interfaces/ipresentation.repository.ts": {
-    "mtime": 1797852567.1394784,
-    "ast_hash": "0279a216208ec2298484451288f4e67a",
+    "mtime": 1797859572.645392,
+    "ast_hash": "d54114272b6660f634c8f02e06eef6b9",
     "semantic_hash": ""
   },
   "apps/web/src/domain/interfaces/isong.repository.ts": {
-    "mtime": 1797852567.1404793,
-    "ast_hash": "a931764230af5ca895dbdd1271878a82",
+    "mtime": 1797859572.7134066,
+    "ast_hash": "d209527dc2efc069ec9eaaa6ee1f85da",
     "semantic_hash": ""
   },
   "apps/web/src/domain/services/folder-hierarchy-parser.service.spec.ts": {
@@ -1075,33 +1030,28 @@
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/http-choir.repository.ts": {
-    "mtime": 1797852567.1647463,
-    "ast_hash": "8364148cec1b6f99ec85371b59e16981",
+    "mtime": 1797859592.0563943,
+    "ast_hash": "d19f442a28c875b5fe8c514dfcd09749",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/http-notice.repository.ts": {
-    "mtime": 1797852567.1652706,
-    "ast_hash": "52736f48e1c35bdfe751a80135b1c112",
+    "mtime": 1797859592.3210704,
+    "ast_hash": "0b23411f77a2b836060aaf3806ad0916",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/http-presentation.repository.ts": {
-    "mtime": 1797852567.166306,
-    "ast_hash": "f8df25f53aa433a12264e0a43f6e9db4",
+    "mtime": 1797859592.141981,
+    "ast_hash": "6233fa64f16d2af7439b449d534b0e33",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/http-repositories.spec.ts": {
-    "mtime": 1797852567.1673522,
-    "ast_hash": "1255d97fa6e217a3e7200f25096c8bac",
+    "mtime": 1797859734.4725802,
+    "ast_hash": "60480a641793af450432a67ea7115600",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/http-song.repository.ts": {
-    "mtime": 1797852567.1678643,
-    "ast_hash": "df32a5874ddfa4c4d875fcc2d7061447",
-    "semantic_hash": ""
-  },
-  "apps/web/src/infrastructure/db/indexeddb-choir.repository.ts": {
-    "mtime": 1797852567.1688704,
-    "ast_hash": "688ac3555543e3bc8f6ef3b3b29fafda",
+    "mtime": 1797859592.230302,
+    "ast_hash": "6a4bcacb20e2f1b81bcca570ca20d460",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/indexeddb-client.ts": {
@@ -1112,16 +1062,6 @@
   "apps/web/src/infrastructure/db/indexeddb-import-staging.ts": {
     "mtime": 1797852567.1708765,
     "ast_hash": "4c7323e28233dd91ab9500542f01e24e",
-    "semantic_hash": ""
-  },
-  "apps/web/src/infrastructure/db/indexeddb-presentation.repository.ts": {
-    "mtime": 1797852567.171877,
-    "ast_hash": "b5b225d6803190157a6e0ff0a6a5b057",
-    "semantic_hash": ""
-  },
-  "apps/web/src/infrastructure/db/indexeddb-song.repository.ts": {
-    "mtime": 1797852567.172672,
-    "ast_hash": "f6099058b9c14f7cf23f5bea23cace37",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/http/api-fetch.spec.ts": {
@@ -2530,8 +2470,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/design.md": {
-    "mtime": 1797854352.4207094,
-    "ast_hash": "4ccb7b1b12fed4dac799b88d162bcee8",
+    "mtime": 1797859485.7183037,
+    "ast_hash": "811d61810ea246edc294a3322d6a7929",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/proposal.md": {
@@ -2550,8 +2490,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/tasks.md": {
-    "mtime": 1797855510.6606555,
-    "ast_hash": "5240d48a1cfdb42ff8f8d4a63342889a",
+    "mtime": 1797859756.9682708,
+    "ast_hash": "37f5348074219ff0b88fc066054f51b4",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/use-cases.md": {
@@ -2590,8 +2530,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/cache/swr-reader.ts": {
-    "mtime": 1797855427.0572484,
-    "ast_hash": "ba049fd0e56bb8d5f27ba1e85d0899cf",
+    "mtime": 1797859572.5013967,
+    "ast_hash": "b8a6facaeec893cf269c7ca3ff4ec245",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/indexeddb-client.spec.ts": {
@@ -2605,8 +2545,8 @@
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/snapshot-store.ts": {
-    "mtime": 1797855426.986427,
-    "ast_hash": "74eb6a597f3a5f5ae1d87b04df4dbecc",
+    "mtime": 1797859572.5023968,
+    "ast_hash": "203dbd9bea8660477da253b0545c4204",
     "semantic_hash": ""
   },
   "apps/web/src/infrastructure/db/test-db.ts": {
@@ -2622,6 +2562,71 @@
   "apps/web/src/infrastructure/http/unauthorized.ts": {
     "mtime": 1797855411.941542,
     "ast_hash": "50b98a114af08020da4f9cd60334123a",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/swr/combine-swr.spec.ts": {
+    "mtime": 1797859734.4725802,
+    "ast_hash": "f3821e8c52920f1742a8815153dc4194",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/swr/combine-swr.ts": {
+    "mtime": 1797859633.2769945,
+    "ast_hash": "26e37004e73734ee742b480d4397666b",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/use-cases/catalog/load-catalog.usecase.spec.ts": {
+    "mtime": 1797859698.3363357,
+    "ast_hash": "f463b142d54814f14526123503e0a55a",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/use-cases/catalog/load-catalog.usecase.ts": {
+    "mtime": 1797859610.420692,
+    "ast_hash": "4ea9ba0c4d791a10dc09b4ec2b1e7dc5",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/use-cases/home/load-home.usecase.spec.ts": {
+    "mtime": 1797859698.4154563,
+    "ast_hash": "a1ac104a9ff0ef6f48febd8df3cb9333",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/use-cases/manage/link-songs-to-presentation.usecase.spec.ts": {
+    "mtime": 1797859698.580355,
+    "ast_hash": "1a51268c465b7203d26ddd22ab522c36",
+    "semantic_hash": ""
+  },
+  "apps/web/src/application/use-cases/repertoire/list-repertoire.usecase.spec.ts": {
+    "mtime": 1797859698.4963284,
+    "ast_hash": "986246aab86c1c8d87982343ed0652fa",
+    "semantic_hash": ""
+  },
+  "apps/web/src/domain/entities/swr-result.ts": {
+    "mtime": 1797859572.3873177,
+    "ast_hash": "d79eecd4dfe6f818a09ec480c894eb15",
+    "semantic_hash": ""
+  },
+  "apps/web/src/domain/interfaces/inotice.repository.ts": {
+    "mtime": 1797859572.7858875,
+    "ast_hash": "4899e51e0ef03a74b95c3771256bcd4d",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/db/http-catalog.ts": {
+    "mtime": 1797859610.122723,
+    "ast_hash": "08a70eebda5ba30c7c79ebb4b8d2dc8f",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/session/session-view.spec.ts": {
+    "mtime": 1797859734.347474,
+    "ast_hash": "20f5ac33cb0906297e5e542f3cd25ee5",
+    "semantic_hash": ""
+  },
+  "apps/web/src/infrastructure/session/session-view.ts": {
+    "mtime": 1797859734.2738652,
+    "ast_hash": "12fb9d66a4de8f75536f55d266b55d35",
+    "semantic_hash": ""
+  },
+  "apps/web/src/test-support/swr-fixtures.ts": {
+    "mtime": 1797859698.091059,
+    "ast_hash": "b8c5349bbddcfaaccd79699cefe981df",
     "semantic_hash": ""
   }
 }

@@ -138,3 +138,56 @@ textarea {
 .coral-pill-btn:hover:not(:disabled) {
   background-color: var(--bg-cream-alt);
 }
+
+/* Refresh bar (SWR): a 3 px bar that slides while a revalidation is in flight. */
+@keyframes refresh-bar-slide {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(350%);
+  }
+}
+
+@keyframes refresh-bar-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.refresh-bar-indicator {
+  animation: refresh-bar-slide 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .refresh-bar-indicator {
+    width: 100%;
+    animation: refresh-bar-pulse 1.6s ease-in-out infinite;
+  }
+}
+
+/* "Screen updated" toast: slides up and fades in. */
+@keyframes updated-alert-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.updated-alert {
+  animation: updated-alert-in 160ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .updated-alert {
+    animation: none;
+  }
+}

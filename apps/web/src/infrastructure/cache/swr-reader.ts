@@ -3,6 +3,7 @@ import { isSnapshotStale } from "@/domain/constants/cache.constants";
 import { getSnapshot, replaceSnapshot, touchSnapshot } from "@/infrastructure/db/snapshot-store";
 import { raiseUnauthorized } from "@/infrastructure/http/unauthorized";
 import { refreshStatusStore } from "./refresh-status.store";
+import { screenUpdatedStore } from "./screen-updated.store";
 
 export type { SwrResult, SwrSource, SwrStream } from "@/domain/entities/swr-result";
 
@@ -31,6 +32,8 @@ const inFlight = new Map<string, Promise<NetworkOutcome<unknown>>>();
  * With a snapshot, a network failure or a 401 ends the sequence without throwing and keeps the
  * snapshot untouched. Without a snapshot the error is thrown so the screen shows its error state.
  * A 401 always opens the login dialog.
+ * When the screen showed the cache and the network answers, it notifies `screenUpdatedStore`
+ * (the "Tela atualizada" alert). It stays silent on the first access and on failures.
  */
 export async function* readSwr<T>(
   key: string,
@@ -55,6 +58,8 @@ export async function* readSwr<T>(
   refreshStatusStore.begin();
   try {
     const outcome = await revalidate<T>(key, fetcher, options.parse, cached?.data, now);
+    // The screen showed the cache, so the answer replaces what the user sees (Q19: also when equal).
+    if (cached) screenUpdatedStore.notify();
     yield { data: outcome.data, source: "network", changed: outcome.changed };
   } catch (err) {
     if (!cached) throw err;

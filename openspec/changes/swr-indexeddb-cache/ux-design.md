@@ -121,7 +121,7 @@ As rotas foram verificadas em `AppRoutes.tsx`. Papéis por rota (quem acessa) n�
 #### Componentes
 - `RefreshBar` (átomo novo) — barra de 3 px, `role="progressbar"`, nome acessível via `t.states.refreshing`, cor `#2F7D5B`. Fica dentro do `AppHeader`, posicionada de forma absoluta na borda inferior do header, para não empurrar o conteúdo (sem salto de layout). Com `prefers-reduced-motion`, a animação deslizante vira um pulso de opacidade.
 - `useRefreshStatus` (hook novo) — lê o contador global de revalidações em andamento. A barra aparece quando o contador é maior que 0.
-- `UpdatedAlert` (novo) — alerta não modal de 3 s, `role="status"`, texto `states.screenUpdated`. Aparece quando a resposta da rede atualiza uma tela que mostrava o cache. Posição e visual: a definir (talvez reaproveitar `FeedbackBanner`, que não li).
+- `UpdatedAlert` (novo) — alerta não modal de 3 s, `role="status"`, texto `states.screenUpdated`. Aparece quando a resposta da rede atualiza uma tela que mostrava o cache. Posição e visual (decididos pelo usuário em 2026-12-21): toast no canto inferior direito (borda inferior no mobile), no visual verde do projeto.
 - `ListSkeleton`, `ListErrorState`, `CollectionEmptyState`, `SearchEmptyState` — existentes, sem mudança visual.
 - `AppHeader` — recebe o `RefreshBar`. O `OfflineBanner` e o `PinModal` continuam onde estão.
 
@@ -141,5 +141,4 @@ As rotas foram verificadas em `AppRoutes.tsx`. Papéis por rota (quem acessa) n�
 O texto é só o nome acessível da barra (leitor de tela). A barra não mostra texto na tela.
 
 ### Pontos a confirmar (viram Open Questions no `design.md`)
-- Posição e visual do alerta "Tela atualizada".
 - Revalidação do `ProfileMenu` (coral) contar no indicador global.

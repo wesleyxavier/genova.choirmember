@@ -320,6 +320,8 @@ export const esES: Translations = {
     notFoundTitle: "Página no encontrada",
     notFoundDescription: "El contenido solicitado no existe o fue eliminado.",
     backHome: "Volver al inicio",
+    refreshing: "Actualizando…",
+    screenUpdated: "Pantalla actualizada",
   },
   welcome: {
     title: "Bienvenido al Kit de Ensayo",
