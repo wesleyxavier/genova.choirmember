@@ -40154,6 +40154,496 @@
       "norm_label": "acoes e navegacao"
     },
     {
+      "label": "design.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design",
+      "community": 23,
+      "norm_label": "design.md"
+    },
+    {
+      "label": "Design",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "community": 23,
+      "norm_label": "design"
+    },
+    {
+      "label": "Context",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_context",
+      "community": 23,
+      "norm_label": "context"
+    },
+    {
+      "label": "Goals / Non-Goals",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_goals_non_goals",
+      "community": 23,
+      "norm_label": "goals / non-goals"
+    },
+    {
+      "label": "Decisions",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "community": 23,
+      "norm_label": "decisions"
+    },
+    {
+      "label": "1. Arquitetura em 2 projetos Vercel independentes sem Docker (Op\u00e7\u00e3o B)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_1_arquitetura_em_2_projetos_vercel_independentes_sem_docker_op\u00e7\u00e3o_b",
+      "community": 23,
+      "norm_label": "1. arquitetura em 2 projetos vercel independentes sem docker (opcao b)"
+    },
+    {
+      "label": "2. Runtime nativo `vercel_runtime` v2 com `features = [\"axum\"]` e `api/axum.rs`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_2_runtime_nativo_vercel_runtime_v2_com_features_axum_e_api_axum_rs",
+      "community": 23,
+      "norm_label": "2. runtime nativo `vercel_runtime` v2 com `features = [\"axum\"]` e `api/axum.rs`"
+    },
+    {
+      "label": "3. Proxy de mesma origem via `apps/web/vercel.json`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_3_proxy_de_mesma_origem_via_apps_web_vercel_json",
+      "community": 23,
+      "norm_label": "3. proxy de mesma origem via `apps/web/vercel.json`"
+    },
+    {
+      "label": "4. Vari\u00e1veis `Secret` (`sensitive`) em MAI\u00daSCULAS",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_4_vari\u00e1veis_secret_sensitive_em_mai\u00fasculas",
+      "community": 23,
+      "norm_label": "4. variaveis `secret` (`sensitive`) em maiusculas"
+    },
+    {
+      "label": "5. MongoDB Atlas, timeouts de `5s` e log seguro no `stderr`",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_5_mongodb_atlas_timeouts_de_5s_e_log_seguro_no_stderr",
+      "community": 23,
+      "norm_label": "5. mongodb atlas, timeouts de `5s` e log seguro no `stderr`"
+    },
+    {
+      "label": "6. Limites Vercel Hobby (`300 s` e `4.5 MB`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L56",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_6_limites_vercel_hobby_300_s_e_4_5_mb",
+      "community": 23,
+      "norm_label": "6. limites vercel hobby (`300 s` e `4.5 mb`)"
+    },
+    {
+      "label": "7. Modelo de execu\u00e7\u00e3o e valida\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_7_modelo_de_execu\u00e7\u00e3o_e_valida\u00e7\u00e3o",
+      "community": 23,
+      "norm_label": "7. modelo de execucao e validacao"
+    },
+    {
+      "label": "Risks / Trade-offs",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L65",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_risks_trade_offs",
+      "community": 23,
+      "norm_label": "risks / trade-offs"
+    },
+    {
+      "label": "Migration Plan",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L74",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_migration_plan",
+      "community": 23,
+      "norm_label": "migration plan"
+    },
+    {
+      "label": "proposal.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal",
+      "community": 289,
+      "norm_label": "proposal.md"
+    },
+    {
+      "label": "Proposal",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "community": 289,
+      "norm_label": "proposal"
+    },
+    {
+      "label": "Why",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_why",
+      "community": 289,
+      "norm_label": "why"
+    },
+    {
+      "label": "What Changes",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_what_changes",
+      "community": 289,
+      "norm_label": "what changes"
+    },
+    {
+      "label": "Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L17",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_capabilities",
+      "community": 289,
+      "norm_label": "capabilities"
+    },
+    {
+      "label": "New Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_new_capabilities",
+      "community": 289,
+      "norm_label": "new capabilities"
+    },
+    {
+      "label": "Modified Capabilities",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L22",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_modified_capabilities",
+      "community": 289,
+      "norm_label": "modified capabilities"
+    },
+    {
+      "label": "Impact",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_impact",
+      "community": 289,
+      "norm_label": "impact"
+    },
+    {
+      "label": "spec.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec",
+      "community": 14,
+      "norm_label": "spec.md"
+    },
+    {
+      "label": "Spec Delta",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
+      "community": 14,
+      "norm_label": "spec delta"
+    },
+    {
+      "label": "Purpose",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L3",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_purpose",
+      "community": 14,
+      "norm_label": "purpose"
+    },
+    {
+      "label": "ADDED Requirements",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "community": 14,
+      "norm_label": "added requirements"
+    },
+    {
+      "label": "Requirement: Deploy em dois projetos Vercel independentes sem Docker",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L9",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
+      "community": 14,
+      "norm_label": "requirement: deploy em dois projetos vercel independentes sem docker"
+    },
+    {
+      "label": "Scenario: Deploy independente do frontend e da API",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_deploy_independente_do_frontend_e_da_api",
+      "community": 14,
+      "norm_label": "scenario: deploy independente do frontend e da api"
+    },
+    {
+      "label": "Scenario: Desenvolvimento local preservado",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L16",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_desenvolvimento_local_preservado",
+      "community": 14,
+      "norm_label": "scenario: desenvolvimento local preservado"
+    },
+    {
+      "label": "Requirement: Proxy de mesma origem para sess\u00e3o e prote\u00e7\u00e3o CSRF",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L20",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
+      "community": 14,
+      "norm_label": "requirement: proxy de mesma origem para sessao e protecao csrf"
+    },
+    {
+      "label": "Scenario: Login e chamadas autenticadas em mesma origem",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L23",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_login_e_chamadas_autenticadas_em_mesma_origem",
+      "community": 14,
+      "norm_label": "scenario: login e chamadas autenticadas em mesma origem"
+    },
+    {
+      "label": "Scenario: Origem n\u00e3o autorizada bloqueada",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L27",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_origem_n\u00e3o_autorizada_bloqueada",
+      "community": 14,
+      "norm_label": "scenario: origem nao autorizada bloqueada"
+    },
+    {
+      "label": "Requirement: Vari\u00e1veis de ambiente secretas em MAI\u00daSCULAS",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L31",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
+      "community": 14,
+      "norm_label": "requirement: variaveis de ambiente secretas em maiusculas"
+    },
+    {
+      "label": "Scenario: Inicializa\u00e7\u00e3o com configura\u00e7\u00e3o v\u00e1lida",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L34",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_inicializa\u00e7\u00e3o_com_configura\u00e7\u00e3o_v\u00e1lida",
+      "community": 14,
+      "norm_label": "scenario: inicializacao com configuracao valida"
+    },
+    {
+      "label": "Scenario: Falha segura com segredo ausente ou curto",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_falha_segura_com_segredo_ausente_ou_curto",
+      "community": 14,
+      "norm_label": "scenario: falha segura com segredo ausente ou curto"
+    },
+    {
+      "label": "Requirement: Conectividade MongoDB Atlas e log seguro no stderr",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L42",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
+      "community": 14,
+      "norm_label": "requirement: conectividade mongodb atlas e log seguro no stderr"
+    },
+    {
+      "label": "Scenario: Erro de conex\u00e3o com o banco registrado com seguran\u00e7a",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L45",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_erro_de_conex\u00e3o_com_o_banco_registrado_com_seguran\u00e7a",
+      "community": 14,
+      "norm_label": "scenario: erro de conexao com o banco registrado com seguranca"
+    },
+    {
+      "label": "Requirement: Restri\u00e7\u00f5es operacionais do plano Vercel Hobby",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
+      "community": 14,
+      "norm_label": "requirement: restricoes operacionais do plano vercel hobby"
+    },
+    {
+      "label": "Scenario: Documenta\u00e7\u00e3o expl\u00edcita do limite de payload",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L52",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_documenta\u00e7\u00e3o_expl\u00edcita_do_limite_de_payload",
+      "community": 14,
+      "norm_label": "scenario: documentacao explicita do limite de payload"
+    },
+    {
+      "label": "tasks.md",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks",
+      "community": 285,
+      "norm_label": "tasks.md"
+    },
+    {
+      "label": "Tasks",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "community": 285,
+      "norm_label": "tasks"
+    },
+    {
+      "label": "0. Branch",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_0_branch",
+      "community": 285,
+      "norm_label": "0. branch"
+    },
+    {
+      "label": "1. Backend Serverless Rust/Axum (`apps/api`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L11",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_1_backend_serverless_rust_axum_apps_api",
+      "community": 285,
+      "norm_label": "1. backend serverless rust/axum (`apps/api`)"
+    },
+    {
+      "label": "2. Frontend SPA/PWA Est\u00e1tica e Proxy Mesma Origem (`apps/web`)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_2_frontend_spa_pwa_est\u00e1tica_e_proxy_mesma_origem_apps_web",
+      "community": 285,
+      "norm_label": "2. frontend spa/pwa estatica e proxy mesma origem (`apps/web`)"
+    },
+    {
+      "label": "3. Configura\u00e7\u00e3o Vercel, MongoDB Atlas e Documenta\u00e7\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L25",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_3_configura\u00e7\u00e3o_vercel_mongodb_atlas_e_documenta\u00e7\u00e3o",
+      "community": 285,
+      "norm_label": "3. configuracao vercel, mongodb atlas e documentacao"
+    },
+    {
+      "label": "4. Testes Finais e Revis\u00e3o",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L32",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_4_testes_finais_e_revis\u00e3o",
+      "community": 285,
+      "norm_label": "4. testes finais e revisao"
+    },
+    {
+      "label": "5. Pr\u00e9-PR",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L39",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_5_pr\u00e9_pr",
+      "community": 285,
+      "norm_label": "5. pre-pr"
+    },
+    {
+      "label": "6. Final (PR)",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L44",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_6_final_pr",
+      "community": 285,
+      "norm_label": "6. final (pr)"
+    },
+    {
+      "label": "Workflow follow-up",
+      "file_type": "document",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L48",
+      "_origin": "ast",
+      "id": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_workflow_follow_up",
+      "community": 285,
+      "norm_label": "workflow follow-up"
+    },
+    {
       "label": "concept.md",
       "file_type": "document",
       "source_file": "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/concept.md",
@@ -42062,496 +42552,6 @@
       "id": "openspec_changes_archive_2026_12_21_direct_blob_upload_and_postgres_catalog_ux_design_escopo_de_interface_desta_change",
       "community": 324,
       "norm_label": "escopo de interface desta change"
-    },
-    {
-      "label": "design.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design",
-      "community": 23,
-      "norm_label": "design.md"
-    },
-    {
-      "label": "Design",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "community": 23,
-      "norm_label": "design"
-    },
-    {
-      "label": "Context",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_context",
-      "community": 23,
-      "norm_label": "context"
-    },
-    {
-      "label": "Goals / Non-Goals",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_goals_non_goals",
-      "community": 23,
-      "norm_label": "goals / non-goals"
-    },
-    {
-      "label": "Decisions",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L31",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "community": 23,
-      "norm_label": "decisions"
-    },
-    {
-      "label": "1. Arquitetura em 2 projetos Vercel independentes sem Docker (Op\u00e7\u00e3o B)",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L33",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_1_arquitetura_em_2_projetos_vercel_independentes_sem_docker_op\u00e7\u00e3o_b",
-      "community": 23,
-      "norm_label": "1. arquitetura em 2 projetos vercel independentes sem docker (opcao b)"
-    },
-    {
-      "label": "2. Runtime nativo `vercel_runtime` v2 com `features = [\"axum\"]` e `api/axum.rs`",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L38",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_2_runtime_nativo_vercel_runtime_v2_com_features_axum_e_api_axum_rs",
-      "community": 23,
-      "norm_label": "2. runtime nativo `vercel_runtime` v2 com `features = [\"axum\"]` e `api/axum.rs`"
-    },
-    {
-      "label": "3. Proxy de mesma origem via `apps/web/vercel.json`",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L43",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_3_proxy_de_mesma_origem_via_apps_web_vercel_json",
-      "community": 23,
-      "norm_label": "3. proxy de mesma origem via `apps/web/vercel.json`"
-    },
-    {
-      "label": "4. Vari\u00e1veis `Secret` (`sensitive`) em MAI\u00daSCULAS",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L48",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_4_vari\u00e1veis_secret_sensitive_em_mai\u00fasculas",
-      "community": 23,
-      "norm_label": "4. variaveis `secret` (`sensitive`) em maiusculas"
-    },
-    {
-      "label": "5. MongoDB Atlas, timeouts de `5s` e log seguro no `stderr`",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L52",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_5_mongodb_atlas_timeouts_de_5s_e_log_seguro_no_stderr",
-      "community": 23,
-      "norm_label": "5. mongodb atlas, timeouts de `5s` e log seguro no `stderr`"
-    },
-    {
-      "label": "6. Limites Vercel Hobby (`300 s` e `4.5 MB`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L56",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_6_limites_vercel_hobby_300_s_e_4_5_mb",
-      "community": 23,
-      "norm_label": "6. limites vercel hobby (`300 s` e `4.5 mb`)"
-    },
-    {
-      "label": "7. Modelo de execu\u00e7\u00e3o e valida\u00e7\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L60",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_7_modelo_de_execu\u00e7\u00e3o_e_valida\u00e7\u00e3o",
-      "community": 23,
-      "norm_label": "7. modelo de execucao e validacao"
-    },
-    {
-      "label": "Risks / Trade-offs",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L65",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_risks_trade_offs",
-      "community": 23,
-      "norm_label": "risks / trade-offs"
-    },
-    {
-      "label": "Migration Plan",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L74",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_design_migration_plan",
-      "community": 23,
-      "norm_label": "migration plan"
-    },
-    {
-      "label": "proposal.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal",
-      "community": 289,
-      "norm_label": "proposal.md"
-    },
-    {
-      "label": "Proposal",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "community": 289,
-      "norm_label": "proposal"
-    },
-    {
-      "label": "Why",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_why",
-      "community": 289,
-      "norm_label": "why"
-    },
-    {
-      "label": "What Changes",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_what_changes",
-      "community": 289,
-      "norm_label": "what changes"
-    },
-    {
-      "label": "Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L17",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_capabilities",
-      "community": 289,
-      "norm_label": "capabilities"
-    },
-    {
-      "label": "New Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_new_capabilities",
-      "community": 289,
-      "norm_label": "new capabilities"
-    },
-    {
-      "label": "Modified Capabilities",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L22",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_modified_capabilities",
-      "community": 289,
-      "norm_label": "modified capabilities"
-    },
-    {
-      "label": "Impact",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_impact",
-      "community": 289,
-      "norm_label": "impact"
-    },
-    {
-      "label": "spec.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec",
-      "community": 14,
-      "norm_label": "spec.md"
-    },
-    {
-      "label": "Spec Delta",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
-      "community": 14,
-      "norm_label": "spec delta"
-    },
-    {
-      "label": "Purpose",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L3",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_purpose",
-      "community": 14,
-      "norm_label": "purpose"
-    },
-    {
-      "label": "ADDED Requirements",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "community": 14,
-      "norm_label": "added requirements"
-    },
-    {
-      "label": "Requirement: Deploy em dois projetos Vercel independentes sem Docker",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L9",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
-      "community": 14,
-      "norm_label": "requirement: deploy em dois projetos vercel independentes sem docker"
-    },
-    {
-      "label": "Scenario: Deploy independente do frontend e da API",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L12",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_deploy_independente_do_frontend_e_da_api",
-      "community": 14,
-      "norm_label": "scenario: deploy independente do frontend e da api"
-    },
-    {
-      "label": "Scenario: Desenvolvimento local preservado",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L16",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_desenvolvimento_local_preservado",
-      "community": 14,
-      "norm_label": "scenario: desenvolvimento local preservado"
-    },
-    {
-      "label": "Requirement: Proxy de mesma origem para sess\u00e3o e prote\u00e7\u00e3o CSRF",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L20",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
-      "community": 14,
-      "norm_label": "requirement: proxy de mesma origem para sessao e protecao csrf"
-    },
-    {
-      "label": "Scenario: Login e chamadas autenticadas em mesma origem",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L23",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_login_e_chamadas_autenticadas_em_mesma_origem",
-      "community": 14,
-      "norm_label": "scenario: login e chamadas autenticadas em mesma origem"
-    },
-    {
-      "label": "Scenario: Origem n\u00e3o autorizada bloqueada",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L27",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_origem_n\u00e3o_autorizada_bloqueada",
-      "community": 14,
-      "norm_label": "scenario: origem nao autorizada bloqueada"
-    },
-    {
-      "label": "Requirement: Vari\u00e1veis de ambiente secretas em MAI\u00daSCULAS",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L31",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
-      "community": 14,
-      "norm_label": "requirement: variaveis de ambiente secretas em maiusculas"
-    },
-    {
-      "label": "Scenario: Inicializa\u00e7\u00e3o com configura\u00e7\u00e3o v\u00e1lida",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L34",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_inicializa\u00e7\u00e3o_com_configura\u00e7\u00e3o_v\u00e1lida",
-      "community": 14,
-      "norm_label": "scenario: inicializacao com configuracao valida"
-    },
-    {
-      "label": "Scenario: Falha segura com segredo ausente ou curto",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L38",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_falha_segura_com_segredo_ausente_ou_curto",
-      "community": 14,
-      "norm_label": "scenario: falha segura com segredo ausente ou curto"
-    },
-    {
-      "label": "Requirement: Conectividade MongoDB Atlas e log seguro no stderr",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L42",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
-      "community": 14,
-      "norm_label": "requirement: conectividade mongodb atlas e log seguro no stderr"
-    },
-    {
-      "label": "Scenario: Erro de conex\u00e3o com o banco registrado com seguran\u00e7a",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L45",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_erro_de_conex\u00e3o_com_o_banco_registrado_com_seguran\u00e7a",
-      "community": 14,
-      "norm_label": "scenario: erro de conexao com o banco registrado com seguranca"
-    },
-    {
-      "label": "Requirement: Restri\u00e7\u00f5es operacionais do plano Vercel Hobby",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L49",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
-      "community": 14,
-      "norm_label": "requirement: restricoes operacionais do plano vercel hobby"
-    },
-    {
-      "label": "Scenario: Documenta\u00e7\u00e3o expl\u00edcita do limite de payload",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L52",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_documenta\u00e7\u00e3o_expl\u00edcita_do_limite_de_payload",
-      "community": 14,
-      "norm_label": "scenario: documentacao explicita do limite de payload"
-    },
-    {
-      "label": "tasks.md",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks",
-      "community": 285,
-      "norm_label": "tasks.md"
-    },
-    {
-      "label": "Tasks",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L1",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "community": 285,
-      "norm_label": "tasks"
-    },
-    {
-      "label": "0. Branch",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L7",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_0_branch",
-      "community": 285,
-      "norm_label": "0. branch"
-    },
-    {
-      "label": "1. Backend Serverless Rust/Axum (`apps/api`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L11",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_1_backend_serverless_rust_axum_apps_api",
-      "community": 285,
-      "norm_label": "1. backend serverless rust/axum (`apps/api`)"
-    },
-    {
-      "label": "2. Frontend SPA/PWA Est\u00e1tica e Proxy Mesma Origem (`apps/web`)",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L19",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_2_frontend_spa_pwa_est\u00e1tica_e_proxy_mesma_origem_apps_web",
-      "community": 285,
-      "norm_label": "2. frontend spa/pwa estatica e proxy mesma origem (`apps/web`)"
-    },
-    {
-      "label": "3. Configura\u00e7\u00e3o Vercel, MongoDB Atlas e Documenta\u00e7\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L25",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_3_configura\u00e7\u00e3o_vercel_mongodb_atlas_e_documenta\u00e7\u00e3o",
-      "community": 285,
-      "norm_label": "3. configuracao vercel, mongodb atlas e documentacao"
-    },
-    {
-      "label": "4. Testes Finais e Revis\u00e3o",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L32",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_4_testes_finais_e_revis\u00e3o",
-      "community": 285,
-      "norm_label": "4. testes finais e revisao"
-    },
-    {
-      "label": "5. Pr\u00e9-PR",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L39",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_5_pr\u00e9_pr",
-      "community": 285,
-      "norm_label": "5. pre-pr"
-    },
-    {
-      "label": "6. Final (PR)",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L44",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_6_final_pr",
-      "community": 285,
-      "norm_label": "6. final (pr)"
-    },
-    {
-      "label": "Workflow follow-up",
-      "file_type": "document",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L48",
-      "_origin": "ast",
-      "id": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_workflow_follow_up",
-      "community": 285,
-      "norm_label": "workflow follow-up"
     },
     {
       "label": "spec.md",
@@ -131788,6 +131788,456 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_context",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_goals_non_goals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L74",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_migration_plan",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L65",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_design",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_risks_trade_offs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_1_arquitetura_em_2_projetos_vercel_independentes_sem_docker_op\u00e7\u00e3o_b",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_2_runtime_nativo_vercel_runtime_v2_com_features_axum_e_api_axum_rs",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L43",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_3_proxy_de_mesma_origem_via_apps_web_vercel_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_4_vari\u00e1veis_secret_sensitive_em_mai\u00fasculas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_5_mongodb_atlas_timeouts_de_5s_e_log_seguro_no_stderr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L56",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_6_limites_vercel_hobby_300_s_e_4_5_mb",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/design.md",
+      "source_location": "L60",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_decisions",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_design_7_modelo_de_execu\u00e7\u00e3o_e_valida\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_impact",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_what_changes",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_proposal",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_why",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_modified_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/proposal.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_capabilities",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_proposal_new_capabilities",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_purpose",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L42",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L31",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_deploy_independente_do_frontend_e_da_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_desenvolvimento_local_preservado",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_login_e_chamadas_autenticadas_em_mesma_origem",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_origem_n\u00e3o_autorizada_bloqueada",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_falha_segura_com_segredo_ausente_ou_curto",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_inicializa\u00e7\u00e3o_com_configura\u00e7\u00e3o_v\u00e1lida",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_erro_de_conex\u00e3o_com_o_banco_registrado_com_seguran\u00e7a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_documenta\u00e7\u00e3o_expl\u00edcita_do_limite_de_payload",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_0_branch",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_1_backend_serverless_rust_axum_apps_api",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_2_frontend_spa_pwa_est\u00e1tica_e_proxy_mesma_origem_apps_web",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_3_configura\u00e7\u00e3o_vercel_mongodb_atlas_e_documenta\u00e7\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_4_testes_finais_e_revis\u00e3o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_5_pr\u00e9_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L44",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_6_final_pr",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "openspec/changes/archive/2026-12-21-deploy-vercel-two-projects-no-docker/tasks.md",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_tasks",
+      "target": "openspec_changes_archive_2026_12_21_deploy_vercel_two_projects_no_docker_tasks_workflow_follow_up",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/concept.md",
       "source_location": "L137",
       "weight": 1.0,
@@ -133578,456 +134028,6 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_context",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L31",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_goals_non_goals",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L74",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_migration_plan",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L65",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_design",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_risks_trade_offs",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L33",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_1_arquitetura_em_2_projetos_vercel_independentes_sem_docker_op\u00e7\u00e3o_b",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L38",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_2_runtime_nativo_vercel_runtime_v2_com_features_axum_e_api_axum_rs",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L43",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_3_proxy_de_mesma_origem_via_apps_web_vercel_json",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L48",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_4_vari\u00e1veis_secret_sensitive_em_mai\u00fasculas",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L52",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_5_mongodb_atlas_timeouts_de_5s_e_log_seguro_no_stderr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L56",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_6_limites_vercel_hobby_300_s_e_4_5_mb",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/design.md",
-      "source_location": "L60",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_design_decisions",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_design_7_modelo_de_execu\u00e7\u00e3o_e_valida\u00e7\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L17",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_impact",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_what_changes",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_proposal",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_why",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L22",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_capabilities",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_modified_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/proposal.md",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_capabilities",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_proposal_new_capabilities",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L3",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_spec_delta",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_purpose",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L42",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L9",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L20",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L49",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L31",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_added_requirements",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L12",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_deploy_independente_do_frontend_e_da_api",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L16",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_deploy_em_dois_projetos_vercel_independentes_sem_docker",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_desenvolvimento_local_preservado",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L23",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_login_e_chamadas_autenticadas_em_mesma_origem",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L27",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_proxy_de_mesma_origem_para_sess\u00e3o_e_prote\u00e7\u00e3o_csrf",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_origem_n\u00e3o_autorizada_bloqueada",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L38",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_falha_segura_com_segredo_ausente_ou_curto",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L34",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_vari\u00e1veis_de_ambiente_secretas_em_mai\u00fasculas",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_inicializa\u00e7\u00e3o_com_configura\u00e7\u00e3o_v\u00e1lida",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L45",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_conectividade_mongodb_atlas_e_log_seguro_no_stderr",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_erro_de_conex\u00e3o_com_o_banco_registrado_com_seguran\u00e7a",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/specs/vercel-deployment/spec.md",
-      "source_location": "L52",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_requirement_restri\u00e7\u00f5es_operacionais_do_plano_vercel_hobby",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_specs_vercel_deployment_spec_scenario_documenta\u00e7\u00e3o_expl\u00edcita_do_limite_de_payload",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L1",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L7",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_0_branch",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L11",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_1_backend_serverless_rust_axum_apps_api",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L19",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_2_frontend_spa_pwa_est\u00e1tica_e_proxy_mesma_origem_apps_web",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L25",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_3_configura\u00e7\u00e3o_vercel_mongodb_atlas_e_documenta\u00e7\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L32",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_4_testes_finais_e_revis\u00e3o",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L39",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_5_pr\u00e9_pr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L44",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_6_final_pr",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
-      "source_file": "openspec/changes/deploy-vercel-two-projects-no-docker/tasks.md",
-      "source_location": "L48",
-      "weight": 1.0,
-      "source": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_tasks",
-      "target": "openspec_changes_deploy_vercel_two_projects_no_docker_tasks_workflow_follow_up",
-      "confidence_score": 1.0
-    },
-    {
-      "relation": "contains",
-      "confidence": "EXTRACTED",
       "source_file": "openspec/specs/acesso-e-seguranca/spec.md",
       "source_location": "L1",
       "weight": 1.0,
@@ -134977,5 +134977,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "af768469bd087b0521dd558aa2e9d3c2bc4b43d3"
+  "built_at_commit": "1e9429ca01177e193f4215e36f42ce015ce70a2f"
 }
