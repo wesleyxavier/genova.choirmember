@@ -2340,8 +2340,8 @@
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/blob/mod.rs": {
-    "mtime": 1797796436.541983,
-    "ast_hash": "d4db0852e1a18061595f384dbcb9b595",
+    "mtime": 1797838801.7777276,
+    "ast_hash": "41a3634fb666cb1f7a4492aa2037c2fe",
     "semantic_hash": ""
   },
   "apps/api/src/infrastructure/postgres/catalog.rs": {
@@ -2454,67 +2454,67 @@
     "ast_hash": "0d6d3e5316f00d8ca0734613b8e2416c",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/.openspec.yaml": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/.openspec.yaml": {
     "mtime": 1797706244.6074696,
     "ast_hash": "8f65ed0e9e02e8345a82564466b1fd5c",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/concept.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/concept.md": {
     "mtime": 1797707509.70873,
     "ast_hash": "2645f115add23df483066e0a645343c7",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/design.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/design.md": {
     "mtime": 1797795045.0592482,
     "ast_hash": "3efc17d7f02acca379b7427c5098653a",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/proposal.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/proposal.md": {
     "mtime": 1797707509.7022195,
     "ast_hash": "5c2e757e803b8c5532aac547b3516482",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/audio-m4a-encoding/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/audio-m4a-encoding/spec.md": {
     "mtime": 1797795044.8675,
     "ast_hash": "78c324fd32ced8e1234a5729ce1f1093",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-download/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/direct-file-download/spec.md": {
     "mtime": 1797707509.7211287,
     "ast_hash": "afb0d77f94441b9b98e087ec6f542407",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-upload/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/direct-file-upload/spec.md": {
     "mtime": 1797707509.722134,
     "ast_hash": "821c900a090caa48b22ed809449cf5c8",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/local-blob-emulator/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/local-blob-emulator/spec.md": {
     "mtime": 1797707509.7231336,
     "ast_hash": "a93bbad284f3d60cb1e72a864d9aa164",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/postgres-catalog/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/postgres-catalog/spec.md": {
     "mtime": 1797707509.7281346,
     "ast_hash": "a39a65bfbd4135dbb1582b121be24364",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/scheduled-maintenance/spec.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/specs/scheduled-maintenance/spec.md": {
     "mtime": 1797795044.951882,
     "ast_hash": "f56cdf4d18263db0cf96ef5105812575",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/tasks.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/tasks.md": {
     "mtime": 1797795054.4383547,
     "ast_hash": "458d96b5d28089bd35535c425ec8ad7d",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/use-cases.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/use-cases.md": {
     "mtime": 1797707509.7142456,
     "ast_hash": "679ca68b2103cfcd7554af407711646f",
     "semantic_hash": ""
   },
-  "openspec/changes/direct-blob-upload-and-postgres-catalog/ux-design.md": {
+  "openspec/changes/archive/2026-12-21-direct-blob-upload-and-postgres-catalog/ux-design.md": {
     "mtime": 1797707509.930281,
     "ast_hash": "48bff19804a9ea4611e40ddda561ca27",
     "semantic_hash": ""
