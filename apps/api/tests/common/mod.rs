@@ -11,7 +11,7 @@ use api::di::{AppState, Ports};
 use api::infrastructure::memory::{InMemoryIdempotencyStore, InMemoryRateLimitStore, InMemorySessionRepository};
 use api::presentation::extractors::{AuthenticatedSession, RequireConductor};
 use api::presentation::middleware::idempotency::idempotent;
-use api::presentation::router::{build_router_with, upload_body_limit};
+use api::presentation::router::build_router_with;
 use axum::body::{Body, Bytes};
 use axum::extract::ConnectInfo;
 use axum::http::{header, HeaderMap, Method, Request, StatusCode};
@@ -248,9 +248,4 @@ fn probe_routes(state: &AppState, songs: Arc<AtomicUsize>, notices: Arc<AtomicUs
         )
         .route("/api/trash/purge", delete(|RequireConductor(_): RequireConductor| async { StatusCode::NO_CONTENT }))
         .route("/api/me", get(|AuthenticatedSession(s): AuthenticatedSession| async move { Json(json!({"email": s.email})) }))
-        .route(
-            "/api/upload",
-            post(|RequireConductor(_): RequireConductor, body: Bytes| async move { Json(json!({"size": body.len()})) })
-                .layer(upload_body_limit()),
-        )
 }

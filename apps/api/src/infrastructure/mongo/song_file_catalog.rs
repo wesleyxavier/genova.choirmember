@@ -10,7 +10,9 @@ use serde_json::Value;
 
 use super::map_err;
 use crate::application::error::RepoResult;
-use crate::application::file_store::{AttachResult, NewSongFile, SongFileCatalog};
+use crate::application::file_store::{
+    AttachResult, NewSongFile, PendingUpload, SongFileCatalog, SongFileRef,
+};
 use crate::domain::files::{PresentationAccessView, ReplaceMode, SongAccessView};
 
 const SONGS_COLLECTION: &str = "songs";
@@ -106,6 +108,11 @@ impl SongFileCatalog for MongoSongFileCatalog {
         Ok(found.and_then(|document| SongAccessView::from_json(&to_json(document))))
     }
 
+    async fn find_song_by_id(&self, song_id: &str) -> RepoResult<Option<SongAccessView>> {
+        let found = self.songs.find_one(doc! { "id": song_id }).await.map_err(map_err)?;
+        Ok(found.and_then(|document| SongAccessView::from_json(&to_json(document))))
+    }
+
     async fn list_presentations(&self, choir_id: &str) -> RepoResult<Vec<PresentationAccessView>> {
         let documents: Vec<Document> =
             self.presentations.find(doc! { "choirId": choir_id }).await.map_err(map_err)?.try_collect().await.map_err(map_err)?;
@@ -141,5 +148,52 @@ impl SongFileCatalog for MongoSongFileCatalog {
             .await
             .map_err(map_err)?;
         Ok(existing.map(|document| AttachResult { song: to_json(document), attached: false }))
+    }
+
+    async fn find_song_file(&self, song_id: &str, file_id: &str) -> RepoResult<Option<SongFileRef>> {
+        let found = self
+            .songs
+            .find_one(doc! { "id": song_id, "files.id": file_id })
+            .await
+            .map_err(map_err)?;
+        let Some(document) = found else { return Ok(None) };
+        let value = to_json(document);
+        Ok(value["files"]
+            .as_array()
+            .and_then(|files| files.iter().find(|f| f["id"] == file_id))
+            .map(|f| SongFileRef {
+                id: file_id.to_string(),
+                song_id: song_id.to_string(),
+                storage_key: f["storageKey"].as_str().unwrap_or("").to_string(),
+            }))
+    }
+
+    async fn detach_file(&self, song_id: &str, file_id: &str, now_iso: &str) -> RepoResult<Option<Value>> {
+        let updated = self
+            .songs
+            .find_one_and_update(
+                doc! { "id": song_id, "files.id": file_id },
+                doc! { "$pull": { "files": { "id": file_id } }, "$set": { "updatedAt": now_iso } },
+            )
+            .return_document(ReturnDocument::After)
+            .await
+            .map_err(map_err)?;
+        Ok(updated.map(to_json))
+    }
+
+    async fn create_pending_upload(&self, _upload: &PendingUpload) -> RepoResult<()> {
+        Ok(())
+    }
+
+    async fn find_pending_upload(&self, _key: &str) -> RepoResult<Option<PendingUpload>> {
+        Ok(None)
+    }
+
+    async fn delete_pending_upload(&self, _key: &str) -> RepoResult<()> {
+        Ok(())
+    }
+
+    async fn list_expired_pending_uploads(&self, _cutoff_iso: &str) -> RepoResult<Vec<PendingUpload>> {
+        Ok(Vec::new())
     }
 }

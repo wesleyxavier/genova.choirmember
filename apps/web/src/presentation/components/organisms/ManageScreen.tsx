@@ -14,7 +14,7 @@ import {
   softDeleteSongApi,
   uploadSongFileApi,
 } from "@/presentation/lib/api-client";
-import { convertAudioToOpusInBrowser } from "@/presentation/lib/audio-opus.client";
+import { convertAudioToM4aInBrowser } from "@/presentation/lib/audio-m4a.client";
 import { createLocalImportJob } from "@/presentation/lib/import-job.client";
 import type { AudioLabel, FileType } from "@/domain/constants/choir.constants";
 import type { Song } from "@/domain/entities/choir";
@@ -57,7 +57,7 @@ async function uploadQueuedFile(songId: string, item: ClassifiedUploadFile): Pro
     });
     return;
   }
-  const converted = await convertAudioToOpusInBrowser(item.file, item.label);
+  const converted = await convertAudioToM4aInBrowser(item.file, item.label);
   await uploadSongFileApi({
     durationSec: converted.durationSec,
     songId,

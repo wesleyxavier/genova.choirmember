@@ -207,25 +207,6 @@ async fn json_body_over_the_limit_returns_413() {
 }
 
 #[tokio::test]
-async fn upload_over_10mb_returns_413_and_under_limit_passes() {
-    let app = TestApp::new();
-    let cookie = app.login_conductor("web").await;
-    let upload = |size: usize| {
-        Request::builder()
-            .method(Method::POST)
-            .uri("/api/upload")
-            .header(header::ORIGIN, APP_URL)
-            .header(header::COOKIE, cookie.clone())
-            .body(Body::from(vec![0u8; size]))
-            .unwrap()
-    };
-    assert_eq!(app.send(upload(11 * 1024 * 1024)).await.status, StatusCode::PAYLOAD_TOO_LARGE);
-    let ok = app.send(upload(9 * 1024 * 1024)).await;
-    assert_eq!(ok.status, StatusCode::OK);
-    assert_eq!(ok.json()["size"], 9 * 1024 * 1024);
-}
-
-#[tokio::test]
 async fn database_failure_returns_generic_500_without_driver_text() {
     let app = TestApp::new();
     let cookie = app.login_conductor("web").await;

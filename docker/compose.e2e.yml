@@ -1,11 +1,15 @@
 # E2E override. Use together with compose.app.yml (scripts/docker-up.ps1 -E2E).
-# Publishes the stack's OWN MongoDB on 127.0.0.1:27018 (loopback only) and points the
-# app at the same test database, so the Playwright specs can seed and reset it.
-# It never touches a MongoDB running on the host (port 27017).
+# Publishes the stack's OWN MongoDB on 127.0.0.1:27018 and Postgres on 127.0.0.1:5433
+# (loopback only) and points the app at the test databases, so Playwright specs can
+# seed and reset them without touching host services (27017 / 5432).
 services:
   mongo:
     ports:
       - "127.0.0.1:27018:27017"
+  postgres:
+    ports:
+      - "127.0.0.1:5433:5432"
   app:
     environment:
       MONGODB_URI: "mongodb://mongo:27017/choirmember_e2e"
+      DATABASE_URL: "postgres://postgres:postgres@postgres:5432/choirmember_e2e"

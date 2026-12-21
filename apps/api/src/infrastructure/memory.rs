@@ -88,6 +88,14 @@ impl SessionRepository for InMemorySessionRepository {
         self.sessions.lock().unwrap().remove(id_hash);
         Ok(())
     }
+
+    async fn delete_expired(&self, now: OffsetDateTime) -> RepoResult<u64> {
+        self.check()?;
+        let mut map = self.sessions.lock().unwrap();
+        let before = map.len();
+        map.retain(|_, s| s.expires_at > now);
+        Ok((before - map.len()) as u64)
+    }
 }
 
 #[derive(Default)]

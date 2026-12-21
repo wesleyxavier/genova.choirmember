@@ -26,6 +26,8 @@ pub trait SessionRepository: Send + Sync {
     ) -> RepoResult<Option<Session>>;
     async fn set_mode(&self, id_hash: &str, mode: ViewMode) -> RepoResult<Option<Session>>;
     async fn delete(&self, id_hash: &str) -> RepoResult<()>;
+    /// Deletes sessions with `expires_at <= now` and returns the removed count.
+    async fn delete_expired(&self, now: OffsetDateTime) -> RepoResult<u64>;
 }
 
 #[async_trait]

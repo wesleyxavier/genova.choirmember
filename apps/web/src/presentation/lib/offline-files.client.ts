@@ -1,7 +1,7 @@
 import { SONG_FILES_CACHE, SONG_FILE_PATH_PATTERN } from "@/domain/constants/offline.constants";
 import type { Song } from "@/domain/entities/choir";
 import { apiFetch } from "@/infrastructure/http/api-fetch";
-import { songFileUrl } from "@/presentation/lib/api-client";
+import { fetchSongFileDownloadUrl, songFileUrl } from "@/presentation/lib/api-client";
 
 const PARALLEL_DOWNLOADS = 2;
 const inFlight = new Map<string, Promise<void>>();
@@ -19,26 +19,27 @@ function isQuotaError(error: unknown): boolean {
   return error instanceof DOMException && error.name === "QuotaExceededError";
 }
 
-async function download(url: string): Promise<void> {
+async function download(storageKey: string): Promise<void> {
+  const cacheKey = songFileUrl(storageKey);
   const cache = await caches.open(SONG_FILES_CACHE);
-  if (await cache.match(url, { ignoreVary: true })) return;
-  const response = await apiFetch(url, { cache: "no-store" });
+  if (await cache.match(cacheKey, { ignoreVary: true })) return;
+  const signedUrl = await fetchSongFileDownloadUrl(storageKey, "chorister");
+  const response = await fetch(signedUrl, { cache: "no-store" });
   // Only a complete file is stored: never a 206, never an error body.
   if (response.status !== 200) return;
-  await cache.put(url, response);
+  await cache.put(cacheKey, response);
 }
 
 /** Saves the whole file in the browser. Concurrent calls for the same file share one download. */
 export function ensureSongFileCached(storageKey: string): Promise<void> {
   if (!cacheAvailable()) return Promise.resolve();
-  const url = songFileUrl(storageKey);
-  let pending = inFlight.get(url);
+  let pending = inFlight.get(storageKey);
   if (!pending) {
-    pending = download(url)
+    pending = download(storageKey)
       // Offline, quota exceeded or interrupted: the next sync or play tries again.
       .catch(() => undefined)
-      .finally(() => inFlight.delete(url));
-    inFlight.set(url, pending);
+      .finally(() => inFlight.delete(storageKey));
+    inFlight.set(storageKey, pending);
   }
   return pending;
 }
@@ -92,9 +93,8 @@ export async function syncChoristerFiles(): Promise<ChoristerSyncResult> {
 
 async function ensureSongFileCachedOrThrow(storageKey: string): Promise<void> {
   if (!cacheAvailable()) return;
-  const url = songFileUrl(storageKey);
   try {
-    await download(url);
+    await download(storageKey);
   } catch (error) {
     if (isQuotaError(error)) throw error;
     // Offline or interrupted: the next sync tries again.

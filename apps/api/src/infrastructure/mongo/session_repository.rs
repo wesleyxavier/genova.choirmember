@@ -179,4 +179,13 @@ impl SessionRepository for MongoSessionRepository {
         self.col.delete_one(doc! { "_id": id_hash }).await.map_err(map_err)?;
         Ok(())
     }
+
+    async fn delete_expired(&self, now: OffsetDateTime) -> RepoResult<u64> {
+        let result = self
+            .col
+            .delete_many(doc! { "expires_at": { "$lte": to_bson(now) } })
+            .await
+            .map_err(map_err)?;
+        Ok(result.deleted_count)
+    }
 }

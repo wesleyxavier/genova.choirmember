@@ -1,4 +1,4 @@
-import { MAX_PDF_BYTES, type FileType } from "../constants/choir.constants";
+import { MAX_AUDIO_BYTES, MAX_PDF_BYTES, type FileType } from "../constants/choir.constants";
 import type { SongFile } from "../entities/song-file";
 import type { Presentation, Song } from "../entities/choir";
 import { FileLimitError } from "../errors/domain.error";
@@ -59,8 +59,9 @@ export function classifySongBadge(
 }
 
 export function validateFileUpload(type: FileType, sizeBytes: number): void {
-  if (type === "pdf" && sizeBytes > MAX_PDF_BYTES) {
-    throw new FileLimitError("PDF must be at most 10 MB.");
+  const limit = type === "pdf" ? MAX_PDF_BYTES : MAX_AUDIO_BYTES;
+  if (sizeBytes > limit) {
+    throw new FileLimitError("File must be at most 4.5 MB.");
   }
 }
 
