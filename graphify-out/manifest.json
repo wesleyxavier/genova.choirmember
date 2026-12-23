@@ -2470,8 +2470,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/design.md": {
-    "mtime": 1797859485.7183037,
-    "ast_hash": "811d61810ea246edc294a3322d6a7929",
+    "mtime": 1798024485.6706176,
+    "ast_hash": "70cf1288064aa1d8712c73bd1c3b7b1c",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/proposal.md": {
@@ -2490,8 +2490,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/tasks.md": {
-    "mtime": 1797863726.353706,
-    "ast_hash": "bcc4eed3214d17cff147cb75892e93ae",
+    "mtime": 1798024485.6716478,
+    "ast_hash": "b688925d92914b7e41f5f247214f89f6",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/use-cases.md": {
@@ -2500,8 +2500,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/ux-design.md": {
-    "mtime": 1797862668.2277257,
-    "ast_hash": "f33104a4acfa430a55367f7897dc2952",
+    "mtime": 1798024485.6721716,
+    "ast_hash": "448df33e3b7cd0e5427118ee984d8869",
     "semantic_hash": ""
   },
   "apps/web/src/domain/constants/cache.constants.spec.ts": {
@@ -2747,6 +2747,161 @@
   "apps/web/e2e/swr-cache.spec.ts": {
     "mtime": 1797863636.0409899,
     "ast_hash": "0e5852638a7f28b6100865388b169945",
+    "semantic_hash": ""
+  },
+  "migrar/00-PRD-migracao.md": {
+    "mtime": 1798024473.7815113,
+    "ast_hash": "b8dec3643c31fd8a6b217c2dd913d1fc",
+    "semantic_hash": ""
+  },
+  "migrar/01-arquitetura-api.md": {
+    "mtime": 1798024473.782512,
+    "ast_hash": "53522988494d7ec4f6d35e63bca03152",
+    "semantic_hash": ""
+  },
+  "migrar/02-arquitetura-web.md": {
+    "mtime": 1798024473.7835107,
+    "ast_hash": "f5fbf0fa700223c0aaf691bcd13cba31",
+    "semantic_hash": ""
+  },
+  "migrar/03-regras-vercel-e-seguranca.md": {
+    "mtime": 1798024473.7865093,
+    "ast_hash": "bcc0490e8a549cdb2f820500031e4dbf",
+    "semantic_hash": ""
+  },
+  "migrar/04-implementacao.md": {
+    "mtime": 1798024473.7875094,
+    "ast_hash": "16eb6c82d6bc75de959b3e7096f97ec6",
+    "semantic_hash": ""
+  },
+  "migrar/05-deploy-docker-local.md": {
+    "mtime": 1798024473.7880726,
+    "ast_hash": "c2608dc9d61c8f10a4a17010cc15f0d2",
+    "semantic_hash": ""
+  },
+  "migrar/06-deploy-producao-vercel.md": {
+    "mtime": 1798024473.7880726,
+    "ast_hash": "e73cf01a85ab7bfbf340453adc3227e5",
+    "semantic_hash": ""
+  },
+  "migrar/07-validacao-e-revisao.md": {
+    "mtime": 1798024473.7890775,
+    "ast_hash": "f5749bdc5a0c3e2c874f247aa3c8086c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/admin-profile-and-test-emails/.openspec.yaml": {
+    "mtime": 1798024473.7900777,
+    "ast_hash": "ac6e05f6912b208bf703a72b1903a058",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/.openspec.yaml": {
+    "mtime": 1798024473.7910776,
+    "ast_hash": "563611b50bf9fdc05098703fea1cfcb8",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/concept.md": {
+    "mtime": 1798024473.7925828,
+    "ast_hash": "b443daf440e694f29baa779c7b05ec20",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/design.md": {
+    "mtime": 1798024473.7925828,
+    "ast_hash": "ccec17dfff4bee68c7baf76164909b25",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/proposal.md": {
+    "mtime": 1798024473.7935894,
+    "ast_hash": "25ccbe0d29bc8f219a32c968bcfaf1b8",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/audio-m4a-encoding/spec.md": {
+    "mtime": 1798024473.794588,
+    "ast_hash": "2a20fa07be3994ce846d8ac2d022454c",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-download/spec.md": {
+    "mtime": 1798024473.795589,
+    "ast_hash": "774cd6cefcebec0be158788483814039",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/direct-file-upload/spec.md": {
+    "mtime": 1798024473.796589,
+    "ast_hash": "041887ff9eaa0004e03c5c713e9cfaf7",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/local-blob-emulator/spec.md": {
+    "mtime": 1798024473.7975898,
+    "ast_hash": "fdf41e4c9b404bf7a3ae61989a0e536d",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/postgres-catalog/spec.md": {
+    "mtime": 1798024473.7975898,
+    "ast_hash": "2e785e91bda2808ce215686a700eff4b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/specs/scheduled-maintenance/spec.md": {
+    "mtime": 1798024473.7990928,
+    "ast_hash": "db402f2bea2fcfe1c44f5afb57ddfb26",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/tasks.md": {
+    "mtime": 1798024473.8000977,
+    "ast_hash": "96411917a2ce5ce6be9147de1abb94ef",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/use-cases.md": {
+    "mtime": 1798024473.8000977,
+    "ast_hash": "574f12a09406e5bd7c9cfbc4fa7faad5",
+    "semantic_hash": ""
+  },
+  "openspec/changes/direct-blob-upload-and-postgres-catalog/ux-design.md": {
+    "mtime": 1798024473.801098,
+    "ast_hash": "3e3d397ed51475db752d5904325f09b9",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/.openspec.yaml": {
+    "mtime": 1798024473.8020995,
+    "ast_hash": "ac6e05f6912b208bf703a72b1903a058",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/concept.md": {
+    "mtime": 1798024473.802616,
+    "ast_hash": "04b14776d96607b936f20b0e813d1eeb",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/design.md": {
+    "mtime": 1798024473.803621,
+    "ast_hash": "924f66d7b99a194a99559b6249e4bd6b",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/proposal.md": {
+    "mtime": 1798024473.803621,
+    "ast_hash": "ac542d05abb0c185e84861fae3f223f4",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/specs/member-allowlist/spec.md": {
+    "mtime": 1798024473.8056273,
+    "ast_hash": "9ccdc01b11ab3e1d60ec356bbfd140db",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/specs/social-login-appwrite/spec.md": {
+    "mtime": 1798024473.8066275,
+    "ast_hash": "85ddf382c6f331968a3106fe767b47fc",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/tasks.md": {
+    "mtime": 1798024473.8076272,
+    "ast_hash": "5ca8d6ec2ba43be367c61e7364bcb2e6",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/use-cases.md": {
+    "mtime": 1798024473.8086276,
+    "ast_hash": "f7f10cf6416e51fcd3cd894863a7f323",
+    "semantic_hash": ""
+  },
+  "openspec/changes/social-login-appwrite/ux-design.md": {
+    "mtime": 1798024473.8096268,
+    "ast_hash": "885b9c969279a6bf7df272ee6c63631e",
     "semantic_hash": ""
   }
 }
