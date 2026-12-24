@@ -6,10 +6,10 @@
 
 use std::sync::Arc;
 
-use axum::routing::{get, post};
+use axum::routing::{get, patch, post};
 use axum::{Extension, Router};
 
-use super::handlers::{choir, notices, presentations, songs, storage};
+use super::handlers::{choir, members, notices, presentations, songs, storage};
 use super::middleware::idempotency::idempotent;
 use crate::di::data::DataServices;
 use crate::di::AppState;
@@ -33,5 +33,7 @@ pub fn catalog_routes(state: &AppState, services: Arc<DataServices>) -> Router<A
         .route("/api/songs/{id}", get(songs::get).patch(songs::patch).delete(songs::trash))
         .route("/api/storage/usage", get(storage::usage))
         .route("/api/trash/purge", post(storage::purge))
+        .route("/api/members", get(members::list).post(members::create))
+        .route("/api/members/{id}", patch(members::update_role).delete(members::delete))
         .layer(Extension(services))
 }

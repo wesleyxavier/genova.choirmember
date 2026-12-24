@@ -14,6 +14,7 @@ use crate::application::idempotency_service::IdempotencyService;
 use crate::application::ports::{IdempotencyStore, RateLimitStore, SessionRepository};
 use crate::application::rate_limiter::RateLimiter;
 use crate::application::session_service::SessionService;
+use crate::application::social_auth_service::SocialAuthService;
 use crate::config::Config;
 use crate::infrastructure::hmac_hasher::HmacSessionIdHasher;
 use crate::infrastructure::mongo::{
@@ -33,6 +34,7 @@ pub struct AppState {
     pub config: Arc<Config>,
     pub sessions: Arc<SessionService>,
     pub auth: Arc<AuthService>,
+    pub social_auth: Option<Arc<SocialAuthService>>,
     pub idempotency: Arc<IdempotencyService>,
 }
 
@@ -52,7 +54,12 @@ impl AppState {
             sessions.clone(),
         ));
         let idempotency = Arc::new(IdempotencyService::new(ports.idempotency, ports.clock));
-        Self { config: Arc::new(config), sessions, auth, idempotency }
+        Self { config: Arc::new(config), sessions, auth, social_auth: None, idempotency }
+    }
+
+    pub fn with_social_auth(mut self, social_auth: Option<Arc<SocialAuthService>>) -> Self {
+        self.social_auth = social_auth;
+        self
     }
 
     /// Production wiring on top of a MongoDB database.

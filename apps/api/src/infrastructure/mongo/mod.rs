@@ -3,6 +3,7 @@
 mod catalog_support;
 mod choir_repository;
 mod idempotency_store;
+mod member_repository;
 mod notice_repository;
 mod presentation_repository;
 mod rate_limit_store;
@@ -22,6 +23,7 @@ use crate::application::error::RepositoryError;
 
 pub use choir_repository::MongoChoirRepository;
 pub use idempotency_store::MongoIdempotencyStore;
+pub use member_repository::MongoMemberRepository;
 pub use notice_repository::MongoNoticeRepository;
 pub use presentation_repository::MongoPresentationRepository;
 pub use rate_limit_store::MongoRateLimitStore;
@@ -54,6 +56,7 @@ pub async fn ensure_indexes(db: &Database) -> Result<(), RepositoryError> {
     rate_limit_store::ensure_indexes(db).await?;
     idempotency_store::ensure_indexes(db).await?;
     catalog_support::ensure_indexes(db).await?;
+    member_repository::ensure_indexes(db).await?;
     Ok(())
 }
 

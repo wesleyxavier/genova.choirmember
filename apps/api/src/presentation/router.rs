@@ -61,6 +61,8 @@ pub fn build_router_with(state: AppState, extra_api: Router<AppState>) -> Router
     Router::new()
         .route("/api/health", get(system::health))
         .route("/api/auth/login", post(auth::login))
+        .route("/api/auth/google/start", get(auth::google_start))
+        .route("/api/auth/google/callback", get(auth::google_callback))
         .route("/api/auth/session", get(auth::session))
         .route("/api/auth/mode", get(auth::get_mode).post(auth::set_mode))
         .route("/api/auth/logout", post(auth::logout))

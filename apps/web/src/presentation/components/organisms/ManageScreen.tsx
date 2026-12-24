@@ -1,7 +1,8 @@
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "@/presentation/hooks/use-router";
-import { FolderUp } from "lucide-react";
+import { FolderUp, Users } from "lucide-react";
+import AppLink from "../atoms/AppLink";
 import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Choir, Presentation } from "@/domain/entities/choir";
@@ -306,9 +307,21 @@ export function ManageScreen() {
       />
 
       <main className="max-w-6xl mx-auto px-4 md:px-8 py-6 space-y-5">
-        <h1 className="font-serif-hero text-2xl font-bold text-[#111827]">
-          {t.manage.title}
-        </h1>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <h1 className="font-serif-hero text-2xl font-bold text-[#111827]">
+            {t.manage.title}
+          </h1>
+          {role === "conductor" && (
+            <AppLink
+              href="/gerenciar/membros"
+              data-testid="manage-members-link"
+              className="inline-flex items-center justify-center gap-2 min-h-[40px] rounded-full border border-[#E5E7E6] bg-white px-4 py-2 text-xs font-bold text-[#1F6B4A] hover:bg-[#EAF4EE] transition-colors"
+            >
+              <Users className="h-4 w-4" aria-hidden="true" />
+              <span>{t.manage.membersCardAction}</span>
+            </AppLink>
+          )}
+        </div>
 
         {loading ? (
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">

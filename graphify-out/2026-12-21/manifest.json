@@ -2490,8 +2490,8 @@
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/tasks.md": {
-    "mtime": 1797863321.1362007,
-    "ast_hash": "46e2558667c9a6c07fa9134a92dcd9dc",
+    "mtime": 1797863726.353706,
+    "ast_hash": "bcc4eed3214d17cff147cb75892e93ae",
     "semantic_hash": ""
   },
   "openspec/changes/swr-indexeddb-cache/use-cases.md": {

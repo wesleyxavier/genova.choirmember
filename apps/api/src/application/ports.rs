@@ -56,3 +56,28 @@ pub trait IdempotencyStore: Send + Sync {
 pub trait SessionIdHasher: Send + Sync {
     fn hash(&self, session_id: &str) -> String;
 }
+
+/// Verified identity returned by an external social auth provider (e.g. Google).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct SocialIdentity {
+    pub email: String,
+    pub email_verified: bool,
+    pub display_name: Option<String>,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum SocialVerifyError {
+    InvalidCode,
+    ProviderUnavailable,
+}
+
+#[async_trait]
+pub trait GoogleOAuthProvider: Send + Sync {
+    fn authorization_url(&self, redirect_uri: &str, state: &str, code_challenge: &str) -> String;
+    async fn exchange_code(
+        &self,
+        code: &str,
+        code_verifier: &str,
+        redirect_uri: &str,
+    ) -> Result<SocialIdentity, SocialVerifyError>;
+}

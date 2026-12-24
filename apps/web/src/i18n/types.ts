@@ -187,6 +187,9 @@ export interface Translations {
     pullNewSong: string;
     importSectionTitle: string;
     importSectionDescription: string;
+    membersCardTitle: string;
+    membersCardDescription: string;
+    membersCardAction: string;
   };
   settings: {
     title: string;
@@ -279,6 +282,47 @@ export interface Translations {
     invalidCredentialsWithAttempts: string;
     invalidCredentialsOneAttempt: string;
     signOut: string;
+  };
+  socialAuth: {
+    continueWithGoogle: string;
+    redirectingGoogle: string;
+    dividerOr: string;
+    validatingTitle: string;
+    validatingSubtitle: string;
+    backToLogin: string;
+    memberNotAllowed: string;
+    memberNotAllowedGeneric: string;
+    emailNotVerified: string;
+    oauthError: string;
+    providerUnavailable: string;
+    invalidCallbackParams: string;
+    invalidSessionError: string;
+  };
+  members: {
+    title: string;
+    subtitle: string;
+    backToManage: string;
+    inviteTitle: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    roleLabel: string;
+    addAction: string;
+    adding: string;
+    emptyTitle: string;
+    emptyDescription: string;
+    bootstrapBadge: string;
+    protectedHint: string;
+    removeAction: string;
+    confirmRemoveTitle: string;
+    confirmRemoveMessage: string;
+    invalidEmailError: string;
+    emailExistsError: string;
+    lastConductorError: string;
+    loadError: string;
+    saveError: string;
+    memberAdded: string;
+    roleUpdated: string;
+    memberRemoved: string;
   };
   sessionLock: {
     title: string;

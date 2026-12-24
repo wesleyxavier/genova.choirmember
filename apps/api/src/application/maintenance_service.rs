@@ -63,7 +63,7 @@ impl MaintenanceService {
         Self { cron_runs, sessions, songs, file_catalog, store, clock }
     }
 
-    /// Route A: records `last_run_at` in UTC ISO-8601 format and returns it.
+    /// Route A: records `last_run_at` in UTC ISO-8601 format.
     pub async fn heartbeat(&self) -> RepoResult<String> {
         let now_iso = iso_millis(self.clock.now());
         self.cron_runs.record_run(DEFAULT_JOB_NAME, &now_iso).await?;

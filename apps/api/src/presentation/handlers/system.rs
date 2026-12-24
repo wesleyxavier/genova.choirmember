@@ -12,9 +12,19 @@ pub async fn health() -> Json<serde_json::Value> {
 
 /// Public runtime config for the SPA. It never carries secrets.
 pub async fn runtime_config(State(state): State<AppState>) -> Json<serde_json::Value> {
+    let enabled = state.social_auth.is_some();
+    let provider = if enabled {
+        serde_json::Value::String("google".into())
+    } else {
+        serde_json::Value::Null
+    };
     Json(json!({
         "apiBaseUrl": state.config.api_base_url,
         "defaultCoralSlug": state.config.default_coral_slug,
+        "socialAuth": {
+            "enabled": enabled,
+            "provider": provider,
+        },
     }))
 }
 

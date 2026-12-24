@@ -3,5 +3,6 @@
 pub mod catalog;
 pub mod files;
 pub mod idempotency;
+pub mod member;
 pub mod rate_limit;
 pub mod session;

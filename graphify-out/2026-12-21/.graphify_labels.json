@@ -316,7 +316,6 @@
   "314": "UC-06: Cron rota A — gravar a última execução",
   "315": "UC-07: Cron rota B — desativar sessões expiradas e lixeira vencida",
   "316": "UC-08: Ambiente local com emulador do Blob",
-  "317": "normalize_device_id",
   "318": ".with_mongo",
   "319": "3. Apresentações [R] — `/apresentacoes`",
   "320": "1. Visão, usuários e etapas",

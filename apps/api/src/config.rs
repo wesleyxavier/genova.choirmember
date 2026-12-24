@@ -6,6 +6,7 @@ use crate::application::credentials::Account;
 use crate::domain::session::{Role, DEFAULT_MAX_SESSIONS_PER_ACCOUNT};
 
 pub const MIN_SESSION_SECRET_LEN: usize = 32;
+pub const DEFAULT_GOOGLE_OAUTH_TIMEOUT_SECS: u64 = 5;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CatalogStoreKind {
@@ -65,6 +66,24 @@ pub enum ConfigError {
     BlobEmulatorUrlMissing,
 }
 
+/// Optional Google OAuth 2.0 configuration. `Debug` hides `client_secret`.
+#[derive(Clone, PartialEq, Eq)]
+pub struct GoogleOAuthConfig {
+    pub client_id: String,
+    pub client_secret: String,
+    pub timeout_secs: u64,
+}
+
+impl std::fmt::Debug for GoogleOAuthConfig {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("GoogleOAuthConfig")
+            .field("client_id", &self.client_id)
+            .field("client_secret_configured", &!self.client_secret.is_empty())
+            .field("timeout_secs", &self.timeout_secs)
+            .finish()
+    }
+}
+
 /// Runtime configuration read from the environment. `Debug` hides secrets.
 #[derive(Clone)]
 pub struct Config {
@@ -77,6 +96,9 @@ pub struct Config {
     pub blob_store_id: Option<String>,
     pub blob_emulator_url: Option<String>,
     pub cron_secret: Option<String>,
+    pub google_oauth: Option<GoogleOAuthConfig>,
+    /// Bootstrap conductor email (`REGENTE_EMAIL`), independent of `REGENTE_PIN`.
+    pub regente_email: Option<String>,
     /// Public URL as configured (for example `https://coral.example`).
     pub app_url: String,
     /// `APP_URL` reduced to `scheme://host[:port]`.
@@ -96,6 +118,7 @@ impl std::fmt::Debug for Config {
             .field("port", &self.port)
             .field("catalog_store", &self.catalog_store)
             .field("file_store", &self.file_store)
+            .field("google_oauth", &self.google_oauth)
             .field("app_origin", &self.app_origin)
             .field("cors_allowed_origins", &self.cors_allowed_origins)
             .field("max_sessions_per_account", &self.max_sessions_per_account)
@@ -182,6 +205,24 @@ impl Config {
             .map(|raw| raw.split(',').filter_map(origin_of).collect::<Vec<_>>())
             .unwrap_or_default();
 
+        let google_oauth_timeout_secs = match get("GOOGLE_OAUTH_TIMEOUT_SECS") {
+            Some(v) => v
+                .parse::<u64>()
+                .ok()
+                .filter(|n| *n > 0)
+                .ok_or(ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS"))?,
+            None => DEFAULT_GOOGLE_OAUTH_TIMEOUT_SECS,
+        };
+        let google_oauth = match (get("GOOGLE_CLIENT_ID"), get("GOOGLE_CLIENT_SECRET")) {
+            (Some(client_id), Some(client_secret)) => Some(GoogleOAuthConfig {
+                client_id,
+                client_secret,
+                timeout_secs: google_oauth_timeout_secs,
+            }),
+            _ => None,
+        };
+
+        let regente_email = get("REGENTE_EMAIL").map(|e| e.to_lowercase());
         let mut accounts = Vec::new();
         if let (Some(email), Some(pin)) = (get("REGENTE_EMAIL"), lookup("REGENTE_PIN").filter(|p| !p.trim().is_empty())) {
             accounts.push(Account { email, pin, role: Role::Conductor });
@@ -200,6 +241,8 @@ impl Config {
             blob_store_id,
             blob_emulator_url,
             cron_secret: get("CRON_SECRET"),
+            google_oauth,
+            regente_email,
             app_url,
             app_origin,
             cors_allowed_origins,
@@ -327,6 +370,8 @@ mod tests {
             ("REGENTE_PIN", "999888"),
             ("DATABASE_URL", "postgres://user:supersecret@host/db"),
             ("CRON_SECRET", "cron-super-secret"),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-super-secret-value"),
         ])
         .unwrap();
         let text = format!("{c:?}");
@@ -334,5 +379,68 @@ mod tests {
         assert!(!text.contains("999888"));
         assert!(!text.contains("supersecret"));
         assert!(!text.contains("cron-super-secret"));
+        assert!(!text.contains("google-super-secret-value"));
+    }
+
+    #[test]
+    fn google_oauth_requires_both_client_id_and_client_secret() {
+        let none = cfg(&[("SESSION_SECRET", SECRET)]).unwrap();
+        assert!(none.google_oauth.is_none());
+
+        let only_id = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+        ])
+        .unwrap();
+        assert!(only_id.google_oauth.is_none());
+
+        let only_secret = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
+        ])
+        .unwrap();
+        assert!(only_secret.google_oauth.is_none());
+
+        let both = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
+        ])
+        .unwrap();
+        let oauth = both.google_oauth.unwrap();
+        assert_eq!(oauth.client_id, "google-client-id-123");
+        assert_eq!(oauth.client_secret, "google-secret-123");
+        assert_eq!(oauth.timeout_secs, 5);
+    }
+
+    #[test]
+    fn google_oauth_timeout_must_be_positive_integer() {
+        assert_eq!(
+            cfg(&[("SESSION_SECRET", SECRET), ("GOOGLE_OAUTH_TIMEOUT_SECS", "0")]).unwrap_err(),
+            ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS")
+        );
+        assert_eq!(
+            cfg(&[("SESSION_SECRET", SECRET), ("GOOGLE_OAUTH_TIMEOUT_SECS", "abc")]).unwrap_err(),
+            ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS")
+        );
+        let ok = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
+            ("GOOGLE_OAUTH_TIMEOUT_SECS", "8"),
+        ])
+        .unwrap();
+        assert_eq!(ok.google_oauth.unwrap().timeout_secs, 8);
+    }
+
+    #[test]
+    fn regente_email_is_parsed_without_pin() {
+        let c = cfg(&[
+            ("SESSION_SECRET", SECRET),
+            ("REGENTE_EMAIL", " Regente@Example.COM "),
+        ])
+        .unwrap();
+        assert_eq!(c.regente_email.as_deref(), Some("regente@example.com"));
+        assert!(c.accounts.is_empty());
     }
 }

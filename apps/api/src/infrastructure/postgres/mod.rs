@@ -4,6 +4,7 @@
 
 mod catalog;
 mod cron_runs;
+mod member_repository;
 mod song_file_catalog;
 mod stored_files;
 
@@ -19,6 +20,7 @@ pub use catalog::{
     PgChoirRepository, PgNoticeRepository, PgPresentationRepository, PgSongRepository,
 };
 pub use cron_runs::PgCronRunRepository;
+pub use member_repository::PgMemberRepository;
 pub use song_file_catalog::PgSongFileCatalog;
 pub use stored_files::PgStoredFiles;
 

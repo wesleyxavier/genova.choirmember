@@ -9,6 +9,7 @@ import ImportProgressPage from "@/presentation/pages/ImportProgressPage";
 import LibraryPage from "@/presentation/pages/LibraryPage";
 import LoginPage from "@/presentation/pages/LoginPage";
 import ManagePage from "@/presentation/pages/ManagePage";
+import MembersPage from "@/presentation/pages/MembersPage";
 import NewSongPage from "@/presentation/pages/NewSongPage";
 import NoticesPage from "@/presentation/pages/NoticesPage";
 import PresentationDetailPage from "@/presentation/pages/PresentationDetailPage";
@@ -48,6 +49,7 @@ export function AppRoutes() {
         <Route path="/apresentacoes" element={<PresentationsPage />} />
         <Route path="/apresentacoes/:id" element={<PresentationDetailPage />} />
         <Route path="/gerenciar" element={<ManagePage />} />
+        <Route path="/gerenciar/membros" element={<MembersPage />} />
         <Route path="/importar" element={<ImportPage />} />
         <Route path="/importar/historico" element={<ImportHistoryPage />} />
         <Route path="/importar/:jobId" element={<ImportJobPage />} />

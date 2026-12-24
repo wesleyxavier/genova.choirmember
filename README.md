@@ -85,6 +85,9 @@ pnpm --filter web dev      # http://localhost:3000
 | `APP_URL` | Prod + Local | URL pública do frontend (`https://...` habilita `Secure` e libera `origin_guard`) |
 | `REGENTE_EMAIL` / `REGENTE_PIN` | Prod + Local | Credenciais do regente |
 | `CORALISTA_EMAIL` / `CORALISTA_PIN` | Opcional | Credenciais do coralista |
+| `GOOGLE_CLIENT_ID` | Opcional (Prod + Local) | Client ID OAuth 2.0 do Google Cloud Console para login social direto |
+| `GOOGLE_CLIENT_SECRET` | Opcional (Prod + Local) | Client Secret OAuth 2.0 do Google Cloud Console (segredo apenas na API) |
+| `GOOGLE_OAUTH_TIMEOUT_SECS` | Opcional | Timeout das chamadas OAuth ao Google (padrão `5` s) |
 
 Nunca commite `.env`, `.env.local`, `REGENTE_PIN`, `SESSION_SECRET`, `CRON_SECRET`, `BLOB_READ_WRITE_TOKEN` ou `DATABASE_URL`.
 
@@ -125,7 +128,7 @@ As telas leem primeiro do IndexedDB e revalidam na rede em segundo plano (stale-
 ## Regras do produto que afetam o código
 
 - **Link da música é permanente.** Trocar PDF ou áudio cria um novo registro em `arquivos`, mas a URL da música não muda.
-- **Login obrigatório e troca de modo.** O acesso exige sessão autenticada via `/entrar` (`POST /api/auth/login` com `REGENTE_EMAIL` e `REGENTE_PIN`). O rate limit usa `Fly-Client-IP` quando presente (com chave fixa de fallback; ignora `X-Forwarded-For`/`X-Real-IP`) e bloqueia por 1 minuto após 5 erros seguidos. O regente alterna entre modo Regente e modo Coralista sem redigitar PIN (`POST /api/auth/mode`); em modo Coralista, rotas de escrita retornam `403`.
+- **Login obrigatório e troca de modo.** O acesso exige sessão autenticada via `/entrar` (`POST /api/auth/login` com `REGENTE_EMAIL` e `REGENTE_PIN`) ou, quando configurado, login Google opcional via OAuth 2.0 + PKCE direto na API (`GET /api/auth/google/start` → `GET /api/auth/google/callback` → `coral_session`). A allowlist de e-mails é gerenciada pelo regente em `/gerenciar/membros` (`GET/POST/PATCH/DELETE /api/members*`, sem cache IndexedDB e com proteção do último regente). O rate limit usa `Fly-Client-IP` quando presente (com chave fixa de fallback; ignora `X-Forwarded-For`/`X-Real-IP`) e bloqueia por 1 minuto após 5 erros seguidos. O regente alterna entre modo Regente e modo Coralista sem redigitar PIN (`POST /api/auth/mode`); em modo Coralista, rotas de escrita retornam `403`.
 - **Múltiplas datas e músicas soltas.** Apresentações aceitam múltiplas datas em `dates[]` (mínimo 1) e período ativo opcional (`activeFrom`/`activeUntil`, horário de Brasília até 23:59:59, calculado na leitura sem cron). Músicas com `status: "ativa"` fora de apresentações entram no download automático; músicas `"disponivel"` aparecem em `Repertório > Todas as músicas` sob demanda.
 - **Arquivos privados (Vercel Blob direto).** Upload em 3 passos (`POST /api/songs/{id}/files/authorize` → `PUT` direto ao bucket → `POST /api/songs/{id}/files/confirm` com `Idempotency-Key`), download por URL assinada (`GET /api/files/{key}/url` com `Range` 206) e exclusão idempotente (`DELETE /api/songs/{id}/files/{fileId}`). Sem sessão retorna `401`; em modo coralista, arquivo bloqueado e chave inexistente respondem `401` igualmente.
 - **Músicas avulsas e vínculos N:N.** Músicas nascem sempre avulsas na Biblioteca e podem ser vinculadas a múltiplas apresentações via `presentation.songs[]`, mantendo acesso de todos os naipes, `Outros` e PDFs para o coralista.

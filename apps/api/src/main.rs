@@ -1,23 +1,51 @@
 use std::net::SocketAddr;
 use std::sync::Arc;
 
+use api::application::catalog::ports::MemberRepository;
 use api::application::clock::SystemClock;
 use api::application::maintenance_service::MaintenanceService;
+use api::application::social_auth_service::SocialAuthService;
 use api::config::{CatalogStoreKind, Config};
 use api::di::data::DataServices;
 use api::di::files::FilesModule;
 use api::di::AppState;
+use api::domain::catalog::DEFAULT_CHOIR_ID;
+use api::infrastructure::google_oauth::GoogleOAuthClient;
 use api::infrastructure::memory_catalog::InMemorySongRepository;
 use api::infrastructure::memory_files::InMemorySongFileCatalog;
-use api::infrastructure::mongo::{self, MongoSessionRepository, MongoSongRepository};
+use api::infrastructure::memory_members::InMemoryMemberRepository;
+use api::infrastructure::mongo::{
+    self, MongoMemberRepository, MongoSessionRepository, MongoSongRepository,
+};
 use api::infrastructure::postgres::{
-    self, PgCronRunRepository, PgSongFileCatalog, PgSongRepository,
+    self, PgCronRunRepository, PgMemberRepository, PgSongFileCatalog, PgSongRepository,
 };
 use api::presentation::catalog_routes::catalog_routes;
 use api::presentation::handlers::cron::{self, CronModule};
 use api::presentation::handlers::files as file_routes;
 use api::presentation::router::build_router_with;
 use axum::Router;
+
+fn build_social_auth(
+    config: &Config,
+    state: &AppState,
+    members: Arc<dyn MemberRepository>,
+) -> Option<Arc<SocialAuthService>> {
+    let oauth_cfg = config.google_oauth.as_ref()?;
+    let oauth = Arc::new(GoogleOAuthClient::new(
+        oauth_cfg.client_id.clone(),
+        oauth_cfg.client_secret.clone(),
+        oauth_cfg.timeout_secs,
+    ));
+    Some(Arc::new(SocialAuthService::new(
+        oauth,
+        members,
+        state.sessions.clone(),
+        Arc::new(SystemClock),
+        DEFAULT_CHOIR_ID.to_string(),
+        config.regente_email.clone(),
+    )))
+}
 
 #[tokio::main]
 async fn main() {
@@ -49,7 +77,7 @@ async fn main() {
             std::process::exit(1);
         }
     };
-    let state = match AppState::with_mongo(config.clone(), &db).await {
+    let mut state = match AppState::with_mongo(config.clone(), &db).await {
         Ok(state) => state,
         Err(err) => {
             eprintln!("could not prepare MongoDB indexes: {err}");
@@ -72,7 +100,13 @@ async fn main() {
                 eprintln!("could not run PostgreSQL migrations: {err}");
                 std::process::exit(1);
             }
-            let catalog = catalog_routes(&state, DataServices::with_postgres(&pool, file_store.clone()));
+            let members: Arc<dyn MemberRepository> = Arc::new(PgMemberRepository::new(pool.clone()));
+            let social_auth = build_social_auth(&config, &state, members);
+            state = state.with_social_auth(social_auth);
+            let catalog = catalog_routes(
+                &state,
+                DataServices::with_postgres(&pool, file_store.clone(), config.regente_email.clone()),
+            );
             let files = file_routes::routes(&state, FilesModule::with_postgres(file_store.clone(), &pool));
             let cron_service = Arc::new(MaintenanceService::new(
                 Arc::new(PgCronRunRepository::new(pool.clone())),
@@ -85,13 +119,25 @@ async fn main() {
             extra = extra.merge(catalog).merge(files).merge(cron::routes(CronModule { service: cron_service }));
         }
         CatalogStoreKind::Mongo => {
-            let catalog = catalog_routes(&state, DataServices::with_mongo(&db));
+            let members: Arc<dyn MemberRepository> = Arc::new(MongoMemberRepository::new(&db));
+            let social_auth = build_social_auth(&config, &state, members);
+            state = state.with_social_auth(social_auth);
+            let catalog = catalog_routes(
+                &state,
+                DataServices::with_mongo(&db, config.regente_email.clone()),
+            );
             let files = file_routes::routes(&state, FilesModule::with_mongo(file_store.clone(), &db));
             extra = extra.merge(catalog).merge(files);
             let _ = MongoSongRepository::new(&db);
         }
         CatalogStoreKind::Memory => {
-            let catalog = catalog_routes(&state, DataServices::in_memory());
+            let members: Arc<dyn MemberRepository> = Arc::new(InMemoryMemberRepository::default());
+            let social_auth = build_social_auth(&config, &state, members);
+            state = state.with_social_auth(social_auth);
+            let catalog = catalog_routes(
+                &state,
+                DataServices::in_memory(config.regente_email.clone()),
+            );
             let files = file_routes::routes(&state, FilesModule::in_memory(file_store));
             extra = extra.merge(catalog).merge(files);
             let _ = (InMemorySongRepository::default(), InMemorySongFileCatalog::default());

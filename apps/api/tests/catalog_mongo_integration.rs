@@ -17,8 +17,8 @@ use api::domain::catalog::notice::Notice;
 use api::domain::catalog::presentation::Presentation;
 use api::domain::catalog::song::Song;
 use api::infrastructure::mongo::{
-    self, MongoChoirRepository, MongoNoticeRepository, MongoPresentationRepository, MongoSongRepository,
-    MongoStoredFiles,
+    self, MongoChoirRepository, MongoMemberRepository, MongoNoticeRepository,
+    MongoPresentationRepository, MongoSongRepository, MongoStoredFiles,
 };
 use axum::http::{Method, StatusCode};
 use catalog_support::{CatalogApp, Fakes};
@@ -53,6 +53,7 @@ fn app_on(db: &Database) -> CatalogApp {
         notices: Arc::new(MongoNoticeRepository::new(db)),
         presentations: Arc::new(MongoPresentationRepository::new(db)),
         songs: Arc::new(MongoSongRepository::new(db)),
+        members: Arc::new(MongoMemberRepository::new(db)),
         files: Arc::new(MongoStoredFiles::new(db)),
         clock: Arc::new(clock.clone()),
         limits: StorageLimits::default(),

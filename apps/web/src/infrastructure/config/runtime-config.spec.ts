@@ -2,6 +2,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import {
   DEFAULT_CORAL_SLUG,
   getRuntimeConfig,
+  getSocialAuthConfig,
   loadRuntimeConfig,
   resetRuntimeConfig,
   resolveApiUrl,
@@ -76,5 +77,38 @@ describe("loadRuntimeConfig", () => {
 
   it("keeps absolute URLs untouched", () => {
     expect(resolveApiUrl("https://other.example/x", "https://api.example")).toBe("https://other.example/x");
+  });
+
+  it("parses socialAuth when enabled is true", async () => {
+    const fetchFn = vi.fn().mockResolvedValue(
+      jsonResponse({
+        apiBaseUrl: "",
+        defaultCoralSlug: "coral-x",
+        socialAuth: {
+          enabled: true,
+          provider: "google",
+        },
+      })
+    );
+    const config = await loadRuntimeConfig(fetchFn as unknown as typeof fetch, vi.fn());
+
+    expect(getSocialAuthConfig(config)).toEqual({
+      enabled: true,
+      provider: "google",
+    });
+  });
+
+  it("disables socialAuth when enabled is false or missing", async () => {
+    const fetchFn = vi.fn().mockResolvedValue(
+      jsonResponse({
+        apiBaseUrl: "",
+        socialAuth: { enabled: false },
+      })
+    );
+    const config = await loadRuntimeConfig(fetchFn as unknown as typeof fetch, vi.fn());
+
+    expect(getSocialAuthConfig(config)).toEqual({
+      enabled: false,
+    });
   });
 });
