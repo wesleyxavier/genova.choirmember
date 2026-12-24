@@ -320,6 +320,8 @@ export const ptBR: Translations = {
     notFoundTitle: "Página não encontrada",
     notFoundDescription: "O conteúdo solicitado não existe ou foi removido.",
     backHome: "Voltar ao início",
+    refreshing: "Atualizando…",
+    screenUpdated: "Tela atualizada",
   },
   welcome: {
     title: "Bem-vindo ao Kit de Ensaio",

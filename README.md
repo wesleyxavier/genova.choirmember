@@ -109,6 +109,19 @@ O runner [`apps/web/e2e/support/run-e2e.mjs`](apps/web/e2e/support/run-e2e.mjs) 
 | `E2E_BASE_PORT` | `3061` | Porta inicial usada pelos servidores `next start` paralelos |
 | `E2E_SKIP_BUILD` | vazio | Quando `1`, pula o `next build` em `.next-e2e` |
 
+## Cache de leitura (SWR em IndexedDB)
+
+As telas leem primeiro do IndexedDB e revalidam na rede em segundo plano (stale-while-revalidate), sem bloquear a tela.
+
+- **Snapshot por consulta:** banco `choirmember_db_v1` (versão 2), store `snapshots`, chave `<visão>:<recurso>:<parâmetros>` (visão `conductor` ou `chorister`). A visão coralista nunca lê o snapshot do regente.
+- **TTL de 30 s:** com cache mais novo que 30 s a tela não faz requisição. Com cache mais velho, mostra o cache e revalida. Toda revalidação usa `cache: "no-store"`.
+- **Indicadores:** barra fina verde sob o cabeçalho (`RefreshBar`) enquanto revalida; esqueleto só no primeiro acesso (sem cache); alerta "Tela atualizada" por 3 s (`UpdatedAlert`) quando a rede responde a uma tela que mostrava o cache.
+- **Falhas:** com cache, falha de rede ou `401` mantêm o cache sem mostrar erro (o `401` abre o modal de PIN). Sem cache, a tela mostra o estado de erro com "Tentar de novo".
+- **Gravações:** depois que a API confirma, o app atualiza os snapshots do regente com o dado que ele já tem e avisa as telas abertas, sem `GET` (`publishCatalogChange`). Criação, lixeira (`deleteAt`) e arquivos usam a entidade devolvida pela API, a única fonte de `id`, valores padrão, data de lixeira e chave de armazenamento.
+- **Logout e sessão expirada não apagam o cache.** O cache antigo do `localStorage` (`choirmember_v3_cache_*`) é apagado no primeiro start.
+- **Código:** `apps/web/src/infrastructure/cache/` (`swr-reader`, `catalog-sync`), `infrastructure/db/snapshot-store.ts`, repositórios `Http*` em `infrastructure/db/`, hooks `useSwr` e `useCatalog` em `presentation/hooks/`.
+- **Testes:** `pnpm --filter web test` (unitários) e `npx playwright test e2e/swr-cache.spec.ts` em `apps/web/` (E2E sem backend, com a API simulada por `page.route`).
+
 ## Regras do produto que afetam o código
 
 - **Link da música é permanente.** Trocar PDF ou áudio cria um novo registro em `arquivos`, mas a URL da música não muda.

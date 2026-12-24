@@ -2,6 +2,7 @@ import type { Song } from "@/domain/entities/choir";
 import { ValidationError } from "@/domain/errors/domain.error";
 import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
 import type { ISongRepository } from "@/domain/interfaces/isong.repository";
+import { readLatest } from "@/application/swr/combine-swr";
 
 export interface LinkSongsToPresentationInput {
   songIds: string[];
@@ -18,9 +19,7 @@ export class LinkSongsToPresentationUseCase {
     private readonly songRepo: ISongRepository
   ) {}
 
-  async execute(
-    input: LinkSongsToPresentationInput
-  ): Promise<LinkSongsToPresentationResult> {
+  async execute(input: LinkSongsToPresentationInput): Promise<LinkSongsToPresentationResult> {
     if (!input.targetPresentationId.trim()) {
       throw new ValidationError("Target presentation is required.");
     }
@@ -28,20 +27,20 @@ export class LinkSongsToPresentationUseCase {
       throw new ValidationError("At least one song must be selected.");
     }
 
-    const presentation = await this.presentationRepo.findById(
-      input.targetPresentationId
-    );
+    // The latest answer is the network one, or the cache when the network fails.
+    const [presentations, songs] = await Promise.all([
+      readLatest(this.presentationRepo.list()),
+      readLatest(this.songRepo.list()),
+    ]);
+
+    const presentation = presentations.find((p) => p.id === input.targetPresentationId);
     if (!presentation) {
-      throw new ValidationError(
-        `Presentation not found: ${input.targetPresentationId}`
-      );
+      throw new ValidationError(`Presentation not found: ${input.targetPresentationId}`);
     }
 
     const updatedSongs: Song[] = [];
-    const now = new Date().toISOString();
-
     for (const songId of input.songIds) {
-      const song = await this.songRepo.findById(songId);
+      const song = songs.find((s) => s.id === songId);
       if (!song) {
         throw new ValidationError(`Song not found: ${songId}`);
       }
@@ -50,14 +49,14 @@ export class LinkSongsToPresentationUseCase {
           `Song "${song.title}" does not belong to the target presentation choir.`
         );
       }
-
-      const updated: Song = {
-        ...song,
-        presentationId: presentation.id,
-        updatedAt: now,
-      };
-      await this.songRepo.save(updated);
-      updatedSongs.push(updated);
+      updatedSongs.push(
+        await this.songRepo.save({
+          id: song.id,
+          choirId: song.choirId,
+          presentationId: presentation.id,
+          title: song.title,
+        })
+      );
     }
 
     return { updatedSongs };

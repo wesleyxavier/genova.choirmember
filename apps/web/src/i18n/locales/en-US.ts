@@ -320,6 +320,8 @@ export const enUS: Translations = {
     notFoundTitle: "Page not found",
     notFoundDescription: "The requested content does not exist or was removed.",
     backHome: "Back to home",
+    refreshing: "Updating…",
+    screenUpdated: "Screen updated",
   },
   welcome: {
     title: "Welcome to Rehearsal Kit",

@@ -1,8 +1,10 @@
 import type { Choir, Presentation, Song } from "@/domain/entities/choir";
+import type { SwrStream } from "@/domain/entities/swr-result";
 import type { IChoirRepository } from "@/domain/interfaces/ichoir.repository";
 import type { IPresentationRepository } from "@/domain/interfaces/ipresentation.repository";
 import type { ISongRepository } from "@/domain/interfaces/isong.repository";
 import { normalizeSearchText } from "@/domain/services/song.service";
+import { combineSwr, mapSwr } from "@/application/swr/combine-swr";
 
 export interface RepertoireDataDto {
   choir: Choir;
@@ -17,16 +19,18 @@ export class ListRepertoireUseCase {
     private readonly songRepo: ISongRepository
   ) {}
 
-  async execute(choirSlug: string, onlyPublished = true): Promise<RepertoireDataDto> {
-    const choir = await this.choirRepo.findBySlug(choirSlug);
-    if (!choir) {
-      throw new Error(`Choir not found: ${choirSlug}`);
-    }
-    const [presentations, songs] = await Promise.all([
-      this.presentationRepo.listByChoir(choir.id),
-      this.songRepo.listByChoir(choir.id, onlyPublished),
-    ]);
-    return { choir, presentations, songs };
+  /** Cache first, then the network. `onlyPublished` hides the songs that are not published. */
+  execute(onlyPublished = true): SwrStream<RepertoireDataDto> {
+    const combined = combineSwr({
+      choir: this.choirRepo.get(),
+      presentations: this.presentationRepo.list(),
+      songs: this.songRepo.list(),
+    });
+    return mapSwr(combined, ({ choir, presentations, songs }) => ({
+      choir,
+      presentations,
+      songs: onlyPublished ? songs.filter((s) => s.published) : songs,
+    }));
   }
 
   filterByTitle(songs: Song[], term: string): Song[] {

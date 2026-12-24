@@ -1,14 +1,14 @@
 
-import { useCallback, useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { useRouter } from "@/presentation/hooks/use-router";
 import { Edit2, Megaphone, Plus, Trash2 } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { setHasUnsavedChanges, useAuthSession } from "@/presentation/hooks/use-user-role";
 import { MAX_NOTE_LENGTH } from "@/domain/constants/choir.constants";
 import type { Notice } from "@/domain/entities/choir";
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchNotices,
   saveNoticeApi,
 } from "@/presentation/lib/api-client";
 import { openConfirmDialog } from "@/presentation/components/molecules/ConfirmDialog";
@@ -20,13 +20,17 @@ import {
 } from "@/presentation/components/molecules/ListStateView";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
 
+const NOTICES_REQUEST = { notices: true } as const;
+
 export default function NoticesPage() {
   const { t } = useI18n();
   const router = useRouter();
   const { mode: role, toggleRole, verified, authenticated } = useAuthSession();
-  const [notices, setNotices] = useState<Notice[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const canLoad = verified && (authenticated || !navigator.onLine);
+  const { state, reload } = useCatalog(NOTICES_REQUEST, canLoad);
+  const notices = useMemo<Notice[]>(() => (state.status === "ready" ? state.data.notices : []), [state]);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
     message: string;
@@ -37,27 +41,10 @@ export default function NoticesPage() {
   const [activeFlag, setActiveFlag] = useState(true);
   const [saving, setSaving] = useState(false);
 
-  const loadNotices = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const res = await fetchNotices();
-      setNotices(res.notices);
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription]);
-
   useEffect(() => {
     if (!verified) return;
-    if (!authenticated && navigator.onLine) {
-      router.replace("/entrar?next=%2Frecados");
-      return;
-    }
-    void loadNotices();
-  }, [verified, authenticated, router, loadNotices, role]);
+    if (!authenticated && navigator.onLine) router.replace("/entrar?next=%2Frecados");
+  }, [verified, authenticated, router]);
 
   useEffect(() => {
     return setHasUnsavedChanges(Boolean(text.trim() || editingId));
@@ -97,7 +84,6 @@ export default function NoticesPage() {
         active: activeFlag,
       });
       resetForm();
-      await loadNotices();
       setFeedback({ type: "success", message: t.common.save });
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
@@ -124,7 +110,6 @@ export default function NoticesPage() {
         text: notice.text,
         active: false,
       });
-      await loadNotices();
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -233,7 +218,7 @@ export default function NoticesPage() {
         {loading && <ListSkeleton count={2} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadNotices()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && visibleNotices.length === 0 && (

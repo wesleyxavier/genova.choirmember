@@ -1,8 +1,9 @@
 
 import Link from "@/presentation/components/atoms/AppLink";
 import { useRouter } from "@/presentation/hooks/use-router";
-import { useEffect, useRef, useState } from "react";
+import { useMemo, useRef, useState } from "react";
 import { ArrowLeft, FileText, Music, UploadCloud, X } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import {
   type AudioLabel,
@@ -23,8 +24,6 @@ import {
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchChoir,
-  fetchSongs,
   saveSongApi,
   uploadSongFileApi,
 } from "@/presentation/lib/api-client";
@@ -66,14 +65,24 @@ function voiceAudioLabel(voice: ChoirVoice): AudioLabel {
   return "Soprano";
 }
 
+const NEW_SONG_REQUEST = { songs: true, choir: true } as const;
+
 function NewSongContent() {
   const { t } = useI18n();
   const router = useRouter();
   const [role, toggleRole] = useUserRole();
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
-  const [existingSongs, setExistingSongs] = useState<Song[]>([]);
-  const [voices, setVoices] = useState<ChoirVoice[]>([]);
+  // Cache first: the duplicate check and the voices need no network to be ready.
+  const { state: catalog } = useCatalog(NEW_SONG_REQUEST);
+  const existingSongs = useMemo<Song[]>(() => (catalog.status === "ready" ? catalog.data.songs : []), [catalog]);
+  const voices = useMemo<ChoirVoice[]>(
+    () =>
+      catalog.status === "ready"
+        ? (catalog.data.choir.voices ?? []).filter((v) => v.active).sort((a, b) => a.order - b.order)
+        : [],
+    [catalog]
+  );
   const [title, setTitle] = useState("");
   const [note, setNote] = useState("");
   const [stagedFiles, setStagedFiles] = useState<StagedSongFile[]>([]);
@@ -82,24 +91,6 @@ function NewSongContent() {
   const [saving, setSaving] = useState(false);
   const [savingStatus, setSavingStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
-
-  useEffect(() => {
-    let active = true;
-    Promise.all([fetchSongs(), fetchChoir()])
-      .then(([sRes, cRes]) => {
-        if (!active) return;
-        setExistingSongs(sRes.songs);
-        setVoices(
-          (cRes.choir.voices ?? [])
-            .filter((v) => v.active)
-            .sort((a, b) => a.order - b.order)
-        );
-      })
-      .catch(() => undefined);
-    return () => {
-      active = false;
-    };
-  }, []);
 
   function addFiles(fileList: FileList | null) {
     if (!fileList || fileList.length === 0) return;

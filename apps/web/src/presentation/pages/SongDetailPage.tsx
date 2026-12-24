@@ -2,7 +2,7 @@
 import Link from "@/presentation/components/atoms/AppLink";
 import { useParams } from "react-router";
 import { useRouter } from "@/presentation/hooks/use-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
   FileText,
@@ -11,6 +11,7 @@ import {
   Upload,
   Volume2,
 } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import {
   type AudioLabel,
@@ -29,9 +30,6 @@ import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
   deleteSongFileApi,
-  fetchChoir,
-  fetchPresentations,
-  fetchSongs,
   saveSongApi,
   softDeleteSongApi,
   uploadSongFileApi,
@@ -50,23 +48,35 @@ import {
 import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
 
+const SONG_DETAIL_REQUEST = { songs: true, presentations: true, choir: true } as const;
+
 function SongDetailContent() {
   const { id } = useParams<{ id: string }>();
   const router = useRouter();
   const { t } = useI18n();
   const [role, toggleRole] = useUserRole();
 
-  const [song, setSong] = useState<Song | null>(null);
-  const [allSongs, setAllSongs] = useState<Song[]>([]);
-  const [presentations, setPresentations] = useState<Presentation[]>([]);
-  const [voices, setVoices] = useState<ChoirVoice[]>([]);
+  const { state, reload } = useCatalog(SONG_DETAIL_REQUEST);
+  const allSongs = useMemo<Song[]>(() => (state.status === "ready" ? state.data.songs : []), [state]);
+  const presentations = useMemo<Presentation[]>(
+    () => (state.status === "ready" ? state.data.presentations : []),
+    [state]
+  );
+  const voices = useMemo<ChoirVoice[]>(
+    () =>
+      state.status === "ready"
+        ? (state.data.choir.voices ?? []).filter((v) => v.active).sort((a, b) => a.order - b.order)
+        : [],
+    [state]
+  );
+  const song = useMemo<Song | null>(() => allSongs.find((s) => s.id === id) ?? null, [allSongs, id]);
 
   const [title, setTitle] = useState("");
   const [note, setNote] = useState("");
   const [published, setPublished] = useState(true);
 
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
   const [saving, setSaving] = useState(false);
   const [uploadingLabel, setUploadingLabel] = useState<string | null>(null);
   const [uploadError, setUploadError] = useState<{ label: string; message: string } | null>(null);
@@ -75,41 +85,15 @@ function SongDetailContent() {
     message: string;
   } | null>(null);
 
-  const loadData = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [songsRes, presRes, choirRes] = await Promise.all([
-        fetchSongs(),
-        fetchPresentations(),
-        fetchChoir(),
-      ]);
-      const found = songsRes.songs.find((s) => s.id === id) ?? null;
-      setAllSongs(songsRes.songs);
-      setPresentations(presRes.presentations);
-      setVoices(
-        (choirRes.choir.voices ?? [])
-          .filter((v) => v.active)
-          .sort((a, b) => a.order - b.order)
-      );
-      if (found) {
-        setSong(found);
-        setTitle(found.title);
-        setNote(found.note ?? "");
-        setPublished(found.published);
-      } else {
-        setSong(null);
-      }
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [id, t.states.errorDescription]);
-
+  // The form takes the song once. Later answers (network, uploads) never overwrite what the conductor typed.
+  const formFilledFor = useRef<string | null>(null);
   useEffect(() => {
-    void loadData();
-  }, [loadData]);
+    if (!song || formFilledFor.current === song.id) return;
+    formFilledFor.current = song.id;
+    setTitle(song.title);
+    setNote(song.note ?? "");
+    setPublished(song.published);
+  }, [song]);
 
   const linkedPresentations = useMemo(() => {
     if (!song) return [];
@@ -135,7 +119,7 @@ function SongDetailContent() {
     setSaving(true);
     setFeedback(null);
     try {
-      const updated = await saveSongApi({
+      await saveSongApi({
         id: song.id,
         title: trimmed,
         presentationId: "",
@@ -143,7 +127,6 @@ function SongDetailContent() {
         published,
         status: published ? "ativa" : "rascunho",
       });
-      setSong(updated);
       setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
@@ -185,8 +168,7 @@ function SongDetailContent() {
     if (!confirmed) return;
     setFeedback(null);
     try {
-      const updated = await deleteSongFileApi(song.id, fileId);
-      setSong(updated);
+      await deleteSongFileApi(song.id, fileId);
       setFeedback({ type: "success", message: t.library.fileDeleted });
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
@@ -208,14 +190,13 @@ function SongDetailContent() {
     setUploadError(null);
     setFeedback(null);
     try {
-      const updated = await uploadSongFileApi({
+      await uploadSongFileApi({
         songId: song.id,
         content: file,
         fileName: file.name,
         type: "pdf",
         label: "PDF",
       });
-      setSong(updated);
       setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
     } catch (err) {
       setUploadError({ label: "PDF", message: uploadFailureMessage(err) });
@@ -236,7 +217,7 @@ function SongDetailContent() {
     setFeedback(null);
     try {
       const converted = await convertAudioToM4aInBrowser(file, label);
-      const updated = await uploadSongFileApi({
+      await uploadSongFileApi({
         durationSec: converted.durationSec,
         songId: song.id,
         content: new Blob([converted.blob], { type: converted.mimeType }),
@@ -245,7 +226,6 @@ function SongDetailContent() {
         label,
         voiceId,
       });
-      setSong(updated);
       setFeedback({
         type: "success",
         message: converted.converted
@@ -278,7 +258,7 @@ function SongDetailContent() {
     setFeedback(null);
     try {
       if (isPdf) {
-        const updated = await uploadSongFileApi({
+        await uploadSongFileApi({
           songId: song.id,
           content: file,
           fileName: file.name,
@@ -286,11 +266,10 @@ function SongDetailContent() {
           label: "Other",
           replace: "same-name",
         });
-        setSong(updated);
         setFeedback({ type: "success", message: t.manage.feedbackFileUploaded });
       } else {
         const converted = await convertAudioToM4aInBrowser(file, "Other");
-        const updated = await uploadSongFileApi({
+        await uploadSongFileApi({
           durationSec: converted.durationSec,
           songId: song.id,
           content: new Blob([converted.blob], { type: converted.mimeType }),
@@ -299,7 +278,6 @@ function SongDetailContent() {
           label: "Other",
           replace: "same-name",
         });
-        setSong(updated);
         setFeedback({
           type: "success",
           message: converted.converted
@@ -398,7 +376,7 @@ function SongDetailContent() {
         {loading && <ListSkeleton count={3} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadData()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && !song && (

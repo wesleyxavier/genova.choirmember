@@ -2,12 +2,12 @@
 import Link from "@/presentation/components/atoms/AppLink";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { ChevronDown, LogOut, Music, Settings, Trash2, Upload } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useAuthSession } from "@/presentation/hooks/use-user-role";
 import type { UserRole } from "@/domain/constants/choir.constants";
 import { useI18n } from "@/i18n/use-i18n";
 import {
   type ChoristerProfile,
-  fetchChoir,
   getChoristerProfile,
 } from "@/presentation/lib/api-client";
 import { initialsOf } from "@/presentation/lib/home-format";
@@ -38,25 +38,14 @@ function useStoredProfile(): ChoristerProfile {
   return profile;
 }
 
-function useChoirNames(role: UserRole) {
-  const [names, setNames] = useState<{ choir: string | null; conductor: string | null }>({
-    choir: null,
-    conductor: null,
-  });
-  useEffect(() => {
-    let alive = true;
-    fetchChoir()
-      .then(({ choir }) => {
-        if (alive) setNames({ choir: choir.name ?? null, conductor: choir.regenteName ?? null });
-      })
-      .catch(() => {
-        // Without the choir data the menu keeps the generic initials and labels.
-      });
-    return () => {
-      alive = false;
-    };
-  }, [role]);
-  return names;
+const MENU_REQUEST = { choir: true } as const;
+
+function useChoirNames() {
+  // Cache first: the menu shows the saved names at once. It never shows an error state.
+  const { state } = useCatalog(MENU_REQUEST);
+  if (state.status !== "ready") return { choir: null, conductor: null };
+  const { choir } = state.data;
+  return { choir: choir.name ?? null, conductor: choir.regenteName ?? null };
 }
 
 export function ProfileMenu({ role, onToggleRole }: ProfileMenuProps) {
@@ -64,7 +53,7 @@ export function ProfileMenu({ role, onToggleRole }: ProfileMenuProps) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const profile = useStoredProfile();
-  const names = useChoirNames(role);
+  const names = useChoirNames();
   const auth = useAuthSession(t.navV3.unsavedConfirm);
 
   useEffect(() => {

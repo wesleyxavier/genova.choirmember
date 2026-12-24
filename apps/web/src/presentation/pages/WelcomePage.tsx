@@ -1,23 +1,39 @@
 
 import { apiFetch } from "@/infrastructure/http/api-fetch";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useRouter } from "@/presentation/hooks/use-router";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Check } from "lucide-react";
 import type { ChoirVoice } from "@/domain/entities/choir";
 import { useI18n } from "@/i18n/use-i18n";
 import {
-  fetchChoir,
   getChoristerProfile,
   saveChoristerProfile,
 } from "@/presentation/lib/api-client";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
 
+const WELCOME_REQUEST = { choir: true } as const;
+
+const DEFAULT_VOICES: ChoirVoice[] = [
+  { id: "v-s", name: "Soprano", abbr: "S", aliases: ["soprano"], order: 1, active: true },
+  { id: "v-c", name: "Contralto", abbr: "C", aliases: ["contralto", "alto"], order: 2, active: true },
+  { id: "v-t", name: "Tenor", abbr: "T", aliases: ["tenor"], order: 3, active: true },
+  { id: "v-b", name: "Baixo", abbr: "B", aliases: ["baixo", "bass"], order: 4, active: true },
+];
+
 export default function WelcomePage() {
   const { t } = useI18n();
   const router = useRouter();
   const [selectedVoiceId, setSelectedVoiceId] = useState<string>("unknown");
-  const [voices, setVoices] = useState<ChoirVoice[]>([]);
-  const [loading, setLoading] = useState(true);
+  const { state } = useCatalog(WELCOME_REQUEST);
+  const loading = state.status === "loading";
+  const voices = useMemo<ChoirVoice[]>(() => {
+    if (state.status === "ready") {
+      return (state.data.choir.voices ?? []).filter((v) => v.active).sort((a, b) => a.order - b.order);
+    }
+    // Without cache and without network the chorister can still pick a standard voice.
+    return state.status === "error" ? DEFAULT_VOICES : [];
+  }, [state]);
 
   useEffect(() => {
     const existing = getChoristerProfile();
@@ -35,27 +51,6 @@ export default function WelcomePage() {
       })
       .catch(() => {
         // Offline: keep cached data.
-      });
-
-    fetchChoir()
-      .then(({ choir }) => {
-        if (!active) return;
-        const activeVoices = (choir.voices ?? [])
-          .filter((v) => v.active)
-          .sort((a, b) => a.order - b.order);
-        setVoices(activeVoices);
-      })
-      .catch(() => {
-        if (!active) return;
-        setVoices([
-          { id: "v-s", name: "Soprano", abbr: "S", aliases: ["soprano"], order: 1, active: true },
-          { id: "v-c", name: "Contralto", abbr: "C", aliases: ["contralto", "alto"], order: 2, active: true },
-          { id: "v-t", name: "Tenor", abbr: "T", aliases: ["tenor"], order: 3, active: true },
-          { id: "v-b", name: "Baixo", abbr: "B", aliases: ["baixo", "bass"], order: 4, active: true },
-        ]);
-      })
-      .finally(() => {
-        if (active) setLoading(false);
       });
 
     return () => {

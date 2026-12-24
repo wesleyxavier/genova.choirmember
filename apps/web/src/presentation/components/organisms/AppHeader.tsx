@@ -8,6 +8,7 @@ import {
 } from "@/presentation/hooks/use-user-role";
 import type { UserRole } from "@/domain/constants/choir.constants";
 import { useI18n } from "@/i18n/use-i18n";
+import { RefreshBar } from "../atoms/RefreshBar";
 import { BrandLogo } from "../atoms/menu/BrandLogo";
 import { buildNavItems, type NavTab } from "../atoms/menu/menu-nav-items";
 import { DesktopNav } from "../molecules/menu/DesktopNav";
@@ -15,6 +16,7 @@ import { MobileNavTabs } from "../molecules/menu/MobileNavTabs";
 import { ProfileMenu } from "../molecules/menu/ProfileMenu";
 import { OfflineBanner } from "../molecules/OfflineBanner";
 import { PinModal } from "../molecules/PinModal";
+import { UpdatedAlert } from "../molecules/UpdatedAlert";
 
 interface AppHeaderProps {
   active: NavTab;
@@ -81,9 +83,13 @@ export function AppHeader({
         </div>
 
         {showNavigation && <MobileNavTabs items={items} label={t.navV3.mobileNavLabel} />}
+
+        <RefreshBar />
       </header>
 
       <OfflineBanner />
+
+      <UpdatedAlert />
 
       <PinModal
         open={pin.open}

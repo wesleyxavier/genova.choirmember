@@ -29,6 +29,7 @@
 - Cache de arquivos de música (Cache Storage) e Vercel Blob.
 - Fila de gravações offline e sincronização em tempo real entre aparelhos.
 - Cache de `fetchStorageUsage` e de `getChoristerProfile`.
+- Flag do regente para o aparelho do coralista limpar ou manter os arquivos que não estão ativos (hoje `syncChoristerFiles` sempre limpa). **Decidido pelo usuário (2026-12-21):** vira uma change separada, com padrão **limpar**. Exige migração de banco (coluna em `choirs`), API Rust, controle em Configurações e mudança em `offline-files.client.ts`. Fora desta change.
 
 ## Decisions
 

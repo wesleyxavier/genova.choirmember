@@ -1,6 +1,6 @@
 
 import Link from "@/presentation/components/atoms/AppLink";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { ChevronRight, Plus, Search, Upload } from "lucide-react";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Presentation, Song } from "@/domain/entities/choir";
@@ -10,7 +10,7 @@ import {
   normalizeSearchText,
 } from "@/domain/services/song.service";
 import { useI18n } from "@/i18n/use-i18n";
-import { fetchPresentations, fetchSongs } from "@/presentation/lib/api-client";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import {
   CollectionEmptyState,
   ListErrorState,
@@ -20,38 +20,22 @@ import {
 import { ConductorGate } from "@/presentation/components/organisms/ConductorGate";
 import { AppHeader } from "@/presentation/components/organisms/AppHeader";
 
+const LIBRARY_REQUEST = { songs: true, presentations: true } as const;
+
 type LibraryFilter = "all" | "ready" | "pending" | "draft";
 
 function LibraryContent() {
   const { t } = useI18n();
   const [role, toggleRole] = useUserRole();
-  const [songs, setSongs] = useState<Song[]>([]);
-  const [presentations, setPresentations] = useState<Presentation[]>([]);
+  const { state, reload } = useCatalog(LIBRARY_REQUEST);
   const [search, setSearch] = useState("");
   const [filter, setFilter] = useState<LibraryFilter>("all");
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
 
-  const loadData = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [songsRes, presRes] = await Promise.all([
-        fetchSongs(),
-        fetchPresentations(),
-      ]);
-      setSongs(songsRes.songs);
-      setPresentations(presRes.presentations);
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [t.states.errorDescription]);
-
-  useEffect(() => {
-    void loadData();
-  }, [loadData]);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
+  const songs = useMemo<Song[]>(() => (state.status === "ready" ? state.data.songs : []), [state]);
+  // `presentations` stays loaded for the cards below, like before.
+  const presentations: Presentation[] = state.status === "ready" ? state.data.presentations : [];
 
   const filterCounts = useMemo(() => {
     let ready = 0;
@@ -194,7 +178,7 @@ function LibraryContent() {
         {loading && <ListSkeleton count={4} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadData()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && songs.length === 0 && (

@@ -1,14 +1,12 @@
 
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "@/presentation/hooks/use-router";
 import { FolderUp } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useUserRole } from "@/presentation/hooks/use-user-role";
 import type { Choir, Presentation } from "@/domain/entities/choir";
 import {
   UnauthorizedSessionError,
-  fetchChoir,
-  fetchPresentations,
-  fetchSongs,
   savePresentationApi,
   saveSongApi,
   softDeleteSongApi,
@@ -68,12 +66,21 @@ async function uploadQueuedFile(songId: string, item: ClassifiedUploadFile): Pro
   });
 }
 
+const MANAGE_REQUEST = { choir: true, presentations: true, songs: true } as const;
+
 export function ManageScreen() {
   const { t } = useI18n();
   const router = useRouter();
   const [role, toggleRole] = useUserRole();
-  const [data, setData] = useState<ManageData | null>(null);
-  const [loading, setLoading] = useState(true);
+  const { state } = useCatalog(MANAGE_REQUEST);
+  const data = useMemo<ManageData | null>(
+    () =>
+      state.status === "ready"
+        ? { choir: state.data.choir, presentations: state.data.presentations, allSongs: state.data.songs }
+        : null,
+    [state]
+  );
+  const loading = state.status === "loading";
   const [activeTab, setActiveTab] = useState<ManageTab>("songs");
   const [feedback, setFeedback] = useState<{
     type: "success" | "error";
@@ -93,25 +100,11 @@ export function ManageScreen() {
     useState<StandardHierarchyTree | null>(null);
   const [importingFolder, setImportingFolder] = useState(false);
 
-  const reload = useCallback(async () => {
-    const [choirRes, presRes, songsRes] = await Promise.all([
-      fetchChoir(),
-      fetchPresentations(),
-      fetchSongs(),
-    ]);
-    setData({
-      choir: choirRes.choir,
-      presentations: presRes.presentations,
-      allSongs: songsRes.songs,
-    });
-    setSongPresId((prev) => prev || presRes.presentations[0]?.id || "");
-  }, []);
-
+  // The first presentation is the default target of a new song.
+  const firstPresentationId = data?.presentations[0]?.id ?? "";
   useEffect(() => {
-    reload()
-      .catch(() => undefined)
-      .finally(() => setLoading(false));
-  }, [reload]);
+    if (firstPresentationId) setSongPresId((prev) => prev || firstPresentationId);
+  }, [firstPresentationId]);
 
   const selectedSong =
     !isNewSong && selectedSongId
@@ -153,7 +146,6 @@ export function ManageScreen() {
       setPresName("");
       setSongPresId((prev) => prev || created.id);
       setFeedback({ type: "success", message: t.manage.feedbackPresentationSaved });
-      await reload();
     } catch (err) {
       setFeedback({ type: "error", message: errorMessage(err, t.manage.feedbackError) });
     }
@@ -200,7 +192,6 @@ export function ManageScreen() {
       setIsNewSong(false);
       setQueuedFiles(remaining);
       setFeedback({ type: "error", message: errorMessage(err, t.library.uploadError) });
-      await reload().catch(() => undefined);
       return;
     }
 
@@ -215,7 +206,6 @@ export function ManageScreen() {
       setIsNewSong(true);
     }
     setFeedback({ type: "success", message: t.manage.feedbackSongSaved });
-    await reload().catch(() => undefined);
   }
 
   async function uploadClassifiedFiles(songId: string, files: ClassifiedUploadFile[]) {
@@ -227,7 +217,6 @@ export function ManageScreen() {
     } catch (err) {
       setFeedback({ type: "error", message: errorMessage(err, t.library.uploadError) });
     }
-    await reload().catch(() => undefined);
   }
 
   async function handleUploadFile(
@@ -258,7 +247,6 @@ export function ManageScreen() {
         handleNewSong();
       }
       setFeedback({ type: "success", message: t.manage.feedbackSongDeleted });
-      await reload();
     } catch (err) {
       setFeedback({ type: "error", message: errorMessage(err, t.manage.feedbackError) });
     }
@@ -463,7 +451,6 @@ export function ManageScreen() {
                   presentations={data?.presentations ?? []}
                   songs={data?.allSongs ?? []}
                   onSaved={async () => {
-                    await reload();
                   }}
                   onFeedback={setFeedback}
                   onPullNewSong={() => {

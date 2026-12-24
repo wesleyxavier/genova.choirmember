@@ -2,7 +2,7 @@
 import Link from "@/presentation/components/atoms/AppLink";
 import { useParams } from "react-router";
 import { useRouter } from "@/presentation/hooks/use-router";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   AlertTriangle,
   ArrowDown,
@@ -17,6 +17,7 @@ import {
   Trash2,
   X,
 } from "lucide-react";
+import { useCatalog } from "@/presentation/hooks/use-catalog";
 import { useAuthSession } from "@/presentation/hooks/use-user-role";
 import type { PresentationStatus } from "@/domain/constants/choir.constants";
 import type { Presentation, PresentationSongRef, Song } from "@/domain/entities/choir";
@@ -24,8 +25,6 @@ import { computeSongStatus, normalizeSearchText } from "@/domain/services/song.s
 import { useI18n } from "@/i18n/use-i18n";
 import {
   UnauthorizedSessionError,
-  fetchPresentations,
-  fetchSongs,
   savePresentationApi,
 } from "@/presentation/lib/api-client";
 import { FeedbackBanner } from "@/presentation/components/molecules/FeedbackBanner";
@@ -48,10 +47,18 @@ export default function PresentationDetailPage() {
     }
   }, [verified, authenticated, id, router]);
 
-  const [presentation, setPresentation] = useState<Presentation | null>(null);
-  const [allSongs, setAllSongs] = useState<Song[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [error, setError] = useState<string | null>(null);
+  const request = useMemo(
+    () => ({ presentations: true, songs: { includeTrash: role === "conductor" } }) as const,
+    [role]
+  );
+  const { state, reload } = useCatalog(request, verified);
+  const loading = state.status === "loading";
+  const error = state.status === "error" ? t.states.errorDescription : null;
+  const presentation = useMemo<Presentation | null>(
+    () => (state.status === "ready" ? (state.data.presentations.find((p) => p.id === id) ?? null) : null),
+    [state, id]
+  );
+  const allSongs = useMemo<Song[]>(() => (state.status === "ready" ? state.data.songs : []), [state]);
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [drawerSearch, setDrawerSearch] = useState("");
   const [viewingSong, setViewingSong] = useState<Song | null>(null);
@@ -60,28 +67,6 @@ export default function PresentationDetailPage() {
     type: "success" | "error";
     message: string;
   } | null>(null);
-
-  const loadData = useCallback(async () => {
-    setLoading(true);
-    setError(null);
-    try {
-      const [presRes, songsRes] = await Promise.all([
-        fetchPresentations(),
-        fetchSongs({ includeTrash: role === "conductor" }),
-      ]);
-      const found = presRes.presentations.find((p) => p.id === id) ?? null;
-      setPresentation(found);
-      setAllSongs(songsRes.songs);
-    } catch {
-      setError(t.states.errorDescription);
-    } finally {
-      setLoading(false);
-    }
-  }, [id, role, t.states.errorDescription]);
-
-  useEffect(() => {
-    void loadData();
-  }, [loadData]);
 
   const songsById = useMemo(
     () => new Map(allSongs.map((s) => [s.id, s])),
@@ -125,7 +110,8 @@ export default function PresentationDetailPage() {
   ) {
     if (!presentation) return;
     try {
-      const updated = await savePresentationApi({
+      // The screen shows the write through the cache change (no GET afterwards).
+      await savePresentationApi({
         id: presentation.id,
         name: presentation.name,
         driveUrl: presentation.driveUrl,
@@ -135,7 +121,6 @@ export default function PresentationDetailPage() {
         order: presentation.order,
         songs: nextRefs.map((r, i) => ({ ...r, order: i + 1 })),
       });
-      setPresentation(updated);
     } catch (err) {
       if (err instanceof UnauthorizedSessionError) {
         setFeedback({ type: "error", message: t.authPin.sessionExpiredWarning });
@@ -236,7 +221,7 @@ export default function PresentationDetailPage() {
         {loading && <ListSkeleton count={3} />}
 
         {!loading && error && (
-          <ListErrorState message={error} onRetry={() => void loadData()} />
+          <ListErrorState message={error} onRetry={reload} />
         )}
 
         {!loading && !error && !presentation && (

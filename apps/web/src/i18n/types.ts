@@ -320,6 +320,8 @@ export interface Translations {
     notFoundTitle: string;
     notFoundDescription: string;
     backHome: string;
+    refreshing: string;
+    screenUpdated: string;
   };
   welcome: {
     title: string;

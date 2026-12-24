@@ -1,10 +1,11 @@
 
-import { OPEN_PIN_MODAL_EVENT } from "@/domain/constants/session.constants";
 import { SONG_FILES_CACHE } from "@/domain/constants/offline.constants";
 import { MAX_AUDIO_BYTES, MAX_PDF_BYTES, type PresentationStatus } from "@/domain/constants/choir.constants";
 import { FileLimitError } from "@/domain/errors/domain.error";
+import { publishCatalogChange } from "@/infrastructure/cache/catalog-sync";
 import { apiFetch } from "@/infrastructure/http/api-fetch";
 import { IDEMPOTENCY_HEADER, createIdempotencyKey } from "@/infrastructure/http/idempotency";
+import { UnauthorizedSessionError, raiseUnauthorized, requestPinModal } from "@/infrastructure/http/unauthorized";
 import type {
   Choir,
   ChoirVoice,
@@ -15,16 +16,10 @@ import type {
   SongStatus,
 } from "@/domain/entities/choir";
 
-export class UnauthorizedSessionError extends Error {
-  constructor(message = "Session expired") {
-    super(message);
-    this.name = "UnauthorizedSessionError";
-  }
-}
+export { UnauthorizedSessionError };
 
 export const CHORISTER_PROFILE_KEY = "choirmember_chorister_profile_v1";
 export const IMPORT_JOBS_KEY = "choirmember_import_jobs_v1";
-const CACHE_PREFIX = "choirmember_v3_cache_";
 
 export interface ChoristerProfile {
   name?: string;
@@ -41,25 +36,6 @@ export type {
   ImportSongDraft,
   ImportTrackDraft,
 } from "@/domain/entities/import-job";
-
-function readCache<T>(key: string): T | null {
-  if (typeof window === "undefined" || !window.localStorage) return null;
-  try {
-    const raw = window.localStorage.getItem(`${CACHE_PREFIX}${key}`);
-    return raw ? (JSON.parse(raw) as T) : null;
-  } catch {
-    return null;
-  }
-}
-
-function writeCache<T>(key: string, value: T): void {
-  if (typeof window === "undefined" || !window.localStorage) return;
-  try {
-    window.localStorage.setItem(`${CACHE_PREFIX}${key}`, JSON.stringify(value));
-  } catch {
-    // Ignore quota errors
-  }
-}
 
 export function getChoristerProfile(): ChoristerProfile {
   if (typeof window === "undefined" || !window.localStorage) return {};
@@ -117,33 +93,6 @@ export function saveImportJob(job: ImportJobRecord): void {
   }
 }
 
-async function fetchJsonWithOfflineFallback<T>(
-  url: string,
-  cacheKey: string
-): Promise<{ data: T; fromCache: boolean }> {
-  try {
-    const res = await apiFetch(url, { cache: "no-store" });
-    if (res.status === 401) {
-      if (typeof window !== "undefined") {
-        window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-      }
-      throw new UnauthorizedSessionError();
-    }
-    if (!res.ok) {
-      throw new Error(`HTTP ${res.status}`);
-    }
-    const data = (await res.json()) as T;
-    writeCache(cacheKey, data);
-    return { data, fromCache: false };
-  } catch (err) {
-    const cached = readCache<T>(cacheKey);
-    if (cached !== null && typeof navigator !== "undefined" && !navigator.onLine) {
-      return { data: cached, fromCache: true };
-    }
-    throw err;
-  }
-}
-
 async function mutateJson<T>(url: string, method: "POST" | "PATCH" | "DELETE", body?: unknown): Promise<T> {
   const res = await apiFetch(url, {
     method,
@@ -152,10 +101,7 @@ async function mutateJson<T>(url: string, method: "POST" | "PATCH" | "DELETE", b
   });
 
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
 
   const payload = (await res.json().catch(() => ({}))) as { error?: string } & T;
@@ -163,11 +109,6 @@ async function mutateJson<T>(url: string, method: "POST" | "PATCH" | "DELETE", b
     throw new Error(payload.error || `HTTP ${res.status}`);
   }
   return payload;
-}
-
-export async function fetchChoir(): Promise<{ choir: Choir; fromCache: boolean }> {
-  const res = await fetchJsonWithOfflineFallback<{ choir: Choir }>("/api/choir", "choir");
-  return { choir: res.data.choir, fromCache: res.fromCache };
 }
 
 export async function updateChoirProfile(payload: {
@@ -179,19 +120,9 @@ export async function updateChoirProfile(payload: {
   voices?: ChoirVoice[];
 }): Promise<Choir> {
   const res = await mutateJson<{ choir: Choir }>("/api/choir", "POST", payload);
-  writeCache("choir", { choir: res.choir });
+  const { choirId: _choirId, ...patch } = payload;
+  await publishCatalogChange({ kind: "choir-patch", patch });
   return res.choir;
-}
-
-export async function fetchPresentations(): Promise<{
-  presentations: Presentation[];
-  fromCache: boolean;
-}> {
-  const res = await fetchJsonWithOfflineFallback<{ presentations: Presentation[] }>(
-    "/api/presentations",
-    "presentations"
-  );
-  return { presentations: res.data.presentations ?? [], fromCache: res.fromCache };
 }
 
 export async function savePresentationApi(payload: {
@@ -214,21 +145,13 @@ export async function savePresentationApi(payload: {
     "POST",
     payload
   );
+  const { id, choirId: _choirId, ...patch } = payload;
+  await publishCatalogChange(
+    id
+      ? { kind: "presentation-patch", id, patch }
+      : { kind: "presentation-upsert", presentation: res.presentation }
+  );
   return res.presentation;
-}
-
-export async function fetchSongs(options?: {
-  trashOnly?: boolean;
-  includeTrash?: boolean;
-}): Promise<{ songs: Song[]; fromCache: boolean }> {
-  const params = new URLSearchParams();
-  if (options?.trashOnly) params.set("trashOnly", "true");
-  if (options?.includeTrash) params.set("includeTrash", "true");
-  const qs = params.toString();
-  const url = qs ? `/api/songs?${qs}` : "/api/songs";
-  const cacheKey = options?.trashOnly ? "songs_trash" : "songs";
-  const res = await fetchJsonWithOfflineFallback<{ songs: Song[] }>(url, cacheKey);
-  return { songs: res.data.songs ?? [], fromCache: res.fromCache };
 }
 
 export async function saveSongApi(payload: {
@@ -243,6 +166,10 @@ export async function saveSongApi(payload: {
   activeUntil?: string | null;
 }): Promise<Song> {
   const res = await mutateJson<{ song: Song }>("/api/songs", "POST", payload);
+  const { id, choirId: _choirId, ...patch } = payload;
+  await publishCatalogChange(
+    id ? { kind: "song-patch", id, patch } : { kind: "song-upsert", song: res.song }
+  );
   return res.song;
 }
 
@@ -308,10 +235,7 @@ async function authorizeUpload(input: UploadSongFileInput): Promise<UploadAuthor
     }
   );
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
   const payload = (await res.json().catch(() => ({}))) as {
     error?: string;
@@ -382,16 +306,14 @@ export async function uploadSongFileApi(
   });
 
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
 
   const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
   if (!res.ok || !payload.song) {
     throw new Error(payload.error || `HTTP ${res.status}`);
   }
+  await publishCatalogChange({ kind: "song-upsert", song: payload.song });
   return payload.song;
 }
 
@@ -405,15 +327,13 @@ export async function deleteSongFileApi(songId: string, fileId: string): Promise
     }
   );
   if (res.status === 401) {
-    if (typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
-    throw new UnauthorizedSessionError();
+    throw raiseUnauthorized();
   }
   const payload = (await res.json().catch(() => ({}))) as { error?: string; song?: Song };
   if (!res.ok || !payload.song) {
     throw new Error(payload.error || `HTTP ${res.status}`);
   }
+  await publishCatalogChange({ kind: "song-upsert", song: payload.song });
   return payload.song;
 }
 
@@ -456,9 +376,7 @@ export async function fetchSongFileDownloadUrl(
   }
   const res = await apiFetch(`${songFileUrl(storageKey)}/url`, { cache: "no-store" });
   if (res.status === 401) {
-    if (audience === "conductor" && typeof window !== "undefined") {
-      window.dispatchEvent(new CustomEvent(OPEN_PIN_MODAL_EVENT, { detail: { expired: true } }));
-    }
+    if (audience === "conductor") requestPinModal();
     throw new UnauthorizedSessionError();
   }
   if (res.status === 404) throw new SongFileUnavailableError();
@@ -506,6 +424,8 @@ export async function fetchSongFileBlob(
 
 export async function softDeleteSongApi(id: string): Promise<Song> {
   const res = await mutateJson<{ song: Song }>(`/api/songs/${encodeURIComponent(id)}`, "DELETE");
+  // The trash date (`deleteAt`) is calculated by the API.
+  await publishCatalogChange({ kind: "song-upsert", song: res.song });
   return res.song;
 }
 
@@ -513,6 +433,7 @@ export async function restoreSongApi(id: string): Promise<Song> {
   const res = await mutateJson<{ song: Song }>(`/api/songs/${encodeURIComponent(id)}`, "PATCH", {
     action: "restore",
   });
+  await publishCatalogChange({ kind: "song-restore", id });
   return res.song;
 }
 
@@ -521,16 +442,13 @@ export async function purgeTrashApi(payload: {
   purgeExpired?: boolean;
   choirId?: string;
 }): Promise<{ purgedCount: number; purgedIds: string[] }> {
-  return mutateJson<{ purgedCount: number; purgedIds: string[] }>(
+  const result = await mutateJson<{ purgedCount: number; purgedIds: string[] }>(
     "/api/trash/purge",
     "POST",
     payload
   );
-}
-
-export async function fetchNotices(): Promise<{ notices: Notice[]; fromCache: boolean }> {
-  const res = await fetchJsonWithOfflineFallback<{ notices: Notice[] }>("/api/notices", "notices");
-  return { notices: res.data.notices ?? [], fromCache: res.fromCache };
+  await publishCatalogChange({ kind: "songs-remove", ids: result.purgedIds ?? payload.ids ?? [] });
+  return result;
 }
 
 export async function saveNoticeApi(payload: {
@@ -540,6 +458,10 @@ export async function saveNoticeApi(payload: {
   active?: boolean;
 }): Promise<Notice> {
   const res = await mutateJson<{ notice: Notice }>("/api/notices", "POST", payload);
+  const { id, choirId: _choirId, ...patch } = payload;
+  await publishCatalogChange(
+    id ? { kind: "notice-patch", id, patch } : { kind: "notice-upsert", notice: res.notice }
+  );
   return res.notice;
 }
 
