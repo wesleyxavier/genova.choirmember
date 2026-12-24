@@ -64,18 +64,12 @@ async fn heartbeat(
     headers: HeaderMap,
 ) -> Result<(StatusCode, Json<Value>), ApiError> {
     verify_cron_bearer(state.config.cron_secret.as_deref(), &headers)?;
-    let report = cron
+    let last_run_at = cron
         .service
         .heartbeat()
         .await
         .map_err(|e| ApiError::new(StatusCode::SERVICE_UNAVAILABLE, &format!("database unavailable: {e}")))?;
-    Ok((
-        StatusCode::OK,
-        Json(json!({
-            "lastRunAt": report.last_run_at,
-            "appwritePing": { "status": report.appwrite_ping.as_str() },
-        })),
-    ))
+    Ok((StatusCode::OK, Json(json!({ "lastRunAt": last_run_at }))))
 }
 
 async fn cleanup(

@@ -1,16 +1,14 @@
 import { expect, test, type Page, type Route, type TestInfo } from "@playwright/test";
 
 /**
- * social-login-appwrite: UC-01 to UC-05, with Appwrite and `/api/**` answered by `page.route`
- * (no backend, no database, no external network).
+ * social-login-appwrite (direct Google OAuth 2.0 + PKCE): UC-01 to UC-05,
+ * with `/api/**` answered by `page.route` (no backend, no database, no external network).
  * Run: `npx playwright test e2e/social-login-and-members.spec.ts`
  * All data uses the `e2e-` prefix.
  */
 
 type Json = Record<string, unknown>;
 
-const APPWRITE_ENDPOINT = "https://appwrite.e2e.test/v1";
-const APPWRITE_PROJECT_ID = "e2e-project";
 const NOW = "2026-12-21T12:00:00Z";
 
 interface MemberRecord {
@@ -34,7 +32,7 @@ interface MockState {
   loginPostBody: Json;
   members: MemberRecord[];
   apiRequests: string[];
-  appwriteRequests: string[];
+  oauthStartUrls: string[];
 }
 
 function createState(overrides: Partial<MockState> = {}): MockState {
@@ -68,18 +66,8 @@ function createState(overrides: Partial<MockState> = {}): MockState {
       },
     ],
     apiRequests: [],
-    appwriteRequests: [],
+    oauthStartUrls: [],
     ...overrides,
-  };
-}
-
-function corsHeaders(route: Route): Record<string, string> {
-  const origin = route.request().headers()["origin"] ?? "*";
-  return {
-    "access-control-allow-origin": origin,
-    "access-control-allow-credentials": "true",
-    "access-control-allow-methods": "GET,POST,PATCH,DELETE,OPTIONS",
-    "access-control-allow-headers": "*",
   };
 }
 
@@ -103,52 +91,13 @@ async function setupRoutes(page: Page, state: MockState) {
       socialAuth: state.socialEnabled
         ? {
             enabled: true,
-            endpoint: APPWRITE_ENDPOINT,
-            projectId: APPWRITE_PROJECT_ID,
+            provider: "google",
           }
         : {
             enabled: false,
-            endpoint: null,
-            projectId: null,
           },
     })
   );
-
-  await page.route(`${APPWRITE_ENDPOINT}/**`, async (route) => {
-    const request = route.request();
-    const url = new URL(request.url());
-    const headers = corsHeaders(route);
-
-    if (request.method() === "OPTIONS") {
-      return route.fulfill({ status: 204, headers });
-    }
-
-    const path = url.pathname.replace(/^\/v1/, "");
-    state.appwriteRequests.push(`${request.method()} ${path}`);
-
-    if (request.method() === "POST" && path === "/account/sessions/token") {
-      return json(
-        route,
-        {
-          $id: "e2e-appwrite-session",
-          userId: "e2e-user-1",
-          provider: "google",
-        },
-        201,
-        headers
-      );
-    }
-
-    if (request.method() === "POST" && path === "/account/jwts") {
-      return json(route, { jwt: "e2e-mock-appwrite-jwt" }, 201, headers);
-    }
-
-    if (request.method() === "DELETE" && path === "/account/sessions/current") {
-      return route.fulfill({ status: 204, headers });
-    }
-
-    return json(route, { message: "Not mocked" }, 404, headers);
-  });
 
   await page.route("**/api/**", async (route) => {
     const request = route.request();
@@ -163,15 +112,6 @@ async function setupRoutes(page: Page, state: MockState) {
           ? { authenticated: true, role: state.role, mode: state.mode }
           : { authenticated: false }
       );
-    }
-
-    if (request.method() === "POST" && path === "/api/auth/social") {
-      if (state.socialPostStatus === 200 && state.socialPostBody.authenticated === true) {
-        state.authenticated = true;
-        state.role = (state.socialPostBody.role as "conductor" | "chorister") ?? "chorister";
-        state.mode = (state.socialPostBody.mode as "conductor" | "chorister") ?? "chorister";
-      }
-      return json(route, state.socialPostBody, state.socialPostStatus);
     }
 
     if (request.method() === "POST" && path === "/api/auth/login") {
@@ -278,6 +218,25 @@ async function setupRoutes(page: Page, state: MockState) {
 
     return json(route, {}, 404);
   });
+
+  // Registered after `**/api/**` because Playwright evaluates matching routes LIFO.
+  await page.route("**/api/auth/google/start**", async (route) => {
+    const request = route.request();
+    const url = new URL(request.url());
+    state.oauthStartUrls.push(request.url());
+    state.apiRequests.push(`GET ${url.pathname}`);
+    if (state.socialPostStatus === 200 && state.socialPostBody.authenticated === true) {
+      state.authenticated = true;
+      state.role = (state.socialPostBody.role as "conductor" | "chorister") ?? "chorister";
+      state.mode = (state.socialPostBody.mode as "conductor" | "chorister") ?? "chorister";
+    }
+    const next = url.searchParams.get("next") || "/";
+    return route.fulfill({
+      status: 302,
+      headers: { location: next },
+      body: "",
+    });
+  });
 }
 
 async function attachScreenshot(page: Page, testInfo: TestInfo, name: string) {
@@ -286,8 +245,8 @@ async function attachScreenshot(page: Page, testInfo: TestInfo, name: string) {
   await testInfo.attach(name, { path, contentType: "image/png" });
 }
 
-test.describe("social login (Appwrite) & members allowlist", () => {
-  test("UC-01: shows Google button on /entrar, exchanges token on callback, strips query params and navigates to /", async ({
+test.describe("social login (Google OAuth direct) & members allowlist", () => {
+  test("UC-01: shows Google button on /entrar, redirects to /api/auth/google/start with query params and lands on /", async ({
     page,
   }, testInfo) => {
     const state = createState();
@@ -300,60 +259,45 @@ test.describe("social login (Appwrite) & members allowlist", () => {
     await expect(page.getByText("ou", { exact: true })).toBeVisible();
     await attachScreenshot(page, testInfo, `uc01-login-google-${testInfo.project.name}`);
 
-    await page.goto("/entrar/callback?tokenId=t1&secret=s1");
+    await page.getByTestId("google-login-button").click();
 
     await expect(page).toHaveURL(/\/$/);
-    expect(page.url()).not.toContain("tokenId=");
-    expect(page.url()).not.toContain("secret=");
-    expect(state.appwriteRequests).toContain("POST /account/sessions/token");
-    expect(state.appwriteRequests).toContain("POST /account/jwts");
-    expect(state.appwriteRequests).toContain("DELETE /account/sessions/current");
-    expect(state.apiRequests).toContain("POST /api/auth/social");
+    expect(state.oauthStartUrls).toHaveLength(1);
+    const startUrl = new URL(state.oauthStartUrls[0]);
+    expect(startUrl.pathname).toBe("/api/auth/google/start");
+    expect(startUrl.searchParams.get("client_mode")).toBe("web");
+    expect(startUrl.searchParams.get("device_id")).toMatch(
+      /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i
+    );
+    expect(startUrl.searchParams.get("next")).toBe("/");
+    expect(state.apiRequests).toContain("GET /api/auth/google/start");
   });
 
-  test("UC-02: /entrar/callback shows uninvited notice when API returns 403 MEMBER_NOT_ALLOWED", async ({
+  test("UC-02: /entrar displays uninvited notice when socialError=MEMBER_NOT_ALLOWED", async ({
     page,
   }) => {
-    const state = createState({
-      socialPostStatus: 403,
-      socialPostBody: {
-        code: "MEMBER_NOT_ALLOWED",
-        email: "visitante@gmail.com",
-        error: "Member not allowed",
-      },
-    });
+    const state = createState();
     await setupRoutes(page, state);
 
-    await page.goto("/entrar/callback?tokenId=t1&secret=s1");
+    await page.goto("/entrar?socialError=MEMBER_NOT_ALLOWED&email=visitante@gmail.com");
 
     const notice = page.getByTestId("social-access-notice");
     await expect(notice).toBeVisible();
     await expect(notice).toContainText("visitante@gmail.com");
     await expect(notice).toContainText("Acesso não liberado");
-    expect(page.url()).not.toContain("tokenId=");
-    expect(page.url()).not.toContain("secret=");
-
-    await page.getByTestId("social-back-to-login").click();
-    await expect(page).toHaveURL(/\/entrar$/);
   });
 
-  test("UC-03: /entrar/callback shows friendly unavailable message on 502", async ({ page }) => {
-    const state = createState({
-      socialPostStatus: 502,
-      socialPostBody: {
-        error: "Social authentication provider unavailable",
-      },
-    });
+  test("UC-03: /entrar displays friendly unavailable message when socialError=providerUnavailable", async ({
+    page,
+  }) => {
+    const state = createState();
     await setupRoutes(page, state);
 
-    await page.goto("/entrar/callback?tokenId=t1&secret=s1");
+    await page.goto("/entrar?socialError=providerUnavailable");
 
     const notice = page.getByTestId("social-access-notice");
     await expect(notice).toBeVisible();
     await expect(notice).toContainText("indisponível");
-    await expect(page.getByTestId("social-back-to-login")).toBeVisible();
-    expect(page.url()).not.toContain("tokenId=");
-    expect(page.url()).not.toContain("secret=");
   });
 
   test("UC-04: hides Google button when socialAuth.enabled is false and keeps email + PIN working", async ({

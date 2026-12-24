@@ -79,15 +79,14 @@ describe("loadRuntimeConfig", () => {
     expect(resolveApiUrl("https://other.example/x", "https://api.example")).toBe("https://other.example/x");
   });
 
-  it("parses socialAuth when enabled with endpoint and projectId", async () => {
+  it("parses socialAuth when enabled is true", async () => {
     const fetchFn = vi.fn().mockResolvedValue(
       jsonResponse({
         apiBaseUrl: "",
         defaultCoralSlug: "coral-x",
         socialAuth: {
           enabled: true,
-          endpoint: "https://cloud.appwrite.io/v1",
-          projectId: "proj-123",
+          provider: "google",
         },
       })
     );
@@ -95,24 +94,21 @@ describe("loadRuntimeConfig", () => {
 
     expect(getSocialAuthConfig(config)).toEqual({
       enabled: true,
-      endpoint: "https://cloud.appwrite.io/v1",
-      projectId: "proj-123",
+      provider: "google",
     });
   });
 
-  it("disables socialAuth when endpoint or projectId is missing", async () => {
+  it("disables socialAuth when enabled is false or missing", async () => {
     const fetchFn = vi.fn().mockResolvedValue(
       jsonResponse({
         apiBaseUrl: "",
-        socialAuth: { enabled: true, endpoint: "", projectId: null },
+        socialAuth: { enabled: false },
       })
     );
     const config = await loadRuntimeConfig(fetchFn as unknown as typeof fetch, vi.fn());
 
     expect(getSocialAuthConfig(config)).toEqual({
       enabled: false,
-      endpoint: null,
-      projectId: null,
     });
   });
 });

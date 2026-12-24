@@ -8,7 +8,7 @@ import {
   loadRuntimeConfig,
   type SocialAuthConfig,
 } from "@/infrastructure/config/runtime-config";
-import { startGoogleOAuth } from "@/infrastructure/auth/appwrite-social-auth";
+import { startGoogleOAuth } from "@/infrastructure/auth/google-oauth";
 import { postLogin } from "@/infrastructure/session/login.api";
 import { useI18n } from "@/i18n/use-i18n";
 import { SocialAccessNotice } from "./SocialAccessNotice";
@@ -91,7 +91,7 @@ export function PinModal({
         typeof window !== "undefined"
           ? `${window.location.pathname}${window.location.search}`
           : "/";
-      startGoogleOAuth(socialAuth, nextPath);
+      startGoogleOAuth(nextPath);
     } catch {
       setSocialLoading(false);
       setSocialError("oauth");

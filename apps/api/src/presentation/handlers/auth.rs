@@ -1,4 +1,4 @@
-use axum::extract::State;
+use axum::extract::{Query, State};
 use axum::http::{header, HeaderMap, StatusCode};
 use axum::response::{IntoResponse, Response};
 use axum::Json;
@@ -7,23 +7,60 @@ use serde_json::{json, Value};
 use time::format_description::well_known::Rfc3339;
 
 use crate::application::auth_service::{LoginError, LoginInput};
-use crate::application::social_auth_service::{SocialLoginError, SocialLoginInput};
+use crate::application::social_auth_service::SocialLoginError;
 use crate::di::AppState;
 use crate::domain::session::{normalize_device_id, ClientMode, Role, Session};
+use crate::infrastructure::google_oauth::{
+    expire_oauth_state_cookie, generate_pkce_pair, generate_state, oauth_state_cookie,
+    open_oauth_state, percent_encode, seal_oauth_state, verify_state_match, OAuthStatePayload,
+    OAUTH_STATE_COOKIE, OAUTH_STATE_TTL_SECS,
+};
 use crate::presentation::cookies::{expire_cookie, read_cookie, session_cookie, SESSION_COOKIE};
 use crate::presentation::error::ApiError;
 use crate::presentation::extractors::{AuthenticatedSession, ClientIp, JsonBody};
 
 const MAX_EMAIL_LENGTH: usize = 254;
 const MAX_PIN_LENGTH: usize = 256;
-const MAX_JWT_LENGTH: usize = 8192;
 
 #[derive(Debug, Deserialize)]
-#[serde(deny_unknown_fields)]
-pub struct SocialLoginRequest {
-    jwt: String,
-    client_mode: String,
-    device_id: String,
+pub struct GoogleStartQuery {
+    client_mode: Option<String>,
+    device_id: Option<String>,
+    next: Option<String>,
+}
+
+#[derive(Debug, Deserialize)]
+pub struct GoogleCallbackQuery {
+    code: Option<String>,
+    state: Option<String>,
+    error: Option<String>,
+}
+
+fn sanitize_next_path(raw: Option<&str>) -> String {
+    let Some(candidate) = raw.map(str::trim).filter(|s| !s.is_empty()) else {
+        return "/".to_string();
+    };
+    if !candidate.starts_with('/')
+        || candidate.starts_with("//")
+        || candidate.contains('\\')
+        || candidate.contains('\r')
+        || candidate.contains('\n')
+    {
+        return "/".to_string();
+    }
+    candidate.to_string()
+}
+
+fn redirect_found(location: &str) -> Response {
+    (StatusCode::FOUND, [(header::LOCATION, location.to_string())]).into_response()
+}
+
+fn callback_redirect(location: &str, secure: bool) -> Response {
+    let mut response = redirect_found(location);
+    if let Ok(value) = expire_oauth_state_cookie(secure).parse() {
+        response.headers_mut().append(header::SET_COOKIE, value);
+    }
+    response
 }
 
 #[derive(Debug, Deserialize)]
@@ -95,67 +132,125 @@ pub async fn login(
     }
 }
 
-pub async fn social_login(
+pub async fn google_start(
     State(state): State<AppState>,
-    JsonBody(body): JsonBody<SocialLoginRequest>,
+    Query(query): Query<GoogleStartQuery>,
 ) -> Result<Response, ApiError> {
-    let jwt = body.jwt.trim();
-    if jwt.is_empty() || jwt.len() > MAX_JWT_LENGTH {
-        return Err(ApiError::bad_request("jwt is required"));
-    }
-    let client_mode = ClientMode::parse(&body.client_mode)
+    let raw_mode = query
+        .client_mode
+        .as_deref()
         .ok_or_else(|| ApiError::bad_request("client_mode must be 'web' or 'pwa_standalone'"))?;
-    let device_id = normalize_device_id(&body.device_id)
+    let client_mode = ClientMode::parse(raw_mode)
+        .ok_or_else(|| ApiError::bad_request("client_mode must be 'web' or 'pwa_standalone'"))?;
+    let raw_device_id = query
+        .device_id
+        .as_deref()
+        .ok_or_else(|| ApiError::bad_request("device_id must be a UUID v4"))?;
+    let device_id = normalize_device_id(raw_device_id)
         .ok_or_else(|| ApiError::bad_request("device_id must be a UUID v4"))?;
 
     let Some(social_auth) = state.social_auth.as_ref() else {
-        return Err(ApiError::new(
-            StatusCode::SERVICE_UNAVAILABLE,
-            "Social login is not configured",
-        ));
+        return Ok(redirect_found("/entrar?socialError=providerUnavailable"));
     };
 
+    let (code_verifier, code_challenge) = generate_pkce_pair();
+    let oauth_state = generate_state();
+    let next = sanitize_next_path(query.next.as_deref());
+    let now_unix = state.sessions.now().unix_timestamp();
+
+    let payload = OAuthStatePayload {
+        state: oauth_state.clone(),
+        code_verifier,
+        client_mode: client_mode.as_str().to_string(),
+        device_id,
+        next,
+        exp: now_unix + OAUTH_STATE_TTL_SECS,
+    };
+    let sealed = seal_oauth_state(&state.config.session_secret, &payload);
+    let cookie = oauth_state_cookie(&sealed, state.config.is_https());
+
+    let redirect_uri = format!("{}/api/auth/google/callback", state.config.app_origin);
+    let auth_url = social_auth.start_login(&redirect_uri, &oauth_state, &code_challenge);
+
+    let mut response = redirect_found(&auth_url);
+    response
+        .headers_mut()
+        .append(header::SET_COOKIE, cookie.parse().map_err(|e| ApiError::internal(&e))?);
+    Ok(response)
+}
+
+pub async fn google_callback(
+    State(state): State<AppState>,
+    headers: HeaderMap,
+    Query(query): Query<GoogleCallbackQuery>,
+) -> Response {
+    let secure = state.config.is_https();
+
+    if query.error.as_deref().map(str::trim).filter(|s| !s.is_empty()).is_some() {
+        return callback_redirect("/entrar?socialError=oauth", secure);
+    }
+
+    let Some(social_auth) = state.social_auth.as_ref() else {
+        return callback_redirect("/entrar?socialError=providerUnavailable", secure);
+    };
+
+    let Some(sealed_cookie) = read_cookie(&headers, OAUTH_STATE_COOKIE) else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+    let now_unix = state.sessions.now().unix_timestamp();
+    let Some(payload) = open_oauth_state(&state.config.session_secret, &sealed_cookie, now_unix) else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+
+    let Some(returned_state) = query.state.as_deref() else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+    if !verify_state_match(&payload.state, returned_state) {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    }
+
+    let Some(code) = query.code.as_deref().map(str::trim).filter(|s| !s.is_empty()) else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+
+    let Some(client_mode) = ClientMode::parse(&payload.client_mode) else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+    let Some(device_id) = normalize_device_id(&payload.device_id) else {
+        return callback_redirect("/entrar?socialError=invalidSession", secure);
+    };
+
+    let redirect_uri = format!("{}/api/auth/google/callback", state.config.app_origin);
     let result = social_auth
-        .login_social(SocialLoginInput {
-            jwt: jwt.to_string(),
-            client_mode,
-            device_id,
-        })
+        .complete_login(code, &payload.code_verifier, &redirect_uri, client_mode, device_id)
         .await;
 
     match result {
         Ok(success) => {
-            let cookie = session_cookie(&success.session_id, client_mode, state.config.is_https());
-            let mut response = (StatusCode::OK, Json(session_json(&success.session))).into_response();
+            let safe_next = sanitize_next_path(Some(&payload.next));
+            let mut response = callback_redirect(&safe_next, secure);
+            let session_hdr = session_cookie(&success.session_id, client_mode, secure);
+            if let Ok(value) = session_hdr.parse() {
+                response.headers_mut().append(header::SET_COOKIE, value);
+            }
             response
-                .headers_mut()
-                .append(header::SET_COOKIE, cookie.parse().map_err(|e| ApiError::internal(&e))?);
-            Ok(response)
         }
-        Err(SocialLoginError::InvalidJwt) => Err(ApiError::new(
-            StatusCode::UNAUTHORIZED,
-            "Invalid or expired social session",
-        )),
-        Err(SocialLoginError::ProviderUnavailable) => Err(ApiError::new(
-            StatusCode::BAD_GATEWAY,
-            "Social authentication provider unavailable",
-        )),
-        Err(SocialLoginError::EmailNotVerified) => Err(ApiError::with_body(
-            StatusCode::FORBIDDEN,
-            json!({
-                "code": "EMAIL_NOT_VERIFIED",
-                "error": "Email address is not verified by the provider",
-            }),
-        )),
-        Err(SocialLoginError::NotAllowed { email }) => Err(ApiError::with_body(
-            StatusCode::FORBIDDEN,
-            json!({
-                "code": "MEMBER_NOT_ALLOWED",
-                "email": email,
-                "error": format!("Acesso não liberado. Peça ao regente para convidar {email}"),
-            }),
-        )),
-        Err(SocialLoginError::Repository(e)) => Err(e.into()),
+        Err(SocialLoginError::NotAllowed { email }) => {
+            let target = format!(
+                "/entrar?socialError=MEMBER_NOT_ALLOWED&email={}",
+                percent_encode(&email)
+            );
+            callback_redirect(&target, secure)
+        }
+        Err(SocialLoginError::EmailNotVerified) => {
+            callback_redirect("/entrar?socialError=EMAIL_NOT_VERIFIED", secure)
+        }
+        Err(SocialLoginError::InvalidCode) => {
+            callback_redirect("/entrar?socialError=invalidSession", secure)
+        }
+        Err(SocialLoginError::ProviderUnavailable) | Err(SocialLoginError::Repository(_)) => {
+            callback_redirect("/entrar?socialError=providerUnavailable", secure)
+        }
     }
 }
 

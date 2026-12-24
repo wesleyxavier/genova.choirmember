@@ -3,7 +3,7 @@ import { MemoryRouter, Route, Routes, useLocation } from "react-router";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { I18nProvider } from "@/i18n/context";
 import { resetRuntimeConfig, setRuntimeConfig } from "@/infrastructure/config/runtime-config";
-import * as socialAuthModule from "@/infrastructure/auth/appwrite-social-auth";
+import * as socialAuthModule from "@/infrastructure/auth/google-oauth";
 import { resetClientSessionForTests } from "@/presentation/hooks/use-user-role";
 import LoginPage from "./LoginPage";
 
@@ -44,7 +44,7 @@ beforeEach(() => {
   setRuntimeConfig({
     apiBaseUrl: "",
     defaultCoralSlug: "ipb-jardim-alvorada",
-    socialAuth: { enabled: false, endpoint: null, projectId: null },
+    socialAuth: { enabled: false },
   });
   window.localStorage.clear();
   window.sessionStorage.clear();
@@ -168,7 +168,7 @@ describe("LoginPage (UC-01, UC-03, UC-04)", () => {
         new Response(
           JSON.stringify({
             apiBaseUrl: "",
-            socialAuth: { enabled: false, endpoint: null, projectId: null },
+            socialAuth: { enabled: false },
           }),
           { status: 200 }
         )
@@ -191,8 +191,7 @@ describe("LoginPage (UC-01, UC-03, UC-04)", () => {
             apiBaseUrl: "",
             socialAuth: {
               enabled: true,
-              endpoint: "https://cloud.appwrite.io/v1",
-              projectId: "proj-1",
+              provider: "google",
             },
           }),
           { status: 200 }
@@ -204,14 +203,7 @@ describe("LoginPage (UC-01, UC-03, UC-04)", () => {
     const button = await screen.findByTestId("google-login-button");
     fireEvent.click(button);
 
-    expect(startSpy).toHaveBeenCalledWith(
-      {
-        enabled: true,
-        endpoint: "https://cloud.appwrite.io/v1",
-        projectId: "proj-1",
-      },
-      "/gerenciar"
-    );
+    expect(startSpy).toHaveBeenCalledWith("/gerenciar");
     startSpy.mockRestore();
   });
 

@@ -16,7 +16,6 @@ import PresentationDetailPage from "@/presentation/pages/PresentationDetailPage"
 import PresentationsPage from "@/presentation/pages/PresentationsPage";
 import RepertoirePage from "@/presentation/pages/RepertoirePage";
 import SettingsPage from "@/presentation/pages/SettingsPage";
-import SocialCallbackPage from "@/presentation/pages/SocialCallbackPage";
 import SongDetailPage from "@/presentation/pages/SongDetailPage";
 import TrashPage from "@/presentation/pages/TrashPage";
 import WelcomePage from "@/presentation/pages/WelcomePage";
@@ -42,7 +41,6 @@ export function AppRoutes() {
       <Route element={<GuardedLayout />}>
         <Route path="/" element={<HomePage />} />
         <Route path="/entrar" element={<LoginPage />} />
-        <Route path="/entrar/callback" element={<SocialCallbackPage />} />
         <Route path="/bem-vindo" element={<WelcomePage />} />
         <Route path="/repertorio" element={<RepertoirePage />} />
         <Route path="/biblioteca" element={<LibraryPage />} />

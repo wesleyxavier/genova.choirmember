@@ -4,14 +4,11 @@
  */
 export interface SocialAuthConfig {
   enabled: boolean;
-  endpoint: string | null;
-  projectId: string | null;
+  provider?: string;
 }
 
 export const DISABLED_SOCIAL_AUTH_CONFIG: SocialAuthConfig = {
   enabled: false,
-  endpoint: null,
-  projectId: null,
 };
 
 export interface RuntimeConfig {
@@ -39,12 +36,10 @@ function parseSocialAuthConfig(value: unknown): SocialAuthConfig {
     return { ...DISABLED_SOCIAL_AUTH_CONFIG };
   }
   const raw = value as Record<string, unknown>;
-  const endpoint = typeof raw.endpoint === "string" && raw.endpoint.trim() ? raw.endpoint.trim() : null;
-  const projectId = typeof raw.projectId === "string" && raw.projectId.trim() ? raw.projectId.trim() : null;
-  const enabled = raw.enabled === true && endpoint !== null && projectId !== null;
-  return enabled
-    ? { enabled: true, endpoint, projectId }
-    : { enabled: false, endpoint: null, projectId: null };
+  if (raw.enabled === true) {
+    return { enabled: true, provider: "google" };
+  }
+  return { ...DISABLED_SOCIAL_AUTH_CONFIG };
 }
 
 function parseRuntimeConfig(payload: unknown): RuntimeConfig {

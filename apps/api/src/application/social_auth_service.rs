@@ -1,6 +1,6 @@
-//! Social login use case: verifies external JWT, checks member allowlist (or
-//! `REGENTE_EMAIL` bootstrap), updates display name best-effort and issues a
-//! first-party `coral_session`.
+//! Social login use case: builds Google OAuth URLs, exchanges the authorization
+//! code with PKCE, checks member allowlist (or `REGENTE_EMAIL` bootstrap),
+//! updates display name best-effort and issues a first-party `coral_session`.
 
 use std::sync::Arc;
 
@@ -9,21 +9,14 @@ use super::catalog::ports::MemberRepository;
 use super::clock::Clock;
 use super::error::RepositoryError;
 use super::file_service::iso_millis;
-use super::ports::{SocialAuthVerifier, SocialVerifyError};
+use super::ports::{GoogleOAuthProvider, SocialVerifyError};
 use super::session_service::{NewSession, SessionService};
 use crate::domain::member::{is_bootstrap_email, normalize_member_email};
 use crate::domain::session::{ClientMode, Role};
 
-pub struct SocialLoginInput {
-    pub jwt: String,
-    pub client_mode: ClientMode,
-    /// Already validated as UUID v4.
-    pub device_id: String,
-}
-
 #[derive(Debug)]
 pub enum SocialLoginError {
-    InvalidJwt,
+    InvalidCode,
     ProviderUnavailable,
     EmailNotVerified,
     NotAllowed { email: String },
@@ -37,7 +30,7 @@ impl From<RepositoryError> for SocialLoginError {
 }
 
 pub struct SocialAuthService {
-    verifier: Arc<dyn SocialAuthVerifier>,
+    oauth: Arc<dyn GoogleOAuthProvider>,
     members: Arc<dyn MemberRepository>,
     sessions: Arc<SessionService>,
     clock: Arc<dyn Clock>,
@@ -47,7 +40,7 @@ pub struct SocialAuthService {
 
 impl SocialAuthService {
     pub fn new(
-        verifier: Arc<dyn SocialAuthVerifier>,
+        oauth: Arc<dyn GoogleOAuthProvider>,
         members: Arc<dyn MemberRepository>,
         sessions: Arc<SessionService>,
         clock: Arc<dyn Clock>,
@@ -55,7 +48,7 @@ impl SocialAuthService {
         bootstrap_email: Option<String>,
     ) -> Self {
         Self {
-            verifier,
+            oauth,
             members,
             sessions,
             clock,
@@ -66,11 +59,26 @@ impl SocialAuthService {
         }
     }
 
-    pub async fn login_social(&self, input: SocialLoginInput) -> Result<LoginSuccess, SocialLoginError> {
-        let identity = self.verifier.verify_jwt(&input.jwt).await.map_err(|err| match err {
-            SocialVerifyError::InvalidJwt => SocialLoginError::InvalidJwt,
-            SocialVerifyError::ProviderUnavailable => SocialLoginError::ProviderUnavailable,
-        })?;
+    pub fn start_login(&self, redirect_uri: &str, state: &str, code_challenge: &str) -> String {
+        self.oauth.authorization_url(redirect_uri, state, code_challenge)
+    }
+
+    pub async fn complete_login(
+        &self,
+        code: &str,
+        code_verifier: &str,
+        redirect_uri: &str,
+        client_mode: ClientMode,
+        device_id: String,
+    ) -> Result<LoginSuccess, SocialLoginError> {
+        let identity = self
+            .oauth
+            .exchange_code(code, code_verifier, redirect_uri)
+            .await
+            .map_err(|err| match err {
+                SocialVerifyError::InvalidCode => SocialLoginError::InvalidCode,
+                SocialVerifyError::ProviderUnavailable => SocialLoginError::ProviderUnavailable,
+            })?;
 
         if !identity.email_verified {
             return Err(SocialLoginError::EmailNotVerified);
@@ -103,8 +111,8 @@ impl SocialAuthService {
             .create(NewSession {
                 role,
                 email,
-                client_mode: input.client_mode,
-                device_id: input.device_id,
+                client_mode,
+                device_id,
             })
             .await?;
 
@@ -130,17 +138,25 @@ mod tests {
         }
     }
 
-    struct FakeVerifier(Result<SocialIdentity, SocialVerifyError>);
+    struct FakeOAuth(Result<SocialIdentity, SocialVerifyError>);
 
     #[async_trait]
-    impl SocialAuthVerifier for FakeVerifier {
-        async fn verify_jwt(&self, _jwt: &str) -> Result<SocialIdentity, SocialVerifyError> {
+    impl GoogleOAuthProvider for FakeOAuth {
+        fn authorization_url(&self, redirect_uri: &str, state: &str, code_challenge: &str) -> String {
+            format!("https://accounts.google.com/o/oauth2/v2/auth?redirect_uri={redirect_uri}&state={state}&code_challenge={code_challenge}")
+        }
+        async fn exchange_code(
+            &self,
+            _code: &str,
+            _code_verifier: &str,
+            _redirect_uri: &str,
+        ) -> Result<SocialIdentity, SocialVerifyError> {
             self.0.clone()
         }
     }
 
     fn make_service(
-        verifier: Result<SocialIdentity, SocialVerifyError>,
+        oauth: Result<SocialIdentity, SocialVerifyError>,
         members: Arc<InMemoryMemberRepository>,
         bootstrap: Option<&str>,
     ) -> SocialAuthService {
@@ -152,7 +168,7 @@ mod tests {
             20,
         ));
         SocialAuthService::new(
-            Arc::new(FakeVerifier(verifier)),
+            Arc::new(FakeOAuth(oauth)),
             members,
             sessions,
             clock,
@@ -161,12 +177,8 @@ mod tests {
         )
     }
 
-    fn input() -> SocialLoginInput {
-        SocialLoginInput {
-            jwt: "jwt-token".into(),
-            client_mode: ClientMode::Web,
-            device_id: "3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e".into(),
-        }
+    fn device_id() -> String {
+        "3f2b8c1e-4d5a-4b6c-8d7e-9f0a1b2c3d4e".into()
     }
 
     #[tokio::test]
@@ -195,7 +207,14 @@ mod tests {
             None,
         );
 
-        let res = service.login_social(input()).await.unwrap();
+        let url = service.start_login("http://localhost/cb", "st-1", "ch-1");
+        assert!(url.contains("state=st-1"));
+        assert!(url.contains("code_challenge=ch-1"));
+
+        let res = service
+            .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+            .await
+            .unwrap();
         assert_eq!(res.session.role, Role::Chorister);
         assert_eq!(res.session.email, "maria@gmail.com");
 
@@ -216,7 +235,10 @@ mod tests {
             Some("regente@coral.org"),
         );
 
-        let res = service.login_social(input()).await.unwrap();
+        let res = service
+            .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+            .await
+            .unwrap();
         assert_eq!(res.session.role, Role::Conductor);
         assert_eq!(res.session.mode, Role::Conductor);
         assert_eq!(res.session.email, "regente@coral.org");
@@ -235,7 +257,10 @@ mod tests {
             members.clone(),
             Some("regente@coral.org"),
         );
-        match uninvited.login_social(input()).await {
+        match uninvited
+            .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+            .await
+        {
             Err(SocialLoginError::NotAllowed { email }) => assert_eq!(email, "visitante@gmail.com"),
             other => panic!("unexpected {other:?}"),
         }
@@ -249,12 +274,27 @@ mod tests {
             members.clone(),
             Some("regente@coral.org"),
         );
-        assert!(matches!(unverified.login_social(input()).await, Err(SocialLoginError::EmailNotVerified)));
+        assert!(matches!(
+            unverified
+                .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+                .await,
+            Err(SocialLoginError::EmailNotVerified)
+        ));
 
-        let invalid = make_service(Err(SocialVerifyError::InvalidJwt), members.clone(), None);
-        assert!(matches!(invalid.login_social(input()).await, Err(SocialLoginError::InvalidJwt)));
+        let invalid = make_service(Err(SocialVerifyError::InvalidCode), members.clone(), None);
+        assert!(matches!(
+            invalid
+                .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+                .await,
+            Err(SocialLoginError::InvalidCode)
+        ));
 
         let unavailable = make_service(Err(SocialVerifyError::ProviderUnavailable), members, None);
-        assert!(matches!(unavailable.login_social(input()).await, Err(SocialLoginError::ProviderUnavailable)));
+        assert!(matches!(
+            unavailable
+                .complete_login("auth-code", "verifier", "http://localhost/cb", ClientMode::Web, device_id())
+                .await,
+            Err(SocialLoginError::ProviderUnavailable)
+        ));
     }
 }

@@ -57,7 +57,7 @@ pub trait SessionIdHasher: Send + Sync {
     fn hash(&self, session_id: &str) -> String;
 }
 
-/// Verified identity returned by an external social auth provider (e.g. Appwrite).
+/// Verified identity returned by an external social auth provider (e.g. Google).
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SocialIdentity {
     pub email: String,
@@ -67,18 +67,17 @@ pub struct SocialIdentity {
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum SocialVerifyError {
-    InvalidJwt,
+    InvalidCode,
     ProviderUnavailable,
 }
 
 #[async_trait]
-pub trait SocialAuthVerifier: Send + Sync {
-    async fn verify_jwt(&self, jwt: &str) -> Result<SocialIdentity, SocialVerifyError>;
-}
-
-/// Minimal authenticated read to keep a free-tier social auth provider active.
-#[async_trait]
-pub trait SocialAuthKeepalive: Send + Sync {
-    /// Error messages MUST be sanitized and never contain API keys or secrets.
-    async fn ping(&self) -> Result<(), String>;
+pub trait GoogleOAuthProvider: Send + Sync {
+    fn authorization_url(&self, redirect_uri: &str, state: &str, code_challenge: &str) -> String;
+    async fn exchange_code(
+        &self,
+        code: &str,
+        code_verifier: &str,
+        redirect_uri: &str,
+    ) -> Result<SocialIdentity, SocialVerifyError>;
 }

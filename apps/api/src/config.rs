@@ -6,7 +6,7 @@ use crate::application::credentials::Account;
 use crate::domain::session::{Role, DEFAULT_MAX_SESSIONS_PER_ACCOUNT};
 
 pub const MIN_SESSION_SECRET_LEN: usize = 32;
-pub const DEFAULT_APPWRITE_VERIFY_TIMEOUT_SECS: u64 = 5;
+pub const DEFAULT_GOOGLE_OAUTH_TIMEOUT_SECS: u64 = 5;
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum CatalogStoreKind {
@@ -66,22 +66,20 @@ pub enum ConfigError {
     BlobEmulatorUrlMissing,
 }
 
-/// Optional Appwrite Auth configuration. `Debug` hides `keepalive_api_key`.
+/// Optional Google OAuth 2.0 configuration. `Debug` hides `client_secret`.
 #[derive(Clone, PartialEq, Eq)]
-pub struct AppwriteConfig {
-    pub endpoint: String,
-    pub project_id: String,
-    pub keepalive_api_key: Option<String>,
-    pub verify_timeout_secs: u64,
+pub struct GoogleOAuthConfig {
+    pub client_id: String,
+    pub client_secret: String,
+    pub timeout_secs: u64,
 }
 
-impl std::fmt::Debug for AppwriteConfig {
+impl std::fmt::Debug for GoogleOAuthConfig {
     fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
-        f.debug_struct("AppwriteConfig")
-            .field("endpoint", &self.endpoint)
-            .field("project_id", &self.project_id)
-            .field("keepalive_configured", &self.keepalive_api_key.is_some())
-            .field("verify_timeout_secs", &self.verify_timeout_secs)
+        f.debug_struct("GoogleOAuthConfig")
+            .field("client_id", &self.client_id)
+            .field("client_secret_configured", &!self.client_secret.is_empty())
+            .field("timeout_secs", &self.timeout_secs)
             .finish()
     }
 }
@@ -98,7 +96,7 @@ pub struct Config {
     pub blob_store_id: Option<String>,
     pub blob_emulator_url: Option<String>,
     pub cron_secret: Option<String>,
-    pub appwrite: Option<AppwriteConfig>,
+    pub google_oauth: Option<GoogleOAuthConfig>,
     /// Bootstrap conductor email (`REGENTE_EMAIL`), independent of `REGENTE_PIN`.
     pub regente_email: Option<String>,
     /// Public URL as configured (for example `https://coral.example`).
@@ -120,7 +118,7 @@ impl std::fmt::Debug for Config {
             .field("port", &self.port)
             .field("catalog_store", &self.catalog_store)
             .field("file_store", &self.file_store)
-            .field("appwrite", &self.appwrite)
+            .field("google_oauth", &self.google_oauth)
             .field("app_origin", &self.app_origin)
             .field("cors_allowed_origins", &self.cors_allowed_origins)
             .field("max_sessions_per_account", &self.max_sessions_per_account)
@@ -207,28 +205,20 @@ impl Config {
             .map(|raw| raw.split(',').filter_map(origin_of).collect::<Vec<_>>())
             .unwrap_or_default();
 
-        let verify_timeout_secs = match get("APPWRITE_VERIFY_TIMEOUT_SECS") {
+        let google_oauth_timeout_secs = match get("GOOGLE_OAUTH_TIMEOUT_SECS") {
             Some(v) => v
                 .parse::<u64>()
                 .ok()
                 .filter(|n| *n > 0)
-                .ok_or(ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS"))?,
-            None => DEFAULT_APPWRITE_VERIFY_TIMEOUT_SECS,
+                .ok_or(ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS"))?,
+            None => DEFAULT_GOOGLE_OAUTH_TIMEOUT_SECS,
         };
-        let appwrite = match (get("APPWRITE_ENDPOINT"), get("APPWRITE_PROJECT_ID")) {
-            (Some(endpoint), Some(project_id)) => {
-                let endpoint = endpoint.trim_end_matches('/').to_string();
-                if endpoint.is_empty() {
-                    None
-                } else {
-                    Some(AppwriteConfig {
-                        endpoint,
-                        project_id,
-                        keepalive_api_key: get("APPWRITE_KEEPALIVE_API_KEY"),
-                        verify_timeout_secs,
-                    })
-                }
-            }
+        let google_oauth = match (get("GOOGLE_CLIENT_ID"), get("GOOGLE_CLIENT_SECRET")) {
+            (Some(client_id), Some(client_secret)) => Some(GoogleOAuthConfig {
+                client_id,
+                client_secret,
+                timeout_secs: google_oauth_timeout_secs,
+            }),
             _ => None,
         };
 
@@ -251,7 +241,7 @@ impl Config {
             blob_store_id,
             blob_emulator_url,
             cron_secret: get("CRON_SECRET"),
-            appwrite,
+            google_oauth,
             regente_email,
             app_url,
             app_origin,
@@ -380,9 +370,8 @@ mod tests {
             ("REGENTE_PIN", "999888"),
             ("DATABASE_URL", "postgres://user:supersecret@host/db"),
             ("CRON_SECRET", "cron-super-secret"),
-            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1/"),
-            ("APPWRITE_PROJECT_ID", "proj-123"),
-            ("APPWRITE_KEEPALIVE_API_KEY", "appwrite-secret-key"),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-super-secret-value"),
         ])
         .unwrap();
         let text = format!("{c:?}");
@@ -390,59 +379,58 @@ mod tests {
         assert!(!text.contains("999888"));
         assert!(!text.contains("supersecret"));
         assert!(!text.contains("cron-super-secret"));
-        assert!(!text.contains("appwrite-secret-key"));
+        assert!(!text.contains("google-super-secret-value"));
     }
 
     #[test]
-    fn appwrite_requires_both_endpoint_and_project_id() {
+    fn google_oauth_requires_both_client_id_and_client_secret() {
         let none = cfg(&[("SESSION_SECRET", SECRET)]).unwrap();
-        assert!(none.appwrite.is_none());
+        assert!(none.google_oauth.is_none());
 
-        let only_endpoint = cfg(&[
+        let only_id = cfg(&[
             ("SESSION_SECRET", SECRET),
-            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1"),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
         ])
         .unwrap();
-        assert!(only_endpoint.appwrite.is_none());
+        assert!(only_id.google_oauth.is_none());
 
-        let only_project = cfg(&[
+        let only_secret = cfg(&[
             ("SESSION_SECRET", SECRET),
-            ("APPWRITE_PROJECT_ID", "proj-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
         ])
         .unwrap();
-        assert!(only_project.appwrite.is_none());
+        assert!(only_secret.google_oauth.is_none());
 
         let both = cfg(&[
             ("SESSION_SECRET", SECRET),
-            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1///"),
-            ("APPWRITE_PROJECT_ID", "proj-123"),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
         ])
         .unwrap();
-        let aw = both.appwrite.unwrap();
-        assert_eq!(aw.endpoint, "https://cloud.appwrite.io/v1");
-        assert_eq!(aw.project_id, "proj-123");
-        assert!(aw.keepalive_api_key.is_none());
-        assert_eq!(aw.verify_timeout_secs, 5);
+        let oauth = both.google_oauth.unwrap();
+        assert_eq!(oauth.client_id, "google-client-id-123");
+        assert_eq!(oauth.client_secret, "google-secret-123");
+        assert_eq!(oauth.timeout_secs, 5);
     }
 
     #[test]
-    fn appwrite_timeout_must_be_positive_integer() {
+    fn google_oauth_timeout_must_be_positive_integer() {
         assert_eq!(
-            cfg(&[("SESSION_SECRET", SECRET), ("APPWRITE_VERIFY_TIMEOUT_SECS", "0")]).unwrap_err(),
-            ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS")
+            cfg(&[("SESSION_SECRET", SECRET), ("GOOGLE_OAUTH_TIMEOUT_SECS", "0")]).unwrap_err(),
+            ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS")
         );
         assert_eq!(
-            cfg(&[("SESSION_SECRET", SECRET), ("APPWRITE_VERIFY_TIMEOUT_SECS", "abc")]).unwrap_err(),
-            ConfigError::InvalidNumber("APPWRITE_VERIFY_TIMEOUT_SECS")
+            cfg(&[("SESSION_SECRET", SECRET), ("GOOGLE_OAUTH_TIMEOUT_SECS", "abc")]).unwrap_err(),
+            ConfigError::InvalidNumber("GOOGLE_OAUTH_TIMEOUT_SECS")
         );
         let ok = cfg(&[
             ("SESSION_SECRET", SECRET),
-            ("APPWRITE_ENDPOINT", "https://cloud.appwrite.io/v1"),
-            ("APPWRITE_PROJECT_ID", "proj-123"),
-            ("APPWRITE_VERIFY_TIMEOUT_SECS", "8"),
+            ("GOOGLE_CLIENT_ID", "google-client-id-123"),
+            ("GOOGLE_CLIENT_SECRET", "google-secret-123"),
+            ("GOOGLE_OAUTH_TIMEOUT_SECS", "8"),
         ])
         .unwrap();
-        assert_eq!(ok.appwrite.unwrap().verify_timeout_secs, 8);
+        assert_eq!(ok.google_oauth.unwrap().timeout_secs, 8);
     }
 
     #[test]

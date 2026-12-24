@@ -49,6 +49,10 @@ impl SessionService {
         Self { repo, clock, hasher, max_sessions }
     }
 
+    pub fn now(&self) -> OffsetDateTime {
+        self.clock.now()
+    }
+
     fn generate_id() -> String {
         let mut bytes = [0u8; 32]; // 256 bits
         rand::rng().fill(&mut bytes);

@@ -44,9 +44,4 @@ describe("AppRoutes (UC-07)", () => {
     renderApp("/nao-existe");
     await waitFor(() => expect(screen.getByTestId("login-screen")).toBeTruthy());
   });
-
-  it("allows public access to /entrar/callback without redirecting to login", async () => {
-    renderApp("/entrar/callback");
-    expect(await screen.findByTestId("social-callback-screen")).toBeTruthy();
-  });
 });

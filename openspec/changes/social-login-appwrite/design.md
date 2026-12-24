@@ -1,3 +1,16 @@
+## Atualização Vigente — Google OAuth 2.0 + PKCE Direto na API Rust (substitui Appwrite)
+
+O fluxo social foi simplificado para **Google OAuth 2.0 + PKCE** server-side direto em `apps/api`:
+- **Sem Appwrite:** dependência `appwrite` removida de `apps/web`, sem `APPWRITE_*`, sem keepalive `appwrite_keepalive` e sem origens extras de CSP.
+- **Rotas:** `GET /api/auth/google/start?client_mode=...&device_id=...&next=...` inicia o OAuth com PKCE e cookie temporário de estado; `GET /api/auth/google/callback` valida state/PKCE, troca o `code` no Google, checa a allowlist e emite `coral_session` (ou redireciona para `/entrar?socialError=...&email=...`). A rota React `/entrar/callback` e `SocialCallbackPage` foram removidas.
+- **Runtime config (`GET /config.json`):** `{ "socialAuth": { "enabled": true, "provider": "google" } }` quando `GOOGLE_CLIENT_ID` e `GOOGLE_CLIENT_SECRET` estão definidos; `{ "enabled": false }` caso contrário.
+- **Variáveis de ambiente (`apps/api`):** `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_OAUTH_TIMEOUT_SECS` (padrão `5`).
+- **Google Cloud Console — Authorized redirect URIs:**
+  - Produção: `https://<dominio-web>/api/auth/google/callback`
+  - Desenvolvimento local: `http://localhost:5173/api/auth/google/callback`
+
+---
+
 ## Context
 
 O `genova.choirmember` opera como dois projetos na Vercel (`apps/web` Vite/React 19/PWA com rewrite `/api/:path*` e `/config.json` para `apps/api` Rust/Axum serverless via `vercel_runtime` v2).

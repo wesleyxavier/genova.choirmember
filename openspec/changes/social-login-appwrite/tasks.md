@@ -161,4 +161,12 @@
 
 - [ ] Final.1 **Commit final, push e criação de Pull Request** *(somente após autorização explícita do usuário)*
   - Criar PR via MCP (`GitHub`) de `feature/social-login-appwrite` → `develop`.
-  - **Done:** PR aberto com resumo das mudanças, evidência dos testes e nota do passo manual no Appwrite/Vercel.
+  - **Done:** PR aberto com resumo das mudanças, evidência dos testes e nota do passo manual no Google Cloud Console/Vercel.
+
+---
+
+## 8. Refactor — Google OAuth 2.0 + PKCE Direto na API (substitui Appwrite)
+
+- [x] **Frontend (`apps/web/`):** remover `appwrite` de `package.json`, simplificar `SocialAuthConfig` para `{ enabled, provider? }`, substituir `appwrite-social-auth.ts` e `social-login.api.ts` por `google-oauth.ts` (`GET /api/auth/google/start`), remover rota/página `/entrar/callback`, atualizar `LoginPage`, `PinModal` e `e2e/social-login-and-members.spec.ts`.
+- [x] **Docs:** atualizar `README.md`, `AGENTS.md`, `design.md` e `tasks.md` com `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET`, `GOOGLE_OAUTH_TIMEOUT_SECS` e Redirect URIs `https://<dominio-web>/api/auth/google/callback` e `http://localhost:5173/api/auth/google/callback`.
+- [ ] **[MANUAL] Google Cloud Console:** cadastrar as Redirect URIs acima e configurar `GOOGLE_CLIENT_ID` e `GOOGLE_CLIENT_SECRET` na Vercel e `.env` local.

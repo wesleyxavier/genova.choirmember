@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { I18nProvider } from "@/i18n/context";
-import * as socialAuthModule from "@/infrastructure/auth/appwrite-social-auth";
+import * as socialAuthModule from "@/infrastructure/auth/google-oauth";
 import { resetRuntimeConfig } from "@/infrastructure/config/runtime-config";
 import { PinModal } from "./PinModal";
 
@@ -33,7 +33,7 @@ describe("PinModal social auth", () => {
         new Response(
           JSON.stringify({
             apiBaseUrl: "",
-            socialAuth: { enabled: false, endpoint: null, projectId: null },
+            socialAuth: { enabled: false },
           }),
           { status: 200 }
         )
@@ -57,8 +57,7 @@ describe("PinModal social auth", () => {
             apiBaseUrl: "",
             socialAuth: {
               enabled: true,
-              endpoint: "https://cloud.appwrite.io/v1",
-              projectId: "proj-1",
+              provider: "google",
             },
           }),
           { status: 200 }
@@ -70,13 +69,6 @@ describe("PinModal social auth", () => {
     const button = await screen.findByTestId("google-login-button");
     fireEvent.click(button);
 
-    expect(startSpy).toHaveBeenCalledWith(
-      {
-        enabled: true,
-        endpoint: "https://cloud.appwrite.io/v1",
-        projectId: "proj-1",
-      },
-      "/biblioteca?filtro=pendente"
-    );
+    expect(startSpy).toHaveBeenCalledWith("/biblioteca?filtro=pendente");
   });
 });
