@@ -5,6 +5,7 @@
 # Required project env vars: PORT=8080, MONGODB_URI, SESSION_SECRET,
 # REGENTE_EMAIL, REGENTE_PIN, CORALISTA_EMAIL, CORALISTA_PIN, APP_URL.
 
+
 # 1) Web: Vite build -> apps/web/dist (the .wasm is already in apps/web/public/wasm)
 FROM node:22-bookworm-slim AS web
 WORKDIR /build/apps/web
